@@ -1,0 +1,670 @@
+{"id": 0, "en": "Stretches Lightning Blade into a chain held by two clones to sever the enemy.", "vi": "Kéo Raikiri thành sợi xích do hai phân thân giữ, chém đứt đối thủ."}
+{"id": 1, "en": "A two-handed Lightning Blade, striking enemies with both hands.|cffff3333", "vi": "Raikiri hai tay, tấn công kẻ địch bằng Raikiri ở cả hai tay.|cffff3333"}
+{"id": 2, "en": "Combining Lightning and Water, clasped hands fire vaporized water as multiple powerful lasers that pierce the enemy.", "vi": "Kết hợp Lôi và Thủy, từ hai tay chắp lại phóng hơi nước thành nhiều tia laser cực mạnh xuyên thủng đối thủ."}
+{"id": 3, "en": "Slams the ground, stunning nearby ground units.", "vi": "Dậm mạnh xuống đất, làm choáng các đơn vị mặt đất xung quanh."}
+{"id": 4, "en": "The perfect fusion of Susanoo and Kagutsuchi, a supremely destructive move!", "vi": "Sự kết hợp hoàn hảo giữa Susanoo và Kagutsuchi, chiêu thức hủy diệt cực mạnh!"}
+{"id": 5, "en": "Susanoo's powerful arrow shot.", "vi": "Phát tên cực mạnh của Susanoo."}
+{"id": 6, "en": "Spins the giant blade at high speed, unleashing fierce Wind Release to cut enemies.", "vi": "Xoay lưỡi khổng lồ tốc độ cao, phóng Phong Độn mãnh liệt cắt xé kẻ địch."}
+{"id": 7, "en": "Black reiatsu envelops the Zanpakuto, unleashing maximum destruction the instant it strikes.", "vi": "Linh áp đen bao bọc Zanpakuto, giải phóng sức hủy diệt tối đa ngay khoảnh khắc chém trúng."}
+{"id": 8, "en": "The ultimate genjutsu Itachi casts with a finger, dealing a fatal blow while the target is lost in illusion.|cffff3333 ", "vi": "Ảo thuật tối thượng Itachi thi triển bằng ngón tay, giáng đòn chí mạng khi mục tiêu chìm trong ảo thuật.|cffff3333 "}
+{"id": 9, "en": "(|cffffcc00B|r)Soul Burn - [|cffffcc00Level {0}|r]", "vi": "(|cffffcc00B|r)Đốt Linh Hồn - [|cffffcc00Cấp {0}|r]"}
+{"id": 10, "en": "(|cffffcc00R|r)Cluster Rockets - [|cffffcc00Level {0}|r]", "vi": "(|cffffcc00R|r)Loạt Tên Lửa - [|cffffcc00Cấp {0}|r]"}
+{"id": 11, "en": "----Totsuka Blade buff", "vi": "----buff Kiếm Totsuka"}
+{"id": 12, "en": "-Tailed Beast Common Skill", "vi": "-Kỹ năng chung Vĩ thú"}
+{"id": 13, "en": "C4-Karura(|cffffcc00T|r)", "vi": "C4-Karura(|cffffcc00T|r)"}
+{"id": 14, "en": "YD part |cffffff80Chance {0}%|r", "vi": "Mảnh YD |cffffff80Tỉ lệ {0}%|r"}
+{"id": 15, "en": "{0}+{1} Strength", "vi": "{0}+{1} Sức mạnh"}
+{"id": 16, "en": "|cff0080ffStorm Release: Black Spot Entanglement|r(|cffffcc00D|r)", "vi": "|cff0080ffLam Độn: Hắc Ban Triền Ngộ|r(|cffffcc00D|r)"}
+{"id": 17, "en": "|cff1effffHell Stab: One-Finger Nukite|r(|cffffcc00T|r)", "vi": "|cff1effffĐịa Ngục Đột Thích: Nhất Bản Quán Thủ|r(|cffffcc00T|r)"}
+{"id": 18, "en": "|cff57abffSamehada Fusion|r(|cffffcc00D|r)", "vi": "|cff57abffHợp Thể Samehada|r(|cffffcc00D|r)"}
+{"id": 19, "en": "|cff8080ffYasaka Magatama|r(|cffffcc00T|r)", "vi": "|cff8080ffYasaka Magatama|r(|cffffcc00T|r)"}
+{"id": 20, "en": "|cff8080ffBlaze Release: Susanoo Kagutsuchi|r(|cffffcc00D|r)", "vi": "|cff8080ffViêm Độn: Susanoo Kagutsuchi|r(|cffffcc00D|r)"}
+{"id": 21, "en": "|cff80ffffDance of the Crescent Moon|r(|cffffcc00T|r)", "vi": "|cff80ffffVũ Điệu Trăng Khuyết|r(|cffffcc00T|r)"}
+{"id": 22, "en": "|cff80ffffZero-Range Cannon|r(|cffffcc00D|r)", "vi": "|cff80ffffPháo Cự Ly Không|r(|cffffcc00D|r)"}
+{"id": 23, "en": "|cff80ffffDemonic Illusion: Mirage|r(|cffffcc00T|r)", "vi": "|cff80ffffMa Huyễn: Hải Thị Thận Lâu|r(|cffffcc00T|r)"}
+{"id": 24, "en": "|cffccffffSteel Wire Cutter|r(|cffffcc00G|r)", "vi": "|cffccffffCắt Dây Thép|r(|cffffcc00G|r)"}
+{"id": 25, "en": "|cfff96206Lava Release: Scorching River Eruption|r(|cffffcc00D|r)", "vi": "|cfff96206Dung Độn: Chước Hà Đại Phún Hỏa|r(|cffffcc00D|r)"}
+{"id": 26, "en": "|cffff0000Yamata no Orochi's Destruction|r(|cffffcc00Q|r)", "vi": "|cffff0000Bát Kỳ Đại Xà Hủy Diệt|r(|cffffcc00Q|r)"}
+{"id": 27, "en": "|cffff0000Red Secret Technique: Hundred Puppet Performance|r(|cffffcc00T|r)", "vi": "|cffff0000Xích Bí Kỹ: Bách Cơ Thao Diễn|r(|cffffcc00T|r)"}
+{"id": 28, "en": "|cffff4848God Tree True Body|r", "vi": "|cffff4848Bản thể Thần Thụ|r"}
+{"id": 29, "en": "|cffff8000CO-Self-Destruct|r(|cffffcc00D|r)", "vi": "|cffff8000CO-Tự Bạo|r(|cffffcc00D|r)"}
+{"id": 30, "en": "|cffff8040Tengai Shinsei: Pierce|r(|cffffcc00D|r)", "vi": "|cffff8040Thiên Ngại Chấn Tinh: Xuyên|r(|cffffcc00D|r)"}
+{"id": 31, "en": "|cffff8c55Yasaka Magatama|r(|cffffcc00W|r)", "vi": "|cffff8c55Yasaka Magatama|r(|cffffcc00W|r)"}
+{"id": 32, "en": "|cffff9e3eTotsuka Blade: Seal|r(|cffffcc00E|r)", "vi": "|cffff9e3eKiếm Totsuka: Phong|r(|cffffcc00E|r)"}
+{"id": 33, "en": "|cffffad5bC2-Dragon|r(|cffffcc00F|r)", "vi": "|cffffad5bC2-Cự Long|r(|cffffcc00F|r)"}
+{"id": 34, "en": "|cffffff73Magnet Release: Gold Dust Great Burial|r(|cffffcc00T|r)", "vi": "|cffffff73Từ Độn: Sa Kim Đại Táng|r(|cffffcc00T|r)"}
+{"id": 35, "en": "|cffffff80Power of the Six Paths|r", "vi": "|cffffff80Sức mạnh Lục Đạo|r"}
+{"id": 36, "en": "|cffffff80Full Nine-Tails Transformation|r(|cffffcc00T|r)", "vi": "|cffffff80Cửu Vĩ Hóa Hoàn Chỉnh|r(|cffffcc00T|r)"}
+{"id": 37, "en": "Seven-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Thất Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 38, "en": "Universal Pull(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Vạn Tượng Thiên Dẫn(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 39, "en": "Universal Pull(|cffffcc00W|r)", "vi": "Vạn Tượng Thiên Dẫn(|cffffcc00W|r)"}
+{"id": 40, "en": "Three-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Tam Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 41, "en": "Triple Rashomon(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Tam Trọng La Sinh Môn(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 42, "en": "Immortal Body - [|cffffcc00Level {0}|r]", "vi": "Thân Bất Tử - [|cffffcc00Cấp {0}|r]"}
+{"id": 43, "en": "Devotion Aura - [|cffffcc00Level {0}|r]", "vi": "Hào quang Chuyên chú - [|cffffcc00Cấp {0}|r]"}
+{"id": 44, "en": "Prosthetic Arm Senbon(|cffffcc00T|r) - [|cffffcc00Level {0}|r]", "vi": "Senbon Tay Giả(|cffffcc00T|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 45, "en": "Crow Form(|cffffcc00F|r)", "vi": "Hình dạng Quạ(|cffffcc00F|r)"}
+{"id": 46, "en": "Power of the Nine-Tails", "vi": "Sức mạnh Cửu Vĩ"}
+{"id": 47, "en": "Nine-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Cửu Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 48, "en": "Dance of the Willow(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Liễu Chi Vũ(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 49, "en": "Frenzied Body Rush(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Loạn Thân Xung(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 50, "en": "Two-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Nhị Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 51, "en": "Cloud-Style Swordsmanship - [|cffffcc00Level {0}|r]", "vi": "Kiếm thuật Vân Lưu - [|cffffcc00Cấp {0}|r]"}
+{"id": 52, "en": "Multiplying Explosive Tags(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Bùa Nổ Nhân Bội(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 53, "en": "Five-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Ngũ Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 54, "en": "Oneness of Man and Blade - [|cffffcc00Level {0}|r]", "vi": "Nhân Đao Hợp Nhất - [|cffffcc00Cấp {0}|r]"}
+{"id": 55, "en": "Human Path[|cff00ffffQ|r]", "vi": "Nhân Gian Đạo[|cff00ffffQ|r]"}
+{"id": 56, "en": "Sage Body - [|cffffcc00Level {0}|r]", "vi": "Thân Tiên Nhân - [|cffffcc00Cấp {0}|r]"}
+{"id": 57, "en": "Sage Clone", "vi": "Tiên Nhân Phân Thân"}
+{"id": 58, "en": "Sage Art: Inorganic Reincarnation(|cffffcc00T|r)", "vi": "Tiên Pháp: Vô Cơ Chuyển Sinh(|cffffcc00T|r)"}
+{"id": 59, "en": "Sage Art: White Rage Technique(|cffffcc00D|r)", "vi": "Tiên Pháp: Bạch Kích Chi Thuật(|cffffcc00D|r)"}
+{"id": 60, "en": "Ritual: Curse", "vi": "Nghi thức: Nguyền rủa"}
+{"id": 61, "en": "Teleport(|cffffcc00Q|r)", "vi": "Dịch chuyển(|cffffcc00Q|r)"}
+{"id": 62, "en": "Teleport(|cffffcc00T|r)", "vi": "Dịch chuyển(|cffffcc00T|r)"}
+{"id": 63, "en": "Teleport Item(|cffffcc00Q|r)", "vi": "Dịch chuyển vật phẩm(|cffffcc00Q|r)"}
+{"id": 64, "en": "Taijutsu: Double Flash(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thể thuật: Nhị Trọng Thiểm Quang(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 65, "en": "Repair(|cffffcc00R|r)", "vi": "Sửa chữa(|cffffcc00R|r)"}
+{"id": 66, "en": "Asura Assault(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Tu La Công Kích(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 67, "en": "Asura Path[|cff00ffffD|r]", "vi": "Tu La Đạo[|cff00ffffD|r]"}
+{"id": 68, "en": "Asura Path[|cff00ffffE|r]", "vi": "Tu La Đạo[|cff00ffffE|r]"}
+{"id": 69, "en": "Stop(|cffffcc00F|r)", "vi": "Dừng lại(|cffffcc00F|r)"}
+{"id": 70, "en": "Puppet: Father and Mother(Q)", "vi": "Con rối: Cha và Mẹ(Q)"}
+{"id": 71, "en": "Puppet Clone", "vi": "Phân thân con rối"}
+{"id": 72, "en": "Puppet Performance(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thao Diễn Con Rối(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 73, "en": "Puppet Body - [|cffffcc00Level {0}|r]", "vi": "Thân Con Rối - [|cffffcc00Cấp {0}|r]"}
+{"id": 74, "en": "Puppet Body(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Thân Con Rối(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 75, "en": "Invade(|cffffcc00W|r)", "vi": "Xâm nhập(|cffffcc00W|r)"}
+{"id": 76, "en": "Yasaka Magatama(|cffffcc00W|r)", "vi": "Yasaka Magatama(|cffffcc00W|r)"}
+{"id": 77, "en": "Scales of Yamata", "vi": "Vảy Bát Kỳ"}
+{"id": 78, "en": "Yamata Venom", "vi": "Nọc Độc Bát Kỳ"}
+{"id": 79, "en": "Eight Gates - [|cffffcc00Level {0}|r]", "vi": "Bát Môn Độn Giáp - [|cffffcc00Cấp {0}|r]"}
+{"id": 80, "en": "Six Paths: Super Big Ball Rasenshuriken(|cffffcc00R|r)", "vi": "Lục Đạo: Siêu Đại Ngọc Rasenshuriken(|cffffcc00R|r)"}
+{"id": 81, "en": "Six Paths Ten-Tails Coffin Seal(|cffffcc00E|r)", "vi": "Lục Đạo Thập Vĩ Cữu Ấn(|cffffcc00E|r)"}
+{"id": 82, "en": "Six Paths Aid(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Lục Đạo Viện Trợ(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 83, "en": "Mutual-Killing Ash Bones(|cffffcc00R|r)", "vi": "Cộng Sát Khôi Cốt(|cffffcc00R|r)"}
+{"id": 84, "en": "Sharingan - [|cffffcc00Level {0}|r]", "vi": "Sharingan - [|cffffcc00Cấp {0}|r]"}
+{"id": 85, "en": "Sharingan(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Sharingan(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 86, "en": "Ice Release - [|cffffcc00Level {0}|r]", "vi": "Băng Độn - [|cffffcc00Cấp {0}|r]"}
+{"id": 87, "en": "Ice Mirror Body Flicker(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Băng Kính Thuấn Thân(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 88, "en": "Shock Wave(|cffffcc00C|r)", "vi": "Sóng Xung Kích(|cffffcc00C|r)"}
+{"id": 89, "en": "Cold-Blooded Pursuit(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Truy Mệnh Lạnh Lùng(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 90, "en": "Purge(|cffffcc00G|r)", "vi": "Thanh tẩy(|cffffcc00G|r)"}
+{"id": 91, "en": "Slow(|cffffcc00W|r)", "vi": "Làm chậm(|cffffcc00W|r)"}
+{"id": 92, "en": "Sell Unit", "vi": "Bán đơn vị"}
+{"id": 93, "en": "Sell Item", "vi": "Bán vật phẩm"}
+{"id": 94, "en": "Snake Annihilation(|cffffcc00T|r)", "vi": "Kích Diệt Loạn Xà(|cffffcc00T|r)"}
+{"id": 95, "en": "Split(|cffffcc00W|r)", "vi": "Phân tách(|cffffcc00W|r)"}
+{"id": 96, "en": "Splitting Dog(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Chó phân tách(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 97, "en": "Disassemble(Q)", "vi": "Tách đồ(Q)"}
+{"id": 98, "en": "Switch Items(|cffffcc00B|r)", "vi": "Đổi vật phẩm(|cffffcc00B|r)"}
+{"id": 99, "en": "Instant(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Sát Na(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 100, "en": "Toxic Body - [|cffffcc00Level {0}|r]", "vi": "Thân Kịch Độc - [|cffffcc00Cấp {0}|r]"}
+{"id": 101, "en": "Power Prelude(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Khúc Dạo Đầu Động Lực(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 102, "en": "Healing Wave(|cffffcc00Q|r)", "vi": "Sóng hồi máu(|cffffcc00Q|r)"}
+{"id": 103, "en": "Totsuka Blade: Sealing(|cffffcc00E|r)", "vi": "Kiếm Totsuka: Phong Ấn(|cffffcc00E|r)"}
+{"id": 104, "en": "Thousand Flying Water Needles of Death(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thiên Sát Thủy Tường(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 105, "en": "Chidori(|cffffcc00Q|r)", "vi": "Chidori(|cffffcc00Q|r)"}
+{"id": 106, "en": "Chidori(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Chidori(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 107, "en": "Bankai(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Bankai(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 108, "en": "Unit Inventory", "vi": "Túi đồ đơn vị"}
+{"id": 109, "en": "Scroll: Corrosive Flowing Pillar(|cffffcc00W|r)", "vi": "Cuộn trục: Kịch Thực Lưu Trụ(|cffffcc00W|r)"}
+{"id": 110, "en": "Detachment of the Primitive World: Cylinder(|cffffcc00T|r)", "vi": "Nguyên Giới Bác Ly Chi Thuật: Hình Trụ(|cffffcc00T|r)"}
+{"id": 111, "en": "Detachment of the Primitive World: Cube(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Nguyên Giới Bác Ly Chi Thuật: Lập Phương(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 112, "en": "Forked Lightning(|cffffcc00R|r)", "vi": "Sét Phân Nhánh(|cffffcc00R|r)"}
+{"id": 113, "en": "Double Thunder Quake(|cffffcc00T|r)", "vi": "Song Lôi Chấn(|cffffcc00T|r)"}
+{"id": 114, "en": "Activate Rinnegan(|cffffcc00F|r)", "vi": "Kích hoạt Rinnegan(|cffffcc00F|r)"}
+{"id": 115, "en": "Activate Rinnegan(|cffffcc00W|r)", "vi": "Kích hoạt Rinnegan(|cffffcc00W|r)"}
+{"id": 116, "en": "Activate Lightning Blade: Kiba(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Kích hoạt Lôi Đao: Kiba(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 117, "en": "Cancel[|cff00ffffF|r]", "vi": "Hủy[|cff00ffffF|r]"}
+{"id": 118, "en": "Phase Shift(|cffffcc00E|r)", "vi": "Di chuyển biến tướng(|cffffcc00E|r)"}
+{"id": 119, "en": "Absorb Ten-Tails(|cffffcc00R|r)", "vi": "Hấp thụ Thập Vĩ(|cffffcc00R|r)"}
+{"id": 120, "en": "Roar(|cffffcc00R|r)", "vi": "Gầm thét(|cffffcc00R|r)"}
+{"id": 121, "en": "Curse Mark Power - [|cffffcc00Level {0}|r]", "vi": "Sức mạnh Ấn chú - [|cffffcc00Cấp {0}|r]"}
+{"id": 122, "en": "Curse Mark Stage Two(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Ấn chú Trạng thái 2(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 123, "en": "Curse Mark Malediction(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Nguyền Rủa Ấn Chú(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 124, "en": "Curse Technique: Death Ruling Possessed Blood(|cffffcc00T|r)", "vi": "Chú thuật: Tử Ti Bằng Huyết(|cffffcc00T|r)"}
+{"id": 125, "en": "Dance of the Larch(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Đường Tùng Chi Vũ(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 126, "en": "Jet Kick(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Cước Phản Lực(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 127, "en": "Steel Jet Impact(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Phun Thép Xung Kích(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 128, "en": "Bloodlust(|cffffcc00B|r)", "vi": "Khát máu(|cffffcc00B|r)"}
+{"id": 129, "en": "Bloodlust(|cffffcc00L|r)", "vi": "Khát máu(|cffffcc00L|r)"}
+{"id": 130, "en": "Taunt(|cffffcc00T|r)", "vi": "Khiêu khích(|cffffcc00T|r)"}
+{"id": 131, "en": "Four-Tails Jinchuriki - [|cffffcc00Level {0}|r]", "vi": "Jinchuriki Tứ Vĩ - [|cffffcc00Cấp {0}|r]"}
+{"id": 132, "en": "Recall Water Release Demon(|cffffcc00F|r)", "vi": "Thu hồi Ác quỷ Thủy Độn(|cffffcc00F|r)"}
+{"id": 133, "en": "Recall Fire Release Demon(|cffffcc00A|r)", "vi": "Thu hồi Ác quỷ Hỏa Độn(|cffffcc00A|r)"}
+{"id": 134, "en": "Retrieve Item(|cffffcc00W|r)", "vi": "Thu hồi vật phẩm(|cffffcc00W|r)"}
+{"id": 135, "en": "Recall Lightning Release Demon(|cffffcc00D|r)", "vi": "Thu hồi Ác quỷ Lôi Độn(|cffffcc00D|r)"}
+{"id": 136, "en": "Recall Wind Release Demon(|cffffcc00S|r)", "vi": "Thu hồi Ác quỷ Phong Độn(|cffffcc00S|r)"}
+{"id": 137, "en": "Indra's Arrow(|cffffcc00R|r)", "vi": "Mũi Tên Indra(|cffffcc00R|r)"}
+{"id": 138, "en": "Earth Release: Earth Flow Rampart(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Thổ Lưu Bích(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 139, "en": "Earth Release: Earth Flow Rampart(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Thổ Lưu Bích(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 140, "en": "Earth Release: Earth Flow River(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Thổ Lưu Đại Hà(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 141, "en": "Earth Release: Earth Flow Spears(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Thổ Lưu Thương(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 142, "en": "Earth Release: Earth Upheaval(|cffffcc00W|r)", "vi": "Thổ Độn: Thổ Lục Phiên Chuyển(|cffffcc00W|r)"}
+{"id": 143, "en": "Earth Release: Moving Earth Core(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Địa Động Hạch(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 144, "en": "Earth Release: Hardened Fist(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Trọng Quyền Cứng Rắn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 145, "en": "Earth Release: Rock Statue Guard(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Ma Tượng Đá Hộ Vệ(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 146, "en": "Earth Release: Rock Statue Attack(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thổ Độn: Ma Tượng Đá Tấn Công(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 147, "en": "Sacred Beast part |cffffff80Chance {0}%|r", "vi": "Mảnh Thánh Thú |cffffff80Tỉ lệ {0}%|r"}
+{"id": 148, "en": "Curse Mark of Earth - [|cffffcc00Level {0}|r]", "vi": "Ấn Chú Địa - [|cffffcc00Cấp {0}|r]"}
+{"id": 149, "en": "Planetary Devastation(|cffffcc00T|r)", "vi": "Địa Bộc Thiên Tinh(|cffffcc00T|r)"}
+{"id": 150, "en": "Naraka Path[|cff00ffffC|r]", "vi": "Địa Ngục Đạo[|cff00ffffC|r]"}
+{"id": 151, "en": "Naraka Path[|cff00ffffW|r]", "vi": "Địa Ngục Đạo[|cff00ffffW|r]"}
+{"id": 152, "en": "Ground Dash(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Địa Tẩu(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 153, "en": "Hardened Wood", "vi": "Gỗ Cứng"}
+{"id": 154, "en": "Raise Dead(|cffffcc00R|r)", "vi": "Hồi sinh xác chết(|cffffcc00R|r)"}
+{"id": 155, "en": "Evening Elephant(|cffffcc00E|r)", "vi": "Tịch Tượng(|cffffcc00E|r)"}
+{"id": 156, "en": "Evening Elephant(|cffffcc00Q|r)", "vi": "Tịch Tượng(|cffffcc00Q|r)"}
+{"id": 157, "en": "Evening Elephant(|cffffcc00R|r)", "vi": "Tịch Tượng(|cffffcc00R|r)"}
+{"id": 158, "en": "Evening Elephant(|cffffcc00W|r)", "vi": "Tịch Tượng(|cffffcc00W|r)"}
+{"id": 159, "en": "Outer Path: Samsara of Heavenly Life(|cffffcc00D|r)", "vi": "Ngoại Đạo: Luân Hồi Thiên Sinh(|cffffcc00D|r)"}
+{"id": 160, "en": "Night Guy(|cffffcc00T|r)", "vi": "Dạ Khải(|cffffcc00T|r)"}
+{"id": 161, "en": "Big Ball Rasengan(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Đại Ngọc Rasengan(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 162, "en": "Giant Snake Poison Mist(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Sương Độc Đại Xà(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 163, "en": "Curse Mark of Heaven(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Ấn Chú Thiên(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 164, "en": "Heavenly Makago Arrow(|cffffcc00Q|r)", "vi": "Thiên Ma Ca Cổ Tiễn(|cffffcc00Q|r)"}
+{"id": 165, "en": "Amenotejikara(|cffffcc00Q|r)", "vi": "Amenotejikara(|cffffcc00Q|r)"}
+{"id": 166, "en": "Deva Path[|cff00ffffA|r]", "vi": "Thiên Thần Đạo[|cff00ffffA|r]"}
+{"id": 167, "en": "Mask: Inferno(|cffffcc00F|r)", "vi": "Kỳ Diện: Luyện Ngục(|cffffcc00F|r)"}
+{"id": 168, "en": "Mask Heart(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Tim Mặt Nạ(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 169, "en": "Hex(|cffffcc00X|r) - [|cffffcc00Level {0}|r]", "vi": "Yêu thuật(|cffffcc00X|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 170, "en": "Spore Jutsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Bào Tử(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 171, "en": "Learn Fire Release: Great Fire Annihilation(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Học Hỏa Độn: Hào Hỏa Diệt Thất(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 172, "en": "Tranquility(|cffffcc00T|r)", "vi": "Tĩnh Lặng(|cffffcc00T|r)"}
+{"id": 173, "en": "Uchiha Style: Leaping Sword Flame(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Uchiha Lưu: Kiếm Dược Viêm(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 174, "en": "Uchiha Style: Solar Halo Dance(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Uchiha Lưu: Nhật Vựng Vũ(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 175, "en": "Uchiha Style: Gale Sword(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Uchiha Lưu: Cuồng Phong Kiếm(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 176, "en": "Shukaku Storm(E)", "vi": "Bão Shukaku(E)"}
+{"id": 177, "en": "Perfect Form: Susanoo Slash(|cffffcc00E|r)", "vi": "Hoàn Chỉnh: Susanoo Trảm(|cffffcc00E|r)"}
+{"id": 178, "en": "Full Hollowfication(|cffffcc00T|r)", "vi": "Hư hóa hoàn toàn(|cffffcc00T|r)"}
+{"id": 179, "en": "Sealing Technique: Reaper Death Seal(|cffffcc00T|r)", "vi": "Phong Ấn Thuật: Thi Quỷ Phong Tận(|cffffcc00T|r)"}
+{"id": 180, "en": "Fuinjutsu Absorption Seal(|cffffcc00E|r)", "vi": "Phong Thuật Hấp Ấn(|cffffcc00E|r)"}
+{"id": 181, "en": "Fuinjutsu Absorption Seal(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Thuật Hấp Ấn(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 182, "en": "Shikotsumyaku: Dance of the Seedling Fern(|cffffcc00R|r)", "vi": "Thi Cốt Mạch: Tảo Quyết Chi Vũ(|cffffcc00R|r)"}
+{"id": 183, "en": "Tailed Beast Power - [|cffffcc00Level {0}|r]", "vi": "Sức mạnh Vĩ thú - [|cffffcc00Cấp {0}|r]"}
+{"id": 184, "en": "Tailed Beast Form(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Hình dạng Vĩ thú(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 185, "en": "Tailed Beast Blast(|cffffcc00Q|r)", "vi": "Vĩ Thú Pháo(|cffffcc00Q|r)"}
+{"id": 186, "en": "Tailed Beast Bomb(|cffffcc00W|r)", "vi": "Vĩ Thú Ngọc(|cffffcc00W|r)"}
+{"id": 187, "en": "Tailed Beast Energy(|cffffcc00R|r)", "vi": "Năng lượng Vĩ thú(|cffffcc00R|r)"}
+{"id": 188, "en": "Tailed Beast Stomp(|cffffcc00E|r)", "vi": "Vĩ thú Dẫm Đạp(|cffffcc00E|r)"}
+{"id": 189, "en": "Iai Slash: Flash(|cffffcc00T|r)", "vi": "Trảm Iai: Nhất Thiểm(|cffffcc00T|r)"}
+{"id": 190, "en": "Stat Reward |cffffff80Chance {0}%|r", "vi": "Thưởng thuộc tính |cffffff80Tỉ lệ {0}%|r"}
+{"id": 191, "en": "Stat Bonus -{0}", "vi": "Cộng thuộc tính -{0}"}
+{"id": 192, "en": "Storm Release: Laser Circus(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Lam Độn: Laser Circus(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 193, "en": "Storm Release: Thunder Wave(|cffffcc00D|r)", "vi": "Lam Độn: Lôi Phái(|cffffcc00D|r)"}
+{"id": 194, "en": "Voodoo(|cffffcc00V|r)", "vi": "Vu Độc(|cffffcc00V|r)"}
+{"id": 195, "en": "Interference(|cffffcc00E|r)", "vi": "Gây nhiễu(|cffffcc00E|r)"}
+{"id": 196, "en": "Phantom Slash(|cffffcc00F|r)", "vi": "Ảo Ảnh Trảm(|cffffcc00F|r)"}
+{"id": 197, "en": "Phantom Slash(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Ảo Ảnh Trảm(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 198, "en": "Genjutsu: Foam(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Ảo thuật: Bọt(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 199, "en": "Phantom Dragons Nine Seals(|cffffcc00must be clicked manually|r)", "vi": "Ảo Long Cửu Phong Ấn(|cffffcc00phải tự tay nhấn để dùng|r)"}
+{"id": 200, "en": "Activate Nine-Tails Mode(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Kích hoạt Cửu Vĩ Mode(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 201, "en": "Open Eight Gates(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Mở Bát Môn Độn Giáp(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 202, "en": "Activate Susanoo(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Kích hoạt Susanoo(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 203, "en": "Shikigami Jutsu(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Shikigami(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 204, "en": "Shikigami Jutsu-Punishment(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Shikigami-Trừng Phạt(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 205, "en": "Shikigami Jutsu-Flight(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Shikigami-Bay(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 206, "en": "Shikigami Dance(|cffffcc00T|r)", "vi": "Vũ Điệu Shikigami(|cffffcc00T|r)"}
+{"id": 207, "en": "Shikigami Guard - [|cffffcc00Level {0}|r]", "vi": "Shikigami Hộ Vệ - [|cffffcc00Cấp {0}|r]"}
+{"id": 208, "en": "Gravity Switch[|cff80ffffF|r]", "vi": "Chuyển Trọng Lực[|cff80ffffF|r]"}
+{"id": 209, "en": "Shadow Clone Jutsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Ảnh Phân Thân Chi Thuật(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 210, "en": "Inner Fire(|cffffcc00F|r)", "vi": "Ngọn Lửa Nội Tâm(|cffffcc00F|r)"}
+{"id": 211, "en": "Heart Demon(|cffffcc00T|r)", "vi": "Ác Quỷ Trái Tim(|cffffcc00T|r)"}
+{"id": 212, "en": "Ninja Robe: Any Soul |cffffff80Chance {0}%|r", "vi": "Áo Ninja: Hồn Tùy Ý |cffffff80Tỉ lệ {0}%|r"}
+{"id": 213, "en": "Ninja Art: Exploding Circle Formation(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Nhẫn Pháp: Bạo Viên Trận(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 214, "en": "Ninja Art: Air Flash(Q)", "vi": "Nhẫn Pháp: Không Thiểm(Q)"}
+{"id": 215, "en": "Ninja Art: Explosive Tag(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Nhẫn Pháp: Bùa Nổ(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 216, "en": "Ninja Art: Sickle Mist Jutsu(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Nhẫn Pháp: Thuật Liêm Vụ(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 217, "en": "Ninja Sword: Any Soul |cffffff80Chance {0}%|r", "vi": "Kiếm Ninja: Hồn Tùy Ý |cffffff80Tỉ lệ {0}%|r"}
+{"id": 218, "en": "Monstrous Strength - [|cffffcc00Level {0}|r]", "vi": "Quái Lực - [|cffffcc00Cấp {0}|r]"}
+{"id": 219, "en": "Monstrous Strength Fist(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Quái Lực Quyền(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 220, "en": "Monstrous Fire Bolt(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Quái Đạn Hỏa Thỉ(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 221, "en": "Monstrous Arm Cannon(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Quái Oản Pháo Đạn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 222, "en": "Demon Fusion(|cffffcc00D|r)", "vi": "Dung hợp Ác quỷ(|cffffcc00D|r)"}
+{"id": 223, "en": "Submit Intel", "vi": "Nộp tình báo"}
+{"id": 224, "en": "War Stomp", "vi": "Giẫm Đạp Chiến Tranh"}
+{"id": 225, "en": "War Stomp(|cffffcc00T|r) - [|cffffcc00Level {0}|r]", "vi": "Giẫm Đạp Chiến Tranh(|cffffcc00T|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 226, "en": "Shuriken Shadow Clone Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Shuriken Ảnh Phân Thân Chi Thuật(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 227, "en": "Shuriken Shadow Clone Jutsu(|cffffcc00Q|r)", "vi": "Shuriken Ảnh Phân Thân Chi Thuật(|cffffcc00Q|r)"}
+{"id": 228, "en": "Cutting Technique(|cffffcc00T|r)", "vi": "Thuật Giâm Cành(|cffffcc00T|r)"}
+{"id": 229, "en": "Magatama Throw(|cffffcc00T|r)", "vi": "Phóng Magatama(|cffffcc00T|r)"}
+{"id": 230, "en": "Parry(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Đỡ đòn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 231, "en": "Mystical Palm Technique(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Chưởng Tiên Thuật(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 232, "en": "Increases skill damage by {0}%[|cff00ffffE|r]", "vi": "Tăng {0}% sát thương kỹ năng[|cff00ffffE|r]"}
+{"id": 233, "en": "Increases skill damage by {0}%[|cff00ffffQ|r]", "vi": "Tăng {0}% sát thương kỹ năng[|cff00ffffQ|r]"}
+{"id": 234, "en": "Increases skill damage by {0}%[|cff00ffffR|r]", "vi": "Tăng {0}% sát thương kỹ năng[|cff00ffffR|r]"}
+{"id": 235, "en": "Increases skill damage by {0}%[|cff00ffffW|r]", "vi": "Tăng {0}% sát thương kỹ năng[|cff00ffffW|r]"}
+{"id": 236, "en": "Let's Make a Big Bang(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Nổ Một Trận Lớn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 237, "en": "Animate Dead(|cffffcc00D|r)", "vi": "Điều khiển xác chết(|cffffcc00D|r)"}
+{"id": 238, "en": "Executioner's Blade - [|cffffcc00Level {0}|r]", "vi": "Trảm Thủ Đại Đao - [|cffffcc00Cấp {0}|r]"}
+{"id": 239, "en": "Spinning Dance Blades(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Vũ Nhận Xoay(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 240, "en": "Silent Killing(|cffffcc00T|r)", "vi": "Vô Âm Sát Nhân Thuật(|cffffcc00T|r)"}
+{"id": 241, "en": "Daytime Tiger(|cffffcc00T|r)", "vi": "Trú Hổ(|cffffcc00T|r)"}
+{"id": 242, "en": "Shadow Strike(|cffffcc00D|r)", "vi": "Đột kích bóng tối(|cffffcc00D|r)"}
+{"id": 243, "en": "Shadow Strike(|cffffcc00D|r) - [|cffffcc00Level {0}|r]", "vi": "Đột kích bóng tối(|cffffcc00D|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 244, "en": "Thunder Pierce(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Bạo Lôi Quán Xuyên(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 245, "en": "Blizzard(|cffffcc00B|r) - [|cffffcc00Level {0}|r]", "vi": "Bão tuyết(|cffffcc00B|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 246, "en": "Getsuga Tensho(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Getsuga Tensho(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 247, "en": "Getsuga Frenzy(|cffffcc00T|r)", "vi": "Getsuga Cuồng Vũ(|cffffcc00T|r)"}
+{"id": 248, "en": "Morning Peacock(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Triêu Khổng Tước(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 249, "en": "Wood Clone Jutsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Phân Thân Chi Thuật(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 250, "en": "Leaf Strong Whirlwind(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Diệp Cương Lực Toàn Phong(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 251, "en": "Leaf Great Whirlwind(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Diệp Đại Toàn Phong(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 252, "en": "Konoha Swordsmanship - [|cffffcc00Level {0}|r]", "vi": "Kiếm thuật Konoha - [|cffffcc00Cấp {0}|r]"}
+{"id": 253, "en": "Wood Release: Four Pillar Prison(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Tứ Trụ Lao(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 254, "en": "Wood Release: Wood Clone(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Mộc Phân Thân(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 255, "en": "Wood Release: Wood Clone Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Mộc Phân Thân Chi Thuật(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 256, "en": "Wood Release: Wooden Mallet(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Mộc Chùy(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 257, "en": "Wood Release: Wood Locking Wall(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Mộc Đĩnh Bích(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 258, "en": "Wood Release: Nativity of a World of Trees(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Thụ Giới Giáng Lâm(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 259, "en": "Wood Release: Tree Binding Eternal Burial(|cffffcc00T|r)", "vi": "Mộc Độn: Thụ Phược Vĩnh Táng(|cffffcc00T|r)"}
+{"id": 260, "en": "Wood Release: Wooden Beams(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Lương Mộc(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 261, "en": "Wood Release: All Creation(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Sâm La Vạn Tượng(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 262, "en": "Wood Release: Hotei Jutsu(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Giai Bố Đại Chi Thuật(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 263, "en": "Wood Release: Blossoming Nativity of a World of Trees(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Hoa Thụ Giới Giáng Lâm(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 264, "en": "Wood Release: Birth of a World of Blossoming Trees(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Mộc Độn: Hoa Thụ Giới Giáng Đản(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 265, "en": "True Body State(|cffffcc00D|r)", "vi": "Trạng thái Bản thể(|cffffcc00D|r)"}
+{"id": 266, "en": "Mechanism Poison Mist(|cffffcc00E|r)", "vi": "Sương Độc Cơ Quan(|cffffcc00E|r)"}
+{"id": 267, "en": "Mechanical Eye - [|cffffcc00Level {0}|r]", "vi": "Mắt Cơ Khí - [|cffffcc00Cấp {0}|r]"}
+{"id": 268, "en": "Pure Land Paradise(|cffffcc00D|r)", "vi": "Cực Lạc Tịnh Độ(|cffffcc00D|r)"}
+{"id": 269, "en": "Chakra Blade(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Đao Chakra(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 270, "en": "Chakra Disruption(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Nhiễu Chakra(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 271, "en": "Chakra Disruption(|cffffcc00Q|r)", "vi": "Nhiễu Chakra(|cffffcc00Q|r)"}
+{"id": 272, "en": "Chakra Mode(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Chế độ Chakra(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 273, "en": "Root Prison(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Lao Ngục Rễ Cây(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 274, "en": "Root Bind(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Rễ Cây Trói Buộc(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 275, "en": "Dance of the Camellia(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Xuân Chi Vũ(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 276, "en": "Death Coil", "vi": "Cuộn Tử Vong"}
+{"id": 277, "en": "Dead Soul Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Tử Hồn(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 278, "en": "Cripple(|cffffcc00C|r)", "vi": "Tàn phế(|cffffcc00C|r)"}
+{"id": 279, "en": "Poison Mist Raid(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Đột Kích Sương Độc(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 280, "en": "Water Clone Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Phân Thân Chi Thuật(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 281, "en": "Hydrification(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Hóa(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 282, "en": "Hydrification(|cffffcc00W|r)", "vi": "Thủy Hóa(|cffffcc00W|r)"}
+{"id": 283, "en": "Water Slash Combo - [|cffffcc00Level {0}|r]", "vi": "Thủy Trảm Liên Kích - [|cffffcc00Cấp {0}|r]"}
+{"id": 284, "en": "Water Balloon Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Bóng Nước(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 285, "en": "Water Cannon Air Bullet(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Pháo Không Luyện Đạn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 286, "en": "Water Prison Ocean", "vi": "Thủy Lao Đại Dương"}
+{"id": 287, "en": "Water Release: Five Feeding Sharks(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Ngũ Thực Giao(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 288, "en": "Water Release: Ice Shard Slash(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Băng Lăng Trảm(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 289, "en": "Water Release: Great Waterfall Technique(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Đại Bộc Bố Thuật(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 290, "en": "Water Release: Infinite Sharks(|cffffcc00T|r)", "vi": "Thủy Độn: Vô Hạn Giao(|cffffcc00T|r)"}
+{"id": 291, "en": "Water Release: Water Clone Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Phân Thân Chi Thuật(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 292, "en": "Water Release: Water Giant(|cffffcc00D|r)", "vi": "Thủy Độn: Người Khổng Lồ Nước(|cffffcc00D|r)"}
+{"id": 293, "en": "Water Release: Water Curtain(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Mạc Trướng(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 294, "en": "Water Release: Clear Water Wave(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Thanh Ba(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 295, "en": "Water Release: Water Formation Wall(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Trận Bích(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 296, "en": "Water Release: Water Formation Wall(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Trận Bích(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 297, "en": "Water Release: Water Shark Bullet Jutsu(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Giao Đạn Chi Thuật(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 298, "en": "Water Release: Water Dragon Bite Blast(|cffffcc00T|r)", "vi": "Thủy Độn: Thủy Long Giảo Bạo(|cffffcc00T|r)"}
+{"id": 299, "en": "Water Release: Water Dragon Bullet Jutsu(|cffffcc00Q|r)", "vi": "Thủy Độn: Thủy Long Đạn Chi Thuật(|cffffcc00Q|r)"}
+{"id": 300, "en": "Water Release: Water Dragon Bullet Jutsu(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Độn: Thủy Long Đạn Chi Thuật(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 301, "en": "Water Release: Water Dragon Bullet Jutsu(|cffffcc00W|r)", "vi": "Thủy Độn: Thủy Long Đạn Chi Thuật(|cffffcc00W|r)"}
+{"id": 302, "en": "Water Release: Ripple Bullet(|cffffcc00Q|r)", "vi": "Thủy Độn: Liên Đạn(|cffffcc00Q|r)"}
+{"id": 303, "en": "Water Release: Water Flicker(|cffffcc00W|r)", "vi": "Thủy Độn: Thuấn Thủy(|cffffcc00W|r)"}
+{"id": 304, "en": "Water Release: Isobu Great Waterfall(|cffffcc00T|r)", "vi": "Thủy Độn: Isobu Đại Bộc Bố(|cffffcc00T|r)"}
+{"id": 305, "en": "Water Release Demon[|cff17ffffR|r]", "vi": "Ác quỷ Thủy Độn[|cff17ffffR|r]"}
+{"id": 306, "en": "Water Gun", "vi": "Thủy Thiết Pháo"}
+{"id": 307, "en": "Water Gun(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thủy Thiết Pháo(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 308, "en": "Permanent Immolation", "vi": "Thiêu Đốt Vĩnh Viễn"}
+{"id": 309, "en": "Silence Magic(|cffffcc00E|r)", "vi": "Phép Câm Lặng(|cffffcc00E|r)"}
+{"id": 310, "en": "Sandstorm Spear Burial(Q)", "vi": "Sa Bạo Thương Táng(Q)"}
+{"id": 311, "en": "Sand Burst Strike(W)", "vi": "Sa Bạo Tập Kích(W)"}
+{"id": 312, "en": "Iron Sand Defense(|cffffcc00W|r)", "vi": "Phòng thủ Sa Thiết(|cffffcc00W|r)"}
+{"id": 313, "en": "Oil-Coated Body - [|cffffcc00Level {0}|r]", "vi": "Thân Phủ Dầu - [|cffffcc00Cấp {0}|r]"}
+{"id": 314, "en": "Heal", "vi": "Chữa trị"}
+{"id": 315, "en": "Healing Ward(|cffffcc00E|r)", "vi": "Trạm hồi máu(|cffffcc00E|r)"}
+{"id": 316, "en": "Piston Fist: Type One(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Quyền Piston: Nhất Thức(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 317, "en": "Piston Fist: Earthquake(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Quyền Piston: Địa Chấn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 318, "en": "Piston Fist: Heavy Blow(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Quyền Piston: Trọng Kích(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 319, "en": "Piston Fist: Type Zero(|cffffcc00T|r)", "vi": "Quyền Piston: Linh Thức(|cffffcc00T|r)"}
+{"id": 320, "en": "Eightfold Annihilation(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Tiêu Diệt Bát Trọng(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 321, "en": "Whirlpool Water Blade(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Xoáy Nước Thủy Nhận(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 322, "en": "Striking Shadow Snakes(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Tiềm Ảnh Xà Thủ(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 323, "en": "Undercurrent Great Snake(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Tiềm Lưu Đại Xà(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 324, "en": "Hidden Snake Bind(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Tiềm Xà Trói Buộc(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 325, "en": "Stealth(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Tiềm Ẩn(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 326, "en": "Activate Divine Armor(|cffffcc00D|r) - [|cffffcc00Level {0}|r]", "vi": "Kích hoạt Giáp thần thánh(|cffffcc00D|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 327, "en": "Torrent: Hydrification Jutsu(|cffffcc00T|r)", "vi": "Kích Lưu: Thuật Thủy Hóa(|cffffcc00T|r)"}
+{"id": 328, "en": "Rain of Fire(|cffffcc00F|r)", "vi": "Mưa lửa(|cffffcc00F|r)"}
+{"id": 329, "en": "Fire Release: Searing Migraine(|cffffcc00Q|r)", "vi": "Hỏa Độn: Đầu Khắc Khổ(|cffffcc00Q|r)"}
+{"id": 330, "en": "Fire Release: Fire Dragon Flame Bullet(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Hỏa Long Viêm Đạn(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 331, "en": "Fire Release: Flame Bullet(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Viêm Đạn(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 332, "en": "Fire Release: Majestic Destroyer Flame(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Hào Hỏa Diệt Khước(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 333, "en": "Fire Release: Great Fireball(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Hào Hỏa Cầu(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 334, "en": "Fire Release: Great Fireball(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Hào Hỏa Cầu(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 335, "en": "Fire Release: Great Fireball Jutsu(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Hào Hỏa Cầu Chi Thuật(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 336, "en": "Fire Release: Dragon Fire Jutsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Độn: Long Hỏa Chi Thuật(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 337, "en": "Fire Release Demon[|cffff3333Q|r]", "vi": "Ác quỷ Hỏa Độn[|cffff3333Q|r]"}
+{"id": 338, "en": "Fire Rat Ball(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Hỏa Thử Cầu(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 339, "en": "Ash Pile Burning(Q)", "vi": "Khôi Tẫn Thiêu(Q)"}
+{"id": 340, "en": "Reiatsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Linh Áp(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 341, "en": "Soul Devour(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Nuốt Linh Hồn(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 342, "en": "Soul Extraction(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Rút Linh Hồn(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 343, "en": "Soul Chain(|cffffcc00R|r)", "vi": "Xích linh hồn(|cffffcc00R|r)"}
+{"id": 344, "en": "Blaze Release: Kagutsuchi(|cffffcc00E|r)", "vi": "Viêm Độn: Kagutsuchi(|cffffcc00E|r)"}
+{"id": 345, "en": "Blaze Release: Kagutsuchi(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Viêm Độn: Kagutsuchi(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 346, "en": "Blaze Release: Kagutsuchi Slash(|cffffcc00W|r)", "vi": "Viêm Độn: Kagutsuchi Trảm(|cffffcc00W|r)"}
+{"id": 347, "en": "Blaze Release: Flying Flame(|cffffcc00E|r)", "vi": "Viêm Độn: Phi Viêm(|cffffcc00E|r)"}
+{"id": 348, "en": "Flame Strike(|cffffcc00F|r) - [|cffffcc00Level {0}|r]", "vi": "Bão lửa(|cffffcc00F|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 349, "en": "Flare(|cffffcc00F|r)", "vi": "Pháo sáng(|cffffcc00F|r)"}
+{"id": 350, "en": "Molten Armor(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Giáp Dung Nham(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 351, "en": "Lava Release: Magma Orb(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Dung Độn: Nham Tương Ngọc(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 352, "en": "Lava Release: Scorching Stream Rock Jutsu(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Dung Độn: Chước Hà Lưu Nham Chi Thuật(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 353, "en": "Lava Release: Granite(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Dung Độn: Hoa Cương Nham(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 354, "en": "Lava Release: Flower Fruit Mountain(|cffffcc00T|r)", "vi": "Dung Độn: Hoa Quả Sơn(|cffffcc00T|r)"}
+{"id": 355, "en": "Explosion(|cffffcc00Q|r)", "vi": "Nổ(|cffffcc00Q|r)"}
+{"id": 356, "en": "Special Resistance", "vi": "Kháng đặc biệt"}
+{"id": 357, "en": "Fang Over Fang(W)", "vi": "Lang Nha Đột Kích(W)"}
+{"id": 358, "en": "Savage Snake Rampage(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Mãnh Xà Chà Đạp(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 359, "en": "Coral Ripple Rise(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "San Hô Liên Thăng(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 360, "en": "HP Regen(|cffffcc00E|r)", "vi": "Hồi máu(|cffffcc00E|r)"}
+{"id": 361, "en": "Life Drain(|cffffcc00D|r) - [|cffffcc00Level {0}|r]", "vi": "Hút sinh lực(|cffffcc00D|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 362, "en": "Animal Path[|cff00ffffS|r]", "vi": "Súc Sinh Đạo[|cff00ffffS|r]"}
+{"id": 363, "en": "Animal Path[|cff00ffffX|r]", "vi": "Súc Sinh Đạo[|cff00ffffX|r]"}
+{"id": 364, "en": "Gale Slash(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Tật Phong Trảm(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 365, "en": "Heavenly Foot of Pain(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thống Thiên Cước(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 366, "en": "White Secret Technique: Chikamatsu's Ten Puppets(W)", "vi": "Bạch Bí Kỹ: Thập Nhân Chúng Chikamatsu(W)"}
+{"id": 367, "en": "Summon White Zetsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Triệu hồi Zetsu Trắng(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 368, "en": "True Sight", "vi": "Chân Thị"}
+{"id": 369, "en": "Flash Step(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thuấn Bộ(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 370, "en": "Flash Step Slash(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thuấn Bộ Trảm(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 371, "en": "Body Flicker(|cffffcc00F|r)", "vi": "Thuấn Thân(|cffffcc00F|r)"}
+{"id": 372, "en": "Body Flicker Rasengan(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thuấn Thân Rasengan(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 373, "en": "Dojutsu: Amaterasu(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Đồng thuật: Amaterasu(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 374, "en": "Dojutsu: Black Flames(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Đồng thuật: Hắc Viêm(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 375, "en": "Isobu: Tailed Beast Bomb(|cffffcc00D|r)", "vi": "Isobu: Vĩ Thú Ngọc(|cffffcc00D|r)"}
+{"id": 376, "en": "Iron Sand Spikes(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Gai Sa Thiết(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 377, "en": "Iron Sand: World Order(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Sa Thiết Giới Pháp(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 378, "en": "Magnet Spikes(|cffffcc00Q|r)", "vi": "Gai Nam Châm(|cffffcc00Q|r)"}
+{"id": 379, "en": "Magnet Release: Crystal Shatter(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Từ Độn: Lưu Ly Toái(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 380, "en": "Magnet Release: Gold Dust Projection(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Từ Độn: Kim Sa Phóng Kích(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 381, "en": "Magnet Release: Gold Dust Bind(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Từ Độn: Kim Sa Trói Buộc(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 382, "en": "Magnet Release: Gold Dust Gathering(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Từ Độn: Kim Sa Tụ Tập(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 383, "en": "Divine: Nativity of a World of Trees Armor(|cffffcc00T|r)", "vi": "Thần: Thụ Giới Giáng Lâm Giáp(|cffffcc00T|r)"}
+{"id": 384, "en": "Kagura Mind's Eye", "vi": "Thần Nhạc Tâm Nhãn"}
+{"id": 385, "en": "Holy Light(|cffffcc00T|r)  - [|cffffcc00Level {0}|r]", "vi": "Ánh sáng thần thánh(|cffffcc00T|r)  - [|cffffcc00Cấp {0}|r]"}
+{"id": 386, "en": "Holy Light(|cffffcc00T|r) - [|cffffcc00Level {0}|r]", "vi": "Ánh sáng thần thánh(|cffffcc00T|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 387, "en": "Kamui(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Kamui(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 388, "en": "Kamui Shuriken(|cffffcc00W|r)", "vi": "Kamui Shuriken(|cffffcc00W|r)"}
+{"id": 389, "en": "Almighty Push(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thần La Thiên Chinh(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 390, "en": "Almighty Push(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thần La Thiên Chinh(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 391, "en": "Leave(|cffffcc00W|r)", "vi": "Rời đi(|cffffcc00W|r)"}
+{"id": 392, "en": "Secret Sword: Moon Shadow(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Bí Kiếm: Nguyệt Ảnh(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 393, "en": "Treasure |cffffff80Chance {0}%|r", "vi": "Bí bảo |cffffff80Tỉ lệ {0}%|r"}
+{"id": 394, "en": "Secret Technique: Heart Seizure(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Bí thuật: Đoạt Tim(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 395, "en": "Secret Technique: Annihilating Water Needles(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Bí thuật: Diệt Sát Thủy Tường(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 396, "en": "Secret Technique: Blood Vessel Bind(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Bí thuật: Huyết Quản Trói Buộc(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 397, "en": "Space Shift(|cffffcc00W|r)", "vi": "Biến Đổi Không Gian(|cffffcc00W|r)"}
+{"id": 398, "en": "Space Attack(|cffffcc00Q|r)", "vi": "Tấn Công Không Gian(|cffffcc00Q|r)"}
+{"id": 399, "en": "Faerie Fire(|cffffcc00R|r)", "vi": "Lửa Tiên(|cffffcc00R|r)"}
+{"id": 400, "en": "Entangling Roots(|cffffcc00E|r)", "vi": "Rễ Quấn(|cffffcc00E|r)"}
+{"id": 401, "en": "Paper Shuttle(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Xuyên Qua Giấy(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 402, "en": "Cell Enhancement - [|cffffcc00Level {0}|r]", "vi": "Cường Hóa Tế Bào - [|cffffcc00Cấp {0}|r]"}
+{"id": 403, "en": "Bind Item(|cffffcc00E|r)", "vi": "Khóa vật phẩm(|cffffcc00E|r)"}
+{"id": 404, "en": "Wing Glide(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Lướt Cánh(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 405, "en": "Wings - [|cffffcc00Level {0}|r]", "vi": "Đôi Cánh - [|cffffcc00Cấp {0}|r]"}
+{"id": 406, "en": "Wing Blade(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Lưỡi Cánh(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 407, "en": "Endurance Aura - [|cffffcc00Level {0}|r]", "vi": "Hào quang Bền bỉ - [|cffffcc00Cấp {0}|r]"}
+{"id": 408, "en": "Expanding Truth-Seeking Ball(|cffffcc00E|r)", "vi": "Cầu Đạo Ngọc Bành Trướng(|cffffcc00E|r)"}
+{"id": 409, "en": "Critical Strike - [|cffffcc00Level {0}|r]", "vi": "Chí mạng - [|cffffcc00Cấp {0}|r]"}
+{"id": 410, "en": "Lethal Poison(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Kịch Độc Chí Mạng(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 411, "en": "Deadly Weapon", "vi": "Vũ Khí Chí Mạng"}
+{"id": 412, "en": "Steaming Danger Tyranny(|cffffcc00D|r)", "vi": "Chưng Nguy Bạo Uy(|cffffcc00D|r)"}
+{"id": 413, "en": "Steam Boost(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Cường hóa Hơi Nước(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 414, "en": "Toad Croak", "vi": "Tiếng Cóc Kêu"}
+{"id": 415, "en": "Toad Oil Bullet(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Đạn Dầu Cóc(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 416, "en": "Mayfly Technique(|cffffcc00F|r)", "vi": "Thuật Phù Du(|cffffcc00F|r)"}
+{"id": 417, "en": "Spider Web Unrolling(|cffffcc00Q|r)", "vi": "Khai Mạng Nhện(|cffffcc00Q|r)"}
+{"id": 418, "en": "Scorpion Tail Combo(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Liên Kích Đuôi Bọ Cạp(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 419, "en": "Rasengan(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Rasengan(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 420, "en": "Equipment part |cffffff80Chance {0}%|r", "vi": "Mảnh trang bị |cffffff80Tỉ lệ {0}%|r"}
+{"id": 421, "en": "Load(|cffffcc00L|r)", "vi": "Tải(|cffffcc00L|r)"}
+{"id": 422, "en": "Unbind Item(|cffffcc00R|r)", "vi": "Gỡ khóa vật phẩm(|cffffcc00R|r)"}
+{"id": 423, "en": "Serious Mode(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Trạng thái Nghiêm túc(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 424, "en": "Curse(|cffffcc00C|r)", "vi": "Nguyền rủa(|cffffcc00C|r)"}
+{"id": 425, "en": "Curse: Ritual(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Nguyền rủa: Nghi thức(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 426, "en": "Ensnare(|cffffcc00E|r)", "vi": "Bẫy lưới(|cffffcc00E|r)"}
+{"id": 427, "en": "Great Blaze Rasengan(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Hào Viêm Rasengan(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 428, "en": "Explosive Bullet(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Đạn Nổ(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 429, "en": "Super Almighty Push(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Siêu Thần La Thiên Chinh(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 430, "en": "Super Added Weight Rock Jutsu(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Siêu Gia Trọng Nham(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 431, "en": "Super Tailed Beast Bomb", "vi": "Siêu Vĩ Thú Ngọc"}
+{"id": 432, "en": "Super Constitution - [|cffffcc00Level {0}|r]", "vi": "Thể Chất Siêu Cường - [|cffffcc00Cấp {0}|r]"}
+{"id": 433, "en": "Super Light Weight Rock Jutsu(|cffffcc00F|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Siêu Khinh Trọng Nham(|cffffcc00F|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 434, "en": "Stomping Attack(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Tấn Công Dẫm Đạp(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 435, "en": "Samsara Revival(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Luân Hồi Phục Sinh(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 436, "en": "Samsara Judgment(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Luân Hồi Thẩm Phán(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 437, "en": "Rinnegan - [|cffffcc00Level {0}|r]", "vi": "Rinnegan - [|cffffcc00Cấp {0}|r]"}
+{"id": 438, "en": "Rinnegan(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Rinnegan(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 439, "en": "Rinnegan(|cffffcc00F|r)", "vi": "Rinnegan(|cffffcc00F|r)"}
+{"id": 440, "en": "Rinnegan(|cffffcc00W|r)", "vi": "Rinnegan(|cffffcc00W|r)"}
+{"id": 441, "en": "Limbo: Hell(|cffffcc00Q|r)", "vi": "Luân Mộ: Địa Ngục(|cffffcc00Q|r)"}
+{"id": 442, "en": "Limbo: Heaven Prison(|cffffcc00W|r)", "vi": "Luân Mộ: Thiên Ngục(|cffffcc00W|r)"}
+{"id": 443, "en": "Demon Flute: Phantom Sound Chains(|cffffcc00E|r)", "vi": "Ma Địch: Mộng Ảo Âm Tỏa(|cffffcc00E|r)"}
+{"id": 444, "en": "Soft Body Modification", "vi": "Cải Tạo Thân Mềm"}
+{"id": 445, "en": "Soft Body Modification(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Cải Tạo Thân Mềm(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 446, "en": "Brilliance Aura - [|cffffcc00Level {0}|r]", "vi": "Hào quang Huy Hoàng - [|cffffcc00Cấp {0}|r]"}
+{"id": 447, "en": "Select User(|cffffcc00U|r)", "vi": "Chọn người sử dụng(|cffffcc00U|r)"}
+{"id": 448, "en": "Select Unit(|cffffcc00U|r)", "vi": "Chọn đơn vị(|cffffcc00U|r)"}
+{"id": 449, "en": "Choose R Skill(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Chọn kỹ năng R(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 450, "en": "Select Hero(|cffffcc00H|r)", "vi": "Chọn anh hùng(|cffffcc00H|r)"}
+{"id": 451, "en": "Summoning: Gedo Statue(|cffffcc00W|r)", "vi": "Thông linh: Ngoại Đạo Ma Tượng(|cffffcc00W|r)"}
+{"id": 452, "en": "Summoning Jutsu: Salamander(|cffffcc00T|r)", "vi": "Thông Linh Chi Thuật: Kỳ nhông(|cffffcc00T|r)"}
+{"id": 453, "en": "Summoning Jutsu: Slug(|cffffcc00T|r)", "vi": "Thông Linh Chi Thuật: Sên(|cffffcc00T|r)"}
+{"id": 454, "en": "Summoning Jutsu: Toad(|cffffcc00T|r)", "vi": "Thông Linh Chi Thuật: Cóc(|cffffcc00T|r)"}
+{"id": 455, "en": "Summoning: Baku(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thông linh thuật: Baku(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 456, "en": "Summoning: Giant Clam(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Thông linh thuật: Thận(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 457, "en": "Summoning Rinnegan(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thông linh Rinnegan(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 458, "en": "Summoning Rinnegan(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Thông linh Rinnegan(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 459, "en": "Demon Link(|cffffcc00C|r)", "vi": "Thông Ma(|cffffcc00C|r)"}
+{"id": 460, "en": "Unholy Aura - [|cffffcc00Level {0}|r]", "vi": "Hào quang Tà ác - [|cffffcc00Cấp {0}|r]"}
+{"id": 461, "en": "Unholy Frenzy(|cffffcc00U|r)", "vi": "Cuồng nhiệt Tà ác(|cffffcc00U|r)"}
+{"id": 462, "en": "Evil God Mode(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Chế độ Tà Thần(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 463, "en": "Evil Snake Arm Burst(|cffffcc00T|r)", "vi": "Tà Xà Oản Bạo(|cffffcc00T|r)"}
+{"id": 464, "en": "Drunken Fist - [|cffffcc00Level {0}|r]", "vi": "Túy Quyền - [|cffffcc00Cấp {0}|r]"}
+{"id": 465, "en": "Drunken Haze(|cffffcc00D|r) - [|cffffcc00Level {0}|r]", "vi": "Mây Mù Say Rượu(|cffffcc00D|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 466, "en": "Hidden Lotus(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Lý Liên Hoa(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 467, "en": "Chomei: Tailed Beast Bomb(|cffffcc00D|r)", "vi": "Chomei: Vĩ Thú Ngọc(|cffffcc00D|r)"}
+{"id": 468, "en": "Jinkela |cffffff80Chance {0}%|r", "vi": "Jinkela |cffffff80Tỉ lệ {0}%|r"}
+{"id": 469, "en": "Adamantine Staff(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Kim Cương Như Ý Bổng(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 470, "en": "Gold Dust Wall(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Kim Sa Hộ Bích(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 471, "en": "Eight Needle Waves(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Châm Bát Ba(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 472, "en": "Needle Jizo(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Châm Địa Tạng(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 473, "en": "Iron Fist Judgment(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thiết Quyền Chế Tài(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 474, "en": "Iron Sand: World Order(|cffffcc00R|r)", "vi": "Thiết Sa Giới Pháp(|cffffcc00R|r)"}
+{"id": 475, "en": "Mirror Image(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Ảnh gương(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 476, "en": "Mirror Surface Jutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Thuật Mặt Gương(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 477, "en": "Lightning Shield(|cffffcc00L|r)", "vi": "Khiên Sét(|cffffcc00L|r)"}
+{"id": 478, "en": "Chain Lightning(|cffffcc00C|r)", "vi": "Chuỗi sét(|cffffcc00C|r)"}
+{"id": 479, "en": "Chain Lightning(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Chuỗi sét(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 480, "en": "Evasion - [|cffffcc00Level {0}|r]", "vi": "Né tránh - [|cffffcc00Cấp {0}|r]"}
+{"id": 481, "en": "Yin Seal: Release(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Âm Phong Ấn: Giải(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 482, "en": "Yin Release: Hollow Orb(|cffffcc00F|r)", "vi": "Âm Độn: Hư Hoàn(|cffffcc00F|r)"}
+{"id": 483, "en": "Yin Release: Mist Mirror(|cffffcc00Q|r)", "vi": "Âm Độn: Vụ Kính Diện(|cffffcc00Q|r)"}
+{"id": 484, "en": "Invisibility(|cffffcc00I|r)", "vi": "Thuật tàng hình(|cffffcc00I|r)"}
+{"id": 485, "en": "Thunder Transmission(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Truyền(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 486, "en": "Lightning Strike", "vi": "Sét Đánh"}
+{"id": 487, "en": "Lightning Blade Art: Raging Thunder(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Đao Thuật: Bạo Lôi(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 488, "en": "Lightning Blade Art: Falling Thunder(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Đao Thuật: Lạc Lôi(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 489, "en": "Lightning Blade Art: Thunder Gate(|cffffcc00T|r)", "vi": "Lôi Đao Thuật: Lôi Môn(|cffffcc00T|r)"}
+{"id": 490, "en": "Lightning Blade Art: Thunder Whip (|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Đao Thuật: Lôi Tiên (|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 491, "en": "Lightning Blade(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Raikiri(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 492, "en": "Lightning Spear(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Mâu Sấm Sét(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 493, "en": "Thunder Tiger Slaughter(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Hổ Thông Sát(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 494, "en": "Lightning Release: False Darkness(|cffffcc00Q|r)", "vi": "Lôi Độn: Ngụy Ám(|cffffcc00Q|r)"}
+{"id": 495, "en": "Lightning Release: Sensory Wave(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Độn: Cảm Kích Ba(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 496, "en": "Lightning Release: Heaven-Splitting Thunder Snake(|cffffcc00D|r)", "vi": "Lôi Độn: Liệt Thiên Lôi Xà(|cffffcc00D|r)"}
+{"id": 497, "en": "Lightning Release: Reverse Willow(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Độn: Nghịch Dương(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 498, "en": "Lightning Release: Thunder Fang(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Độn: Lôi Nha(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 499, "en": "Lightning Release: Kirin(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Độn: Kirin(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 500, "en": "Lightning Release: Black Panther(|cffffcc00T|r)", "vi": "Lôi Độn: Hắc Báo(|cffffcc00T|r)"}
+{"id": 501, "en": "Lightning Release Turbulence(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Độn Loạn Lưu(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 502, "en": "Lightning Release Demon[|cffffff80E|r]", "vi": "Ác quỷ Lôi Độn[|cffffff80E|r]"}
+{"id": 503, "en": "Thunder Clap(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Lôi Kích(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 504, "en": "Thunder Clap(|cffffcc00L|r)", "vi": "Lôi Kích(|cffffcc00L|r)"}
+{"id": 505, "en": "Hidden Mist Jutsu(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Vụ Ẩn Chi Thuật(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 506, "en": "Shockwave(|cffffcc00W|r)", "vi": "Sóng chấn động(|cffffcc00W|r)"}
+{"id": 507, "en": "Shockwave(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Sóng chấn động(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 508, "en": "Frost Armor(|cffffcc00F|r) - [|cffffcc00Level {0}|r]", "vi": "Giáp Băng giá(|cffffcc00F|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 509, "en": "Frost Nova(|cffffcc00N|r)", "vi": "Tân tinh Băng giá(|cffffcc00N|r)"}
+{"id": 510, "en": "Concealed Light(|cffffcc00E|r)", "vi": "Thao Quang(|cffffcc00E|r)"}
+{"id": 511, "en": "Susanoo Armor", "vi": "Giáp Susanoo"}
+{"id": 512, "en": "Susanoo Slash(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Susanoo Trảm(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 513, "en": "Susanoo Slash(|cffffcc00Q|r)", "vi": "Susanoo Trảm(|cffffcc00Q|r)"}
+{"id": 514, "en": "Susanoo Slash(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Susanoo Trảm(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 515, "en": "Susanoo Whirlwind Slash(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Susanoo Toàn Phong Trảm(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 516, "en": "Susanoo Kamui Lightning Blade(|cffffcc00Q|r)", "vi": "Susanoo Kamui Raikiri(|cffffcc00Q|r)"}
+{"id": 517, "en": "Susanoo(|cffffcc00T|r)", "vi": "Susanoo(|cffffcc00T|r)"}
+{"id": 518, "en": "Susanoo Sword(|cffffcc00W|r)", "vi": "Kiếm Susanoo(|cffffcc00W|r)"}
+{"id": 519, "en": "Extra Ninjutsu(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Nhẫn thuật bổ sung(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 520, "en": "Wind Blade(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Nhận(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 521, "en": "Wind Slash(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Trảm(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 522, "en": "Storm Bolt(|cffffcc00T|r) - [|cffffcc00Level {0}|r]", "vi": "Búa Bão(|cffffcc00T|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 523, "en": "Wind Stealth Kill(R)", "vi": "Phong Tiềm Sát(R)"}
+{"id": 524, "en": "Wind Release: Pressure Damage(|cffffcc00Q|r)", "vi": "Phong Độn: Áp Hại(|cffffcc00Q|r)"}
+{"id": 525, "en": "Wind Release: Pressure Damage(|cffffcc00W|r)", "vi": "Phong Độn: Áp Hại(|cffffcc00W|r)"}
+{"id": 526, "en": "Wind Release: Great Breakthrough(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Độn: Đại Đột Phá(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 527, "en": "Wind Release: Shuriken(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Độn: Shuriken(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 528, "en": "Wind Release: Vacuum Wave(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Phong Độn: Chân Không Ba(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 529, "en": "Wind Release: Super Big Ball Rasenshuriken(|cffffcc00T|r)", "vi": "Phong Độn: Siêu Đại Ngọc Rasenshuriken(|cffffcc00T|r)"}
+{"id": 530, "en": "Wind Release Demon[|cffb3ffffW|r]", "vi": "Ác quỷ Phong Độn[|cffb3ffffW|r]"}
+{"id": 531, "en": "Flying Sickle Swift Slash(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Phi Liêm Khoái Trảm(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 532, "en": "Flying Thunder God(|cffffcc00C|r) - [|cffffcc00Level {0}|r]", "vi": "Phi Lôi Thần(|cffffcc00C|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 533, "en": "Flying Thunder God Jutsu(|cffffcc00T|r)", "vi": "Phi Lôi Thần Chi Thuật(|cffffcc00T|r)"}
+{"id": 534, "en": "Flying Thunder God: Second Step(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Phi Lôi Thần Nhị Đoạn(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 535, "en": "Flying Thunder God Slash(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Phi Lôi Thần Trảm Sát Thuật(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 536, "en": "Flying Thunder God Kunai(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Kunai Phi Lôi Thần(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 537, "en": "Bird Ride(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Cưỡi Chim Bay(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 538, "en": "Preta Path[|cff00ffffZ|r]", "vi": "Ngạ Quỷ Đạo[|cff00ffffZ|r]"}
+{"id": 539, "en": "Dance of Bones - [|cffffcc00Level {0}|r]", "vi": "Vũ Điệu Xương - [|cffffcc00Cấp {0}|r]"}
+{"id": 540, "en": "Oni Arrival(|cffffcc00F|r)", "vi": "Quỷ Lai(|cffffcc00F|r)"}
+{"id": 541, "en": "Magic Response", "vi": "Phản hồi Phép"}
+{"id": 542, "en": "Magic Sentry", "vi": "Trạm Gác Phép"}
+{"id": 543, "en": "Demonic Mirroring Ice Wall(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Ma Kính Băng Bích(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 544, "en": "Scale Powder Impact(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Phấn Vảy Xung Kích(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 545, "en": "Scale Powder Attack - [|cffffcc00Level {0}|r]", "vi": "Tấn công Phấn Vảy - [|cffffcc00Cấp {0}|r]"}
+{"id": 546, "en": "Scale Powder Burst(|cffffcc00T|r)", "vi": "Phấn Vảy Bạo Toái(|cffffcc00T|r)"}
+{"id": 547, "en": "Clay-Small Birds(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Đất Sét-Chim Nhỏ(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 548, "en": "Clay-Exploding Clone(|cffffcc00W|r) - [|cffffcc00Level {0}|r]", "vi": "Đất Sét-Phân Thân Tự Bạo(|cffffcc00W|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 549, "en": "Clay-Spider(|cffffcc00E|r) - [|cffffcc00Level {0}|r]", "vi": "Đất Sét-Nhện(|cffffcc00E|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 550, "en": "Clay: Disintegrate(|cffffcc00T|r)", "vi": "Đất Sét: Phân Giải(|cffffcc00T|r)"}
+{"id": 551, "en": "Black Fang Clash(|cffffcc00R|r) - [|cffffcc00Level {0}|r]", "vi": "Hắc Nha Xung Đột(|cffffcc00R|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 552, "en": "Rat Ball Orb(|cffffcc00Q|r) - [|cffffcc00Level {0}|r]", "vi": "Thử Cầu Ngọc(|cffffcc00Q|r) - [|cffffcc00Cấp {0}|r]"}
+{"id": 553, "en": "-{0}% chance to increase damage dealt by {1}%|r", "vi": "-{0}% cơ hội tăng {1}% sát thương gây ra|r"}
+{"id": 554, "en": "-Pain has a {0}% chance to negate damage from a physical attack|r", "vi": "-Pain có {0}% cơ hội vô hiệu sát thương khi bị đánh vật lý|r"}
+{"id": 555, "en": "-{0}% chance to evade attacks", "vi": "-{0}% cơ hội né đòn"}
+{"id": 556, "en": "-{0}% chance to negate damage from a physical attack|r", "vi": "-{0}% cơ hội vô hiệu sát thương khi bị đánh vật lý|r"}
+{"id": 557, "en": "-Increases damage output by {0}%", "vi": "-Tăng {0}% sát thương gây ra"}
+{"id": 558, "en": "-Increases damage output by {0}%|r", "vi": "-Tăng {0}% sát thương gây ra|r"}
+{"id": 559, "en": "-Increases Chakra regen by {0}%", "vi": "-Tăng {0}% tốc độ hồi Chakra"}
+{"id": 560, "en": "-Increases Chakra regen by {0}%|r", "vi": "-Tăng {0}% tốc độ hồi Chakra|r"}
+{"id": 561, "en": "-Increases Chakra regen by {0}%|r", "vi": "-Tăng {0}% tốc độ hồi Chakra|r"}
+{"id": 562, "en": "-Increases HP regen by {0}%|r", "vi": "-Tăng {0}% hồi máu|r"}
+{"id": 563, "en": "-Increases evasion by {0}%", "vi": "-Tăng {0}% né tránh"}
+{"id": 564, "en": "-+{0} All Stats growth", "vi": "-Tăng {0} điểm tăng trưởng Toàn thuộc tính"}
+{"id": 565, "en": "-+{0} All Stats growth|r", "vi": "-Tăng {0} điểm tăng trưởng Toàn thuộc tính|r"}
+{"id": 566, "en": "-+{0} Jutsu growth", "vi": "-Tăng {0} điểm tăng trưởng Thuật"}
+{"id": 567, "en": "-+{0} Jutsu growth|r", "vi": "-Tăng {0} điểm tăng trưởng Thuật|r"}
+{"id": 568, "en": "-Gains the Susanoo Armor effect when HP is below {0}%|r", "vi": "-Nhận hiệu ứng Giáp Susanoo khi Máu dưới {0}%|r"}
+{"id": 569, "en": "-Negates {0}% of ninjutsu damage", "vi": "-Giảm {0}% sát thương nhẫn thuật"}
+{"id": 570, "en": "-Negates {0}% of ninjutsu and physical damage", "vi": "-Giảm {0}% sát thương nhẫn thuật và vật lý"}
+{"id": 571, "en": "-Negates {0}% of damage taken", "vi": "-Giảm {0}% sát thương nhận vào"}
+{"id": 572, "en": "-Negates {0}% of damage taken|r", "vi": "-Giảm {0}% sát thương nhận vào|r"}
+{"id": 573, "en": "-Negates {0}% of physical damage", "vi": "-Giảm {0}% sát thương vật lý"}
+{"id": 574, "en": "-Increases damage output by {0}%", "vi": "-Tăng {0}% sát thương gây ra"}
+{"id": 575, "en": "-Increases damage output by {0}%|r", "vi": "-Tăng {0}% sát thương gây ra|r"}
+{"id": 576, "en": "-Increases skill damage by {0}%", "vi": "-Tăng {0}% sát thương kỹ năng"}
+{"id": 577, "en": "-Increases attack speed by {0}% and move speed by {1}%", "vi": "-Tăng {0}% tốc độ đánh và {1}% tốc độ di chuyển"}
+{"id": 578, "en": "-Increases attack speed by {0}% and move speed by {1}%|r", "vi": "-Tăng {0}% tốc độ đánh và {1}% tốc độ di chuyển|r"}
+{"id": 579, "en": "-Increases Chakra regen by {0}%", "vi": "-Tăng {0}% tốc độ hồi Chakra"}
+{"id": 580, "en": "-Increases HP regen by {0}%|r", "vi": "-Tăng {0}% hồi máu|r"}
+{"id": 581, "en": "-Increases move speed by {0}%", "vi": "-Tăng {0}% tốc độ di chuyển"}
+{"id": 582, "en": "-Increases HP regen by {0}/sec and Chakra regen by {1}%", "vi": "-Tăng {0} hồi máu mỗi giây và {1}% tốc độ hồi Chakra"}
+{"id": 583, "en": "-Attacks have a {0}% chance to deal area damage|r", "vi": "-Đòn đánh có {0}% cơ hội gây sát thương diện rộng|r"}
+{"id": 584, "en": "-+{1} attack damage every {0} levels", "vi": "-Mỗi {0} cấp tăng {1} sát thương đánh"}
+{"id": 585, "en": "-Physical attacks have a {0}% chance to ignore target armor|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội bỏ qua giáp mục tiêu|r"}
+{"id": 586, "en": "-Physical attacks have a {0}% chance to deal (All Stats*{1}) ninjutsu damage|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội gây (Toàn thuộc tính*{1}) sát thương nhẫn thuật|r"}
+{"id": 587, "en": "-Physical attacks have a {0}% chance to deal (All Stats*{1}) physical damage|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội gây (Toàn thuộc tính*{1}) sát thương vật lý|r"}
+{"id": 588, "en": "-Physical attacks have a {0}% chance to deal {1}x damage|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội gây {1} lần sát thương|r"}
+{"id": 589, "en": "-Physical attacks have a {0}% chance to deal a {1}x critical strike|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội chí mạng {1} lần|r"}
+{"id": 590, "en": "-Physical attacks reduce the target's attack damage and attack/move speed by {0}% and deal ninjutsu damage equal to current Jutsu", "vi": "-Đòn đánh vật lý giảm {0}% sát thương đánh và tốc độ đánh/di chuyển của mục tiêu, gây sát thương nhẫn thuật bằng Thuật hiện tại"}
+{"id": 591, "en": "-Physical attacks reduce the target's attack damage and attack/move speed by {0}% and deal ninjutsu damage equal to current Jutsu|r", "vi": "-Đòn đánh vật lý giảm {0}% sát thương đánh và tốc độ đánh/di chuyển của mục tiêu, gây sát thương nhẫn thuật bằng Thuật hiện tại|r"}
+{"id": 592, "en": "-Physical attacks gain {0}% lifesteal", "vi": "-Đòn đánh vật lý tăng {0}% hút máu"}
+{"id": 593, "en": "-Physical attacks have a {0}% chance to deal bonus physical damage equal to the damage dealt|r", "vi": "-Đòn đánh vật lý có {0}% cơ hội gây thêm sát thương vật lý bằng sát thương đã gây|r"}
+{"id": 594, "en": "-When HP drops below {0}%, become immune to all damage for {1} sec|r", "vi": "-Khi Máu dưới {0}%, miễn nhiễm mọi sát thương trong {1} giây|r"}
+{"id": 595, "en": "-Own Gold income +{0}%|r", "vi": "-Thu nhập Vàng bản thân +{0}%|r"}
+{"id": 596, "en": "-Damage dealt has a {0}% chance to increase by {1}%|r", "vi": "-Sát thương gây ra có {0}% cơ hội tăng thêm {1}%|r"}
+{"id": 597, "en": "-Damage dealt has a {0}% chance to increase by {1}%|r", "vi": "-Sát thương gây ra có {0}% cơ hội tăng thêm {1}%|r"}
+{"id": 598, "en": "-+{0} All Stats", "vi": "-Thêm {0} Toàn thuộc tính"}
+{"id": 599, "en": "-+{0} All Stats", "vi": "-Thêm {0} Toàn thuộc tính"}
+{"id": 600, "en": "-+{0} All Stats|r", "vi": "-Thêm {0} Toàn thuộc tính|r"}
+{"id": 601, "en": "-+{0} All Stats (stacks every {1} levels)", "vi": "-Thêm {0} Toàn thuộc tính (cộng thêm mỗi {1} cấp)"}
+{"id": 602, "en": "-+{0} All Stats (stacks every {1} levels)|r", "vi": "-Thêm {0} Toàn thuộc tính (cộng thêm mỗi {1} cấp)|r"}
+{"id": 603, "en": "YD Claw*{0}", "vi": "Vuốt YD*{0}"}
+{"id": 604, "en": "YD Armor*{0}", "vi": "Giáp YD*{0}"}
+{"id": 605, "en": "YD Boots*{0}", "vi": "Giày YD*{0}"}
+{"id": 606, "en": "{0}+{1}*Strength", "vi": "{0}+{1}*Sức mạnh"}
+{"id": 607, "en": "{0}+{1}/{2}*Strength", "vi": "{0}+{1}/{2}*Sức mạnh"}
+{"id": 608, "en": "{0}+Strength*{1}", "vi": "{0}+Sức mạnh*{1}"}
+{"id": 609, "en": "Allies within {0} range take {1}% less damage, HP regen +{2}", "vi": "Đồng minh trong phạm vi {0} giảm {1}% sát thương nhận vào, hồi máu +{2}"}
+{"id": 610, "en": "|cff00ff40Heal:|r Restores {0}*skill level+Jutsu HP over time", "vi": "|cff00ff40Hồi máu:|r Liên tục hồi {0}*cấp kỹ năng+Thuật Máu"}
+{"id": 611, "en": "|cff00ffff{0}% chance to deal {1}*Intelligence damage", "vi": "|cff00ffff{0}% cơ hội gây {1}*Trí tuệ sát thương"}
+{"id": 612, "en": "|cff00ffffDamage: |rDeals {0}*skill level+{1}*Jutsu+{2}*Tech damage over time", "vi": "|cff00ffffSát thương: |rGây {0}*cấp kỹ năng+{1}*Thuật+{2}*Kỹ sát thương liên tục"}
+{"id": 613, "en": "|cff00ffffDamage:|r 300*skill level+{0}*Jutsu+Tech", "vi": "|cff00ffffSát thương:|r 300*cấp kỹ năng+{0}*Thuật+Kỹ"}
+{"id": 614, "en": "|cff00ffffDamage:|r 500+{0}*All Stats |cffff4444ninjutsu damage|r", "vi": "|cff00ffffSát thương:|r 500+{0}*Toàn thuộc tính |cffff4444sát thương nhẫn thuật|r"}
+{"id": 615, "en": "|cff00ffffDamage:|r Puppets deal {0}+Jutsu/{1} per attack", "vi": "|cff00ffffSát thương:|r Con rối gây {0}+Thuật/{1} mỗi đòn"}
+{"id": 616, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage to enemies in its path", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương lên kẻ địch trên đường đi"}
+{"id": 617, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương liên tục"}
+{"id": 618, "en": "|cff00ffffDamage:|r Each cylinder deals {0}+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi hình trụ gây {0}+{1}*Kỹ sát thương"}
+{"id": 619, "en": "|cff00ffffDamage:|r Each deals {0}*skill level+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Mỗi viên gây {0}*cấp kỹ năng+{1}*Thuật sát thương"}
+{"id": 620, "en": "|cff00ffffDamage:|r Each sword deals {0}+{1}*Jutsu damage, then {2}+{3}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Mỗi kiếm gây {0}+{1}*Thuật sát thương, sau đó gây {2}+{3}*Thuật sát thương liên tục"}
+{"id": 621, "en": "|cff00ffffDamage:|r Each attack deals {0}*Body damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn đánh gây {0}*Thể sát thương"}
+{"id": 622, "en": "|cff00ffffDamage:|r Each attack deals {0}*skill level+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn đánh gây {0}*cấp kỹ năng+{1}*Kỹ sát thương"}
+{"id": 623, "en": "|cff00ffffDamage:|r Each attack deals {0}*skill level+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn đánh gây {0}*cấp kỹ năng+{1}*Thuật sát thương"}
+{"id": 624, "en": "|cff00ffffDamage:|r Each attack deals {0}+{1}*Body damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn đánh gây {0}+{1}*Thể sát thương"}
+{"id": 625, "en": "|cff00ffffDamage:|r Each slash deals {0}*Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi nhát chém gây {0}*Kỹ sát thương"}
+{"id": 626, "en": "|cff00ffffDamage:|r Each hit deals {0}+{1}*(Jutsu+Tech) damage", "vi": "|cff00ffffSát thương:|r Mỗi lần gây {0}+{1}*(Thuật+Kỹ) sát thương"}
+{"id": 627, "en": "|cff00ffffDamage:|r Each hit deals {0}+{1}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi lần gây {0}+{1}*Thuật+Kỹ sát thương"}
+{"id": 628, "en": "|cff00ffffDamage:|r Each wave deals {0}+{1}*Body damage", "vi": "|cff00ffffSát thương:|r Mỗi đợt gây {0}+{1}*Thể sát thương"}
+{"id": 629, "en": "|cff00ffffDamage:|r Each gate deals {0}*skill level+{1}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi cổng gây {0}*cấp kỹ năng+{1}*Thuật+Kỹ sát thương"}
+{"id": 630, "en": "|cff00ffffDamage:|r Instantly kills the infiltrated target if its HP is below {0}*Jutsu, otherwise deals {1}+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Giết ngay mục tiêu bị xâm nhập nếu Máu dưới {0}*Thuật, nếu không gây {1}+{2}*Thuật sát thương"}
+{"id": 631, "en": "|cff00ffffDamage:|r Deals {0} damage", "vi": "|cff00ffffSát thương:|r Gây {0} sát thương"}
+{"id": 632, "en": "|cff00ffffDamage:|r Deals {0}*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng sát thương"}
+{"id": 633, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Body+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thể+{2}*Thuật sát thương"}
+{"id": 634, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Tech+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Kỹ+{2}*Thuật sát thương"}
+{"id": 635, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu+{2}*Body+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật+{2}*Thể+Kỹ sát thương"}
+{"id": 636, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu+{2}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật+{2}*Kỹ sát thương"}
+{"id": 637, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Kỹ sát thương"}
+{"id": 638, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật*cấp kỹ năng sát thương"}
+{"id": 639, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật*cấp kỹ năng sát thương"}
+{"id": 640, "en": "|cff00ffffDamage:|r Deals {0}+(Tech+Jutsu) damage", "vi": "|cff00ffffSát thương:|r Gây {0}+(Kỹ+Thuật) sát thương"}
+{"id": 641, "en": "|cff00ffffDamage:|r Deals {0}+{1}*(Body+Tech) damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*(Thể+Kỹ) sát thương"}
+{"id": 642, "en": "|cff00ffffDamage:|r Deals {0}+{1}*(Body+Tech+Jutsu) damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*(Thể+Kỹ+Thuật) sát thương"}
+{"id": 643, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể+Kỹ sát thương"}
+{"id": 644, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage (actual damage depends on distance)", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương (sát thương thực tế tùy khoảng cách)"}
+{"id": 645, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+Kỹ sát thương"}
+{"id": 646, "en": "|cff00ffffArea of Effect:|r 1100", "vi": "|cff00ffffPhạm vi tác dụng:|r 1100"}
+{"id": 647, "en": "|cff00ffffArea of Effect:|r 175", "vi": "|cff00ffffPhạm vi tác dụng:|r 175"}
+{"id": 648, "en": "|cff00ffffArea of Effect:|r 200 |cffff3333ninjutsu damage|r", "vi": "|cff00ffffPhạm vi tác dụng:|r 200 |cffff3333sát thương nhẫn thuật|r"}
+{"id": 649, "en": "|cff00ffffArea of Effect:|r 225", "vi": "|cff00ffffPhạm vi tác dụng:|r 225"}
+{"id": 650, "en": "|cff00ffffArea of Effect:|r 275", "vi": "|cff00ffffPhạm vi tác dụng:|r 275"}
+{"id": 651, "en": "|cff00ffffArea of Effect:|r 325", "vi": "|cff00ffffPhạm vi tác dụng:|r 325"}
+{"id": 652, "en": "|cff00ffffArea of Effect:|r 375", "vi": "|cff00ffffPhạm vi tác dụng:|r 375"}
+{"id": 653, "en": "|cff00ffffArea of Effect:|r 420", "vi": "|cff00ffffPhạm vi tác dụng:|r 420"}
+{"id": 654, "en": "|cff00ffffEffect:|r Puts the target into a genjutsu", "vi": "|cff00ffffHiệu ứng:|r Khiến mục tiêu rơi vào ảo thuật"}
+{"id": 655, "en": "|cff00ffffEffect:|r Can switch to any ability; switching {1}+ skills within {0} sec triggers a {2} sec cooldown", "vi": "|cff00ffffHiệu ứng:|r Có thể chuyển sang bất kỳ năng lực nào; chuyển từ {1} kỹ năng trở lên trong {0} giây sẽ hồi chiêu {2} giây"}
+{"id": 656, "en": "|cff00ffffEffect:|r Casts genjutsu on the target", "vi": "|cff00ffffHiệu ứng:|r Thi triển ảo thuật lên mục tiêu"}
+{"id": 657, "en": "|cff00ffffEffect:|r Casts Amaterasu on the target, reducing its attack/move speed by {0}% and attack damage by {1}%", "vi": "|cff00ffffHiệu ứng:|r Phóng Amaterasu lên mục tiêu, giảm {0}% tốc độ đánh/di chuyển và {1}% sát thương đánh"}
+{"id": 658, "en": "|cff00ffffEffect:|r Absorbs {0}% of damage as HP, increases damage by {1}%, and deals {3}+{4}*Jutsu damage over time within {2} range (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng:|r Hấp thụ {0}% sát thương để hồi Máu, tăng {1}% sát thương, liên tục gây {3}+{4}*Thuật sát thương trong phạm vi {2} quanh bản thân (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 659, "en": "|cff00ffffEffect:|r Resets QWE skill cooldowns after {0} sec", "vi": "|cff00ffffHiệu ứng:|r Làm mới hồi chiêu kỹ năng QWE sau {0} giây"}
+{"id": 660, "en": "|cff00ffffEffect:|r Increases HP regen by {0}% for {1} sec.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% tốc độ hồi máu trong {1} giây."}
+{"id": 661, "en": "|cff00ffffEffect:|r Increases HP regen by {0}+{1}%, attack damage by {2}% and {3}; physical attacks have a {4}% chance to land a Monstrous Strength blow dealing {5}*(Body+Tech) damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}+{1}% tốc độ hồi máu, tăng {2}% sát thương đánh và {3}; đòn đánh vật lý có {4}% cơ hội tung đòn Quái Lực, gây {5}*(Thể+Kỹ) sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 662, "en": "|cff00ffffEffect:|r Increases armor by {0} and attack/move speed by {1}%", "vi": "|cff00ffffHiệu ứng:|r Tăng {0} giáp và {1}% tốc độ đánh/di chuyển"}
+{"id": 663, "en": "|cff00ffffEffect:|r Increases attack damage by {0}; physical attacks deal {1}% bonus damage", "vi": "|cff00ffffHiệu ứng:|r Tăng {0} sát thương đánh, đòn đánh vật lý gây thêm {1}% sát thương"}
+{"id": 664, "en": "|cff00ffffEffect:|r Increases HP and Chakra regen for {0} sec.", "vi": "|cff00ffffHiệu ứng:|r Tăng tốc độ hồi máu và Chakra trong {0} giây."}
+{"id": 665, "en": "|cff00ffffEffect:|r Negates {0}% of magic and physical damage, damage reduction {1}%, increases damage output by {2}%", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% sát thương phép và vật lý, giảm sát thương {1}%, tăng {2}% sát thương gây ra"}
+{"id": 666, "en": "|cff00ffffEffect:|r Increases skill damage by {0}% and attack damage by {1}%.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% sát thương kỹ năng và {1}% sát thương đánh."}
+{"id": 667, "en": "|cff00ffffEffect:|r Increases skill range by {0}% and own attack/move speed by {1}%.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% tầm kỹ năng và {1}% tốc độ đánh/di chuyển của bản thân."}
+{"id": 668, "en": "|cff00ffffEffect:|r Increases attack/move speed by {0}% and negates some physical damage.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% tốc độ đánh/di chuyển, giảm một phần sát thương vật lý."}
+{"id": 669, "en": "|cff00ffffEffect:|r Increases damage reduction by {0}% and damage output by {1}% for {2} sec.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% giảm sát thương và {1}% sát thương gây ra trong {2} giây."}

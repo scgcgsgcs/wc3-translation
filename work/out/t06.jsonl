@@ -1,0 +1,470 @@
+{"id": 0, "en": "|cff00ffffEffect:|rIncreases attack and move speed by {0}%", "vi": "|cff00ffffHiệu ứng:|rTăng {0}% tốc độ đánh và di chuyển"}
+{"id": 1, "en": "|cff00ffffEffect:|r+{0} armor, +{1}% attack damage, negates {2}% of damage taken, +{3}% skill damage", "vi": "|cff00ffffHiệu ứng:|r+{0} giáp, +{1}% sát thương đánh, triệt tiêu {2}% sát thương nhận vào, +{3}% sát thương kỹ năng"}
+{"id": 2, "en": "|cff00ffffEffect:|rIncreases HP regen by {0}, reduces ninjutsu damage taken by {1}%", "vi": "|cff00ffffHiệu ứng:|rTăng {0} tốc độ hồi máu, giảm {1}% sát thương nhẫn thuật nhận vào"}
+{"id": 3, "en": "|cff00ffffEffect:|rSwitches the effects of Universal Pull and Almighty Push", "vi": "|cff00ffffHiệu ứng:|rĐảo hiệu ứng của Vạn Tượng Thiên Dẫn và Thần La Thiên Chinh"}
+{"id": 4, "en": "|cff00ffffEffect:|rTemporarily negates damage taken and absorbs some ninjutsu damage", "vi": "|cff00ffffHiệu ứng:|rTạm thời triệt tiêu sát thương nhận vào, hấp thụ một phần sát thương nhẫn thuật"}
+{"id": 5, "en": "|cff00ffffEffect:|r{0}% chance to summon the Six Paths to fight", "vi": "|cff00ffffHiệu ứng:|r{0}% tỉ lệ triệu hồi Lục Đạo chiến đấu"}
+{"id": 6, "en": "|cff00ffffEffect:|rConsumes {0} hearts to permanently gain {1} Body and {2}x10k HP, and +{3}% skill damage (cap {4})", "vi": "|cff00ffffHiệu ứng:|rTiêu hao {0} trái tim, vĩnh viễn nhận {1} Thể và {2} vạn Máu, tăng {3}% sát thương kỹ năng (tối đa {4})"}
+{"id": 7, "en": "|cff00ffffEffect:|rConsumes {0} hearts to permanently gain {1} Body and {2}x10k HP, and +{3}% skill damage (cap reached)", "vi": "|cff00ffffHiệu ứng:|rTiêu hao {0} trái tim, vĩnh viễn nhận {1} Thể và {2} vạn Máu, tăng {3}% sát thương kỹ năng (đã đạt tối đa)"}
+{"id": 8, "en": "|cff00ffffEffect:|rConsumes {0} hearts for an extra {1} Body and {2}x10k HP, and +{3}% skill damage (cap {4})", "vi": "|cff00ffffHiệu ứng:|rTiêu hao {0} trái tim, thêm {1} Thể và {2} vạn Máu, tăng {3}% sát thương kỹ năng (tối đa {4})"}
+{"id": 9, "en": "|cff00ffffEffect:|rMarks the target for blood-drawing and starts the ritual. Under the ritual, the one whose blood was drawn also takes {0}% of the damage received. Ritual lasts {1} sec.", "vi": "|cff00ffffHiệu ứng:|rMục tiêu bị lấy máu, mở nghi thức. Trong nghi thức, khi chịu sát thương thì kẻ bị lấy máu cũng chịu {0}% sát thương. Nghi thức kéo dài {1} giây."}
+{"id": 10, "en": "|cff00ffffEffect:|rTravel anywhere through the ground; travel time depends on distance. Immune to all control skills while traveling; interrupted on death. Can be stopped manually.", "vi": "|cff00ffffHiệu ứng:|rDi chuyển ngầm tới bất kỳ đâu, thời gian tùy khoảng cách. Miễn nhiễm mọi kỹ năng khống chế khi di chuyển, bị ngắt khi chết. Có thể dừng thủ công."}
+{"id": 11, "en": "|cff00ffffEffect:|rThe Mirage Clam continuously releases mist; allies within {0} range take {1}% less damage, and enemies take damage. While in the Clam's range you are immune to {2}% of damage. The Clam lasts {3} sec.", "vi": "|cff00ffffHiệu ứng:|rThận liên tục tỏa sương mù, đồng minh trong phạm vi {0} giảm {1}% sát thương nhận vào, đồng thời gây sát thương kẻ địch. Trong phạm vi Thận, bản thân miễn {2}% sát thương. Thận tồn tại {3} giây."}
+{"id": 12, "en": "|cff00ffffEffect:|rMakes allies within {0} range invulnerable for {1} sec.", "vi": "|cff00ffffHiệu ứng:|rCho đồng minh trong phạm vi {0} bất tử trong {1} giây."}
+{"id": 13, "en": "|cff00ffffCooldown:|r23", "vi": "|cff00ffffHồi chiêu:|r23"}
+{"id": 14, "en": "|cff00ffffCooldown:|r26", "vi": "|cff00ffffHồi chiêu:|r26"}
+{"id": 15, "en": "|cff00ffffCooldown:|r29", "vi": "|cff00ffffHồi chiêu:|r29"}
+{"id": 16, "en": "|cff00ffffCooldown:|r0.1", "vi": "|cff00ffffThời gian hồi chiêu:|r0.1"}
+{"id": 17, "en": "|cff00ffffCooldown:|r102", "vi": "|cff00ffffThời gian hồi chiêu:|r102"}
+{"id": 18, "en": "|cff00ffffCooldown:|r108", "vi": "|cff00ffffThời gian hồi chiêu:|r108"}
+{"id": 19, "en": "|cff00ffffCooldown:|r114", "vi": "|cff00ffffThời gian hồi chiêu:|r114"}
+{"id": 20, "en": "|cff00ffffCooldown:|r17", "vi": "|cff00ffffThời gian hồi chiêu:|r17"}
+{"id": 21, "en": "|cff00ffffCooldown:|r200", "vi": "|cff00ffffThời gian hồi chiêu:|r200"}
+{"id": 22, "en": "|cff00ffffCooldown:|r21", "vi": "|cff00ffffThời gian hồi chiêu:|r21"}
+{"id": 23, "en": "|cff00ffffCooldown:|r27", "vi": "|cff00ffffThời gian hồi chiêu:|r27"}
+{"id": 24, "en": "|cff00ffffCooldown:|r36", "vi": "|cff00ffffThời gian hồi chiêu:|r36"}
+{"id": 25, "en": "|cff00ffffCooldown:|r37", "vi": "|cff00ffffThời gian hồi chiêu:|r37"}
+{"id": 26, "en": "|cff00ffffCooldown:|r38", "vi": "|cff00ffffThời gian hồi chiêu:|r38"}
+{"id": 27, "en": "|cff00ffffCooldown:|r39", "vi": "|cff00ffffThời gian hồi chiêu:|r39"}
+{"id": 28, "en": "|cff00ffffCooldown:|r66", "vi": "|cff00ffffThời gian hồi chiêu:|r66"}
+{"id": 29, "en": "|cff00ffffCooldown:|r72", "vi": "|cff00ffffThời gian hồi chiêu:|r72"}
+{"id": 30, "en": "|cff00ffffCooldown:|r78", "vi": "|cff00ffffThời gian hồi chiêu:|r78"}
+{"id": 31, "en": "|cff00ffffCooldown:|r8 (Mark does not trigger cooldown)", "vi": "|cff00ffffThời gian hồi chiêu:|r8 (Dấu không tính hồi chiêu)"}
+{"id": 32, "en": "|cff00ffffCooldown:|r84", "vi": "|cff00ffffThời gian hồi chiêu:|r84"}
+{"id": 33, "en": "|cff00ffffCooldown:|r96", "vi": "|cff00ffffThời gian hồi chiêu:|r96"}
+{"id": 34, "en": "|cff00ffffCooldown:|r0.5", "vi": "|cff00ffffHồi chiêu:|r0.5"}
+{"id": 35, "en": "|cff00ffffCooldown:|r13", "vi": "|cff00ffffHồi chiêu:|r13"}
+{"id": 36, "en": "|cff00ffffCooldown:|r4", "vi": "|cff00ffffHồi chiêu:|r4"}
+{"id": 37, "en": "|cff00ffffCooldown:|r40", "vi": "|cff00ffffHồi chiêu:|r40"}
+{"id": 38, "en": "|cff00ffffCooldown:|r42", "vi": "|cff00ffffHồi chiêu:|r42"}
+{"id": 39, "en": "|cff00ffffCooldown:|r44", "vi": "|cff00ffffHồi chiêu:|r44"}
+{"id": 40, "en": "|cff00ffffCooldown:|r5", "vi": "|cff00ffffHồi chiêu:|r5"}
+{"id": 41, "en": "|cff00ffffCooldown:|r6", "vi": "|cff00ffffHồi chiêu:|r6"}
+{"id": 42, "en": "|cff00ffffChance:|r16%", "vi": "|cff00ffffTỉ lệ:|r16%"}
+{"id": 43, "en": "|cff00ffffChance:|r17%", "vi": "|cff00ffffTỉ lệ:|r17%"}
+{"id": 44, "en": "|cff00ffffChance:|r18%", "vi": "|cff00ffffTỉ lệ:|r18%"}
+{"id": 45, "en": "|cff00ffffChance:|r19%", "vi": "|cff00ffffTỉ lệ:|r19%"}
+{"id": 46, "en": "|cff00ffffChance:|r20%", "vi": "|cff00ffffTỉ lệ:|r20%"}
+{"id": 47, "en": "|cff00ffffChance:|r21%", "vi": "|cff00ffffTỉ lệ:|r21%"}
+{"id": 48, "en": "|cff00ffffChance:|r22%", "vi": "|cff00ffffTỉ lệ:|r22%"}
+{"id": 49, "en": "|cff00ffffChance:|r23%", "vi": "|cff00ffffTỉ lệ:|r23%"}
+{"id": 50, "en": "|cff00ffffChance:|r24%", "vi": "|cff00ffffTỉ lệ:|r24%"}
+{"id": 51, "en": "|cff00ffffChance:|r25%", "vi": "|cff00ffffTỉ lệ:|r25%"}
+{"id": 52, "en": "|cff00ffffClone Chance:|r10%", "vi": "|cff00ffffTỉ lệ phân thân:|r10%"}
+{"id": 53, "en": "|cff00ffffClone Chance:|r13%", "vi": "|cff00ffffTỉ lệ phân thân:|r13%"}
+{"id": 54, "en": "|cff00ffffClone Chance:|r16%", "vi": "|cff00ffffTỉ lệ phân thân:|r16%"}
+{"id": 55, "en": "|cff00ffffClone Chance:|r19%", "vi": "|cff00ffffTỉ lệ phân thân:|r19%"}
+{"id": 56, "en": "|cff00ffffClone Chance:|r7%", "vi": "|cff00ffffTỉ lệ phân thân:|r7%"}
+{"id": 57, "en": "|cff00ffffClone Stats:|rDeals {0}% damage, takes {1}x damage", "vi": "|cff00ffffThuộc tính phân thân:|rGây {0}% sát thương, nhận {1} lần sát thương"}
+{"id": 58, "en": "|cff00ffffClone Duration:|r5", "vi": "|cff00ffffThời gian phân thân:|r5"}
+{"id": 59, "en": "|cff00ffffClone Count:|r10", "vi": "|cff00ffffSố phân thân:|r10"}
+{"id": 60, "en": "|cff00ffffClone Count:|r11", "vi": "|cff00ffffSố phân thân:|r11"}
+{"id": 61, "en": "|cff00ffffClone Count:|r12", "vi": "|cff00ffffSố phân thân:|r12"}
+{"id": 62, "en": "|cff00ffffClone Count:|r3", "vi": "|cff00ffffSố phân thân:|r3"}
+{"id": 63, "en": "|cff00ffffClone Count:|r4", "vi": "|cff00ffffSố phân thân:|r4"}
+{"id": 64, "en": "|cff00ffffClone Count:|r5", "vi": "|cff00ffffSố phân thân:|r5"}
+{"id": 65, "en": "|cff00ffffClone Count:|r6", "vi": "|cff00ffffSố phân thân:|r6"}
+{"id": 66, "en": "|cff00ffffClone Count:|r7", "vi": "|cff00ffffSố phân thân:|r7"}
+{"id": 67, "en": "|cff00ffffClone Count:|r8", "vi": "|cff00ffffSố phân thân:|r8"}
+{"id": 68, "en": "|cff00ffffClone Count:|r9", "vi": "|cff00ffffSố phân thân:|r9"}
+{"id": 69, "en": "|cff00ffffActivation Effect:|r+{0}% skill damage, {1}% chance to call lightning dealing {2}+{3}*Jutsu damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng kích hoạt:|r+{0}% sát thương kỹ năng, {1}% tỉ lệ phóng sét gây {2}+{3}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 70, "en": "|cff00ffffFires {0} lightning bolts dealing {1}x All Stats damage.|r", "vi": "|cff00ffffPhóng {0} tia sét gây sát thương bằng {1} lần Toàn thuộc tính.|r"}
+{"id": 71, "en": "|cff00ffffMax Stacks:|r3", "vi": "|cff00ffffCộng dồn tối đa:|r3"}
+{"id": 72, "en": "|cff00ffffMax Stacks:|r4", "vi": "|cff00ffffCộng dồn tối đa:|r4"}
+{"id": 73, "en": "|cff00ffffMax Stacks:|r5", "vi": "|cff00ffffCộng dồn tối đa:|r5"}
+{"id": 74, "en": "|cff00ffffSummon Count:|r1|cffccffff", "vi": "|cff00ffffSố lượng triệu hồi:|r1|cffccffff"}
+{"id": 75, "en": "|cff00ffffSummon Count:|r2|cffccffff", "vi": "|cff00ffffSố lượng triệu hồi:|r2|cffccffff"}
+{"id": 76, "en": "|cff00ffffSummon Count:|r3|cffccffff", "vi": "|cff00ffffSố lượng triệu hồi:|r3|cffccffff"}
+{"id": 77, "en": "|cff00ffffSummon Count:|r4|cffccffff", "vi": "|cff00ffffSố lượng triệu hồi:|r4|cffccffff"}
+{"id": 78, "en": "|cff00ffffCold - attack speed reduced, move speed increased, {0}% chance to be frozen.", "vi": "|cff00ffffLạnh giá - giảm tốc độ đánh, tăng tốc độ di chuyển, {0}% tỉ lệ bị đóng băng."}
+{"id": 79, "en": "|cff00ffffStats:|rHP Regen +{0}", "vi": "|cff00ffffThuộc tính:|rHồi máu +{0}"}
+{"id": 80, "en": "|cff00ffffStats:|rTech +{0} Jutsu +{1}", "vi": "|cff00ffffThuộc tính:|rKỹ +{0} Thuật +{1}"}
+{"id": 81, "en": "|cff00ffffStats:|rJutsu +{0}", "vi": "|cff00ffffThuộc tính:|rThuật +{0}"}
+{"id": 82, "en": "|cff00ffffStats:|rJutsu +{0} Skill damage +{1}%", "vi": "|cff00ffffThuộc tính:|rThuật +{0} Sát thương kỹ năng +{1}%"}
+{"id": 83, "en": "|cff00ffffToggle Effect:|rNegates {0}% of damage taken, +{1} All Stats, +{2}% attack and move speed; drains {3}% HP and Chakra per second, turns off automatically when HP or Chakra runs low.", "vi": "|cff00ffffHiệu ứng khi bật:|rTriệt tiêu {0}% sát thương nhận vào, +{1} Toàn thuộc tính, +{2}% tốc độ đánh và di chuyển; mỗi giây tiêu hao {3}% Máu và Chakra, tự tắt khi Máu hoặc Chakra không đủ."}
+{"id": 84, "en": "|cff00ffffNinjutsu Res:|r-{0}%({1}%)", "vi": "|cff00ffffKháng nhẫn thuật:|r-{0}%({1}%)"}
+{"id": 85, "en": "|cff00ffffSkill Damage Bonus:|r3%", "vi": "|cff00ffffTăng sát thương kỹ năng:|r3%"}
+{"id": 86, "en": "|cff00ffffSkill Damage Bonus:|r4%", "vi": "|cff00ffffTăng sát thương kỹ năng:|r4%"}
+{"id": 87, "en": "|cff00ffffSkill Damage Bonus:|r5%", "vi": "|cff00ffffTăng sát thương kỹ năng:|r5%"}
+{"id": 88, "en": "|cff00ffffSkill Damage:|r+{0}%", "vi": "|cff00ffffSát thương kỹ năng:|r+{0}%"}
+{"id": 89, "en": "|cff00ffffExtra Skill Cost:|r1500+{0}% HP", "vi": "|cff00ffffTiêu hao thêm khi dùng kỹ năng:|r1500+{0}% Máu"}
+{"id": 90, "en": "|cff00ffffExtra Skill Cost:|r2% HP", "vi": "|cff00ffffTiêu hao thêm khi dùng kỹ năng:|r2% Máu"}
+{"id": 91, "en": "|cff00ffffExtra Skill Cost:|r3000+{0}% HP", "vi": "|cff00ffffTiêu hao thêm khi dùng kỹ năng:|r3000+{0}% Máu"}
+{"id": 92, "en": "|cff00ffffExtra Skill Cost:|r500+{0}% HP", "vi": "|cff00ffffTiêu hao thêm khi dùng kỹ năng:|r500+{0}% Máu"}
+{"id": 93, "en": "|cff00ffffArmor:|r10", "vi": "|cff00ffffGiáp:|r10"}
+{"id": 94, "en": "|cff00ffffArmor:|r100", "vi": "|cff00ffffGiáp:|r100"}
+{"id": 95, "en": "|cff00ffffArmor:|r150", "vi": "|cff00ffffGiáp:|r150"}
+{"id": 96, "en": "|cff00ffffArmor:|r30", "vi": "|cff00ffffGiáp:|r30"}
+{"id": 97, "en": "|cff00ffffArmor:|r300", "vi": "|cff00ffffGiáp:|r300"}
+{"id": 98, "en": "|cff00ffffArmor:|r60", "vi": "|cff00ffffGiáp:|r60"}
+{"id": 99, "en": "|cff00ffffNegation Rate:|r100%", "vi": "|cff00ffffTỉ lệ triệt tiêu:|r100%"}
+{"id": 100, "en": "|cff00ffffNegation Rate:|r60%", "vi": "|cff00ffffTỉ lệ triệt tiêu:|r60%"}
+{"id": 101, "en": "|cff00ffffNegation Rate:|r70%", "vi": "|cff00ffffTỉ lệ triệt tiêu:|r70%"}
+{"id": 102, "en": "|cff00ffffNegation Rate:|r80%", "vi": "|cff00ffffTỉ lệ triệt tiêu:|r80%"}
+{"id": 103, "en": "|cff00ffffNegation Rate:|r90%", "vi": "|cff00ffffTỉ lệ triệt tiêu:|r90%"}
+{"id": 104, "en": "|cff00ffffDuration:|r1+({0}*skill level)", "vi": "|cff00ffffThời gian duy trì:|r1+({0}*cấp kỹ năng)"}
+{"id": 105, "en": "|cff00ffffDuration:|r1.2", "vi": "|cff00ffffThời gian duy trì:|r1.2"}
+{"id": 106, "en": "|cff00ffffDuration:|r1.4", "vi": "|cff00ffffThời gian duy trì:|r1.4"}
+{"id": 107, "en": "|cff00ffffDuration:|r1.6", "vi": "|cff00ffffThời gian duy trì:|r1.6"}
+{"id": 108, "en": "|cff00ffffDuration:|r1.8", "vi": "|cff00ffffThời gian duy trì:|r1.8"}
+{"id": 109, "en": "|cff00ffffDuration:|r11", "vi": "|cff00ffffThời gian duy trì:|r11"}
+{"id": 110, "en": "|cff00ffffDuration:|r14", "vi": "|cff00ffffThời gian duy trì:|r14"}
+{"id": 111, "en": "|cff00ffffDuration:|r2.2", "vi": "|cff00ffffThời gian duy trì:|r2.2"}
+{"id": 112, "en": "|cff00ffffDuration:|r2.4", "vi": "|cff00ffffThời gian duy trì:|r2.4"}
+{"id": 113, "en": "|cff00ffffDuration:|r2.6", "vi": "|cff00ffffThời gian duy trì:|r2.6"}
+{"id": 114, "en": "|cff00ffffDuration:|r2.8", "vi": "|cff00ffffThời gian duy trì:|r2.8"}
+{"id": 115, "en": "|cff00ffffDuration:|r22", "vi": "|cff00ffffThời gian duy trì:|r22"}
+{"id": 116, "en": "|cff00ffffDuration:|r24", "vi": "|cff00ffffThời gian duy trì:|r24"}
+{"id": 117, "en": "|cff00ffffDuration:|r26", "vi": "|cff00ffffThời gian duy trì:|r26"}
+{"id": 118, "en": "|cff00ffffDuration:|r28", "vi": "|cff00ffffThời gian duy trì:|r28"}
+{"id": 119, "en": "|cff00ffffDuration:|r32", "vi": "|cff00ffffThời gian duy trì:|r32"}
+{"id": 120, "en": "|cff00ffffDuration:|r34", "vi": "|cff00ffffThời gian duy trì:|r34"}
+{"id": 121, "en": "|cff00ffffDuration:|r36", "vi": "|cff00ffffThời gian duy trì:|r36"}
+{"id": 122, "en": "|cff00ffffDuration:|r38", "vi": "|cff00ffffThời gian duy trì:|r38"}
+{"id": 123, "en": "|cff00ffffDuration:|r7", "vi": "|cff00ffffThời gian duy trì:|r7"}
+{"id": 124, "en": "|cff00ffffDuration:|r80", "vi": "|cff00ffffThời gian duy trì:|r80"}
+{"id": 125, "en": "|cff00ffffDuration:|r9", "vi": "|cff00ffffThời gian duy trì:|r9"}
+{"id": 126, "en": "|cff00ffffDuration:|r24", "vi": "|cff00ffffThời gian duy trì:|r24"}
+{"id": 127, "en": "|cff00ffffDuration:|r28", "vi": "|cff00ffffThời gian duy trì:|r28"}
+{"id": 128, "en": "|cff00ffffArmor Granted (Self/Allies):|r200({0})", "vi": "|cff00ffffGiáp cung cấp (Bản thân/Đồng minh):|r200({0})"}
+{"id": 129, "en": "|cff00ffffArmor Granted (Self/Allies):|r500({0})", "vi": "|cff00ffffGiáp cung cấp (Bản thân/Đồng minh):|r500({0})"}
+{"id": 130, "en": "|cff00ffffArmor Granted (Self/Allies):|r800({0})", "vi": "|cff00ffffGiáp cung cấp (Bản thân/Đồng minh):|r800({0})"}
+{"id": 131, "en": "|cff00ffff+{0}% HP regen. Area deals {1}% HP damage over time. Slows {2}%|r", "vi": "|cff00ffff+{0}% hồi máu. Gây sát thương liên tục {1}% Máu trong phạm vi. Làm chậm {2}%|r"}
+{"id": 132, "en": "|cff00ffffAttack/Move Speed:|r+{0}%", "vi": "|cff00ffffTốc độ đánh/di chuyển:|r+{0}%"}
+{"id": 133, "en": "|cff00ffffAttack Damage Bonus:|r10%", "vi": "|cff00ffffTăng sát thương đánh:|r10%"}
+{"id": 134, "en": "|cff00ffffAttack Damage Bonus:|r15%", "vi": "|cff00ffffTăng sát thương đánh:|r15%"}
+{"id": 135, "en": "|cff00ffffAttack Damage Bonus:|r20%", "vi": "|cff00ffffTăng sát thương đánh:|r20%"}
+{"id": 136, "en": "|cff00ffffAttack Damage:|r+{0}|cffccffff", "vi": "|cff00ffffSát thương đánh:|r+{0}|cffccffff"}
+{"id": 137, "en": "|cff00ffffAttack Bonus:|r80", "vi": "|cff00ffffCộng tấn công:|r80"}
+{"id": 138, "en": "|cff00ffffAttack Increase:|r1500", "vi": "|cff00ffffTăng tấn công:|r1500"}
+{"id": 139, "en": "|cff00ffffAttack Speed Bonus:|r15%", "vi": "|cff00ffffTăng tốc độ đánh:|r15%"}
+{"id": 140, "en": "|cff00ffffAttack Speed Bonus:|r20%", "vi": "|cff00ffffTăng tốc độ đánh:|r20%"}
+{"id": 141, "en": "|cff00ffffAttack Speed Bonus:|r25%", "vi": "|cff00ffffTăng tốc độ đánh:|r25%"}
+{"id": 142, "en": "|cff00ffffEffect 1:|rTaking damage has a chance to release a Paper Clone, negating {0}% of the damage.", "vi": "|cff00ffffHiệu ứng 1:|rKhi chịu sát thương có tỉ lệ tung Phân thân giấy, triệt tiêu {0}% sát thương."}
+{"id": 143, "en": "|cff00ffffEffect 1:|rOn lethal damage, restores {0}% HP and takes no damage for {1} sec. Cooldown {2} sec.", "vi": "|cff00ffffHiệu ứng 1:|rKhi chịu sát thương chí mạng, hồi {0}% Máu, không nhận sát thương trong {1} giây, hồi chiêu {2} giây."}
+{"id": 144, "en": "|cff00ffffEffect 1:|r+{0}% attack damage, {1}% chance to deal a {2}x critical strike", "vi": "|cff00ffffHiệu ứng 1:|r+{0}% sát thương đánh, {1}% tỉ lệ chí mạng {2} lần"}
+{"id": 145, "en": "|cff00ffffEffect 1:|r+{0}% attack and move speed, {1}% chance to evade physical attacks", "vi": "|cff00ffffHiệu ứng 1:|r+{0}% tốc độ đánh và di chuyển, {1}% tỉ lệ né đòn vật lý"}
+{"id": 146, "en": "|cff00ffffEffect 1:|r+{0} attack damage, {1}% chance to deal a {2}x critical strike", "vi": "|cff00ffffHiệu ứng 1:|r+{0} sát thương đánh, {1}% tỉ lệ chí mạng {2} lần"}
+{"id": 147, "en": "|cff00ffffEffect 1:|rDamage dealt to enemies applies deadly poison, dealing {1}*Jutsu damage over {0} sec. (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng 1:|rSát thương gây ra kèm kịch độc, trong {0} giây gây {1}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 148, "en": "|cff00ffffEffect 1:|r+{0}% evasion chance, +{1} All Stats|cffccffff", "vi": "|cff00ffffHiệu ứng 1:|r+{0}% tỉ lệ né tránh, +{1} Toàn thuộc tính|cffccffff"}
+{"id": 149, "en": "|cff00ffffEffect 1:|r+{0} HP regen, reduces physical damage taken by {1}%", "vi": "|cff00ffffHiệu ứng 1:|r+{0} hồi máu, giảm {1}% sát thương vật lý nhận vào"}
+{"id": 150, "en": "|cff00ffffEffect 1:|r+{0} HP regen, reduces physical and ninjutsu damage taken by {1}%", "vi": "|cff00ffffHiệu ứng 1:|r+{0} hồi máu, giảm {1}% sát thương vật lý và nhẫn thuật nhận vào"}
+{"id": 151, "en": "|cff00ffffEffect 1:|r+{0} HP regen, negates {1}% physical damage and {2}% magic damage, {3}% damage negation, +{4}% damage output", "vi": "|cff00ffffHiệu ứng 1:|r+{0} hồi máu, triệt tiêu {1}% sát thương vật lý, {2}% sát thương phép, triệt tiêu {3}% sát thương, +{4}% sát thương gây ra"}
+{"id": 152, "en": "|cff00ffffEffect 1:|rEvery {0}% HP lost grants +{1}% damage output.", "vi": "|cff00ffffHiệu ứng 1:|rMỗi {0}% Máu mất đi tăng {1}% sát thương gây ra."}
+{"id": 153, "en": "|cff00ffffEffect 1:|rPhysical attacks deal +{0}% damage, with a {1}% chance to deal an extra {2}*Body damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng 1:|rĐòn đánh vật lý tăng {0}% sát thương, {1}% tỉ lệ gây thêm {2}*Thể sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 154, "en": "|cff00ffffEffect 1:|rSpecial {0} HP regen, reduces physical damage taken by {1}%", "vi": "|cff00ffffHiệu ứng 1:|rĐặc biệt {0} hồi máu, giảm {1}% sát thương vật lý nhận vào"}
+{"id": 155, "en": "|cff00ffffEffect 3:|r13% chance to increase damage dealt by {0}%", "vi": "|cff00ffffHiệu ứng 3:|r13% tỉ lệ tăng {0}% sát thương gây ra"}
+{"id": 156, "en": "|cff00ffffEffect 3:|r18% chance to increase damage dealt by {0}%", "vi": "|cff00ffffHiệu ứng 3:|r18% tỉ lệ tăng {0}% sát thương gây ra"}
+{"id": 157, "en": "|cff00ffffEffect 3:|r8% chance to increase damage dealt by {0}%", "vi": "|cff00ffffHiệu ứng 3:|r8% tỉ lệ tăng {0}% sát thương gây ra"}
+{"id": 158, "en": "|cff00ffffEffect 3:|rSkill damage +{0}%", "vi": "|cff00ffffHiệu ứng 3:|rSát thương kỹ năng +{0}%"}
+{"id": 159, "en": "|cff00ffffEffect 3:|rAttacks have a {0}% chance to deal {1}x damage, {2}% evasion chance", "vi": "|cff00ffffHiệu ứng 3:|rĐòn đánh có {0}% tỉ lệ gây {1} lần sát thương, {2}% tỉ lệ né tránh"}
+{"id": 160, "en": "|cff00ffffEffect 3:|rCasting a skill has a ({0}*that skill's level)% chance to reset its cooldown", "vi": "|cff00ffffHiệu ứng 3:|rThi triển kỹ năng có ({0}*cấp kỹ năng đó)% tỉ lệ làm mới hồi chiêu của nó"}
+{"id": 161, "en": "|cff00ffffEffect 3:|rAutomatically enters Tailed Beast Form 2 when HP falls below {0}%", "vi": "|cff00ffffHiệu ứng 3:|rTự động chuyển sang Vĩ Thú Hóa trạng thái 2 khi Máu dưới {0}%"}
+{"id": 162, "en": "|cff00ffffEffect 3:|rDealing damage has a {0}% chance to raise coral under the target, dealing {1}% of Coral Ripple Rise damage", "vi": "|cff00ffffHiệu ứng 3:|rKhi gây sát thương có {0}% tỉ lệ mọc san hô dưới chân mục tiêu, sát thương bằng {1}% San Hô Liên Thăng"}
+{"id": 163, "en": "|cff00ffffEffect 2:|r30% chance to increase damage by {0}%", "vi": "|cff00ffffHiệu ứng 2:|r30% tỉ lệ tăng {0}% sát thương"}
+{"id": 164, "en": "|cff00ffffEffect 2:|rDamage taken consumes some Chakra to negate part of it.|cff00ffff", "vi": "|cff00ffffHiệu ứng 2:|rSát thương nhận vào tiêu hao một ít Chakra để triệt tiêu một phần.|cff00ffff"}
+{"id": 165, "en": "|cff00ffffEffect 2:|rWhile continuously in combat, damage output increases by {1}% every {0} sec (max {2}%); ends on death or leaving combat.", "vi": "|cff00ffffHiệu ứng 2:|rKhi liên tục ở trạng thái chiến đấu, mỗi {0} giây tăng {1}% sát thương gây ra (tối đa {2}%), kết thúc khi chết hoặc rời chiến đấu."}
+{"id": 166, "en": "|cff00ffffEffect 2:|rIncreases damage of Monstrous Strength Punch and Heavenly Foot of Pain by {0}%", "vi": "|cff00ffffHiệu ứng 2:|rTăng {0}% sát thương Quái Lực Quyền và Thống Thiên Cước"}
+{"id": 167, "en": "|cff00ffffEffect 2:|rIncreases Wing Blades damage by {0}%, with a {1}% chance to cast it repeatedly", "vi": "|cff00ffffHiệu ứng 2:|rTăng {0}% sát thương Lưỡi cánh, {1}% tỉ lệ thi triển liên tiếp"}
+{"id": 168, "en": "|cff00ffffEffect 2:|rAttacks have a {0}% chance to deal an extra {1}*Tech damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng 2:|rĐòn đánh có {0}% tỉ lệ gây thêm {1}*Kỹ sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 169, "en": "|cff00ffffEffect 2:|rAttacks have a {0}% chance to deal an extra {1}*Tech damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng 2:|rĐòn đánh có {0}% tỉ lệ gây thêm {1}*Kỹ sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 170, "en": "|cff00ffffEffect 2:|rPhysical attacks have a {0}% chance to stun the target, dealing {1}*Body damage plus {2}% of the target's HP to normal units (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng 2:|rĐòn đánh vật lý có {0}% tỉ lệ làm choáng mục tiêu, gây {1}*Thể sát thương, với đơn vị thường gây thêm {2}% Máu mục tiêu (|cffff3333sát thương vật lý|r)"}
+{"id": 171, "en": "|cff00ffffEffect 2:|rNegates {1}% of damage taken while HP is below {0}%.", "vi": "|cff00ffffHiệu ứng 2:|rTriệt tiêu {1}% sát thương nhận vào khi Máu dưới {0}%."}
+{"id": 172, "en": "|cff00ffffEffect 2:|rAutomatically enters Tailed Beast Form 2 when HP falls below {0}%.", "vi": "|cff00ffffHiệu ứng 2:|rTự động chuyển sang Vĩ Thú Hóa trạng thái 2 khi Máu dưới {0}%."}
+{"id": 173, "en": "|cff00ffffEffect:|rStuns for {0} sec on hit; for {1} sec attacks have a {2}% chance to miss.", "vi": "|cff00ffffHiệu ứng:|rChoáng {0} giây khi trúng, trong {1} giây có {2}% tỉ lệ đánh trượt."}
+{"id": 174, "en": "|cff00ffffEffect:|r+{0}% damage output", "vi": "|cff00ffffHiệu ứng:|r+{0}% sát thương gây ra"}
+{"id": 175, "en": "|cff00ffffEffect:|r+{0}% max HP, reduces damage taken by {1}+{2}%, minimum {3} damage taken.", "vi": "|cff00ffffHiệu ứng:|r+{0}% Máu tối đa, giảm {1}+{2}% sát thương nhận vào, nhận tối thiểu {3} sát thương."}
+{"id": 176, "en": "|cff00ffffEffect:|r+{0}% damage output and damage negation, instantly resets Getsuga Tensho and amplifies skill effects.", "vi": "|cff00ffffHiệu ứng:|r+{0}% sát thương gây ra và triệt tiêu sát thương, lập tức làm mới Getsuga Tensho và cường hóa hiệu ứng kỹ năng."}
+{"id": 177, "en": "|cff00ffffEffect:|rNegates {0}% ninjutsu damage, +{1} HP regen, {2}% chance to deal {3}*Tech damage", "vi": "|cff00ffffHiệu ứng:|rTriệt tiêu {0}% sát thương nhẫn thuật, +{1} hồi máu, {2}% tỉ lệ gây {3}*Kỹ sát thương"}
+{"id": 178, "en": "|cff00ffffEffect:|r+{0}% Water Release skill damage, reduces enemy attack and move speed by {1}%", "vi": "|cff00ffffHiệu ứng:|r+{0}% sát thương kỹ năng Thủy Độn, giảm {1}% tốc độ đánh và di chuyển của kẻ địch"}
+{"id": 179, "en": "|cff00ffffEffect:|rInvulnerable for {0} sec during the swap.", "vi": "|cff00ffffHiệu ứng:|rBất tử {0} giây trong lúc hoán đổi."}
+{"id": 180, "en": "|cff00ffffEffect:|rPhysical attacks deal +{0}% damage, with a {1}% chance to deal {2}% splash damage", "vi": "|cff00ffffHiệu ứng:|rĐòn đánh vật lý tăng {0}% sát thương, {1}% tỉ lệ gây {2}% sát thương lan"}
+{"id": 181, "en": "|cff00ffffEffect:|rPhysical attacks deal +{0}% damage, with a {1}% chance to deal an extra {2}*Body damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng:|rĐòn đánh vật lý tăng {0}% sát thương, {1}% tỉ lệ gây thêm {2}*Thể sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 182, "en": "|cff00ffffEffect:|rStuns the target for {0} sec, weakening its attack damage by {1}% and armor by {2}", "vi": "|cff00ffffHiệu ứng:|rChoáng mục tiêu {0} giây, giảm {1}% sát thương đánh và {2} giáp của nó"}
+{"id": 183, "en": "|cff00ffffCast Special:|rEach use of Water Release: Water Gun Jutsu adds {0}% damage, up to {1}%", "vi": "|cff00ffffĐặc biệt:|rMỗi lần dùng Thủy Độn: Thủy Thiết Pháo Chi Thuật tăng {0}% sát thương, tối đa {1}%"}
+{"id": 184, "en": "|cff00ffffCast Target:|rTen-Tails (must be a player-created Ten-Tails)", "vi": "|cff00ffffMục tiêu thi triển:|rThập Vĩ (phải là Thập Vĩ do người chơi tạo)"}
+{"id": 185, "en": "|cff00ffffCast Type:|rNo target/Follow-up combo |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|rKhông mục tiêu/Liên kích nối tiếp |cffff3333sát thương vật lý|r"}
+{"id": 186, "en": "|cff00ffffCast Type:|rPoint direction |cffff3333ninjutsu damage", "vi": "|cff00ffffLoại thi triển:|rHướng chỉ định |cffff3333sát thương nhẫn thuật"}
+{"id": 187, "en": "|cff00ffffCast Type:|rPoint direction |cffff3333chaos damage", "vi": "|cff00ffffLoại thi triển:|rHướng chỉ định |cffff3333sát thương hỗn loạn"}
+{"id": 188, "en": "|cff00ffffCast Type:|rPoint area |cffff0000ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|rVùng chỉ định |cffff0000sát thương nhẫn thuật|r"}
+{"id": 189, "en": "|cff00ffffCast Type:|rState |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|rTrạng thái |cffff3333sát thương nhẫn thuật|r"}
+{"id": 190, "en": "|cff00ffffCast Type:|rTarget area", "vi": "|cff00ffffLoại thi triển:|rVùng mục tiêu"}
+{"id": 191, "en": "|cff00ffffCast Type:|rInstant/Empower", "vi": "|cff00ffffLoại thi triển:|rTức thì/Cường hóa"}
+{"id": 192, "en": "|cff00ffffCast Type:|rInstant/State", "vi": "|cff00ffffLoại thi triển:|rTức thì/Trạng thái"}
+{"id": 193, "en": "|cff00ffffCast Type:|rInstant/State |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|rTức thì/Trạng thái |cffff3333sát thương nhẫn thuật|r"}
+{"id": 194, "en": "|cff00ffffCast Type:|rPassive", "vi": "|cff00ffffLoại thi triển:|rBị động"}
+{"id": 195, "en": "|cff00ffffCast Type:|rSelect |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|rChọn |cffff3333sát thương nhẫn thuật|r"}
+{"id": 196, "en": "|cff00ffffCast Range:|r1600", "vi": "|cff00ffffTầm thi triển:|r1600"}
+{"id": 197, "en": "|cff00ffffCast Range:|r3200", "vi": "|cff00ffffTầm thi triển:|r3200"}
+{"id": 198, "en": "|cff00ffffChakra Cost:|r10+{0}% Chakra", "vi": "|cff00ffffTiêu hao Chakra:|r10+{0}% Chakra"}
+{"id": 199, "en": "|cff00ffffChakra Cost:|r105+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r105+{0}%"}
+{"id": 200, "en": "|cff00ffffChakra Cost:|r120+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r120+{0}%"}
+{"id": 201, "en": "|cff00ffffChakra Cost:|r135+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r135+{0}%"}
+{"id": 202, "en": "|cff00ffffChakra Cost:|r15+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r15+{0}%"}
+{"id": 203, "en": "|cff00ffffChakra Cost:|r150+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r150+{0}%"}
+{"id": 204, "en": "|cff00ffffChakra Cost:|r20+{0}% Chakra", "vi": "|cff00ffffTiêu hao Chakra:|r20+{0}% Chakra"}
+{"id": 205, "en": "|cff00ffffChakra Cost:|r30+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r30+{0}%"}
+{"id": 206, "en": "|cff00ffffChakra Cost:|r30+{0}% Chakra", "vi": "|cff00ffffTiêu hao Chakra:|r30+{0}% Chakra"}
+{"id": 207, "en": "|cff00ffffChakra Cost:|r40+{0}% Chakra", "vi": "|cff00ffffTiêu hao Chakra:|r40+{0}% Chakra"}
+{"id": 208, "en": "|cff00ffffChakra Cost:|r45+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r45+{0}%"}
+{"id": 209, "en": "|cff00ffffChakra Cost:|r50+{0}% Chakra", "vi": "|cff00ffffTiêu hao Chakra:|r50+{0}% Chakra"}
+{"id": 210, "en": "|cff00ffffChakra Cost:|r60+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r60+{0}%"}
+{"id": 211, "en": "|cff00ffffChakra Cost:|r75+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r75+{0}%"}
+{"id": 212, "en": "|cff00ffffChakra Cost:|r90+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r90+{0}%"}
+{"id": 213, "en": "|cff00ffffChakra Cost:|rDamage negated*{0}", "vi": "|cff00ffffTiêu hao Chakra:|rSát thương triệt tiêu*{0}"}
+{"id": 214, "en": "|cff00ffffPhysical Res:|r-{0}%({1}%)", "vi": "|cff00ffffKháng vật lý:|r-{0}%({1}%)"}
+{"id": 215, "en": "|cff00ffffPhysical Resistance:|r30%", "vi": "|cff00ffffKháng vật lý:|r30%"}
+{"id": 216, "en": "|cff00ffffPhysical Resistance:|r40%", "vi": "|cff00ffffKháng vật lý:|r40%"}
+{"id": 217, "en": "|cff00ffffPhysical Resistance:|r45%", "vi": "|cff00ffffKháng vật lý:|r45%"}
+{"id": 218, "en": "|cff00ffffPhysical Resistance:|r60%", "vi": "|cff00ffffKháng vật lý:|r60%"}
+{"id": 219, "en": "|cff00ffffPhysical Resistance:|r80%", "vi": "|cff00ffffKháng vật lý:|r80%"}
+{"id": 220, "en": "|cff00ffffSpecial Skill:|rRoot Strike - adds {0}*Tech damage from the main body", "vi": "|cff00ffffKỹ năng đặc biệt:|rRễ cây đập - thêm {0}*Kỹ sát thương của bản thể"}
+{"id": 221, "en": "|cff00ffffSpecial Effect:|r12% chance to reset a skill cooldown once", "vi": "|cff00ffffHiệu ứng đặc biệt:|r12% tỉ lệ làm mới hồi chiêu kỹ năng một lần"}
+{"id": 222, "en": "|cff00ffffSpecial Effect:|r6% chance to reset a skill cooldown once", "vi": "|cff00ffffHiệu ứng đặc biệt:|r6% tỉ lệ làm mới hồi chiêu kỹ năng một lần"}
+{"id": 223, "en": "|cff00ffffSpecial Effect:|rStuns the main target for {0} sec, reduces armor of units hit by {1} for {2} sec.", "vi": "|cff00ffffHiệu ứng đặc biệt:|rChoáng mục tiêu chính {0} giây, giảm {1} giáp của các đơn vị trúng đòn trong {2} giây."}
+{"id": 224, "en": "|cff00ffffSpecial Effect:|rStuns the main target for {0} sec, reduces armor of units hit by {1} for {2} sec.", "vi": "|cff00ffffHiệu ứng đặc biệt:|rChoáng mục tiêu chính {0} giây, giảm {1} giáp của các đơn vị trúng đòn trong {2} giây."}
+{"id": 225, "en": "|cff00ffffSpecial Effect:|rReduces own attack and move speed by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGiảm {0}% tốc độ đánh và di chuyển của bản thân"}
+{"id": 226, "en": "|cff00ffffSpecial Effect:|rReduces the target's attack and move speed by {0}% and attack damage by {1}% for {2}/{3} sec", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGiảm {0}% tốc độ đánh và di chuyển và {1}% sát thương đánh của mục tiêu trong {2}/{3} giây"}
+{"id": 227, "en": "|cff00ffffSpecial Effect:|rReduces target armor by {0}", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGiảm {0} giáp của mục tiêu"}
+{"id": 228, "en": "|cff00ffffSpecial Effect:|rReduces attack and move speed of enemies in the area by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGiảm {0}% tốc độ đánh và di chuyển của kẻ địch trong phạm vi"}
+{"id": 229, "en": "|cff00ffffSpecial Effect:|rStuns enemies within {0} range, reduces damage taken by allies in the area by {1}+{2}%, and reduces attack and move speed of enemies entering the area by {3}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|rLàm choáng kẻ địch trong phạm vi {0}, giảm {1}+{2}% sát thương nhận vào của đồng minh trong vùng, giảm {3}% tốc độ đánh và di chuyển của kẻ địch đi vào vùng"}
+{"id": 230, "en": "|cff00ffffSpecial Effect:|rThe Splitting Dog splits on death; split dogs deal {0}% less damage.", "vi": "|cff00ffffHiệu ứng đặc biệt:|rChó phân tách tách ra khi chết, sau khi tách gây ít hơn {0}% sát thương."}
+{"id": 231, "en": "|cff00ffffSpecial Effect:|rClones can use Tailed Beast Blast and Tailed Beast Stomp", "vi": "|cff00ffffHiệu ứng đặc biệt:|rPhân thân có thể dùng Vĩ Thú Pháo và Vĩ Thú Giẫm Đạp"}
+{"id": 232, "en": "|cff00ffffSpecial Effect:|rAfter activating, click the Rinnegan to use new jutsu", "vi": "|cff00ffffHiệu ứng đặc biệt:|rSau khi kích hoạt, nhấn Rinnegan để dùng nhẫn thuật mới"}
+{"id": 233, "en": "|cff00ffffSpecial Effect:|rTakes no damage while active, costs {0}% HP", "vi": "|cff00ffffHiệu ứng đặc biệt:|rKhông nhận sát thương khi kích hoạt, tiêu hao {0}% Máu"}
+{"id": 234, "en": "|cff00ffffSpecial Effect:|rCan temporarily block enemy advance", "vi": "|cff00ffffHiệu ứng đặc biệt:|rCó thể tạm thời chặn đường tiến của kẻ địch"}
+{"id": 235, "en": "|cff00ffffSpecial Effect:|rDraws nearby enemies to attack the Panda", "vi": "|cff00ffffHiệu ứng đặc biệt:|rThu hút kẻ địch xung quanh tấn công Gấu trúc"}
+{"id": 236, "en": "|cff00ffffSpecial Effect:|rImmune to most control effects, unleashes a combo every {0} sec", "vi": "|cff00ffffHiệu ứng đặc biệt:|rMiễn nhiễm phần lớn hiệu ứng khống chế, mỗi {0} giây tung một đợt liên kích"}
+{"id": 237, "en": "|cff00ffffSpecial Effect:|rSkill damage reduced by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGiảm {0}% sát thương kỹ năng"}
+{"id": 238, "en": "|cff00ffffSpecial Effect:|rLasers that hit a target split into {0} lasers, each dealing {1}% damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|rLaser trúng mục tiêu tách thành {0} tia, mỗi tia gây {1}% sát thương"}
+{"id": 239, "en": "|cff00ffffSpecial Effect:|rThe soul restores {0}% of your HP and {1}% of your Chakra", "vi": "|cff00ffffHiệu ứng đặc biệt:|rLinh hồn hồi {0}% Máu và {1}% Chakra cho bản thân"}
+{"id": 240, "en": "|cff00ffffSpecial Effect:|rPhysical attacks have a {0}% chance to trigger a Body Flicker strike dealing ({1}*Tech) damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|rĐòn đánh vật lý có {0}% tỉ lệ tung đòn Thuấn Thân gây ({1}*Kỹ) sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 241, "en": "|cff00ffffSpecial Effect:|rStuns within {0} range of the target; Ice Mirrors created on cast work like Ice Rock Hall Void, at half damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGây choáng trong phạm vi {0} quanh mục tiêu, Băng Kính tạo ra khi thi triển có hiệu ứng như Băng Nham Đường Vô, sát thương giảm một nửa"}
+{"id": 242, "en": "|cff00ffffSpecial Effect:|rThe Crab spits foam that lowers enemy hit chance by {0}% and removes some negative effects from allies", "vi": "|cff00ffffHiệu ứng đặc biệt:|rCua phun bọt làm giảm {0}% tỉ lệ trúng của kẻ địch, đồng thời xóa một số hiệu ứng bất lợi khỏi đồng minh"}
+{"id": 243, "en": "|cff00ffffSpecial Effect:|rUnits caught in the web have attack and move speed reduced by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|rĐơn vị dính mạng nhện giảm {0}% tốc độ đánh và di chuyển"}
+{"id": 244, "en": "|cff00ffffSpecial Effect:|rKnocks back; combo damage increases by {0}% per hit", "vi": "|cff00ffffHiệu ứng đặc biệt:|rGây đẩy lùi, sát thương liên kích tăng dần {0}%"}
+{"id": 245, "en": "|cff00ffffSpecial:|rCan return into Zetsu's main body", "vi": "|cff00ffffĐặc biệt:|rCó thể trở về bản thể Zetsu"}
+{"id": 246, "en": "|cff00ffffHP Increase:|r3000", "vi": "|cff00ffffTăng Máu:|r3000"}
+{"id": 247, "en": "|cff00ffffHP Increase:|r6000", "vi": "|cff00ffffTăng Máu:|r6000"}
+{"id": 248, "en": "|cff00ffffHP Increase:|r9000", "vi": "|cff00ffffTăng Máu:|r9000"}
+{"id": 249, "en": "|cff00ffffHP:|r1000", "vi": "|cff00ffffMáu:|r1000"}
+{"id": 250, "en": "|cff00ffffHP:|r12000", "vi": "|cff00ffffMáu:|r12000"}
+{"id": 251, "en": "|cff00ffffHP:|r3000", "vi": "|cff00ffffMáu:|r3000"}
+{"id": 252, "en": "|cff00ffffHP:|r500", "vi": "|cff00ffffMáu:|r500"}
+{"id": 253, "en": "|cff00ffffHP:|r50000", "vi": "|cff00ffffMáu:|r50000"}
+{"id": 254, "en": "|cff00ffffHP:|r6000", "vi": "|cff00ffffMáu:|r6000"}
+{"id": 255, "en": "|cff00ffffHP Increase:|r2000", "vi": "|cff00ffffTăng Máu:|r2000"}
+{"id": 256, "en": "|cff00ffffHP Increase:|r4000", "vi": "|cff00ffffTăng Máu:|r4000"}
+{"id": 257, "en": "|cff00ffffHP Increase:|r6000", "vi": "|cff00ffffTăng Máu:|r6000"}
+{"id": 258, "en": "|cff00ffffHP Regen Rate:|r1000", "vi": "|cff00ffffTốc độ hồi máu:|r1000"}
+{"id": 259, "en": "|cff00ffffHP Regen Rate:|r150", "vi": "|cff00ffffTốc độ hồi máu:|r150"}
+{"id": 260, "en": "|cff00ffffHP Regen Rate:|r25", "vi": "|cff00ffffTốc độ hồi máu:|r25"}
+{"id": 261, "en": "|cff00ffffHP Regen Rate:|r300", "vi": "|cff00ffffTốc độ hồi máu:|r300"}
+{"id": 262, "en": "|cff00ffffHP Regen Rate:|r50", "vi": "|cff00ffffTốc độ hồi máu:|r50"}
+{"id": 263, "en": "|cff00ffffHP Regen Rate:|r600", "vi": "|cff00ffffTốc độ hồi máu:|r600"}
+{"id": 264, "en": "|cff00ffffHP Regen:|r3%", "vi": "|cff00ffffHồi máu:|r3%"}
+{"id": 265, "en": "|cff00ffffHP Regen:|r4%", "vi": "|cff00ffffHồi máu:|r4%"}
+{"id": 266, "en": "|cff00ffffHP Regen:|r5%", "vi": "|cff00ffffHồi máu:|r5%"}
+{"id": 267, "en": "|cff00ffffWhite Zetsu Armor:|r11", "vi": "|cff00ffffGiáp Zetsu Trắng:|r11"}
+{"id": 268, "en": "|cff00ffffWhite Zetsu Armor:|r14", "vi": "|cff00ffffGiáp Zetsu Trắng:|r14"}
+{"id": 269, "en": "|cff00ffffWhite Zetsu Armor:|r17", "vi": "|cff00ffffGiáp Zetsu Trắng:|r17"}
+{"id": 270, "en": "|cff00ffffWhite Zetsu Armor:|r20", "vi": "|cff00ffffGiáp Zetsu Trắng:|r20"}
+{"id": 271, "en": "|cff00ffffWhite Zetsu Armor:|r23", "vi": "|cff00ffffGiáp Zetsu Trắng:|r23"}
+{"id": 272, "en": "|cff00ffffWhite Zetsu Armor:|r26", "vi": "|cff00ffffGiáp Zetsu Trắng:|r26"}
+{"id": 273, "en": "|cff00ffffWhite Zetsu Armor:|r29", "vi": "|cff00ffffGiáp Zetsu Trắng:|r29"}
+{"id": 274, "en": "|cff00ffffWhite Zetsu Armor:|r32", "vi": "|cff00ffffGiáp Zetsu Trắng:|r32"}
+{"id": 275, "en": "|cff00ffffWhite Zetsu Armor:|r35", "vi": "|cff00ffffGiáp Zetsu Trắng:|r35"}
+{"id": 276, "en": "|cff00ffffWhite Zetsu Armor:|r8", "vi": "|cff00ffffGiáp Zetsu Trắng:|r8"}
+{"id": 277, "en": "|cff00ffffWhite Zetsu HP:|r1200", "vi": "|cff00ffffMáu Zetsu Trắng:|r1200"}
+{"id": 278, "en": "|cff00ffffWhite Zetsu HP:|r1600", "vi": "|cff00ffffMáu Zetsu Trắng:|r1600"}
+{"id": 279, "en": "|cff00ffffWhite Zetsu HP:|r2000", "vi": "|cff00ffffMáu Zetsu Trắng:|r2000"}
+{"id": 280, "en": "|cff00ffffWhite Zetsu HP:|r2400", "vi": "|cff00ffffMáu Zetsu Trắng:|r2400"}
+{"id": 281, "en": "|cff00ffffWhite Zetsu HP:|r2800", "vi": "|cff00ffffMáu Zetsu Trắng:|r2800"}
+{"id": 282, "en": "|cff00ffffWhite Zetsu HP:|r3200", "vi": "|cff00ffffMáu Zetsu Trắng:|r3200"}
+{"id": 283, "en": "|cff00ffffWhite Zetsu HP:|r3600", "vi": "|cff00ffffMáu Zetsu Trắng:|r3600"}
+{"id": 284, "en": "|cff00ffffWhite Zetsu HP:|r4000", "vi": "|cff00ffffMáu Zetsu Trắng:|r4000"}
+{"id": 285, "en": "|cff00ffffWhite Zetsu HP:|r500", "vi": "|cff00ffffMáu Zetsu Trắng:|r500"}
+{"id": 286, "en": "|cff00ffffWhite Zetsu HP:|r800", "vi": "|cff00ffffMáu Zetsu Trắng:|r800"}
+{"id": 287, "en": "|cff00ffffType:|rSingle target", "vi": "|cff00ffffLoại:|rĐơn mục tiêu"}
+{"id": 288, "en": "|cff00ffffSelf:|rAll Stats +{0}|cffccffff", "vi": "|cff00ffffBản thân:|rToàn thuộc tính +{0}|cffccffff"}
+{"id": 289, "en": "|cff00ffffDrop Count:|r15", "vi": "|cff00ffffSố lần rơi:|r15"}
+{"id": 290, "en": "|cff00ffffDrop Count:|r30", "vi": "|cff00ffffSố lần rơi:|r30"}
+{"id": 291, "en": "|cff00ffffPassive Effect:|rReduces physical damage taken by {0}%, +{1} HP regen; below {2}% HP, regenerates HP at {3}% speed", "vi": "|cff00ffffHiệu ứng bị động:|rGiảm {0}% sát thương vật lý nhận vào, +{1} hồi máu, khi Máu dưới {2}% hồi máu với tốc độ {3}%"}
+{"id": 292, "en": "|cff00ffffPassive Effect:|r+{0}%+({1}) evasion, skill damage +{2}%+({3})", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}%+({1}) né tránh, sát thương kỹ năng +{2}%+({3})"}
+{"id": 293, "en": "|cff00ffffPassive Effect:|r+{0}% skill damage, negates {1}% physical damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% sát thương kỹ năng, triệt tiêu {1}% sát thương vật lý"}
+{"id": 294, "en": "|cff00ffffPassive Effect:|r+{0}% attack damage, negates {1}% physical damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% sát thương đánh, triệt tiêu {1}% sát thương vật lý"}
+{"id": 295, "en": "|cff00ffffPassive Effect:|r+{0}% attack speed, +{1}% evasion chance, {2}% chance to deal {3}*Tech damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% tốc độ đánh, +{1}% tỉ lệ né tránh, {2}% tỉ lệ gây {3}*Kỹ sát thương"}
+{"id": 296, "en": "|cff00ffffPassive Effect:|r+{0}% evasion and +{1} move speed", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% né tránh và +{1} tốc độ di chuyển"}
+{"id": 297, "en": "|cff00ffffPassive Effect:|r+{0}% evasion, skill damage +{1}%", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% né tránh, sát thương kỹ năng +{1}%"}
+{"id": 298, "en": "|cff00ffffPassive Effect:|r+{0} attack damage, +{1}% Flying Thunder God Slash damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0} sát thương đánh, +{1}% sát thương Phi Lôi Thần Trảm Sát Thuật"}
+{"id": 299, "en": "|cff00ffffPassive Effect:|r+{0} attack damage, +{1}% Flying Thunder God Slash damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0} sát thương đánh, +{1}% sát thương Phi Lôi Thần Trảm Sát Thuật"}
+{"id": 300, "en": "|cff00ffffPassive Effect:|r+{0} attack damage, negates {1}% physical damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0} sát thương đánh, triệt tiêu {1}% sát thương vật lý"}
+{"id": 301, "en": "|cff00ffffPassive Effect:|rDamage dealt to enemies applies deadly poison, dealing {1}*Jutsu damage over {0} sec (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|rSát thương gây ra kèm kịch độc, trong {0} giây gây {1}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 302, "en": "|cff00ffffPassive Effect:|rNegates {0}% ninjutsu damage, negates {1}% of damage taken, physical attacks have a {2}% chance to deal {3}*Jutsu damage", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương nhẫn thuật, triệt tiêu {1}% sát thương nhận vào, đòn đánh vật lý có {2}% tỉ lệ gây {3}*Thuật sát thương"}
+{"id": 303, "en": "|cff00ffffPassive Effect:|rNegates {0}% ninjutsu damage, negates {1}% of damage taken, physical attacks have a {2}% chance to deal {3}*Jutsu damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương nhẫn thuật, triệt tiêu {1}% sát thương nhận vào, đòn đánh vật lý có {2}% tỉ lệ gây {3}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 304, "en": "|cff00ffffPassive Effect:|rNegates {0}% ninjutsu damage, physical attacks have a {1}% chance to deal {2}*Jutsu damage", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương nhẫn thuật, đòn đánh vật lý có {1}% tỉ lệ gây {2}*Thuật sát thương"}
+{"id": 305, "en": "|cff00ffffPassive Effect:|rNegates {0}% physical damage and {1}% ninjutsu damage", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương vật lý và {1}% sát thương nhẫn thuật"}
+{"id": 306, "en": "|cff00ffffPassive Effect:|rNegates {0}% physical damage, extra +{1} Body and Tech", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương vật lý, thêm +{1} Thể và Kỹ"}
+{"id": 307, "en": "|cff00ffffPassive Effect:|rNegates {0}% magic damage, physical attacks have a {1}% chance to deal {2}*Jutsu damage", "vi": "|cff00ffffHiệu ứng bị động:|rTriệt tiêu {0}% sát thương phép, đòn đánh vật lý có {1}% tỉ lệ gây {2}*Thuật sát thương"}
+{"id": 308, "en": "|cff00ffffPassive Effect:|r+{0}% evasion chance, {1}% chance to deal {2}*Tech damage", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% tỉ lệ né tránh, {1}% tỉ lệ gây {2}*Kỹ sát thương"}
+{"id": 309, "en": "|cff00ffffPassive Effect:|r+{0}% evasion chance, {1}% chance to deal {2}*Tech damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% tỉ lệ né tránh, {1}% tỉ lệ gây {2}*Kỹ sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 310, "en": "|cff00ffffPassive Effect:|r+{0}% evasion chance, physical attacks have a {1}% chance to deal a {2}x critical strike", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% tỉ lệ né tránh, đòn đánh vật lý có {1}% tỉ lệ chí mạng {2} lần"}
+{"id": 311, "en": "|cff00ffffPassive Effect:|r+{0}% skill damage, physical attacks have a {1}% chance to deal {2}*Jutsu damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|r+{0}% sát thương kỹ năng, đòn đánh vật lý có {1}% tỉ lệ gây {2}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 312, "en": "|cff00ffffPassive Effect:|r+{0} Body per heart collected", "vi": "|cff00ffffHiệu ứng bị động:|rMỗi trái tim tích lũy tăng {0} Thể"}
+{"id": 313, "en": "|cff00ffffPassive Effect:|rExtra +{0} Body per heart collected", "vi": "|cff00ffffHiệu ứng bị động:|rMỗi trái tim tích lũy tăng thêm {0} Thể"}
+{"id": 314, "en": "|cff00ffffPassive Effect:|rPhysical attacks have a {0}% chance to unleash Monstrous Strength, stunning the target for {1} sec and dealing {2}*(Body+Tech) damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|rĐòn đánh vật lý có {0}% tỉ lệ tung Quái Lực, làm choáng mục tiêu {1} giây và gây {2}*(Thể+Kỹ) sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 315, "en": "|cff00ffffPassive Effect:|rPhysical attacks have a {0}% chance to paralyze, extra +{1} attack damage", "vi": "|cff00ffffHiệu ứng bị động:|rĐòn đánh vật lý có {0}% tỉ lệ gây tê liệt, thêm +{1} sát thương đánh"}
+{"id": 316, "en": "|cff00ffffPassive Effect:|rPhysical attacks convert {0}% of damage into HP, with a {1}% chance to drain {2} Chakra and deal {3}*(Body+Tech) damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|rĐòn đánh vật lý hút {0}% sát thương thành Máu, {1}% tỉ lệ hút {2} Chakra và gây {3}*(Thể+Kỹ) sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 317, "en": "|cff00ffffPassive Effect:|rWhen attacked, {0}% chance to enter Hollowfication; {1}% chance to deal {2}*Tech damage", "vi": "|cff00ffffHiệu ứng bị động:|rKhi bị tấn công có {0}% tỉ lệ Hư hóa, {1}% tỉ lệ gây {2}*Kỹ sát thương"}
+{"id": 318, "en": "|cff00ffffPassive Effect:|rExtra +{0} Jutsu, reduces physical damage taken by {1}%, +{2}% evasion, physical attacks have a {3}% chance to deal {4}*Tech physical damage", "vi": "|cff00ffffHiệu ứng bị động:|rThêm +{0} Thuật, giảm {1}% sát thương vật lý nhận vào, +{2}% né tránh, đòn đánh vật lý có {3}% tỉ lệ gây {4}*Kỹ sát thương vật lý"}
+{"id": 319, "en": "|cff00ffffCast Range:|r400", "vi": "|cff00ffffTầm thi triển:|r400"}
+{"id": 320, "en": "|cff00ffffCast Range:|r450", "vi": "|cff00ffffTầm thi triển:|r450"}
+{"id": 321, "en": "|cff00ffffCast Range:|r500", "vi": "|cff00ffffTầm thi triển:|r500"}
+{"id": 322, "en": "|cff00ffffCast Range:|r600", "vi": "|cff00ffffTầm thi triển:|r600"}
+{"id": 323, "en": "|cff00ffffCast Range:|r650", "vi": "|cff00ffffTầm thi triển:|r650"}
+{"id": 324, "en": "|cff00ffffCast Range:|r700", "vi": "|cff00ffffTầm thi triển:|r700"}
+{"id": 325, "en": "|cff00ffffCast Range:|r800", "vi": "|cff00ffffTầm thi triển:|r800"}
+{"id": 326, "en": "|cff00ffffDistance:|r1000", "vi": "|cff00ffffKhoảng cách:|r1000"}
+{"id": 327, "en": "|cff00ffffDistance:|rGlobal", "vi": "|cff00ffffKhoảng cách:|rToàn bản đồ"}
+{"id": 328, "en": "|cff00ffffDamage Output:|r10%", "vi": "|cff00ffffSát thương gây ra:|r10%"}
+{"id": 329, "en": "|cff00ffffDamage Output:|r30%", "vi": "|cff00ffffSát thương gây ra:|r30%"}
+{"id": 330, "en": "|cff00ffffDamage Output:|r40%", "vi": "|cff00ffffSát thương gây ra:|r40%"}
+{"id": 331, "en": "|cff00ffffDeals {0}+{1}x All Stats damage along the path, {2}x All Stats damage on explosion|r", "vi": "|cff00ffffGây {0}+{1} lần Toàn thuộc tính sát thương trên đường bay, nổ gây {2} lần Toàn thuộc tính|r"}
+{"id": 332, "en": "|cff00ffffSpeed:|r-{0}%({1}%)", "vi": "|cff00ffffTốc độ:|r-{0}%({1}%)"}
+{"id": 333, "en": "|cff00ffffDeals {0}+{1}x All Stats damage.|r", "vi": "|cff00ffffGây {0}+{1} lần Toàn thuộc tính sát thương.|r"}
+{"id": 334, "en": "|cff00ffffExtra Skills:|rSix Paths Assist, Switch Gravity", "vi": "|cff00ffffKỹ năng thêm:|rLục Đạo Hỗ Trợ, Đổi lực hút"}
+{"id": 335, "en": "|cff00ffffChakra Cost:|r150/sec", "vi": "|cff00ffffTiêu hao Chakra:|r150/giây"}
+{"id": 336, "en": "|cff80ffff(Values in brackets are extra bonuses from Bird Ride)|r", "vi": "|cff80ffff(Trong ngoặc là cộng thêm khi Cưỡi chim)|r"}
+{"id": 337, "en": "|cff80ffffMifune and Hanzo together.|r", "vi": "|cff80ffffBộ đôi Mifune và Hanzo.|r"}
+{"id": 338, "en": "|cff80ffffJinchuriki empowering each other.|r", "vi": "|cff80ffffCác Jinchuriki tương trợ lẫn nhau.|r"}
+{"id": 339, "en": "|cff80ffffThe team led by Sasuke.|r", "vi": "|cff80ffffĐội do Sasuke dẫn đầu.|r"}
+{"id": 340, "en": "|cff80ffffSasuke and Orochimaru together.|r", "vi": "|cff80ffffBộ đôi Sasuke và Orochimaru.|r"}
+{"id": 341, "en": "|cff80ffffPain, Konan and Nagato together.|r", "vi": "|cff80ffffBộ ba Pain, Konan và Nagato.|r"}
+{"id": 342, "en": "|cff80ffffThe guardian duo of Pain and Konan.|r", "vi": "|cff80ffffBộ đôi hộ vệ Pain và Konan.|r"}
+{"id": 343, "en": "|cff80ffffGuy and Kisame together.|r", "vi": "|cff80ffffBộ đôi Guy và Kisame.|r"}
+{"id": 344, "en": "|cff80ffffKakashi and Guy together.|r", "vi": "|cff80ffffBộ đôi Kakashi và Guy.|r"}
+{"id": 345, "en": "|cff80ffffKimimaro and Jugo together.|r", "vi": "|cff80ffffBộ đôi Kimimaro và Jugo.|r"}
+{"id": 346, "en": "|cff80ffffOrochimaru, Anko and Kabuto together.|r|cffc0c0c0", "vi": "|cff80ffffBộ ba Orochimaru, Anko và Kabuto.|r|cffc0c0c0"}
+{"id": 347, "en": "|cff80ffffOrochimaru and Kabuto together.|r|cffc0c0c0", "vi": "|cff80ffffBộ đôi Orochimaru và Kabuto.|r|cffc0c0c0"}
+{"id": 348, "en": "|cff80ffffThe power of the Uchiha.|r", "vi": "|cff80ffffSức mạnh của Uchiha.|r"}
+{"id": 349, "en": "|cff80ffffMax level reached", "vi": "|cff80ffffĐã đạt cấp tối đa"}
+{"id": 350, "en": "|cff80ffffMax level reached|r", "vi": "|cff80ffffĐã đạt cấp tối đa|r"}
+{"id": 351, "en": "|cff80ffffThe bond between Obito and Kakashi.|r", "vi": "|cff80ffffSự gắn kết giữa Obito và Kakashi.|r"}
+{"id": 352, "en": "|cff80ffffThe power of the Kage.|r", "vi": "|cff80ffffSức mạnh của các Kage.|r"}
+{"id": 353, "en": "|cff80ffffSkill level increases at hero level {0}", "vi": "|cff80ffffCấp kỹ năng tăng khi nhân vật đạt cấp {0}"}
+{"id": 354, "en": "|cff80ffffSkill level increases at hero level {0}|r|cffff3333", "vi": "|cff80ffffCấp kỹ năng tăng khi nhân vật đạt cấp {0}|r|cffff3333"}
+{"id": 355, "en": "|cff80ffffMadara and Obito together.|r", "vi": "|cff80ffffBộ đôi Madara và Obito.|r"}
+{"id": 356, "en": "|cff80ffffHiruzen and Danzo together.|r", "vi": "|cff80ffffBộ đôi Hiruzen và Danzo.|r"}
+{"id": 357, "en": "|cff80ffffBoth foe and friend: the power of Hashirama and Madara|r", "vi": "|cff80ffffVừa là thù vừa là bạn, sức mạnh của Hashirama và Madara|r"}
+{"id": 358, "en": "|cff80ffffThe power of the Akatsuki.|r", "vi": "|cff80ffffSức mạnh của Akatsuki.|r"}
+{"id": 359, "en": "|cff80ffffLegendary Sannin|r", "vi": "|cff80ffffTam Nhẫn Konoha|r"}
+{"id": 360, "en": "|cff80ffffThe bond between the brothers Hashirama and Tobirama.|r", "vi": "|cff80ffffSự gắn kết huynh đệ giữa Hashirama và Tobirama.|r"}
+{"id": 361, "en": "|cff80ffffWherever leaves dance, the fire burns on. Its light will keep illuminating the village and make new leaves bud.|r", "vi": "|cff80ffffNơi lá bay, lửa vẫn cháy mãi. Ánh lửa sẽ tiếp tục soi sáng ngôi làng và giúp những chiếc lá mới đâm chồi.|r"}
+{"id": 362, "en": "|cff80ffffSuigetsu and Zabuza.|r", "vi": "|cff80ffffSuigetsu và Zabuza.|r"}
+{"id": 363, "en": "|cff80ffffMinato and Naruto together.|r|cffc0c0c0", "vi": "|cff80ffffBộ đôi Minato và Naruto.|r|cffc0c0c0"}
+{"id": 364, "en": "|cff80ffffInherits {0}% of the big slug's damage, takes {1}% damage|r", "vi": "|cff80ffffKế thừa {0}% sát thương của sên lớn, chịu {1}% sát thương|r"}
+{"id": 365, "en": "|cff80ffffSpeeds up Gold Income for teammates.|r", "vi": "|cff80ffffTăng tốc Thu nhập Vàng cho đồng đội.|r"}
+{"id": 366, "en": "|cff80ffffThe squad brought to the war by Reanimation Jutsu.|r", "vi": "|cff80ffffĐội quân được Uế Thổ Chuyển Sinh đưa vào chiến tranh.|r"}
+{"id": 367, "en": "|cff80ffffSuch is the fate of a ninja: Zabuza and Haku|r|cffc0c0c0", "vi": "|cff80ffffĐó là định mệnh của ninja, Zabuza và Haku|r|cffc0c0c0"}
+{"id": 368, "en": "|cff80ffffThe artistic philosophy of Deidara and Sasori.|r", "vi": "|cff80ffffQuan niệm nghệ thuật của Deidara và Sasori.|r"}
+{"id": 369, "en": "|cff80ffffThe dark era of the Hidden Mist.|r|cffc0c0c0", "vi": "|cff80ffffThời kỳ đen tối của Làng Sương Mù.|r|cffc0c0c0"}
+{"id": 370, "en": "|cff80ffffThe Immortal Duo of Hidan and Kakuzu.|r", "vi": "|cff80ffffBộ Đôi Bất Tử Hidan và Kakuzu.|r"}
+{"id": 371, "en": "|cff80ffffThe bond between Naruto and Sasuke.|r", "vi": "|cff80ffffSự gắn kết giữa Naruto và Sasuke.|r"}
+{"id": 372, "en": "|cff80ffffThe powerful duo of Itachi and Kisame.|r", "vi": "|cff80ffffBộ đôi hùng mạnh Itachi và Kisame.|r"}
+{"id": 373, "en": "|cff80ffffThe bond between the brothers Itachi and Sasuke.|r", "vi": "|cff80ffffSự gắn kết huynh đệ giữa Itachi và Sasuke.|r"}
+{"id": 374, "en": "|cff80ffffItachi and Shisui together.|r", "vi": "|cff80ffffBộ đôi Itachi và Shisui.|r"}
+{"id": 375, "en": "|cffc0c0c0-{0}% chance to reduce damage taken by {1}%", "vi": "|cffc0c0c0-{0}% tỉ lệ giảm {1}% sát thương nhận vào"}
+{"id": 376, "en": "|cffc0c0c0-+{0} Tech", "vi": "|cffc0c0c0-+{0} Kỹ"}
+{"id": 377, "en": "|cffc0c0c0-Negates {0}% of damage taken", "vi": "|cffc0c0c0-Triệt tiêu {0}% sát thương nhận vào"}
+{"id": 378, "en": "|cffc0c0c0-Negates {0}% ninjutsu and physical damage", "vi": "|cffc0c0c0-Triệt tiêu {0}% sát thương nhẫn thuật và vật lý"}
+{"id": 379, "en": "|cffc0c0c0-Negates {0}% of damage taken", "vi": "|cffc0c0c0-Triệt tiêu {0}% sát thương nhận vào"}
+{"id": 380, "en": "|cffc0c0c0-+{0}% damage output", "vi": "|cffc0c0c0-+{0}% sát thương gây ra"}
+{"id": 381, "en": "|cffc0c0c0-+{0}% damage output|r", "vi": "|cffc0c0c0-+{0}% sát thương gây ra|r"}
+{"id": 382, "en": "|cffc0c0c0-+{0}% skill damage|r", "vi": "|cffc0c0c0-+{0}% sát thương kỹ năng|r"}
+{"id": 383, "en": "|cffc0c0c0-+{0}% attack damage", "vi": "|cffc0c0c0-+{0}% sát thương đánh"}
+{"id": 384, "en": "|cffc0c0c0-+{0}% attack and move speed", "vi": "|cffc0c0c0-+{0}% tốc độ đánh và di chuyển"}
+{"id": 385, "en": "|cffc0c0c0-+{0}% attack speed", "vi": "|cffc0c0c0-+{0}% tốc độ đánh"}
+{"id": 386, "en": "|cffc0c0c0-+{0} HP regen per second", "vi": "|cffc0c0c0-+{0} hồi máu mỗi giây"}
+{"id": 387, "en": "|cffc0c0c0-+{0} HP regen per second and +{1}% Chakra regen", "vi": "|cffc0c0c0-+{0} hồi máu mỗi giây và +{1}% tốc độ hồi Chakra"}
+{"id": 388, "en": "|cffc0c0c0-Physical attacks have a {0}% chance to deal (All Stats*{1}) physical damage", "vi": "|cffc0c0c0-Đòn đánh vật lý có {0}% tỉ lệ gây (Toàn thuộc tính*{1}) sát thương vật lý"}
+{"id": 389, "en": "|cffc0c0c0-Physical attacks never miss", "vi": "|cffc0c0c0-Đòn đánh vật lý không bao giờ trượt"}
+{"id": 390, "en": "|cffc0c0c0-Teammates' Gold Income +{0}%", "vi": "|cffc0c0c0-Thu nhập Vàng của đồng đội +{0}%"}
+{"id": 391, "en": "|cffc0c0c0-Extra +{0} All Stats", "vi": "|cffc0c0c0-Thêm +{0} Toàn thuộc tính"}
+{"id": 392, "en": "|cffc0c0c0-Extra +{0} All Stats (increases every {1} levels)", "vi": "|cffc0c0c0-Thêm +{0} Toàn thuộc tính (tăng mỗi {1} cấp)"}
+{"id": 393, "en": "|cffff2d2dAbsorbed the power of the God Tree and its Fruit, gaining vast Chakra and tremendous vitality|r|cffccffff", "vi": "|cffff2d2dHấp thụ sức mạnh của Thần Thụ và Trái cây, nhận lượng Chakra khổng lồ và sinh lực siêu mạnh|r|cffccffff"}
+{"id": 394, "en": "|cffff3333 ninjutsu damage|r", "vi": "|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 395, "en": "|cffff3333Only one player-summoned Statue can exist|r", "vi": "|cffff3333Chỉ tồn tại một Ma Tượng do người chơi triệu hồi|r"}
+{"id": 396, "en": "|cffff3333{0}% chance to deal {1}~{2}*Tech damage to normal units or {3}~{4}*Tech damage to heroes|r", "vi": "|cffff3333{0}% tỉ lệ gây {1}~{2}*Kỹ sát thương lên đơn vị thường hoặc {3}~{4}*Kỹ sát thương lên anh hùng|r"}
+{"id": 397, "en": "|cffff3333Negates {0} physical damage", "vi": "|cffff3333Triệt tiêu {0} sát thương vật lý"}
+{"id": 398, "en": "|cffff3333Magic attack, magic damage, ineffective vs spell immunity", "vi": "|cffff3333Tấn công phép, sát thương phép, vô hiệu với miễn phép"}
+{"id": 399, "en": "|cffff4444Values in brackets are maximums|r", "vi": "|cffff4444Trong ngoặc là giá trị tối đa|r"}
+{"id": 400, "en": "|cffff8040Effect 3:|r|cffffaf60Regenerates Chakra at {0}% speed|r", "vi": "|cffff8040Hiệu ứng 3:|r|cffffaf60Hồi Chakra với tốc độ {0}%|r"}
+{"id": 401, "en": "|cffff8040Effect 2:|r|cffffaf60Attacks have a {0}% chance to deal an extra {1}*Tech damage|r(|cffff3333ninjutsu damage|r)", "vi": "|cffff8040Hiệu ứng 2:|r|cffffaf60Đòn đánh có {0}% tỉ lệ gây thêm {1}*Kỹ sát thương|r(|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 402, "en": "|cffffcc00Deals {0} damage to summoned units.|r", "vi": "|cffffcc00Gây {0} sát thương lên đơn vị triệu hồi.|r"}
+{"id": 403, "en": "|r|cff00ffffClone Stats:|rDeals {0}% damage, takes {1}x damage", "vi": "|r|cff00ffffThuộc tính phân thân:|rGây {0}% sát thương, nhận {1} lần sát thương"}
+{"id": 404, "en": "|r|cff00ffffAttack Damage:|r100", "vi": "|r|cff00ffffSát thương đánh:|r100"}
+{"id": 405, "en": "|r|cff00ffffAttack Damage:|r1000", "vi": "|r|cff00ffffSát thương đánh:|r1000"}
+{"id": 406, "en": "|r|cff00ffffAttack Damage:|r300", "vi": "|r|cff00ffffSát thương đánh:|r300"}
+{"id": 407, "en": "|r|cff00ffffAttack Damage:|r50", "vi": "|r|cff00ffffSát thương đánh:|r50"}
+{"id": 408, "en": "|r|cff00ffffAttack Damage:|r500", "vi": "|r|cff00ffffSát thương đánh:|r500"}
+{"id": 409, "en": "|r|cff00ffffAttack Damage:|r5000", "vi": "|r|cff00ffffSát thương đánh:|r5000"}
+{"id": 410, "en": "|r|cff00ffffEffect 1:|r+{0} HP regen, reduces physical damage taken by {1}% and magic damage by {2}%, negates {3}% of damage taken, +{4}% damage output", "vi": "|r|cff00ffffHiệu ứng 1:|r+{0} hồi máu, giảm {1}% sát thương vật lý và {2}% sát thương phép nhận vào, triệt tiêu {3}% sát thương nhận vào, +{4}% sát thương gây ra"}
+{"id": 411, "en": "|r|cff00ffffEffect 2:|rWhen attacked, {0}% chance to release Poison Mist dealing {2}*Jutsu damage to enemies within {1} range (|cffff3333ninjutsu damage|r)", "vi": "|r|cff00ffffHiệu ứng 2:|rKhi bị tấn công có {0}% tỉ lệ phóng Sương độc gây {2}*Thuật sát thương lên kẻ địch trong phạm vi {1} (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 412, "en": "|r|cff00ffffEffect:|rDamaging a target has a {0}% chance to deal ({1}*skill level+{2}*Jutsu) damage (|cffff3333ninjutsu damage|r), reducing its damage dealt by {3}% and adding {4}% miss chance for {5} sec.", "vi": "|r|cff00ffffHiệu ứng:|rGây sát thương lên mục tiêu có {0}% tỉ lệ gây ({1}*cấp kỹ năng+{2}*Thuật) sát thương (|cffff3333sát thương nhẫn thuật|r), giảm {3}% sát thương gây ra và thêm {4}% tỉ lệ đánh trượt của mục tiêu trong {5} giây."}
+{"id": 413, "en": "|r|cff00ffffCast Type:|rSelf  |cffff3333chaos damage|r", "vi": "|r|cff00ffffLoại thi triển:|rBản thân  |cffff3333sát thương hỗn loạn|r"}
+{"id": 414, "en": "|r|cff00ffffCast Range:|r1000", "vi": "|r|cff00ffffTầm thi triển:|r1000"}
+{"id": 415, "en": "|r|cff00ffffCast Range:|r900", "vi": "|r|cff00ffffTầm thi triển:|r900"}
+{"id": 416, "en": "|r|cff00ffffHP Bonus:|r3000", "vi": "|r|cff00ffffCộng Máu:|r3000"}
+{"id": 417, "en": "|r|cff00ffffHP Bonus:|r6000", "vi": "|r|cff00ffffCộng Máu:|r6000"}
+{"id": 418, "en": "|r|cff00ffffHP Bonus:|r9000", "vi": "|r|cff00ffffCộng Máu:|r9000"}
+{"id": 419, "en": "|r|cff00ffffWhite Zetsu Damage:|r100", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r100"}
+{"id": 420, "en": "|r|cff00ffffWhite Zetsu Damage:|r150", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r150"}
+{"id": 421, "en": "|r|cff00ffffWhite Zetsu Damage:|r200", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r200"}
+{"id": 422, "en": "|r|cff00ffffWhite Zetsu Damage:|r250", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r250"}
+{"id": 423, "en": "|r|cff00ffffWhite Zetsu Damage:|r300", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r300"}
+{"id": 424, "en": "|r|cff00ffffWhite Zetsu Damage:|r350", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r350"}
+{"id": 425, "en": "|r|cff00ffffWhite Zetsu Damage:|r400", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r400"}
+{"id": 426, "en": "|r|cff00ffffWhite Zetsu Damage:|r450", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r450"}
+{"id": 427, "en": "|r|cff00ffffWhite Zetsu Damage:|r50", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r50"}
+{"id": 428, "en": "|r|cff00ffffWhite Zetsu Damage:|r500", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r500"}
+{"id": 429, "en": "|r|cff80ffffMax level reached|r", "vi": "|r|cff80ffffĐã đạt cấp tối đa|r"}
+{"id": 430, "en": "|r+{0} HP regen, reduces physical damage taken by {1}% and magic damage by {2}%", "vi": "|r+{0} hồi máu, giảm {1}% sát thương vật lý và {2}% sát thương phép nhận vào"}
+{"id": 431, "en": "Spits out a huge mass of water, instantly engulfing enemies.", "vi": "Phun ra một lượng nước lớn, lập tức nhấn chìm kẻ địch."}
+{"id": 432, "en": "A powerful shockwave that deals {0} damage to enemies in a line.", "vi": "Một luồng sóng chấn động mạnh gây {0} sát thương lên kẻ địch trên đường thẳng."}
+{"id": 433, "en": "Grants nearby allies {0} bonus armor.", "vi": "Cho đồng minh xung quanh thêm {0} giáp."}
+{"id": 434, "en": "Also reveals invisible units.", "vi": "Cũng phát hiện được đơn vị tàng hình."}
+{"id": 435, "en": "Swordsmanship widely used in Kumogakure.", "vi": "Kiếm thuật phổ biến ở Làng Mây."}
+{"id": 436, "en": "Swap items in storage.", "vi": "Trao đổi vật phẩm trong kho."}
+{"id": 437, "en": "Summons {0} Skeleton Warriors from a corpse.", "vi": "Triệu hồi {0} Chiến binh xương từ một xác chết."}
+{"id": 438, "en": "Roots burst from the ground, immobilizing the target for {0} sec and dealing {1} damage per second.", "vi": "Rễ cây trồi lên từ mặt đất khiến mục tiêu bất động trong {0} giây, gây {1} sát thương mỗi giây."}
+{"id": 439, "en": "Fires a laser cannon from the mechanical arm.", "vi": "Bắn pháo laser từ cánh tay máy."}
+{"id": 440, "en": "Spits corrosive fluid from the slug's mouth that dissolves anything it hits. Extremely potent, one of the slug's rare offensive jutsu.|cffff3333", "vi": "Phun dịch ăn mòn từ miệng sên, trúng đâu tan chảy đó, uy lực cực mạnh, là một trong số ít thuật tấn công của sên.|cffff3333"}
+{"id": 441, "en": "A spinning back kick delivered with astonishing speed and power.|cffff3333", "vi": "Cú đá xoay người ra sau với tốc độ và sức mạnh kinh người.|cffff3333"}
+{"id": 442, "en": "Stomps with its full body weight.", "vi": "Dậm mạnh bằng toàn bộ sức nặng cơ thể."}
+{"id": 443, "en": "Any one of-", "vi": "Một món bất kỳ-"}
+{"id": 444, "en": "Sends a chosen item to the player's hero", "vi": "Chuyển một vật phẩm chỉ định cho anh hùng của người chơi"}
+{"id": 445, "en": "Damage: {0}", "vi": "Sát thương: {0}"}
+{"id": 446, "en": "A small scouter worn over the left eye that quickly records enemies and makes judgments!", "vi": "Kính quan sát nhỏ đeo ở mắt trái, nhanh chóng ghi nhận kẻ địch và đưa ra phán đoán!"}
+{"id": 447, "en": "Increases damage against buildings by", "vi": "Tăng sát thương lên công trình thêm"}
+{"id": 448, "en": "Increases damage against buildings by {0}x.", "vi": "Tăng sát thương lên công trình thêm {0} lần."}
+{"id": 449, "en": "Gives a {0}% chance for an attack to deal {1} bonus damage and briefly stun the target.", "vi": "{0}% tỉ lệ khiến đòn đánh gây thêm {1} sát thương và làm choáng đối thủ trong chốc lát."}
+{"id": 450, "en": "Gives damage dealt a chance to be increased.", "vi": "Sát thương gây ra có tỉ lệ được tăng."}
+{"id": 451, "en": "Uses the power of the Six Paths to create three Shadow Clones.", "vi": "Dùng sức mạnh Lục Đạo tạo ra ba Ảnh Phân Thân."}
+{"id": 452, "en": "Quickly wraps oneself in Iron Sand, forming an absolute defense!|cffff3333", "vi": "Dùng sa thiết nhanh chóng bao bọc bản thân, tạo thành phòng ngự tuyệt đối!|cffff3333"}
+{"id": 453, "en": "Attacks with poison-laced steel wires, combined with the spiral blade at the back of the waist", "vi": "Dùng dây thép tẩm kịch độc, phối hợp với lưỡi xoắn ở thắt lưng sau để tấn công"}
+{"id": 454, "en": "Uses the vast Chakra stored in the Yin Seal to boost Taijutsu and Monstrous Strength.", "vi": "Dùng lượng Chakra lớn tích trữ trong Âm Phong Ấn để tăng sức mạnh Thể thuật và Quái Lực."}
+{"id": 455, "en": "Unleashes a fierce Chidori with Susanoo, piercing enemies in a line.", "vi": "Dùng Susanoo phóng Chidori mãnh liệt, xuyên qua kẻ địch trên đường thẳng."}
+{"id": 456, "en": "Turns the target unit invisible, but it is revealed once it attacks or casts a spell.", "vi": "Khiến mục tiêu tàng hình, nhưng sẽ lộ diện khi tấn công hoặc dùng phép."}
+{"id": 457, "en": "Covers the target in a layer of frost that adds {0} armor and slows melee attackers for {1} sec.", "vi": "Phủ lên mục tiêu một lớp băng giá bảo vệ, tăng {0} giáp và làm chậm kẻ địch đánh cận chiến vào nó trong {1} giây."}
+{"id": 458, "en": "Forms Iron Sand into cones to attack.|cffff3333", "vi": "Biến sa thiết thành mũi chùy sa thiết để tấn công.|cffff3333"}
+{"id": 459, "en": "Repairs buildings and mechanical units at a resource cost.", "vi": "Sửa chữa công trình và đơn vị máy móc, tiêu hao tài nguyên."}
+{"id": 460, "en": "Asura Attack(|cffffcc00Q|r) - ", "vi": "Tu La Công(|cffffcc00Q|r) - "}
+{"id": 461, "en": "Stop Draining", "vi": "Dừng tiêu hao"}
+{"id": 462, "en": "Immune to most damage", "vi": "Miễn nhiễm phần lớn sát thương"}
+{"id": 463, "en": "Invades the target's body", "vi": "Xâm nhập vào cơ thể mục tiêu"}
+{"id": 464, "en": "All Stats +{0}", "vi": "Toàn thuộc tính +{0}"}
+{"id": 465, "en": "The ultimate secret of the Eight Gates: burning life itself, red steam takes a dragon's shape and delivers a lethal kick at a speed that warps space.|cffff3333", "vi": "Áo nghĩa tối thượng của Bát Môn Độn Giáp, lấy sinh mệnh làm cái giá, hơi nước đỏ hóa thành hình rồng, tung cú đá chí mạng với tốc độ đủ bẻ cong không gian.|cffff3333"}
+{"id": 466, "en": "Reduces ninjutsu damage taken by {0}%", "vi": "Giảm {0}% sát thương nhẫn thuật nhận vào"}
+{"id": 467, "en": "Reduces physical damage taken by {0}% and ninjutsu damage by {1}%.", "vi": "Giảm {0}% sát thương vật lý và {1}% sát thương nhẫn thuật nhận vào."}
+{"id": 468, "en": "Reduces physical damage taken by {0}% and ninjutsu damage by {1}%, +{2} HP regen.", "vi": "Giảm {0}% sát thương vật lý và {1}% sát thương nhẫn thuật nhận vào, +{2} hồi máu."}
+{"id": 469, "en": "Reduces physical damage taken by {0}% and all damage taken by {1}%.", "vi": "Giảm {0}% sát thương vật lý và {1}% sát thương nhận vào."}

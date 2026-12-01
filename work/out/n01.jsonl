@@ -1,0 +1,560 @@
+{"id": 0, "en": "Outsider", "vi": "Người ngoài cuộc"}
+{"id": 1, "en": "Stat Bonus", "vi": "Cộng thuộc tính"}
+{"id": 2, "en": "Salamander Poison Slow", "vi": "Độc kỳ nhông làm chậm"}
+{"id": 3, "en": "Petrify Stun", "vi": "Choáng hóa đá"}
+{"id": 4, "en": "Rock Golem Armor", "vi": "Giáp Golem Đá"}
+{"id": 5, "en": "Obito", "vi": "Obito"}
+{"id": 6, "en": "Obito (Mask)→Jinchuriki", "vi": "Obito (Mặt nạ)→Jinchuriki"}
+{"id": 7, "en": "Obito [Six Red Yang Formation]", "vi": "Obito [Lục Xích Dương Trận]"}
+{"id": 8, "en": "Obito [Six Paths Ten-Tails Coffin Seal]", "vi": "Obito [Lục Đạo Thập Vĩ Cữu Ấn]"}
+{"id": 9, "en": "Obito [Sharingan]", "vi": "Obito [Sharingan]"}
+{"id": 10, "en": "Obito [Ten-Tails: Tailed Beast Blast]", "vi": "Obito [Thập Vĩ: Vĩ Thú Pháo]"}
+{"id": 11, "en": "Obito [Ten-Tails: Tailed Beast Bomb]", "vi": "Obito [Thập Vĩ: Vĩ Thú Ngọc]"}
+{"id": 12, "en": "Obito [Ten-Tails Jinchuriki]", "vi": "Obito [Jinchuriki Thập Vĩ]"}
+{"id": 13, "en": "Obito [Amenonuhoko]", "vi": "Obito [Thiên Chiểu Mâu]"}
+{"id": 14, "en": "Obito [Uchiha Flame Formation]", "vi": "Obito [Uchiha Hỏa Viêm Trận]"}
+{"id": 15, "en": "Obito [Chakra Disruption]", "vi": "Obito [Nhiễu Chakra]"}
+{"id": 16, "en": "Obito [Truth-Seeking Scorched Earth]", "vi": "Obito [Cầu Đạo Tiêu Thổ]"}
+{"id": 17, "en": "Obito [Truth-Seeking Ball Attack Form]", "vi": "Obito [Cầu Đạo Ngọc dạng tấn công]"}
+{"id": 18, "en": "Obito [Truth-Seeking Ball Annihilation]", "vi": "Obito [Cầu Đạo Ngọc hủy diệt]"}
+{"id": 19, "en": "Obito [Fire Release: Storm Blaze]", "vi": "Obito [Hỏa Độn: Bạo Phong Liệt Diễm]"}
+{"id": 20, "en": "Obito [Fire Release: Raging Gale Dance]", "vi": "Obito [Hỏa Độn: Bạo Phong Loạn Vũ]"}
+{"id": 21, "en": "Obito [Rinnegan]", "vi": "Obito [Rinnegan]"}
+{"id": 22, "en": "Obito [Summoning: Gedo Statue]", "vi": "Obito [Thông linh: Ngoại Đạo Ma Tượng]"}
+{"id": 23, "en": "Obito [Limited Tsukuyomi]", "vi": "Obito [Tsukuyomi Giới Hạn]"}
+{"id": 24, "en": "Obito→Jinchuriki", "vi": "Obito→Jinchuriki"}
+{"id": 25, "en": "Obito→Obito (Moon)", "vi": "Obito→Obito (Nguyệt)"}
+{"id": 26, "en": "Gengetsu [Water Balloon Jutsu]", "vi": "Gengetsu [Thuật Bóng Nước]"}
+{"id": 27, "en": "Gengetsu [Water Cannon Blast]", "vi": "Gengetsu [Thủy Pháo Không Luyện Đạn]"}
+{"id": 28, "en": "Gengetsu [Water Gun]", "vi": "Gengetsu [Thủy Thiết Pháo]"}
+{"id": 29, "en": "Gengetsu [Oiled Body]", "vi": "Gengetsu [Ngoại Thể Hóa Dầu]"}
+{"id": 30, "en": "Gengetsu [Steaming Danger Tyranny]", "vi": "Gengetsu [Chưng Nguy Bạo Uy]"}
+{"id": 31, "en": "Gengetsu [Summoning: Giant Clam]", "vi": "Gengetsu [Thông linh: Sò Khổng Lồ]"}
+{"id": 32, "en": "Gengetsu [Yin Release: Void Ball]", "vi": "Gengetsu [Âm Độn: Hư Hoàn]"}
+{"id": 33, "en": "Gengetsu [Yin Release: Mist Mirror]", "vi": "Gengetsu [Âm Độn: Vụ Kính Diện]"}
+{"id": 34, "en": "Gengetsu [Demonic Illusion: Mirage]", "vi": "Gengetsu [Ma Huyễn: Hải Thị Thận Lâu]"}
+{"id": 35, "en": "Genjutsu World Slow", "vi": "Thế giới Ảo thuật làm chậm"}
+{"id": 36, "en": "Phantom Dragons Nine Seals", "vi": "Ảo Long Cửu Phong Ấn"}
+{"id": 37, "en": "Phantom Dragon Drain", "vi": "Ảo Long hấp thụ"}
+{"id": 38, "en": "Phantom Dragon Target", "vi": "Mục tiêu Ảo Long"}
+{"id": 39, "en": "Build (Night Elf)", "vi": "Xây dựng (Tinh Linh Bóng Đêm)"}
+{"id": 40, "en": "Build (Undead)", "vi": "Xây dựng (Undead)"}
+{"id": 41, "en": "Build (Neutral)", "vi": "Xây dựng (Trung lập)"}
+{"id": 42, "en": "Build (Human)", "vi": "Xây dựng (Loài Người)"}
+{"id": 43, "en": "Build (Orc)", "vi": "Xây dựng (Orc)"}
+{"id": 44, "en": "Build (Naga)", "vi": "Xây dựng (Naga)"}
+{"id": 45, "en": "Shikigami - Armor Reduction", "vi": "Shikigami - Giảm giáp"}
+{"id": 46, "en": "Shikigami Slow", "vi": "Shikigami làm chậm"}
+{"id": 47, "en": "Shikigami Haste", "vi": "Shikigami tăng tốc"}
+{"id": 48, "en": "Weaken", "vi": "Suy yếu"}
+{"id": 49, "en": "Barrage", "vi": "Tấn công dồn dập"}
+{"id": 50, "en": "Tech Aura", "vi": "Hào quang tăng Kỹ"}
+{"id": 51, "en": "Kage", "vi": "Kage"}
+{"id": 52, "en": "Shadow Clone", "vi": "Ảnh Phân Thân"}
+{"id": 53, "en": "Heart Stats", "vi": "Thuộc tính tim"}
+{"id": 54, "en": "Heart HP", "vi": "Máu tim"}
+{"id": 55, "en": "Ninja Art", "vi": "Nghệ Thuật Ninja"}
+{"id": 56, "en": "Rapid Red Shadow", "vi": "Hồng Ảnh Cấp Tốc"}
+{"id": 57, "en": "Monster Lure Ward", "vi": "Trạm dụ quái"}
+{"id": 58, "en": "Regeneration Aura", "vi": "Hào quang Hồi phục"}
+{"id": 59, "en": "Intel Gathering", "vi": "Thu thập tình báo"}
+{"id": 60, "en": "Golden Rope", "vi": "Dây Thừng Vàng"}
+{"id": 61, "en": "Slow Poison", "vi": "Độc mãn tính"}
+{"id": 62, "en": "Whoa whoa whoa whoa whoa", "vi": "Trời ơi trời ơi trời trời trời"}
+{"id": 63, "en": "I dig and dig..", "vi": "Đào mãi đào.."}
+{"id": 64, "en": "Gaara - Spear Burial", "vi": "Gaara - Thương Táng"}
+{"id": 65, "en": "Gaara - Sand Strike", "vi": "Gaara - Sa Kích"}
+{"id": 66, "en": "Gaara - Great Sandstorm Funeral", "vi": "Gaara - Sa Bạo Đại Táng"}
+{"id": 67, "en": "Gaara - Sand Waterfall Rain", "vi": "Gaara - Sa Bộc Vũ"}
+{"id": 68, "en": "In Combat", "vi": "Trạng thái chiến đấu"}
+{"id": 69, "en": "War Drums", "vi": "Trống trận"}
+{"id": 70, "en": "Tobirama - Water Gun", "vi": "Tobirama - Súng nước"}
+{"id": 71, "en": "Tobirama [Mutually Multiplying Explosive Tags]", "vi": "Tobirama [Hỗ Thừa Bùa Nổ]"}
+{"id": 72, "en": "Tobirama [Shadow Clone Jutsu]", "vi": "Tobirama [Ảnh Phân Thân Chi Thuật]"}
+{"id": 73, "en": "Tobirama [Water Release: Clear Water Wave]", "vi": "Tobirama [Thủy Độn: Thủy Thanh Ba]"}
+{"id": 74, "en": "Tobirama [Water Release: Water Formation Wall]", "vi": "Tobirama [Thủy Độn: Thủy Trận Bích]"}
+{"id": 75, "en": "Tobirama [Water Release: Water Dragon Bite Blast]", "vi": "Tobirama [Thủy Độn: Thủy Long Giảo Bạo]"}
+{"id": 76, "en": "Tobirama [Water Release: Flash Water]", "vi": "Tobirama [Thủy Độn: Thuấn Thủy]"}
+{"id": 77, "en": "Tobirama [Water Release: Hard Vortex Water Blade]", "vi": "Tobirama [Thủy Độn: Ngạnh Qua Thủy Nhận]"}
+{"id": 78, "en": "Tobirama [Water Release: Rain Formation]", "vi": "Tobirama [Thủy Độn: Vũ Trận]"}
+{"id": 79, "en": "Tobirama [Extra Ninjutsu]", "vi": "Tobirama [Nhẫn thuật bổ sung]"}
+{"id": 80, "en": "Tobirama [Flying Thunder God]", "vi": "Tobirama [Phi Lôi Thần]"}
+{"id": 81, "en": "Tobirama [Flying Thunder God Slash]", "vi": "Tobirama [Phi Lôi Thần Trảm Sát Thuật]"}
+{"id": 82, "en": "Shuriken", "vi": "Shuriken"}
+{"id": 83, "en": "Open", "vi": "Mở"}
+{"id": 84, "en": "Resistant Skin", "vi": "Da kháng phép"}
+{"id": 85, "en": "Capture Flag", "vi": "Cướp cờ"}
+{"id": 86, "en": "Parry - State", "vi": "Đỡ đòn - Trạng thái"}
+{"id": 87, "en": "Best Friends", "vi": "Bạn Thân"}
+{"id": 88, "en": "Mischief", "vi": "Phá phách"}
+{"id": 89, "en": "Animate Dead", "vi": "Điều khiển xác chết"}
+{"id": 90, "en": "Attack", "vi": "Tấn công"}
+{"id": 91, "en": "Attack Aura", "vi": "Hào quang Tấn công"}
+{"id": 92, "en": "Madara [Black Universal Pull]", "vi": "Madara [Vạn Tượng Hắc Dẫn]"}
+{"id": 93, "en": "Madara [Sage Art: Storm Release: Light Fang]", "vi": "Madara [Tiên Pháp: Lam Độn: Quang Nha]"}
+{"id": 94, "en": "Madara [Sage Art: Yin Release: Lightning Dispatch]", "vi": "Madara [Tiên Pháp: Âm Độn: Lôi Phái]"}
+{"id": 95, "en": "Madara [Yasaka Magatama]", "vi": "Madara [Yasaka Magatama]"}
+{"id": 96, "en": "Madara [Sharingan]", "vi": "Madara [Sharingan]"}
+{"id": 97, "en": "Madara [Tengai Shinsei]", "vi": "Madara [Thiên Ngại Chấn Tinh]"}
+{"id": 98, "en": "Madara [Perfect Susanoo Slash]", "vi": "Madara [Susanoo Hoàn Chỉnh Trảm]"}
+{"id": 99, "en": "Madara [Perfect Susanoo]", "vi": "Madara [Susanoo Hoàn Chỉnh]"}
+{"id": 100, "en": "Madara [Tailed Beast Bomb]", "vi": "Madara [Vĩ Thú Ngọc]"}
+{"id": 101, "en": "Madara [Magatama Throw]", "vi": "Madara [Phóng Magatama]"}
+{"id": 102, "en": "Madara [Infinite Tsukuyomi]", "vi": "Madara [Tsukuyomi Vô Hạn]"}
+{"id": 103, "en": "Madara [Wood Clone Jutsu]", "vi": "Madara [Mộc Phân Thân Chi Thuật]"}
+{"id": 104, "en": "Madara [Wood Release: Flower Tree World Advent]", "vi": "Madara [Mộc Độn: Hoa Thụ Giới Giáng Lâm]"}
+{"id": 105, "en": "Madara [Fire Release: Majestic Destroyer Flame]", "vi": "Madara [Hỏa Độn: Hào Hỏa Diệt Khước]"}
+{"id": 106, "en": "Madara [Fire Release: Majestic Demolisher Flame]", "vi": "Madara [Hỏa Độn: Hào Hỏa Diệt Thất]"}
+{"id": 107, "en": "Madara [Super Chibaku Tensei]", "vi": "Madara [Siêu Địa Bạo Thiên Tinh]"}
+{"id": 108, "en": "Madara [Rinnegan]", "vi": "Madara [Rinnegan]"}
+{"id": 109, "en": "Madara [Limbo: Hell]", "vi": "Madara [Luân Mộ: Địa Ngục]"}
+{"id": 110, "en": "Madara [Limbo: Heaven Prison]", "vi": "Madara [Luân Mộ: Thiên Ngục]"}
+{"id": 111, "en": "Madara [Limbo: Border Jail]", "vi": "Madara [Luân Mộ: Biên Ngục]"}
+{"id": 112, "en": "Madara [Limbo: Chain Prison]", "vi": "Madara [Luân Mộ: Liên Ngục]"}
+{"id": 113, "en": "Madara [Susanoo Armor]", "vi": "Madara [Giáp Susanoo]"}
+{"id": 114, "en": "Madara [Susanoo Slash]", "vi": "Madara [Susanoo Trảm]"}
+{"id": 115, "en": "Madara [Susanoo Whirlwind Slash]", "vi": "Madara [Susanoo Toàn Phong Trảm]"}
+{"id": 116, "en": "Madara [Susanoo]", "vi": "Madara [Susanoo]"}
+{"id": 117, "en": "Madara←Perfect Susanoo", "vi": "Madara←Susanoo Hoàn Chỉnh"}
+{"id": 118, "en": "Madara→Jinchuriki", "vi": "Madara→Jinchuriki"}
+{"id": 119, "en": "Madara→Perfect Susanoo", "vi": "Madara→Susanoo Hoàn Chỉnh"}
+{"id": 120, "en": "Madara→Rinnegan", "vi": "Madara→Rinnegan"}
+{"id": 121, "en": "Kubikiribocho Wielder", "vi": "Người dùng Đoạn Đao"}
+{"id": 122, "en": "Mu - Added Weight Boulder Slow", "vi": "Mu - Gia Trọng Nham làm chậm"}
+{"id": 123, "en": "Mu - Light Weight Boulder Haste", "vi": "Mu - Khinh Trọng Nham tăng tốc"}
+{"id": 124, "en": "Mu [Split]", "vi": "Mu [Phân tách]"}
+{"id": 125, "en": "Mu [Primitive World Detachment Jutsu: Cylinder]", "vi": "Mu [Nguyên Giới Bác Ly Chi Thuật: Hình trụ]"}
+{"id": 126, "en": "Mu [Primitive World Detachment Jutsu: Cube]", "vi": "Mu [Nguyên Giới Bác Ly Chi Thuật: Lập phương]"}
+{"id": 127, "en": "Mu [Earth Release: Earth Flow Spears]", "vi": "Mu [Thổ Độn: Thổ Lưu Thương]"}
+{"id": 128, "en": "Mu [Earth Release: Moving Earth Core]", "vi": "Mu [Thổ Độn: Địa Động Hạch]"}
+{"id": 129, "en": "Mu [Earth Release: Rock Golem Guard]", "vi": "Mu [Thổ Độn: Golem Đá Hộ Vệ]"}
+{"id": 130, "en": "Mu [Earth Release: Rock Golem Attack]", "vi": "Mu [Thổ Độn: Golem Đá Tấn Công]"}
+{"id": 131, "en": "Mu [Super Added Weight Boulder Jutsu]", "vi": "Mu [Siêu Gia Trọng Nham Chi Thuật]"}
+{"id": 132, "en": "Mu [Super Light Weight Boulder Jutsu]", "vi": "Mu [Siêu Khinh Trọng Nham Chi Thuật]"}
+{"id": 133, "en": "Invulnerable", "vi": "Vô địch"}
+{"id": 134, "en": "Infinite Rebirth", "vi": "Tái sinh vô hạn"}
+{"id": 135, "en": "Hiruzen [Five Releases: Great Barrage Jutsu]", "vi": "Hiruzen [Ngũ Độn: Đại Liên Đạn Chi Thuật]"}
+{"id": 136, "en": "Hiruzen [Earth Release: Earth Flow Wall]", "vi": "Hiruzen [Thổ Độn: Thổ Lưu Bích]"}
+{"id": 137, "en": "Hiruzen [Earth Release: Earth Flow River]", "vi": "Hiruzen [Thổ Độn: Thổ Lưu Đại Hà]"}
+{"id": 138, "en": "Hiruzen [Sealing Jutsu: Reaper Death Seal]", "vi": "Hiruzen [Phong Ấn Thuật: Thi Quỷ Phong Tận]"}
+{"id": 139, "en": "Hiruzen [Shuriken Shadow Clone Jutsu]", "vi": "Hiruzen [Shuriken Ảnh Phân Thân Chi Thuật]"}
+{"id": 140, "en": "Hiruzen [Fire Release: Fire Dragon Flame Bullet]", "vi": "Hiruzen [Hỏa Độn: Hỏa Long Viêm Đạn]"}
+{"id": 141, "en": "Hiruzen [Adamantine Staff]", "vi": "Hiruzen [Kim Cương Như Ý Bổng]"}
+{"id": 142, "en": "Akatsuki Hat", "vi": "Nón Akatsuki"}
+{"id": 143, "en": "Normal Item - Restore Effect", "vi": "Vật phẩm thường - Hiệu ứng hồi phục"}
+{"id": 144, "en": "Intelligence", "vi": "Trí tuệ"}
+{"id": 145, "en": "Temporary Invulnerability", "vi": "Vô địch tạm thời"}
+{"id": 146, "en": "Shadow Strike", "vi": "Đột kích bóng tối"}
+{"id": 147, "en": "ANBU Lightning", "vi": "Sấm sét ANBU"}
+{"id": 148, "en": "Raging Gale Dance (Effect)", "vi": "Bạo Phong Loạn Vũ (Hiệu ứng)"}
+{"id": 149, "en": "Blizzard", "vi": "Bão tuyết"}
+{"id": 150, "en": "Eye of the Moon Plan", "vi": "Kế Hoạch Nguyệt Nhãn"}
+{"id": 151, "en": "Tsukuyomi World Slow", "vi": "Thế giới Tsukuyomi làm chậm"}
+{"id": 152, "en": "Tsukuyomi Stun", "vi": "Choáng Tsukuyomi"}
+{"id": 153, "en": "Wood Clone", "vi": "Mộc Phân Thân"}
+{"id": 154, "en": "Legendary Sannin", "vi": "Tam Nhẫn Konoha"}
+{"id": 155, "en": "Treasure Pile", "vi": "Đống Bí bảo"}
+{"id": 156, "en": "Treasure Pile +{0}", "vi": "Đống Bí bảo +{0}"}
+{"id": 157, "en": "Wood World Bind", "vi": "Mộc Giới trói buộc"}
+{"id": 158, "en": "Wood Ring Flame", "vi": "Mộc Luân Hỏa Viêm"}
+{"id": 159, "en": "Wood Release: Attack Down", "vi": "Mộc Độn: Giảm công"}
+{"id": 160, "en": "Wood Release: Armor Down", "vi": "Mộc Độn: Giảm giáp"}
+{"id": 161, "en": "Wood Release Slow", "vi": "Mộc Độn làm chậm"}
+{"id": 162, "en": "Wood Release Ninjutsu", "vi": "Nhẫn thuật Mộc Độn"}
+{"id": 163, "en": "Paradise Chest", "vi": "Rương Cực Lạc"}
+{"id": 164, "en": "Paradise Punishment", "vi": "Trừng phạt Cực Lạc"}
+{"id": 165, "en": "Frost Shock", "vi": "Xung kích cực hàn"}
+{"id": 166, "en": "Ringo - Paralysis", "vi": "Ringo - Tê liệt"}
+{"id": 167, "en": "Ringo - Lightning Swarm", "vi": "Ringo - Lôi Quần"}
+{"id": 168, "en": "Ringo [Lightning Blade: Kiba]", "vi": "Ringo [Lôi Đao: Kiba]"}
+{"id": 169, "en": "Ringo [Lightning Blade Art: Falling Thunder]", "vi": "Ringo [Lôi Đao Thuật: Lạc Lôi]"}
+{"id": 170, "en": "Ringo [Lightning Blade Art: Thunder Gate]", "vi": "Ringo [Lôi Đao Thuật: Lôi Môn]"}
+{"id": 171, "en": "Ringo [Lightning Blade Art: Thunder Whip]", "vi": "Ringo [Lôi Đao Thuật: Lôi Tiên]"}
+{"id": 172, "en": "Ringo [Lightning Release: Raging Thunder]", "vi": "Ringo [Lôi Độn: Bạo Lôi]"}
+{"id": 173, "en": "Ringo [Lightning Release: Sky-Splitting Thunder Serpent]", "vi": "Ringo [Lôi Độn: Liệt Thiên Lôi Xà]"}
+{"id": 174, "en": "Ringo [Lightning Release: Thunder Fang]", "vi": "Ringo [Lôi Độn: Lôi Nha]"}
+{"id": 175, "en": "Ringo Orb", "vi": "Quả cầu Ringo"}
+{"id": 176, "en": "Fu - Wings", "vi": "Fu - Đôi cánh"}
+{"id": 177, "en": "Fu - Backpack", "vi": "Fu - Ba lô"}
+{"id": 178, "en": "Fu [Seven-Tails Jinchuriki]", "vi": "Fu [Jinchuriki Thất Vĩ]"}
+{"id": 179, "en": "Fu [Wing Glide]", "vi": "Fu [Lướt cánh]"}
+{"id": 180, "en": "Fu [Wings]", "vi": "Fu [Đôi cánh]"}
+{"id": 181, "en": "Fu [Wing Blades]", "vi": "Fu [Lưỡi cánh]"}
+{"id": 182, "en": "Fu [Chomei: Tailed Beast Bomb]", "vi": "Fu [Chomei: Vĩ Thú Ngọc]"}
+{"id": 183, "en": "Fu [Chomei: Descent]", "vi": "Fu [Chomei: Giáng lâm]"}
+{"id": 184, "en": "Fu [Scale Powder Impact]", "vi": "Fu [Xung kích phấn vảy]"}
+{"id": 185, "en": "Fu [Scale Powder Attack]", "vi": "Fu [Tấn công phấn vảy]"}
+{"id": 186, "en": "Fu [Scale Powder Shatter]", "vi": "Fu [Phấn vảy nổ tung]"}
+{"id": 187, "en": "Yugito - Critical Strike", "vi": "Yugito - Chí mạng"}
+{"id": 188, "en": "Yugito [Two-Tails Jinchuriki]", "vi": "Yugito [Jinchuriki Nhị Vĩ]"}
+{"id": 189, "en": "Yugito [Cold-Blooded Pursuit]", "vi": "Yugito [Lãnh Huyết Truy Mệnh]"}
+{"id": 190, "en": "Yugito [Fire Rat Ball]", "vi": "Yugito [Hỏa Thử Cầu]"}
+{"id": 191, "en": "Chakra Armor", "vi": "Giáp Chakra"}
+{"id": 192, "en": "Chakra Silence {0}s", "vi": "Cấm Chakra {0} giây"}
+{"id": 193, "en": "Chakra Threads", "vi": "Chỉ Chakra"}
+{"id": 194, "en": "Chakra Pill", "vi": "Thuốc Chakra"}
+{"id": 195, "en": "Hashirama [Sage Art: Myojin Gate]", "vi": "Hashirama [Tiên Pháp: Minh Thần Môn]"}
+{"id": 196, "en": "Hashirama [Sage Art: True Several Thousand Hands]", "vi": "Hashirama [Tiên Pháp: Chân Số Thiên Thủ]"}
+{"id": 197, "en": "Hashirama [Accelerated Regeneration]", "vi": "Hashirama [Tái sinh tăng tốc]"}
+{"id": 198, "en": "Hashirama [Hardened Wood]", "vi": "Hashirama [Gỗ cứng]"}
+{"id": 199, "en": "Hashirama [Wood Release: Wood Golem Jutsu]", "vi": "Hashirama [Mộc Độn: Mộc Nhân Chi Thuật]"}
+{"id": 200, "en": "Hashirama [Wood Release: Wood Golem Jutsu] Sage", "vi": "Hashirama [Mộc Độn: Mộc Nhân Chi Thuật] Tiên"}
+{"id": 201, "en": "Hashirama [Wood Release: Wood Golem Roar]", "vi": "Hashirama [Mộc Độn: Mộc Nhân Gầm]"}
+{"id": 202, "en": "Hashirama [Wood Release: Wood Clone Jutsu]", "vi": "Hashirama [Mộc Độn: Mộc Phân Thân Chi Thuật]"}
+{"id": 203, "en": "Hashirama [Wood Release: Wood Dragon Jutsu]", "vi": "Hashirama [Mộc Độn: Mộc Long Chi Thuật]"}
+{"id": 204, "en": "Hashirama [Wood Release: Nativity of a World of Trees]", "vi": "Hashirama [Mộc Độn: Thụ Giới Giáng Lâm]"}
+{"id": 205, "en": "Hashirama [Wood Release: All Creation]", "vi": "Hashirama [Mộc Độn: Sâm La Vạn Tượng]"}
+{"id": 206, "en": "Hashirama [Wood Release: Shield Jutsu]", "vi": "Hashirama [Mộc Độn: Thuật Khiên]"}
+{"id": 207, "en": "Hashirama [Wood Release: Encasing Bag Jutsu]", "vi": "Hashirama [Mộc Độn: Giai Bố Đại Chi Thuật]"}
+{"id": 208, "en": "Hashirama [Wood Release: Flower Tree World Advent]", "vi": "Hashirama [Mộc Độn: Hoa Thụ Giới Giáng Lâm]"}
+{"id": 209, "en": "Hashirama←Sage Wood Golem", "vi": "Hashirama←Mộc Nhân Tiên"}
+{"id": 210, "en": "Hashirama←Wood Golem", "vi": "Hashirama←Mộc Nhân"}
+{"id": 211, "en": "Hashirama→Sage Wood Golem", "vi": "Hashirama→Mộc Nhân Tiên"}
+{"id": 212, "en": "Hashirama→Wood Golem", "vi": "Hashirama→Mộc Nhân"}
+{"id": 213, "en": "Hashirama→Hashirama (Sage)", "vi": "Hashirama→Hashirama (Tiên)"}
+{"id": 214, "en": "Tree Bind", "vi": "Trói cây"}
+{"id": 215, "en": "Root Slow", "vi": "Rễ cây làm chậm"}
+{"id": 216, "en": "Root Strike", "vi": "Rễ cây đập"}
+{"id": 217, "en": "Shield", "vi": "Khiên"}
+{"id": 218, "en": "Shisui - Big Spin", "vi": "Shisui - Xoay lớn"}
+{"id": 219, "en": "Shisui - Small Spin", "vi": "Shisui - Xoay nhỏ"}
+{"id": 220, "en": "Shisui [Taijutsu: Double Flash]", "vi": "Shisui [Thể thuật: Nhị Trùng Thiểm Quang]"}
+{"id": 221, "en": "Shisui [Yasaka Magatama]", "vi": "Shisui [Yasaka Magatama]"}
+{"id": 222, "en": "Shisui [Sharingan]", "vi": "Shisui [Sharingan]"}
+{"id": 223, "en": "Shisui [Kotoamatsukami: Radiance]", "vi": "Shisui [Kotoamatsukami: Hào quang]"}
+{"id": 224, "en": "Shisui [Uchiha Style: Leaping Flame Sword]", "vi": "Shisui [Uchiha Lưu: Kiếm Dược Viêm]"}
+{"id": 225, "en": "Shisui [Uchiha Style: Halo Dance]", "vi": "Shisui [Uchiha Lưu: Nhật Vựng Vũ]"}
+{"id": 226, "en": "Shisui [Uchiha Style: Gale Sword]", "vi": "Shisui [Uchiha Lưu: Cuồng Phong Kiếm]"}
+{"id": 227, "en": "Shisui [Perfect Susanoo]", "vi": "Shisui [Susanoo Hoàn Chỉnh]"}
+{"id": 228, "en": "Shisui [Fire Release: Great Dragon Fire Jutsu]", "vi": "Shisui [Hỏa Độn: Hào Long Hỏa Chi Thuật]"}
+{"id": 229, "en": "Shisui [Susanoo Armor]", "vi": "Shisui [Giáp Susanoo]"}
+{"id": 230, "en": "Shisui [Susanoo Flame Bullet]", "vi": "Shisui [Susanoo Viêm Đạn]"}
+{"id": 231, "en": "Shisui [Susanoo: Tsukumo]", "vi": "Shisui [Susanoo: Tsukumo]"}
+{"id": 232, "en": "Shisui [Susanoo]", "vi": "Shisui [Susanoo]"}
+{"id": 233, "en": "Shisui [Susanoo Wind Blade]", "vi": "Shisui [Susanoo Phong Nhận]"}
+{"id": 234, "en": "Shisui←Perfect Susanoo", "vi": "Shisui←Susanoo Hoàn Chỉnh"}
+{"id": 235, "en": "Shisui←Susanoo", "vi": "Shisui←Susanoo"}
+{"id": 236, "en": "Shisui→Perfect Susanoo", "vi": "Shisui→Susanoo Hoàn Chỉnh"}
+{"id": 237, "en": "Shisui→Susanoo", "vi": "Shisui→Susanoo"}
+{"id": 238, "en": "Warrior's Creed", "vi": "Niềm Tin Võ Giả"}
+{"id": 239, "en": "Death and Decay", "vi": "Tử Vong Điêu Linh"}
+{"id": 240, "en": "Poison Mist Slow", "vi": "Sương độc làm chậm"}
+{"id": 241, "en": "Bubble Slow", "vi": "Bong bóng làm chậm"}
+{"id": 242, "en": "Hydrification Haste", "vi": "Thủy hóa tăng tốc"}
+{"id": 243, "en": "Water Curtain Slow", "vi": "Thủy Mạc Trướng làm chậm"}
+{"id": 244, "en": "Water Curtain Armor", "vi": "Thủy Mạc Trướng tăng giáp"}
+{"id": 245, "en": "Mizukage - Rock", "vi": "Mizukage - Đá"}
+{"id": 246, "en": "Mizukage - Water Release", "vi": "Mizukage - Thủy Độn"}
+{"id": 247, "en": "Mizukage - Boil Release: Skilled Mist Technique", "vi": "Mizukage - Phí Độn: Xảo Vụ Chi Thuật"}
+{"id": 248, "en": "Suigetsu [Hydrification]", "vi": "Suigetsu [Thủy hóa]"}
+{"id": 249, "en": "Suigetsu [Water Slash Combo]", "vi": "Suigetsu [Thủy Trảm liên kích]"}
+{"id": 250, "en": "Suigetsu [Water Release: Icicle Slash]", "vi": "Suigetsu [Thủy Độn: Băng Lăng Trảm]"}
+{"id": 251, "en": "Suigetsu [Water Release: Water Giant]", "vi": "Suigetsu [Thủy Độn: Khổng Lồ Nước]"}
+{"id": 252, "en": "Suigetsu [Water Release: Water Formation Wall]", "vi": "Suigetsu [Thủy Độn: Thủy Trận Bích]"}
+{"id": 253, "en": "Suigetsu [Water Release: Water Dragon Bullet Jutsu]", "vi": "Suigetsu [Thủy Độn: Thủy Long Đạn Chi Thuật]"}
+{"id": 254, "en": "Suigetsu [Torrent: Hydrification Jutsu]", "vi": "Suigetsu [Kích Lưu: Thủy Hóa Thuật]"}
+{"id": 255, "en": "Suigetsu←Giant", "vi": "Suigetsu←Khổng lồ"}
+{"id": 256, "en": "Suigetsu→Giant", "vi": "Suigetsu→Khổng lồ"}
+{"id": 257, "en": "Water Prison", "vi": "Thủy Lao"}
+{"id": 258, "en": "Water Prison Slow", "vi": "Thủy Lao làm chậm"}
+{"id": 259, "en": "Water Prison Armor", "vi": "Thủy Lao tăng giáp"}
+{"id": 260, "en": "Minato [Nine-Tails Power]", "vi": "Minato [Sức mạnh Cửu Vĩ]"}
+{"id": 261, "en": "Minato [Full Nine-Tails Transformation]", "vi": "Minato [Cửu Vĩ Hóa Hoàn Chỉnh]"}
+{"id": 262, "en": "Minato [Shuriken Shadow Clone Jutsu]", "vi": "Minato [Shuriken Ảnh Phân Thân Chi Thuật]"}
+{"id": 263, "en": "Minato [Instant Flash]", "vi": "Minato [Thuấn Quang]"}
+{"id": 264, "en": "Minato [Rasengan]", "vi": "Minato [Rasengan]"}
+{"id": 265, "en": "Minato [Sky-Rending Heavenly Light Flash: Zero]", "vi": "Minato [Liệt Không Thiên Quang Trảm Không Thiểm Linh Thức]"}
+{"id": 266, "en": "Minato [Yellow Flash]", "vi": "Minato [Tia Chớp Vàng Konoha]"}
+{"id": 267, "en": "Minato [Secret of the Flash]", "vi": "Minato [Tinh Túy Tia Chớp]"}
+{"id": 268, "en": "Minato [Flash Body Flicker]", "vi": "Minato [Thiểm Quang Thuấn Thân]"}
+{"id": 269, "en": "Minato [Flying Thunder God: Flash]", "vi": "Minato [Phi Lôi Thần: Thiểm Quang]"}
+{"id": 270, "en": "Minato [Flying Thunder God: Third Step]", "vi": "Minato [Phi Lôi Thần Tam Thức]"}
+{"id": 271, "en": "Minato [Flying Thunder God Jutsu]", "vi": "Minato [Phi Lôi Thần Chi Thuật]"}
+{"id": 272, "en": "Minato [Flying Thunder God: Second Step]", "vi": "Minato [Phi Lôi Thần Nhị Thức]"}
+{"id": 273, "en": "Minato [Flying Thunder God Kunai]", "vi": "Minato [Kunai Phi Lôi Thần]"}
+{"id": 274, "en": "Minato [Flying Thunder God: Zero Step]", "vi": "Minato [Phi Lôi Thần Linh Thức]"}
+{"id": 275, "en": "Minato←Nine-Tails Form", "vi": "Minato←Cửu Vĩ Hóa"}
+{"id": 276, "en": "Minato←Nine-Tails Mode", "vi": "Minato←Cửu Vĩ Mode"}
+{"id": 277, "en": "Minato→Nine-Tails Form", "vi": "Minato→Cửu Vĩ Hóa"}
+{"id": 278, "en": "Minato→Nine-Tails Mode", "vi": "Minato→Cửu Vĩ Mode"}
+{"id": 279, "en": "Water Mist Ally", "vi": "Thủy Vụ - Đồng minh"}
+{"id": 280, "en": "Water Mist Slow", "vi": "Thủy Vụ làm chậm"}
+{"id": 281, "en": "Han - Splash Kick", "vi": "Han - Cước Phun Trào"}
+{"id": 282, "en": "Han [Five-Tails Jinchuriki]", "vi": "Han [Jinchuriki Ngũ Vĩ]"}
+{"id": 283, "en": "Han [Five Mountain Leap]", "vi": "Han [Ngũ Sơn Khiêu]"}
+{"id": 284, "en": "Han [Jet Kick]", "vi": "Han [Phun Xạ Cước]"}
+{"id": 285, "en": "Han [Steel Jet Impact]", "vi": "Han [Phun Cương Xung Kích]"}
+{"id": 286, "en": "Han [Tailed Beast Power]", "vi": "Han [Sức mạnh Vĩ thú]"}
+{"id": 287, "en": "Han [Tailed Beast Blast]", "vi": "Han [Vĩ Thú Pháo]"}
+{"id": 288, "en": "Han [Steam Boost]", "vi": "Han [Cường hóa Hơi Nước]"}
+{"id": 289, "en": "Han [Steam Charge]", "vi": "Han [Hơi Nước Đột Tiến]"}
+{"id": 290, "en": "Han [Stomp Attack]", "vi": "Han [Đạp Kích]"}
+{"id": 291, "en": "Han←Tailed Beast Form", "vi": "Han←Vĩ thú hóa"}
+{"id": 292, "en": "Han→Tailed Beast Form", "vi": "Han→Vĩ thú hóa"}
+{"id": 293, "en": "Silence", "vi": "Câm lặng"}
+{"id": 294, "en": "Sand Guard", "vi": "Cát Hộ Thân"}
+{"id": 295, "en": "Sand Guard Armor", "vi": "Giáp Cát Hộ Thân"}
+{"id": 296, "en": "Desert [Flash]", "vi": "Sa Mạc [Thiểm]"}
+{"id": 297, "en": "Sand Waterfall Rain", "vi": "Sa Bộc Vũ"}
+{"id": 298, "en": "Oiled Surface", "vi": "Bề mặt hóa dầu"}
+{"id": 299, "en": "Healing Ward", "vi": "Trạm hồi máu"}
+{"id": 300, "en": "Healing Ward Aura", "vi": "Hào quang Trạm hồi máu"}
+{"id": 301, "en": "Swamp Slow", "vi": "Đầm lầy làm chậm"}
+{"id": 302, "en": "Bubble - Bubble Burst", "vi": "Bong bóng - Nổ bong bóng"}
+{"id": 303, "en": "Bubble Flash", "vi": "Bong bóng Thiểm"}
+{"id": 304, "en": "Mud Slow", "vi": "Bùn làm chậm"}
+{"id": 305, "en": "Bleed", "vi": "Chảy máu"}
+{"id": 306, "en": "Envenomed Weapons", "vi": "Vũ khí tẩm độc"}
+{"id": 307, "en": "Consumables", "vi": "Tiêu hao"}
+{"id": 308, "en": "Deep Sea Monster", "vi": "Quái vật biển sâu"}
+{"id": 309, "en": "Mangetsu [Hydrification]", "vi": "Mangetsu [Thủy hóa]"}
+{"id": 310, "en": "Will of Fire", "vi": "Ý Chí Lửa"}
+{"id": 311, "en": "Fire Effect", "vi": "Hiệu ứng lửa"}
+{"id": 312, "en": "Rain of Fire", "vi": "Mưa lửa"}
+{"id": 313, "en": "Fire Release: Fire Dragon Bullet", "vi": "Hỏa Độn: Hỏa Long Đạn"}
+{"id": 314, "en": "Fire Release Ninjutsu", "vi": "Nhẫn thuật Hỏa Độn"}
+{"id": 315, "en": "Reiatsu Stun", "vi": "Choáng Linh áp"}
+{"id": 316, "en": "Soul Chain", "vi": "Xích linh hồn"}
+{"id": 317, "en": "Burn Effect", "vi": "Hiệu ứng thiêu đốt"}
+{"id": 318, "en": "Flame Bullet Effect", "vi": "Hiệu ứng Viêm Đạn"}
+{"id": 319, "en": "Flame Strike", "vi": "Bão lửa"}
+{"id": 320, "en": "Smoke", "vi": "Khói"}
+{"id": 321, "en": "Flare", "vi": "Pháo sáng"}
+{"id": 322, "en": "Lava Slow", "vi": "Dung nham làm chậm"}
+{"id": 323, "en": "Lava Burn", "vi": "Dung nham thiêu đốt"}
+{"id": 324, "en": "Lava Release: Damage Reduction", "vi": "Dung Độn: Giảm sát thương"}
+{"id": 325, "en": "Lava Release: Slow", "vi": "Dung Độn: Làm chậm"}
+{"id": 326, "en": "Lava Release: Skill Boost", "vi": "Dung Độn: Tăng kỹ năng"}
+{"id": 327, "en": "Burning Shell", "vi": "Vỏ bọc cháy"}
+{"id": 328, "en": "Explosion", "vi": "Nổ"}
+{"id": 329, "en": "Inventory", "vi": "Túi đồ"}
+{"id": 330, "en": "Physical Attack Bonus", "vi": "Cộng công vật lý"}
+{"id": 331, "en": "Gari [Explosion Release: Landmine Fist]", "vi": "Gari [Bạo Độn: Địa Lôi Quyền]"}
+{"id": 332, "en": "Gari [Explosion Release: Exploding Fist]", "vi": "Gari [Bạo Độn: Bạo Quyền]"}
+{"id": 333, "en": "Gari [Explosion Release]", "vi": "Gari [Bạo Độn]"}
+{"id": 334, "en": "Fang Over Fang", "vi": "Lang Nha Đột Kích"}
+{"id": 335, "en": "Ensnare", "vi": "Lưới săn"}
+{"id": 336, "en": "Beast and Weirdo", "vi": "Quái Thú và Dị Nhân"}
+{"id": 337, "en": "Amber Purifying Pot", "vi": "Bình Hổ Phách"}
+{"id": 338, "en": "Life Drain", "vi": "Hút máu"}
+{"id": 339, "en": "HP Recovery", "vi": "Hồi máu"}
+{"id": 340, "en": "HP Regen", "vi": "Hồi máu"}
+{"id": 341, "en": "HP Regen Aura", "vi": "Hào quang hồi máu"}
+{"id": 342, "en": "HP Boost", "vi": "Tăng máu"}
+{"id": 343, "en": "Life Harvest", "vi": "Thu hoạch sinh mệnh"}
+{"id": 344, "en": "Healing Herb", "vi": "Thảo dược hồi máu"}
+{"id": 345, "en": "Yugito - Fire Rat Ball", "vi": "Yugito - Hỏa Thử Cầu"}
+{"id": 346, "en": "Hayate [Dance of the Crescent Moon]", "vi": "Hayate [Tam Nhật Nguyệt Chi Vũ]"}
+{"id": 347, "en": "Hayate [Phantom Slash]", "vi": "Hayate [Ảo Ảnh Trảm]"}
+{"id": 348, "en": "Hayate [Konoha Swordsmanship]", "vi": "Hayate [Kiếm thuật Konoha]"}
+{"id": 349, "en": "Hayate [Stealth]", "vi": "Hayate [Ẩn thân]"}
+{"id": 350, "en": "Hayate [Gale Slash]", "vi": "Hayate [Tật Phong Trảm]"}
+{"id": 351, "en": "Hayate [Divine Weapon: Thunder God Sword]", "vi": "Hayate [Thần Binh: Lôi Thần Kiếm]"}
+{"id": 352, "en": "Hayate [Secret Sword: Moon Shadow]", "vi": "Hayate [Bí Kiếm: Nguyệt Ảnh]"}
+{"id": 353, "en": "Hayate Orb", "vi": "Quả cầu Hayate"}
+{"id": 354, "en": "Haku [Ice Release]", "vi": "Haku [Băng Độn]"}
+{"id": 355, "en": "Haku [Ice Mirror Body Flicker]", "vi": "Haku [Băng Kính Thuấn Thân]"}
+{"id": 356, "en": "Haku [Thousand Flying Water Needles]", "vi": "Haku [Thiên Sát Thủy Tường]"}
+{"id": 357, "en": "Haku [Secret Technique: Annihilating Water Needles]", "vi": "Haku [Bí thuật: Diệt Sát Thủy Tường]"}
+{"id": 358, "en": "Haku [Secret Technique: Demonic Ice Mirrors]", "vi": "Haku [Bí thuật: Ma Kính Băng Tinh]"}
+{"id": 359, "en": "Haku [Secret Technique: Demonic Mirror Ice Kill]", "vi": "Haku [Bí thuật: Ma Kính Băng Sát]"}
+{"id": 360, "en": "Haku [Demonic Mirror Ice Wall]", "vi": "Haku [Ma Kính Băng Bích]"}
+{"id": 361, "en": "White Ichigo [Bankai]", "vi": "Ichigo Trắng [Bankai]"}
+{"id": 362, "en": "White Ichigo [Getsuga Frenzy]", "vi": "Ichigo Trắng [Getsuga Loạn Vũ]"}
+{"id": 363, "en": "White Ichigo [Getsuga Tensho]", "vi": "Ichigo Trắng [Getsuga Tensho]"}
+{"id": 364, "en": "White Ichigo [Reiatsu]", "vi": "Ichigo Trắng [Linh áp]"}
+{"id": 365, "en": "White Ichigo [Flash Step Slash]", "vi": "Ichigo Trắng [Thuấn Bộ Trảm]"}
+{"id": 366, "en": "White Ichigo [Demon Moon Soul Slash]", "vi": "Ichigo Trắng [Quỷ Nguyệt Diệt Hồn Trảm]"}
+{"id": 367, "en": "White Ichigo←Release", "vi": "Ichigo Trắng←Giải phóng"}
+{"id": 368, "en": "White Ichigo→Release", "vi": "Ichigo Trắng→Giải phóng"}
+{"id": 369, "en": "White Light Slow", "vi": "Bạch Quang làm chậm"}
+{"id": 370, "en": "Haku Attack", "vi": "Haku tấn công"}
+{"id": 371, "en": "White Zetsu Split", "vi": "Zetsu Trắng phân tách"}
+{"id": 372, "en": "Hundred Puppet Phantom", "vi": "Ảo ảnh Bách Khôi"}
+{"id": 373, "en": "Skin", "vi": "Da"}
+{"id": 374, "en": "True Prize {0}", "vi": "Phần thưởng thật {0}"}
+{"id": 375, "en": "True Sight", "vi": "Chân thị"}
+{"id": 376, "en": "Stun {0}/{1}", "vi": "Choáng {0}/{1}"}
+{"id": 377, "en": "Stun {0}s", "vi": "Choáng {0} giây"}
+{"id": 378, "en": "Stun {0}s", "vi": "Choáng {0} giây"}
+{"id": 379, "en": "On Fire", "vi": "Bốc cháy"}
+{"id": 380, "en": "On Fire (Undead)", "vi": "Bốc cháy (Undead)"}
+{"id": 381, "en": "On Fire (Human)", "vi": "Bốc cháy (Loài Người)"}
+{"id": 382, "en": "On Fire (Orc)", "vi": "Bốc cháy (Orc)"}
+{"id": 383, "en": "On Fire (Night Elf)", "vi": "Bốc cháy (Tinh Linh Bóng Đêm)"}
+{"id": 384, "en": "Sleep", "vi": "Ngủ"}
+{"id": 385, "en": "Body Flicker", "vi": "Thuấn Thân"}
+{"id": 386, "en": "Yagura - Tail", "vi": "Yagura - Đuôi"}
+{"id": 387, "en": "Yagura - Tailed Beast Regen", "vi": "Yagura - Vĩ thú hồi máu"}
+{"id": 388, "en": "Yagura [Three-Tails Jinchuriki]", "vi": "Yagura [Jinchuriki Tam Vĩ]"}
+{"id": 389, "en": "Yagura [Tailed Beast Form]", "vi": "Yagura [Dạng Vĩ thú]"}
+{"id": 390, "en": "Yagura [Tailed Beast Blast]", "vi": "Yagura [Vĩ Thú Pháo]"}
+{"id": 391, "en": "Yagura [Water Release: Isobu Great Waterfall]", "vi": "Yagura [Thủy Độn: Isobu Đại Bộc Bố]"}
+{"id": 392, "en": "Yagura [Vortex Water Blade]", "vi": "Yagura [Toàn Qua Thủy Nhận]"}
+{"id": 393, "en": "Yagura [Coral Ripple Rise]", "vi": "Yagura [San Hô Liên Thăng]"}
+{"id": 394, "en": "Yagura [Isobu: Tailed Beast Bomb]", "vi": "Yagura [Isobu: Vĩ Thú Ngọc]"}
+{"id": 395, "en": "Yagura [Isobu: Armored Crush]", "vi": "Yagura [Isobu: Trọng Giáp Nghiền Ép]"}
+{"id": 396, "en": "Yagura [Mirror Jutsu]", "vi": "Yagura [Kính Diện Chi Thuật]"}
+{"id": 397, "en": "Yagura←Tailed Beast State", "vi": "Yagura←Trạng thái Vĩ thú"}
+{"id": 398, "en": "Yagura→Tailed Beast State", "vi": "Yagura→Trạng thái Vĩ thú"}
+{"id": 399, "en": "Sand Guard", "vi": "Cát Hộ Thân"}
+{"id": 400, "en": "Hardened Skin", "vi": "Da cứng"}
+{"id": 401, "en": "Magnet Stun", "vi": "Choáng nam châm"}
+{"id": 402, "en": "Holy Light", "vi": "Ánh sáng thần thánh"}
+{"id": 403, "en": "Divine Armor", "vi": "Giáp thần thánh"}
+{"id": 404, "en": "God and Angel", "vi": "Thần và Thiên Sứ"}
+{"id": 405, "en": "Divine Tree Fruit - Damage Immunity", "vi": "Quả Thần Thụ - Miễn sát thương"}
+{"id": 406, "en": "Almighty Push Slow", "vi": "Thần La làm chậm"}
+{"id": 407, "en": "Calamity Tachi (Damage Boost)", "vi": "Họa Thái Đao (Tăng sát thương)"}
+{"id": 408, "en": "Calamity Tachi (Dummy)", "vi": "Họa Thái Đao (Đơn vị ảo)"}
+{"id": 409, "en": "Move", "vi": "Di chuyển"}
+{"id": 410, "en": "Reanimation {0}", "vi": "Uế Thổ Chuyển Sinh {0}"}
+{"id": 411, "en": "Reanimated Body", "vi": "Thân Uế Thổ Chuyển Sinh"}
+{"id": 412, "en": "Reanimation Squad", "vi": "Đội Uế Thổ Chuyển Sinh"}
+{"id": 413, "en": "Pulverize", "vi": "Nghiền nát"}
+{"id": 414, "en": "Pulverize, Pulverize", "vi": "Nghiền nát, nghiền nát"}
+{"id": 415, "en": "Crimson Gourd", "vi": "Hồ Lô Đỏ"}
+{"id": 416, "en": "Anko [Striking Snake Barrage]", "vi": "Anko [Kích Diệt Loạn Xà]"}
+{"id": 417, "en": "Anko [Twin Snakes Mutual Death]", "vi": "Anko [Song Xà Tương Sát]"}
+{"id": 418, "en": "Anko [Curse Mark]", "vi": "Anko [Ấn chú]"}
+{"id": 419, "en": "Anko [Curse Mark of Heaven]", "vi": "Anko [Ấn chú Thiên]"}
+{"id": 420, "en": "Anko [Hidden Shadow Snake Bind]", "vi": "Anko [Tiềm Xà Trói Buộc]"}
+{"id": 421, "en": "Anko [Fire Release: Dragon Fire Jutsu]", "vi": "Anko [Hỏa Độn: Long Hỏa Chi Thuật]"}
+{"id": 422, "en": "Anko [Fierce Snake Rampage]", "vi": "Anko [Mãnh Xà Chà Đạp]"}
+{"id": 423, "en": "Tsunade - Body Rush", "vi": "Tsunade - Loạn Thân Xung"}
+{"id": 424, "en": "Tsunade - Monstrous Strength", "vi": "Tsunade - Quái Lực"}
+{"id": 425, "en": "Tsunade - Heavenly Foot of Pain", "vi": "Tsunade - Thống Thiên Cước"}
+{"id": 426, "en": "Tsunade - Strength of a Hundred Seal", "vi": "Tsunade - Bách Hào Chi Thuật"}
+{"id": 427, "en": "Tsunade [Body Rush]", "vi": "Tsunade [Loạn Thân Xung]"}
+{"id": 428, "en": "Tsunade [Creation Rebirth]", "vi": "Tsunade [Sáng Tạo Tái Sinh]"}
+{"id": 429, "en": "Tsunade [Monstrous Strength]", "vi": "Tsunade [Quái Lực]"}
+{"id": 430, "en": "Tsunade [Monstrous Strength Punch]", "vi": "Tsunade [Quái Lực Quyền]"}
+{"id": 431, "en": "Tsunade [Mystical Palm Technique]", "vi": "Tsunade [Chưởng Tiên Thuật]"}
+{"id": 432, "en": "Tsunade [Pure Land Paradise]", "vi": "Tsunade [Cực Lạc Tịnh Thổ]"}
+{"id": 433, "en": "Tsunade [Heavenly Foot of Pain]", "vi": "Tsunade [Thống Thiên Cước]"}
+{"id": 434, "en": "Tsunade [Summoning Jutsu: Slug]", "vi": "Tsunade [Thông Linh Chi Thuật: Sên]"}
+{"id": 435, "en": "Tsunade [Yin Seal: Release]", "vi": "Tsunade [Âm Phong Ấn: Giải]"}
+{"id": 436, "en": "Tsunade←Rebirth", "vi": "Tsunade←Tái sinh"}
+{"id": 437, "en": "Tsunade→Rebirth", "vi": "Tsunade→Tái sinh"}
+{"id": 438, "en": "Paper Clone", "vi": "Phân thân giấy"}
+{"id": 439, "en": "Paper Scroll Slow", "vi": "Cuộn giấy làm chậm"}
+{"id": 440, "en": "Paper Shuttle Damage Effect", "vi": "Hiệu ứng sát thương Giấy Xuyên"}
+{"id": 441, "en": "Experience Jutsu", "vi": "Thuật Kinh Nghiệm"}
+{"id": 442, "en": "Bind Item", "vi": "Khóa vật phẩm"}
+{"id": 443, "en": "Zetsu [Cancel]", "vi": "Zetsu [Hủy]"}
+{"id": 444, "en": "Zetsu [Summon White Zetsu]", "vi": "Zetsu [Triệu hồi Zetsu Trắng]"}
+{"id": 445, "en": "Zetsu [Spore Jutsu]", "vi": "Zetsu [Thuật Bào Tử]"}
+{"id": 446, "en": "Zetsu [Cutting Jutsu]", "vi": "Zetsu [Thuật Giâm Cành]"}
+{"id": 447, "en": "Zetsu [Root Prison]", "vi": "Zetsu [Ngục Rễ Cây]"}
+{"id": 448, "en": "Zetsu [Root Bind]", "vi": "Zetsu [Rễ Cây Trói Buộc]"}
+{"id": 449, "en": "Zetsu [Cell Enhancement]", "vi": "Zetsu [Cường hóa tế bào]"}
+{"id": 450, "en": "Zetsu [Mayfly Jutsu]", "vi": "Zetsu [Thuật Phù Du]"}
+{"id": 451, "en": "Zetsu [Black Zetsu Split]", "vi": "Zetsu [Zetsu Đen phân tách]"}
+{"id": 452, "en": "Zetsu←Kaguya", "vi": "Zetsu←Kaguya"}
+{"id": 453, "en": "Zetsu→Split", "vi": "Zetsu→Phân tách"}
+{"id": 454, "en": "Zetsu→Kaguya", "vi": "Zetsu→Kaguya"}
+{"id": 455, "en": "Zetsu Vine", "vi": "Dây leo Zetsu"}
+{"id": 456, "en": "Hiruko - Poison", "vi": "Hiruko - Độc"}
+{"id": 457, "en": "Hiruko [Prosthetic Senbon]", "vi": "Hiruko [Nghĩa Thủ Thiên Bản]"}
+{"id": 458, "en": "Hiruko [Puppet Performance]", "vi": "Hiruko [Khôi Lỗi Thao Diễn]"}
+{"id": 459, "en": "Hiruko [Puppet Body]", "vi": "Hiruko [Thân con rối]"}
+{"id": 460, "en": "Hiruko [Iron Sand Spikes]", "vi": "Hiruko [Sa Thiết Tiêm Thứ]"}
+{"id": 461, "en": "Hiruko [Iron Sand World Method]", "vi": "Hiruko [Sa Thiết Giới Pháp]"}
+{"id": 462, "en": "Hiruko [Iron Sand Defense]", "vi": "Hiruko [Sa Thiết Phòng Ngự]"}
+{"id": 463, "en": "Hiruko [Lethal Poison]", "vi": "Hiruko [Kịch độc chí mạng]"}
+{"id": 464, "en": "Hiruko [Scorpion Tail Combo]", "vi": "Hiruko [Đuôi Bọ Cạp liên kích]"}
+{"id": 465, "en": "Hiruko [Sasori of the Red Sand]", "vi": "Hiruko [Sasori Cát Đỏ]"}
+{"id": 466, "en": "Hiruko [Needle Eight Waves]", "vi": "Hiruko [Châm Bát Ba]"}
+{"id": 467, "en": "Hiruko→Sasori", "vi": "Hiruko→Sasori"}
+{"id": 468, "en": "Entangle", "vi": "Quấn trói"}
+{"id": 469, "en": "Entangle Light", "vi": "Quấn trói ánh sáng"}
+{"id": 470, "en": "Disarm", "vi": "Tước vũ khí"}
+{"id": 471, "en": "Rashomon Armor", "vi": "Giáp La Sinh Môn"}
+{"id": 472, "en": "Rasa [Magnet Release: Lapis Shatter]", "vi": "Rasa [Từ Độn: Lưu Ly Toái]"}
+{"id": 473, "en": "Rasa [Magnet Release: Gold Dust Burial]", "vi": "Rasa [Từ Độn: Sa Kim Đại Táng]"}
+{"id": 474, "en": "Rasa [Magnet Release: Gold Dust Layered Burial]", "vi": "Rasa [Từ Độn: Sa Kim Tầng Đại Táng]"}
+{"id": 475, "en": "Rasa [Magnet Release: Gold Dust Projection]", "vi": "Rasa [Từ Độn: Kim Sa Phóng Xạ]"}
+{"id": 476, "en": "Rasa [Magnet Release: Gold Dust Bind]", "vi": "Rasa [Từ Độn: Kim Sa Trói Buộc]"}
+{"id": 477, "en": "Rasa [Magnet Release: Gold Dust Gathering]", "vi": "Rasa [Từ Độn: Kim Sa Kết Tập]"}
+{"id": 478, "en": "Rasa [Gold Dust Wall]", "vi": "Rasa [Kim Sa Hộ Bích]"}
+{"id": 479, "en": "Bonds", "vi": "Gắn Kết"}
+{"id": 480, "en": "Roshi - Rock Blast", "vi": "Roshi - Nham Bạo"}
+{"id": 481, "en": "Roshi [Four-Tails Jinchuriki]", "vi": "Roshi [Jinchuriki Tứ Vĩ]"}
+{"id": 482, "en": "Roshi [Molten Armor]", "vi": "Roshi [Giáp Dung Thể]"}
+{"id": 483, "en": "Roshi [Lava Release: Lava Ball]", "vi": "Roshi [Dung Độn: Dung Nham Ngọc]"}
+{"id": 484, "en": "Roshi [Lava Release: Scorching River Eruption]", "vi": "Roshi [Dung Độn: Chước Hà Đại Phún Hỏa]"}
+{"id": 485, "en": "Roshi [Lava Release: Scorching River Rock Technique]", "vi": "Roshi [Dung Độn: Chước Hà Lưu Nham Chi Thuật]"}
+{"id": 486, "en": "Roshi [Lava Release: Granite]", "vi": "Roshi [Dung Độn: Hoa Cương Nham]"}
+{"id": 487, "en": "Roshi [Lava Release: Mount Huaguo]", "vi": "Roshi [Dung Độn: Hoa Quả Sơn]"}
+{"id": 488, "en": "Roshi←Tailed Beast", "vi": "Roshi←Vĩ thú"}
+{"id": 489, "en": "Roshi→Tailed Beast", "vi": "Roshi→Vĩ thú"}
+{"id": 490, "en": "Roshi Ball Armor Reduction", "vi": "Roshi Ngọc giảm giáp"}
+{"id": 491, "en": "Armor-Boosting Items", "vi": "Vật phẩm tăng giáp"}
+{"id": 492, "en": "Permanent HP Items", "vi": "Vật phẩm tăng máu vĩnh viễn"}
+{"id": 493, "en": "Jiraiya - Great Flame Bullet", "vi": "Jiraiya - Đại Viêm Đạn"}
+{"id": 494, "en": "Jiraiya - Big Ball Rasengan", "vi": "Jiraiya - Đại Ngọc Rasengan"}
+{"id": 495, "en": "Jiraiya - Gamabunta", "vi": "Jiraiya - Gamabunta"}
+{"id": 496, "en": "Jiraiya - Rasengan", "vi": "Jiraiya - Rasengan"}
+{"id": 497, "en": "Jiraiya [Sage Art: Goemon]", "vi": "Jiraiya [Tiên Pháp: Goemon]"}
+{"id": 498, "en": "Jiraiya [Sage Art: Earth Release: Swamp of the Underworld]", "vi": "Jiraiya [Tiên Pháp: Thổ Độn: Hoàng Tuyền Chiểu]"}
+{"id": 499, "en": "Jiraiya [Crushing Stall Jutsu]", "vi": "Jiraiya [Thuật Đè Bẹp Quầy Hàng]"}
+{"id": 500, "en": "Jiraiya [Genjutsu Barrier]", "vi": "Jiraiya [Kết giới Ảo thuật]"}
+{"id": 501, "en": "Jiraiya [Water Release: Gunshot]", "vi": "Jiraiya [Thủy Độn: Thiết Pháo Ngọc]"}
+{"id": 502, "en": "Jiraiya [Fire Release: Great Flame Bullet]", "vi": "Jiraiya [Hỏa Độn: Đại Viêm Đạn]"}
+{"id": 503, "en": "Jiraiya [Fire Release: Flame Bullet]", "vi": "Jiraiya [Hỏa Độn: Viêm Đạn]"}
+{"id": 504, "en": "Jiraiya [Toad Duet]", "vi": "Jiraiya [Cóc Hợp Xướng]"}
+{"id": 505, "en": "Jiraiya [Toad Oil Bullet]", "vi": "Jiraiya [Cóc Du Đạn]"}
+{"id": 506, "en": "Jiraiya [Toad Oil Flame Bullet]", "vi": "Jiraiya [Cóc Du Viêm Đạn]"}
+{"id": 507, "en": "Jiraiya [Toad Short Sword Slash]", "vi": "Jiraiya [Cóc Đoản Đao Trảm]"}
+{"id": 508, "en": "Jiraiya [Rasengan]", "vi": "Jiraiya [Rasengan]"}
+{"id": 509, "en": "Jiraiya [Great Flame Rasengan]", "vi": "Jiraiya [Hào Viêm Rasengan]"}
+{"id": 510, "en": "Jiraiya [Super Big Ball Rasengan]", "vi": "Jiraiya [Siêu Đại Ngọc Rasengan]"}
+{"id": 511, "en": "Jiraiya [Summoning Jutsu: Toad]", "vi": "Jiraiya [Thông Linh Chi Thuật: Cóc]"}
+{"id": 512, "en": "Jiraiya [Needle Jizo]", "vi": "Jiraiya [Châm Địa Tạng]"}
+{"id": 513, "en": "Jiraiya→Sage", "vi": "Jiraiya→Tiên nhân"}
+{"id": 514, "en": "Critical Strike", "vi": "Chí mạng"}
+{"id": 515, "en": "Fu - Scale Powder Explosion", "vi": "Fu - Phấn vảy nổ tung"}
+{"id": 516, "en": "Banana Fan", "vi": "Quạt Ba Tiêu"}
+{"id": 517, "en": "Mount Huaguo Effect", "vi": "Hiệu ứng Hoa Quả Sơn"}
+{"id": 518, "en": "Flower Tree Slow", "vi": "Hoa Thụ làm chậm"}
+{"id": 519, "en": "Kunai", "vi": "Kunai"}
+{"id": 520, "en": "Hero", "vi": "Anh hùng"}
+{"id": 521, "en": "Hero Father and Son", "vi": "Cha Con Anh Hùng"}
+{"id": 522, "en": "Splash Damage", "vi": "Sát thương lan"}
+{"id": 523, "en": "Kusanagi Sword", "vi": "Kiếm Kusanagi"}
+{"id": 524, "en": "Steaming Danger Tyranny", "vi": "Chưng Nguy Bạo Uy"}
+{"id": 525, "en": "Steam Emission", "vi": "Tỏa hơi nước"}
+{"id": 526, "en": "Ethereal", "vi": "Hư Thể"}
+{"id": 527, "en": "Ethereal S", "vi": "Hư Thể S"}
+{"id": 528, "en": "Void State", "vi": "Trạng thái hư vô"}
+{"id": 529, "en": "Snake's Dance", "vi": "Vũ Điệu Rắn"}
+{"id": 530, "en": "Snake Venom Slow", "vi": "Nọc rắn làm chậm"}
+{"id": 531, "en": "Frog Song - State", "vi": "Ếch kêu - Trạng thái"}
+{"id": 532, "en": "Web Slow", "vi": "Mạng nhện làm chậm"}
+{"id": 533, "en": "Slug - Division", "vi": "Sên - Phân tách"}
+{"id": 534, "en": "Slug - Regen", "vi": "Sên - Hồi máu"}
+{"id": 535, "en": "Slug - Minor Regen", "vi": "Sên - Hồi máu nhỏ"}
+{"id": 536, "en": "Slug - Passive", "vi": "Sên - Bị động"}
+{"id": 537, "en": "Slug - Acid", "vi": "Sên - Axit"}
+{"id": 538, "en": "Toad - Water Gun", "vi": "Cóc - Thủy Thiết Pháo"}
+{"id": 539, "en": "Toad Oil Buff", "vi": "Buff Dầu Cóc"}
+{"id": 540, "en": "Mirage Clam - Effect", "vi": "Thận - Hiệu ứng"}
+{"id": 541, "en": "Mirage Clam - Enemy Effect", "vi": "Thận - Hiệu ứng kẻ địch"}
+{"id": 542, "en": "Mirage Clam Clone", "vi": "Phân thân Thận"}
+{"id": 543, "en": "Sasori [Scroll: Corrosive Flow]", "vi": "Sasori [Quyển trục: Kịch Thực Lưu Trụ]"}
+{"id": 544, "en": "Sasori [Scroll: Flame Prison Formation]", "vi": "Sasori [Quyển trục: Viêm Ngục Trận]"}
+{"id": 545, "en": "Sasori [True Body State]", "vi": "Sasori [Trạng thái Bản thể]"}
+{"id": 546, "en": "Sasori [Mechanism Poison Mist]", "vi": "Sasori [Cơ Quan Độc Vụ]"}
+{"id": 547, "en": "Sasori [Iron Sand Defense]", "vi": "Sasori [Sa Thiết Phòng Ngự]"}
+{"id": 548, "en": "Sasori [Magnet Spikes]", "vi": "Sasori [Từ Thạch Tiêm Thứ]"}
+{"id": 549, "en": "Sasori [Lethal Weapon]", "vi": "Sasori [Vũ khí chí mạng]"}
+{"id": 550, "en": "Sasori [Red Secret Technique: Performance of a Hundred Puppets]", "vi": "Sasori [Xích Bí Kỹ: Bách Cơ Thao Diễn]"}
+{"id": 551, "en": "Sasori [Steel Wire Cut]", "vi": "Sasori [Cương Tác Cắt Xẻ]"}
+{"id": 552, "en": "Sasori [Iron Sand World Method]", "vi": "Sasori [Thiết Sa Giới Pháp]"}
+{"id": 553, "en": "Sasori←True Body", "vi": "Sasori←Bản thể"}
+{"id": 554, "en": "Sasori→True Body", "vi": "Sasori→Bản thể"}
+{"id": 555, "en": "Crab Bubbles", "vi": "Bong bóng Cua"}
+{"id": 556, "en": "Fusion", "vi": "Dung hợp"}
+{"id": 557, "en": "Rasengan", "vi": "Rasengan"}
+{"id": 558, "en": "Rasenshuriken Slow", "vi": "Rasenshuriken làm chậm"}
+{"id": 559, "en": "Village of the Bloody Mist", "vi": "Làng Sương Máu"}

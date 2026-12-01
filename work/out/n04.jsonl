@@ -1,0 +1,473 @@
+{"id": 0, "en": "Akatsuki's Rei", "vi": "Linh của Akatsuki"}
+{"id": 1, "en": "Akatsuki's Seiryu", "vi": "Thanh Long của Akatsuki"}
+{"id": 2, "en": "Leader of Akatsuki", "vi": "Thủ lĩnh Akatsuki"}
+{"id": 3, "en": "Strongest Samurai", "vi": "Samurai Mạnh Nhất"}
+{"id": 4, "en": "Moon Plan", "vi": "Kế Hoạch Mặt Trăng"}
+{"id": 5, "en": "Wood Man", "vi": "Mộc Nhân"}
+{"id": 6, "en": "Konoha Special Jonin", "vi": "Jonin Đặc Biệt Konoha"}
+{"id": 7, "en": "Wood Release Kekkei Genkai", "vi": "Huyết kế giới hạn Mộc Độn"}
+{"id": 8, "en": "True Body State", "vi": "Trạng thái Bản thể"}
+{"id": 9, "en": "Progenitor of Chakra", "vi": "Thủy Tổ Chakra"}
+{"id": 10, "en": "Root-Leader", "vi": "Root-Thủ lĩnh"}
+{"id": 11, "en": "Root's ANBU", "vi": "ANBU của Root"}
+{"id": 12, "en": "Samurai Leader", "vi": "Thủ lĩnh Samurai"}
+{"id": 13, "en": "Substitute Soul Reaper", "vi": "Thần chết thay thế"}
+{"id": 14, "en": "Hydrification User", "vi": "Người dùng Thủy Hóa"}
+{"id": 15, "en": "Water Giant", "vi": "Người Khổng Lồ Nước"}
+{"id": 16, "en": "Gyuki", "vi": "Gyuki"}
+{"id": 17, "en": "Special Jonin", "vi": "Jonin Đặc Biệt"}
+{"id": 18, "en": "Saiken", "vi": "Saiken"}
+{"id": 19, "en": "White Zetsu True Body", "vi": "Bản thể Zetsu Trắng"}
+{"id": 20, "en": "Shisui of the Body Flicker", "vi": "Shisui Thuấn Thân"}
+{"id": 21, "en": "Isobu", "vi": "Isobu"}
+{"id": 22, "en": "Kokuo", "vi": "Kokuo"}
+{"id": 23, "en": "Ultimate Susanoo", "vi": "Susanoo Tối Thượng"}
+{"id": 24, "en": "Blue Beast", "vi": "Mãnh Thú Xanh Lam"}
+{"id": 25, "en": "Hollow White", "vi": "Hollow Trắng"}
+{"id": 26, "en": "Toad Sage", "vi": "Tiên Nhân Cóc"}
+{"id": 27, "en": "Passerby", "vi": "Người Qua Đường"}
+{"id": 28, "en": "Kaguya Clan", "vi": "Tộc Kaguya"}
+{"id": 29, "en": "Evil God Mode", "vi": "Chế độ Tà Thần"}
+{"id": 30, "en": "Bystander", "vi": "Kẻ Hóng Chuyện"}
+{"id": 31, "en": "Chomei", "vi": "Chomei"}
+{"id": 32, "en": "Amegakure Leader", "vi": "Thủ lĩnh Làng Mưa"}
+{"id": 33, "en": "Yuki Clan", "vi": "Tộc Yuki"}
+{"id": 34, "en": "Lightning Blade Wielder", "vi": "Người giữ Lôi Đao"}
+{"id": 35, "en": "Demon of the Mist", "vi": "Quỷ Nhân Làng Sương Mù"}
+{"id": 36, "en": "Susanoo", "vi": "Susanoo"}
+{"id": 37, "en": "Child of Prophecy", "vi": "Đứa Trẻ Tiên Tri"}
+{"id": 38, "en": "Samehada Fusion", "vi": "Hợp Thể Samehada"}
+{"id": 39, "en": "Black Zetsu's Will", "vi": "Ý Thức Zetsu Đen"}
+{"id": 40, "en": "User", "vi": "Người sử dụng"}
+{"id": 41, "en": "All.Diff{0}", "vi": "Toàn bộ.Khó{0}"}
+{"id": 42, "en": "Konan-Flying", "vi": "Konan-Bay"}
+{"id": 43, "en": "Bandit.Diff{0}", "vi": "Cướp.Khó{0}"}
+{"id": 44, "en": "Lottery Prize", "vi": "Nhận từ quay thưởng"}
+{"id": 45, "en": "Priest Master Training", "vi": "Huấn luyện Mục sư Bậc thầy"}
+{"id": 46, "en": "Dog Upgrade", "vi": "Nâng cấp Chó"}
+{"id": 47, "en": "White Zetsu Lv{0}", "vi": "Zetsu Trắng Cấp {0}"}
+{"id": 48, "en": "White Zetsu Talent{0}", "vi": "Thiên phú Zetsu Trắng{0}"}
+{"id": 49, "en": "Fused Tomoe", "vi": "Tomoe Dung Hợp"}
+{"id": 50, "en": "Kakuzu.Mask Beast Boost", "vi": "Kakuzu.Cường hóa Mặt Nạ"}
+{"id": 51, "en": "Ensnare", "vi": "Bẫy lưới"}
+{"id": 52, "en": "Deidara-Flying", "vi": "Deidara-Bay"}
+{"id": 53, "en": "Heavy Metal Armor", "vi": "Giáp Kim Loại Nặng"}
+{"id": 54, "en": "Steel Armor", "vi": "Giáp Thép"}
+{"id": 55, "en": "Defense Up", "vi": "Tăng phòng thủ"}
+{"id": 56, "en": "Susanoo Madara", "vi": "Madara Susanoo"}
+{"id": 57, "en": "Hidan-Transform", "vi": "Hidan-Biến thân"}
+{"id": 58, "en": "Samehada Release", "vi": "Giải Phóng Samehada"}
+{"id": 59, "en": "Flying Dagger", "vi": "Dao Găm Bay"}
+{"id": 60, "en": "-Body Scroll +{0}", "vi": "-Cuộn Thể +{0}"}
+{"id": 61, "en": "-Tech Scroll +{0}", "vi": "-Cuộn Kỹ +{0}"}
+{"id": 62, "en": "-Jutsu Scroll +{0}", "vi": "-Cuộn Thuật +{0}"}
+{"id": 63, "en": "-Life Scroll", "vi": "-Cuộn Sinh Mệnh"}
+{"id": 64, "en": "-Forbidden Scroll +{0}", "vi": "-Cuộn Cấm Kỵ +{0}"}
+{"id": 65, "en": "-EXP Scroll", "vi": "-Cuộn Kinh Nghiệm"}
+{"id": 66, "en": "YD Shop Key", "vi": "Chìa Khóa Cửa Hàng YD"}
+{"id": 67, "en": "|c00FFFF00Tri|r|c00F3CE00-Color|r|c00E79E00 Dan|r|c00DB6D00go|r", "vi": "|c00FFFF00Bánh|r|c00F3CE00 Dango|r|c00E79E00 Ba|r|c00DB6D00 Màu|r"}
+{"id": 68, "en": "|cFF00FFFFSacred Beast Set|r", "vi": "|cFF00FFFFBộ Thánh Thú|r"}
+{"id": 69, "en": "|cFFFF0000YD Blade|r", "vi": "|cFFFF0000Đao YD|r"}
+{"id": 70, "en": "|cFFFF0000YD Robe|r", "vi": "|cFFFF0000Áo YD|r"}
+{"id": 71, "en": "|cFFFF0000YD Boots|r", "vi": "|cFFFF0000Giày YD|r"}
+{"id": 72, "en": "|cFFFF0000YD Set|r", "vi": "|cFFFF0000Bộ YD|r"}
+{"id": 73, "en": "|cFFFF0000Shigure|r", "vi": "|cFFFF0000Shigure|r"}
+{"id": 74, "en": "|cFFFF0000Calamity Tachi|r", "vi": "|cFFFF0000Thái Đao Tai Họa|r"}
+{"id": 75, "en": "|cFFFF0000Hiten|r", "vi": "|cFFFF0000Hiten|r"}
+{"id": 76, "en": "|cff00ffffYata Mirror|r", "vi": "|cff00ffffGương Yata|r"}
+{"id": 77, "en": "|cff00ffffItegumo|r", "vi": "|cff00ffffItegumo|r"}
+{"id": 78, "en": "|cff00ffffTotsuka Blade|r", "vi": "|cff00ffffKiếm Totsuka|r"}
+{"id": 79, "en": "|cff00ffffIzumi|r", "vi": "|cff00ffffIzumi|r"}
+{"id": 80, "en": "|cff00ffffAme no Murakumo Sword|r", "vi": "|cff00ffffKiếm Ame no Murakumo|r"}
+{"id": 81, "en": "|cff00ffffAkatsuki Robe.Final|r", "vi": "|cff00ffffÁo Akatsuki.Chung Cực|r"}
+{"id": 82, "en": "|cff00ffffChakra Tactical Set|r", "vi": "|cff00ffffBộ Chiến Thuật Chakra|r"}
+{"id": 83, "en": "|cff00ffffRashomon Ring|r", "vi": "|cff00ffffNhẫn Rashomon|r"}
+{"id": 84, "en": "|cff00ffffKagero|r", "vi": "|cff00ffffKagero|r"}
+{"id": 85, "en": "|cff00ffffRaijin Sword|r", "vi": "|cff00ffffKiếm Lôi Thần|r"}
+{"id": 86, "en": "|cff80ff80Ninjutsu Battle Armor|r", "vi": "|cff80ff80Chiến Giáp Nhẫn Thuật|r"}
+{"id": 87, "en": "|cff80ff80Chakra Cleaver|r", "vi": "|cff80ff80Trảm Đao Chakra|r"}
+{"id": 88, "en": "|cff99cc00Yasaka Magatama|r", "vi": "|cff99cc00Yasaka Magatama|r"}
+{"id": 89, "en": "|cff99cc00Rogue Ninja Headband|r", "vi": "|cff99cc00Băng Trán Ninja Đào Tẩu|r"}
+{"id": 90, "en": "|cff99cc00Heavenly Plain Mirror|r", "vi": "|cff99cc00Thiên Nguyên Phục Kính|r"}
+{"id": 91, "en": "|cff99cc00Akatsuki Ring|r", "vi": "|cff99cc00Nhẫn Akatsuki|r"}
+{"id": 92, "en": "|cff99cc00Akatsuki Greaves|r", "vi": "|cff99cc00Giáp Chân Akatsuki|r"}
+{"id": 93, "en": "|cff99cc00Akatsuki Orb|r", "vi": "|cff99cc00Ngọc Akatsuki|r"}
+{"id": 94, "en": "|cff99cc00Akatsuki Robe|r", "vi": "|cff99cc00Áo Akatsuki|r"}
+{"id": 95, "en": "|cffff0000Ultimate Artifact|r", "vi": "|cffff0000Thần Khí Tối Thượng|r"}
+{"id": 96, "en": "|cffff3737Sage Power|r", "vi": "|cffff3737Sức Mạnh Tiên Nhân|r"}
+{"id": 97, "en": "|cffff3737Sage Robe|r", "vi": "|cffff3737Áo Tiên Nhân|r"}
+{"id": 98, "en": "|cffff3e3eSix Paths Staff|r|cff9326ff[Yin]|r", "vi": "|cffff3e3eTiên Trượng Lục Đạo|r|cff9326ff[Âm]|r"}
+{"id": 99, "en": "|cffff3e3eSix Paths Staff|r|cffff8040[Yang]|r", "vi": "|cffff3e3eTiên Trượng Lục Đạo|r|cffff8040[Dương]|r"}
+{"id": 100, "en": "|cffff5555Chakra Fruit [Fake]|r", "vi": "|cffff5555Quả Chakra [Giả]|r"}
+{"id": 101, "en": "|cffff5959Crimson Tomoe|r", "vi": "|cffff5959Tomoe Đỏ|r"}
+{"id": 102, "en": "|cffff8000Tomoe Necklace|r", "vi": "|cffff8000Dây Chuyền Tomoe|r"}
+{"id": 103, "en": "|cffff8000Paradise Chest|r", "vi": "|cffff8000Rương Cực Lạc|r"}
+{"id": 104, "en": "|cffff8040God Tree Fruit|r", "vi": "|cffff8040Quả Thần Thụ|r"}
+{"id": 105, "en": "|cffff80ffYamata Scale Armor|r", "vi": "|cffff80ffGiáp Vảy Bát Kỳ|r"}
+{"id": 106, "en": "|cffffff00Legend-Yata Mirror|r", "vi": "|cffffff00Truyền Thuyết-Gương Yata|r"}
+{"id": 107, "en": "|cffffff00Amaterasu|r", "vi": "|cffffff00Amaterasu|r"}
+{"id": 108, "en": "|cffffff00Tailed Beast Sage Orb|r", "vi": "|cffffff00Tiên Ngọc Vĩ Thú|r"}
+{"id": 109, "en": "|cffffff00True.Raijin Sword|r", "vi": "|cffffff00Chân.Kiếm Lôi Thần|r"}
+{"id": 110, "en": "Ominous Chakra Stone", "vi": "Đá Chakra Bất Tường"}
+{"id": 111, "en": "Book of Rin", "vi": "Sách Lâm"}
+{"id": 112, "en": "Human Flag", "vi": "Cờ Nhân Tộc"}
+{"id": 113, "en": "Quest Reward", "vi": "Phần thưởng nhiệm vụ"}
+{"id": 114, "en": "Body Soul", "vi": "Hồn Thể"}
+{"id": 115, "en": "Book of Pyo", "vi": "Sách Binh"}
+{"id": 116, "en": "Orc Flag", "vi": "Cờ Thú Tộc"}
+{"id": 117, "en": "Frost Wyrm Skull Shield", "vi": "Khiên Sọ Băng Long"}
+{"id": 118, "en": "Gold Farm Room", "vi": "Phòng Cày Vàng"}
+{"id": 119, "en": "Blade Armor", "vi": "Giáp Lưỡi Kiếm"}
+{"id": 120, "en": "Scepter of Healing", "vi": "Quyền Trượng Chữa Trị"}
+{"id": 121, "en": "Twin Swords: Hiramekarei", "vi": "Song Đao: Hiramekarei"}
+{"id": 122, "en": "Rogue Ninja Proof", "vi": "Chứng Nhận Ninja Đào Tẩu"}
+{"id": 123, "en": "Combine Seven Star Sword", "vi": "Ghép Thất Tinh Kiếm"}
+{"id": 124, "en": "Combine Sage Power", "vi": "Ghép Sức Mạnh Tiên Nhân"}
+{"id": 125, "en": "Combine Sage Robe", "vi": "Ghép Áo Tiên Nhân"}
+{"id": 126, "en": "Combine Legend-Yata Mirror", "vi": "Ghép Truyền Thuyết-Gương Yata"}
+{"id": 127, "en": "Combine Yasaka Magatama (Treasure)", "vi": "Ghép Yasaka Magatama (Bí bảo)"}
+{"id": 128, "en": "Combine Yasaka Magatama (Gold)", "vi": "Ghép Yasaka Magatama (Vàng)"}
+{"id": 129, "en": "Combine Tomoe Necklace", "vi": "Ghép Dây Chuyền Tomoe"}
+{"id": 130, "en": "Combine Tailed Beast Sage Orb", "vi": "Ghép Tiên Ngọc Vĩ Thú"}
+{"id": 131, "en": "Combine Golden Rope", "vi": "Ghép Dây Hoảng Kim"}
+{"id": 132, "en": "Combine Severing Blade: Kubikiribocho", "vi": "Ghép Đoạn Đao: Kubikiribocho"}
+{"id": 133, "en": "Combine Paradise Chest", "vi": "Ghép Rương Cực Lạc"}
+{"id": 134, "en": "Combine Chakra Fruit [Fake]", "vi": "Ghép Quả Chakra [Giả]"}
+{"id": 135, "en": "Combine Amber Purifying Pot", "vi": "Ghép Bình Hổ Phách"}
+{"id": 136, "en": "Combine Crimson Gourd", "vi": "Ghép Hồ Lô Đỏ"}
+{"id": 137, "en": "Combine Banana Fan", "vi": "Ghép Quạt Ba Tiêu"}
+{"id": 138, "en": "Combine Crimson Tomoe", "vi": "Ghép Tomoe Đỏ"}
+{"id": 139, "en": "Gerard's Ledger", "vi": "Sổ Cái của Gerard"}
+{"id": 140, "en": "Sacred Beast Heart", "vi": "Tim Thánh Thú"}
+{"id": 141, "en": "Heart of Aszune", "vi": "Trái Tim Aszune"}
+{"id": 142, "en": "Yasha Mask", "vi": "Mặt Nạ Dạ Xoa"}
+{"id": 143, "en": "Greatsword: Samehada", "vi": "Đại Đao: Samehada"}
+{"id": 144, "en": "Tachi", "vi": "Thái Đao"}
+{"id": 145, "en": "Sun Key", "vi": "Chìa Khóa Mặt Trời"}
+{"id": 146, "en": "Soul Guard Orb", "vi": "Ngọc Thủ Hồn"}
+{"id": 147, "en": "Loot", "vi": "Bảo vật"}
+{"id": 148, "en": "Gem A", "vi": "Đá Quý A"}
+{"id": 149, "en": "Gem★", "vi": "Đá Quý★"}
+{"id": 150, "en": "Gem★★", "vi": "Đá Quý★★"}
+{"id": 151, "en": "Gem★★★", "vi": "Đá Quý★★★"}
+{"id": 152, "en": "Gem★★★★", "vi": "Đá Quý★★★★"}
+{"id": 153, "en": "Golden Rope", "vi": "Dây Hoảng Kim"}
+{"id": 154, "en": "Shadow Orb Fragment", "vi": "Mảnh Quả Cầu Bóng Tối"}
+{"id": 155, "en": "Ninja Robe", "vi": "Áo Ninja"}
+{"id": 156, "en": "Ninja Robe.Body Soul", "vi": "Áo Ninja.Hồn Thể"}
+{"id": 157, "en": "Ninja Robe.Tech Soul", "vi": "Áo Ninja.Hồn Kỹ"}
+{"id": 158, "en": "Ninja Robe.Jutsu Soul", "vi": "Áo Ninja.Hồn Thuật"}
+{"id": 159, "en": "Ninja Sword", "vi": "Kiếm Ninja"}
+{"id": 160, "en": "Ninja Sword.Body Soul", "vi": "Kiếm Ninja.Hồn Thể"}
+{"id": 161, "en": "Ninja Sword.Tech Soul", "vi": "Kiếm Ninja.Hồn Kỹ"}
+{"id": 162, "en": "Ninja Sword.Jutsu Soul", "vi": "Kiếm Ninja.Hồn Thuật"}
+{"id": 163, "en": "Ninja Travel Pill", "vi": "Nhẫn Hành Hoàn"}
+{"id": 164, "en": "Wirt's Leg", "vi": "Chân của Wirt"}
+{"id": 165, "en": "Wirt's Other Leg", "vi": "Chân Còn Lại của Wirt"}
+{"id": 166, "en": "Demon Rock", "vi": "Đá Ác Quỷ"}
+{"id": 167, "en": "Become Rogue Ninja", "vi": "Trở thành Ninja Đào Tẩu"}
+{"id": 168, "en": "Join Akatsuki", "vi": "Gia nhập Akatsuki"}
+{"id": 169, "en": "Uchigatana", "vi": "Đả Đao"}
+{"id": 170, "en": "Gacha Coin", "vi": "Xu Gacha"}
+{"id": 171, "en": "Tech Soul", "vi": "Hồn Kỹ"}
+{"id": 172, "en": "Challenge Suzaku", "vi": "Thách đấu Chu Tước"}
+{"id": 173, "en": "Challenge Genbu", "vi": "Thách đấu Huyền Vũ"}
+{"id": 174, "en": "Challenge Byakko", "vi": "Thách đấu Bạch Hổ"}
+{"id": 175, "en": "Self Challenge*{0}", "vi": "Thử Thách Bản Thân*{0}"}
+{"id": 176, "en": "Challenge Seiryu", "vi": "Thách đấu Thanh Long"}
+{"id": 177, "en": "Book of To", "vi": "Sách Đấu"}
+{"id": 178, "en": "Straw Hat", "vi": "Nón Lá"}
+{"id": 179, "en": "Severing Blade: Kubikiribocho", "vi": "Đoạn Đao: Kubikiribocho"}
+{"id": 180, "en": "Invulnerability Potion", "vi": "Thuốc Vô Địch"}
+{"id": 181, "en": "Akatsuki Proof", "vi": "Chứng Nhận Akatsuki"}
+{"id": 182, "en": "Substitution Log", "vi": "Khúc Gỗ Thế Thân"}
+{"id": 183, "en": "Moon Key", "vi": "Chìa Khóa Mặt Trăng"}
+{"id": 184, "en": "Jutsu Soul", "vi": "Hồn Thuật"}
+{"id": 185, "en": "Suzaku Feather", "vi": "Lông Vũ Chu Tước"}
+{"id": 186, "en": "Urn of King Terenas", "vi": "Hũ Tro Vua Terenas"}
+{"id": 187, "en": "Fire Fan", "vi": "Quạt Lửa"}
+{"id": 188, "en": "Blast Sword: Shibuki", "vi": "Bạo Đao: Shibuki"}
+{"id": 189, "en": "Sacrificial Gauntlets", "vi": "Găng Hiến Tế"}
+{"id": 190, "en": "Genbu Armor", "vi": "Giáp Huyền Vũ"}
+{"id": 191, "en": "Byakko Claw", "vi": "Vuốt Bạch Hổ"}
+{"id": 192, "en": "Book of Kai", "vi": "Sách Giai"}
+{"id": 193, "en": "Bottle of Spring Water", "vi": "Bình Đầy Nước Suối"}
+{"id": 194, "en": "Tattered Bag", "vi": "Túi Cũ Rách"}
+{"id": 195, "en": "Bonus", "vi": "Phúc lợi"}
+{"id": 196, "en": "Treasure", "vi": "Bí bảo"}
+{"id": 197, "en": "Treasure+{0}", "vi": "Bí bảo+{0}"}
+{"id": 198, "en": "Treasure Conversion", "vi": "Chuyển đổi Bí bảo"}
+{"id": 199, "en": "Empty", "vi": "Trống"}
+{"id": 200, "en": "Empty Bottle", "vi": "Bình Rỗng"}
+{"id": 201, "en": "Note to Jaina Proudmoore", "vi": "Thư gửi Jaina Proudmoore"}
+{"id": 202, "en": "Book of Sha", "vi": "Sách Giả"}
+{"id": 203, "en": "Energy Scroll", "vi": "Cuộn Năng Lượng"}
+{"id": 204, "en": "Glowgrass", "vi": "Cỏ Huỳnh Quang"}
+{"id": 205, "en": "Mogrin's Report", "vi": "Báo Cáo của Mogrin"}
+{"id": 206, "en": "Crab Meat", "vi": "Thịt Cua"}
+{"id": 207, "en": "Greed", "vi": "Tham Lam"}
+{"id": 208, "en": "Heart of Searinox", "vi": "Trái Tim Searinox"}
+{"id": 209, "en": "Horn of Cenarius", "vi": "Tù Và Cenarius"}
+{"id": 210, "en": "Jinkela", "vi": "Jinkela"}
+{"id": 211, "en": "{0}0K Gold", "vi": "{0}0K Vàng"}
+{"id": 212, "en": "Adamant Gauntlets", "vi": "Găng Kim Cương"}
+{"id": 213, "en": "Gold Pile+{0}", "vi": "Đống Vàng+{0}"}
+{"id": 214, "en": "Blunt Sword: Kabutowari", "vi": "Độn Đao: Kabutowari"}
+{"id": 215, "en": "Longsword: Nuibari", "vi": "Trường Đao: Nuibari"}
+{"id": 216, "en": "Book of Jin", "vi": "Sách Trận"}
+{"id": 217, "en": "Lightning Blade: Kiba", "vi": "Lôi Đao: Kiba"}
+{"id": 218, "en": "Seiryu Scale", "vi": "Vảy Thanh Long"}
+{"id": 219, "en": "Skeletal Treasure", "vi": "Bảo Vật Hài Cốt"}
+{"id": 220, "en": "Premium Bonus", "vi": "Phúc lợi Cao cấp"}
+{"id": 221, "en": "Magic Gem", "vi": "Đá Quý Phép Thuật"}
+{"id": 222, "en": "Magic Key Chain", "vi": "Chùm Chìa Khóa Phép"}
+{"id": 223, "en": "Demon Key", "vi": "Chìa Khóa Ác Quỷ"}
+{"id": 224, "en": "Fresh Crab Meat", "vi": "Thịt Cua Tươi"}
+{"id": 225, "en": "Blood Key", "vi": "Chìa Khóa Máu"}
+{"id": 226, "en": "Kurosawa (Mifune)", "vi": "Kurosawa (Mifune)"}
+{"id": 227, "en": "|cff00ff40Dance of Bones|r", "vi": "|cff00ff40Vũ Điệu Xương|r"}
+{"id": 228, "en": "|cff00ffffImmortal Duo|r", "vi": "|cff00ffffBộ Đôi Bất Tử|r"}
+{"id": 229, "en": "|cff00ffffJinchuriki|r", "vi": "|cff00ffffJinchuriki|r"}
+{"id": 230, "en": "|cff00ffffSnake-User Duo|r", "vi": "|cff00ffffBộ Đôi Dùng Rắn|r"}
+{"id": 231, "en": "|cff00ffffBrothers|r", "vi": "|cff00ffffHuynh Đệ|r"}
+{"id": 232, "en": "|cff00ffffLight and Dark|r", "vi": "|cff00ffffÁnh Sáng và Bóng Tối|r"}
+{"id": 233, "en": "|cff00ffffDangerous Person|r", "vi": "|cff00ffffKẻ Nguy Hiểm|r"}
+{"id": 234, "en": "|cff00ffffTwin Kamui|r", "vi": "|cff00ffffSong Kamui|r"}
+{"id": 235, "en": "|cff00ffffLeaf and Root|r", "vi": "|cff00ffffLá và Rễ|r"}
+{"id": 236, "en": "|cff00ffffMessenger of Peace|r", "vi": "|cff00ffffSứ Giả Hòa Bình|r"}
+{"id": 237, "en": "|cff00ffffTensa Zangetsu|r", "vi": "|cff00ffffTensa Zangetsu|r"}
+{"id": 238, "en": "|cff00ffffUchiha|r", "vi": "|cff00ffffUchiha|r"}
+{"id": 239, "en": "|cff00ffffDestiny|r", "vi": "|cff00ffffĐịnh Mệnh|r"}
+{"id": 240, "en": "|cff00ffffRivals|r", "vi": "|cff00ffffĐối Thủ|r"}
+{"id": 241, "en": "|cff00ffffKage|r", "vi": "|cff00ffffKage|r"}
+{"id": 242, "en": "|cff00ffffNinja Art|r", "vi": "|cff00ffffNghệ Thuật Ninja|r"}
+{"id": 243, "en": "|cff00ffffBest Friends|r", "vi": "|cff00ffffBạn Thân|r"}
+{"id": 244, "en": "|cff00ffffKubikiribocho Wielder|r", "vi": "|cff00ffffNgười dùng Đoạn Đao|r"}
+{"id": 245, "en": "|cff00ffffAkatsuki|r", "vi": "|cff00ffffAkatsuki|r"}
+{"id": 246, "en": "|cff00ffffEye of the Moon Plan|r", "vi": "|cff00ffffKế Hoạch Nguyệt Nhãn|r"}
+{"id": 247, "en": "|cff00ffffLegendary Sannin|r", "vi": "|cff00ffffTam Nhẫn Konoha|r"}
+{"id": 248, "en": "|cff00ffffWarrior's Creed|r", "vi": "|cff00ffffNiềm Tin Võ Giả|r"}
+{"id": 249, "en": "|cff00ffffWill of Fire|r", "vi": "|cff00ffffÝ Chí Lửa|r"}
+{"id": 250, "en": "|cff00ffffBeast and Weirdo|r", "vi": "|cff00ffffQuái Thú và Dị Nhân|r"}
+{"id": 251, "en": "|cff00ffffGod and Angel|r", "vi": "|cff00ffffThần và Thiên Sứ|r"}
+{"id": 252, "en": "|cff00ffffReanimation Squad|r", "vi": "|cff00ffffĐội Uế Thổ Chuyển Sinh|r"}
+{"id": 253, "en": "|cff00ffffBonds|r", "vi": "|cff00ffffGắn Kết|r"}
+{"id": 254, "en": "|cff00ffffHero Father and Son|r", "vi": "|cff00ffffCha Con Anh Hùng|r"}
+{"id": 255, "en": "|cff00ffffSnake's Dance|r", "vi": "|cff00ffffVũ Điệu Rắn|r"}
+{"id": 256, "en": "|cff00ffffVillage of the Bloody Mist|r", "vi": "|cff00ffffLàng Sương Máu|r"}
+{"id": 257, "en": "|cff00ffffDemon and Snow|r", "vi": "|cff00ffffQuỷ và Tuyết|r"}
+{"id": 258, "en": "|cff00ffffHawk and Snake|r", "vi": "|cff00ffffƯng và Rắn|r"}
+{"id": 259, "en": "|cff00ffffTeam Taka|r", "vi": "|cff00ffffĐội Taka|r"}
+{"id": 260, "en": "|cff80ff80Wind Blade|r", "vi": "|cff80ff80Phong Nhận|r"}
+{"id": 261, "en": "|cff80ffffChakra Blade|r", "vi": "|cff80ffffĐao Chakra|r"}
+{"id": 262, "en": "|cffff0000Izanami|r", "vi": "|cffff0000Izanami|r"}
+{"id": 263, "en": "|cffff0000Slow|r", "vi": "|cffff0000Làm chậm|r"}
+{"id": 264, "en": "|cffff0000Kotoamatsukami|r", "vi": "|cffff0000Kotoamatsukami|r"}
+{"id": 265, "en": "|cffff0000Armor Shred|r", "vi": "|cffff0000Giảm giáp|r"}
+{"id": 266, "en": "|cffff0000Deadly Poison|r", "vi": "|cffff0000Kịch độc|r"}
+{"id": 267, "en": "|cffff0000Spores|r", "vi": "|cffff0000Bào tử|r"}
+{"id": 268, "en": "|cffff0000Perfect Freeze-Frozen|r", "vi": "|cffff0000Đóng Băng Hoàn Hảo-Đóng băng|r"}
+{"id": 269, "en": "|cffff0000Genjutsu World|r", "vi": "|cffff0000Thế Giới Ảo Thuật|r"}
+{"id": 270, "en": "|cffff0000Weaken|r", "vi": "|cffff0000Suy yếu|r"}
+{"id": 271, "en": "|cffff0000Tsukuyomi|r", "vi": "|cffff0000Tsukuyomi|r"}
+{"id": 272, "en": "|cffff0000Phantom Sound Chains|r", "vi": "|cffff0000Mộng Ảo Âm Tỏa|r"}
+{"id": 273, "en": "|cffff0000Poison Mist|r", "vi": "|cffff0000Sương độc|r"}
+{"id": 274, "en": "|cffff0000Swamp Slow|r", "vi": "|cffff0000Đầm lầy làm chậm|r"}
+{"id": 275, "en": "|cffff0000Armor Break|r", "vi": "|cffff0000Phá giáp|r"}
+{"id": 276, "en": "|cffff0000Armor Break Aura|r", "vi": "|cffff0000Hào quang Phá giáp|r"}
+{"id": 277, "en": "|cffff0000Ethereal S|r", "vi": "|cffff0000Hư Thể S|r"}
+{"id": 278, "en": "|cffff0000Ethereal|r", "vi": "|cffff0000Hư Thể|r"}
+{"id": 279, "en": "|cffff0000Curse.Bloodletting|r", "vi": "|cffff0000Nguyền rủa.Lấy máu|r"}
+{"id": 280, "en": "|cffff0000Limited Tsukuyomi|r", "vi": "|cffff0000Tsukuyomi Giới Hạn|r"}
+{"id": 281, "en": "|cffff0000Blood Sacrifice|r", "vi": "|cffff0000Huyết Tế|r"}
+{"id": 282, "en": "|cffff0000Kirin|r", "vi": "|cffff0000Kirin|r"}
+{"id": 283, "en": "|cffff0000Clay Invasion|r", "vi": "|cffff0000Đất Sét Xâm Nhập|r"}
+{"id": 284, "en": "|cffff0000Black Flames|r", "vi": "|cffff0000Hắc Viêm|r"}
+{"id": 285, "en": "|cffff3e3eSage Staff|r-Yang", "vi": "|cffff3e3eTiên Trượng|r-Dương"}
+{"id": 286, "en": "|cffff3e3eSage Staff|r-Yin", "vi": "|cffff3e3eTiên Trượng|r-Âm"}
+{"id": 287, "en": "|cffff8040Samurai's Creed|r", "vi": "|cffff8040Niềm Tin Samurai|r"}
+{"id": 288, "en": "|cffff80ffCreation Rebirth|r", "vi": "|cffff80ffSáng Tạo Tái Sinh|r"}
+{"id": 289, "en": "|cffffff00Gold Income|r", "vi": "|cffffff00Thu nhập Vàng|r"}
+{"id": 290, "en": "Sage Clone", "vi": "Phân thân Tiên thuật"}
+{"id": 291, "en": "Senjutsu Shield", "vi": "Khiên Tiên thuật"}
+{"id": 292, "en": "Ritual", "vi": "Nghi thức"}
+{"id": 293, "en": "Izanagi.Illusion", "vi": "Izanagi.Ảo"}
+{"id": 294, "en": "Puppet Repair", "vi": "Sửa Con Rối"}
+{"id": 295, "en": "Yasaka Magatama Guard", "vi": "Yasaka Magatama Hộ Thể"}
+{"id": 296, "en": "Eight Gates", "vi": "Bát Môn Độn Giáp"}
+{"id": 297, "en": "Eight Gates Formation", "vi": "Trận Bát Môn Độn Giáp"}
+{"id": 298, "en": "Six Paths of Pain", "vi": "Lục Đạo Pain"}
+{"id": 299, "en": "Regeneration", "vi": "Tái sinh"}
+{"id": 300, "en": "Regen Item", "vi": "Vật phẩm Hồi phục"}
+{"id": 301, "en": "Sharingan", "vi": "Sharingan"}
+{"id": 302, "en": "Frozen", "vi": "Đóng băng"}
+{"id": 303, "en": "Ice Mirror Defense", "vi": "Phòng thủ Băng Kính"}
+{"id": 304, "en": "Cold-Blooded Pursuit", "vi": "Truy Mệnh Lạnh Lùng"}
+{"id": 305, "en": "Purification Potion", "vi": "Thuốc Thanh Tẩy"}
+{"id": 306, "en": "Phoenix Flame", "vi": "Lửa Phượng Hoàng"}
+{"id": 307, "en": "Stun", "vi": "Choáng"}
+{"id": 308, "en": "Impale", "vi": "Đâm xuyên"}
+{"id": 309, "en": "Bankai", "vi": "Bankai"}
+{"id": 310, "en": "Transform", "vi": "Biến thân"}
+{"id": 311, "en": "Lifesteal", "vi": "Hút máu"}
+{"id": 312, "en": "Dance of the Larch", "vi": "Đường Tùng Chi Vũ"}
+{"id": 313, "en": "Great Flame Formation", "vi": "Đại Viêm Trận"}
+{"id": 314, "en": "Curse Mark of Heaven", "vi": "Ấn chú Thiên"}
+{"id": 315, "en": "Amaterasu", "vi": "Amaterasu"}
+{"id": 316, "en": "Amaterasu Burn", "vi": "Amaterasu Thiêu Đốt"}
+{"id": 317, "en": "Deity Descent", "vi": "Thiên Thần Giáng Thế"}
+{"id": 318, "en": "Guard", "vi": "Canh gác"}
+{"id": 319, "en": "Perfect Freeze-Damage Immune", "vi": "Đóng Băng Hoàn Hảo-Miễn sát thương"}
+{"id": 320, "en": "Perfect Freeze-Invulnerable", "vi": "Đóng Băng Hoàn Hảo-Vô địch"}
+{"id": 321, "en": "Seal", "vi": "Phong ấn"}
+{"id": 322, "en": "Fuinjutsu Absorption Seal", "vi": "Phong Thuật Hấp Ấn"}
+{"id": 323, "en": "Spiderling", "vi": "Nhện con"}
+{"id": 324, "en": "Dust Shadow", "vi": "Bóng Bụi"}
+{"id": 325, "en": "Petrify", "vi": "Hóa Đá"}
+{"id": 326, "en": "Lava Orb-Armor Reduction", "vi": "Ngọc Dung Nham-Giảm giáp"}
+{"id": 327, "en": "Rock Puppet", "vi": "Con Rối Đá"}
+{"id": 328, "en": "Rock Statue Guard", "vi": "Ma Tượng Đá Hộ Vệ"}
+{"id": 329, "en": "Rock Statue Attack", "vi": "Ma Tượng Đá Tấn Công"}
+{"id": 330, "en": "Interference", "vi": "Gây nhiễu"}
+{"id": 331, "en": "Genjutsu", "vi": "Ảo thuật"}
+{"id": 332, "en": "Genjutsu Attack", "vi": "Tấn công Ảo thuật"}
+{"id": 333, "en": "Shikigami Jutsu", "vi": "Thuật Shikigami"}
+{"id": 334, "en": "Shikigami Jutsu.Armor Shred", "vi": "Thuật Shikigami.Giảm giáp"}
+{"id": 335, "en": "Glare", "vi": "Ánh sáng chói"}
+{"id": 336, "en": "Shadow", "vi": "Bóng"}
+{"id": 337, "en": "Recovery", "vi": "Hồi phục"}
+{"id": 338, "en": "War Roar", "vi": "Chiến Hống"}
+{"id": 339, "en": "Parry", "vi": "Đỡ đòn"}
+{"id": 340, "en": "Bind", "vi": "Trói buộc"}
+{"id": 341, "en": "Mystical Palm Technique", "vi": "Chưởng Tiên Thuật"}
+{"id": 342, "en": "Infinite Tsukuyomi", "vi": "Tsukuyomi Vô Hạn"}
+{"id": 343, "en": "Clear Mirror", "vi": "Minh Kính"}
+{"id": 344, "en": "Tsukuyomi", "vi": "Tsukuyomi"}
+{"id": 345, "en": "Leaf Great Whirlwind", "vi": "Mộc Diệp Đại Toàn Phong"}
+{"id": 346, "en": "Konoha Swordsmanship", "vi": "Kiếm thuật Konoha"}
+{"id": 347, "en": "Wood Release: Wood Locking Wall", "vi": "Mộc Độn: Mộc Đĩnh Bích"}
+{"id": 348, "en": "Chakra Blade-Attack", "vi": "Đao Chakra-Tấn công"}
+{"id": 349, "en": "Chakra Disruption", "vi": "Nhiễu Chakra"}
+{"id": 350, "en": "Chakra Fruit-Regen", "vi": "Quả Chakra-Tái sinh"}
+{"id": 351, "en": "Chakra Mode", "vi": "Chế độ Chakra"}
+{"id": 352, "en": "Roots", "vi": "Rễ cây"}
+{"id": 353, "en": "Root Bind", "vi": "Rễ Cây Trói Buộc"}
+{"id": 354, "en": "Entangling Roots", "vi": "Rễ Cây Quấn"}
+{"id": 355, "en": "Barkskin", "vi": "Vỏ cây"}
+{"id": 356, "en": "Cripple", "vi": "Tàn phế"}
+{"id": 357, "en": "Poison", "vi": "Độc"}
+{"id": 358, "en": "Venom", "vi": "Nọc độc"}
+{"id": 359, "en": "Poison Web", "vi": "Lưới độc"}
+{"id": 360, "en": "Poison Needles", "vi": "Kim độc"}
+{"id": 361, "en": "Water Clone", "vi": "Thủy Phân Thân"}
+{"id": 362, "en": "Hydrification", "vi": "Thủy Hóa"}
+{"id": 363, "en": "Water Prison Wall", "vi": "Thủy Lao Bích"}
+{"id": 364, "en": "Water Release: Water Curtain", "vi": "Thủy Độn: Thủy Mạc Trướng"}
+{"id": 365, "en": "Water Release: Water Formation Wall", "vi": "Thủy Độn: Thủy Trận Bích"}
+{"id": 366, "en": "Water Release: Exploding Water Colliding Wave", "vi": "Thủy Độn: Bạo Thủy Xung Ba"}
+{"id": 367, "en": "Water Release Boost", "vi": "Cường hóa Thủy Độn"}
+{"id": 368, "en": "Iron Sand Defense", "vi": "Phòng thủ Sa Thiết"}
+{"id": 369, "en": "Oil Clone", "vi": "Phân thân Dầu"}
+{"id": 370, "en": "Invigorate", "vi": "Hoạt Huyết"}
+{"id": 371, "en": "Invigorate Aura", "vi": "Hào quang Hoạt Huyết"}
+{"id": 372, "en": "Ocean", "vi": "Đại Dương"}
+{"id": 373, "en": "Deep Sea Leviathan", "vi": "Cự Thú Biển Sâu"}
+{"id": 374, "en": "Stealth", "vi": "Tiềm Ẩn"}
+{"id": 375, "en": "Fire Phoenix", "vi": "Hỏa Phượng Hoàng"}
+{"id": 376, "en": "Breath of Fire", "vi": "Hơi Thở Lửa"}
+{"id": 377, "en": "Ignite", "vi": "Đốt cháy"}
+{"id": 378, "en": "Flare (Effect)", "vi": "Pháo sáng (Hiệu ứng)"}
+{"id": 379, "en": "Molten Armor", "vi": "Giáp Dung Nham"}
+{"id": 380, "en": "Explosion Timer", "vi": "Thời gian phát nổ"}
+{"id": 381, "en": "Berserk", "vi": "Cuồng bạo"}
+{"id": 382, "en": "Calamity Tachi (Damage Up)", "vi": "Thái Đao Tai Họa (Tăng sát thương)"}
+{"id": 383, "en": "Emergency Recovery", "vi": "Hồi phục Khẩn cấp"}
+{"id": 384, "en": "Paper Shuttle", "vi": "Xuyên Qua Giấy"}
+{"id": 385, "en": "Rashomon Defense", "vi": "Phòng thủ Rashomon"}
+{"id": 386, "en": "Wings", "vi": "Đôi Cánh"}
+{"id": 387, "en": "Corrosive Spit", "vi": "Phun Ăn Mòn"}
+{"id": 388, "en": "Force of Nature", "vi": "Sức Mạnh Tự Nhiên"}
+{"id": 389, "en": "Lethal Poison", "vi": "Kịch Độc Chí Mạng"}
+{"id": 390, "en": "Granite-Damage Reduction", "vi": "Đá Hoa Cương-Giảm sát thương"}
+{"id": 391, "en": "Mount Huaguo-Skill Boost", "vi": "Hoa Quả Sơn-Tăng kỹ năng"}
+{"id": 392, "en": "Flower Tree Pollen", "vi": "Phấn Hoa Thụ"}
+{"id": 393, "en": "Steam Boost", "vi": "Cường hóa Hơi Nước"}
+{"id": 394, "en": "Hollowfication", "vi": "Hư hóa"}
+{"id": 395, "en": "Croaking Genjutsu", "vi": "Ảo thuật Tiếng Ếch"}
+{"id": 396, "en": "Web", "vi": "Mạng nhện"}
+{"id": 397, "en": "Toad Oil", "vi": "Dầu Cóc"}
+{"id": 398, "en": "Mirage Clam-Genjutsu", "vi": "Thận-Ảo thuật"}
+{"id": 399, "en": "In Mirage Clam Range", "vi": "Trong phạm vi Thận"}
+{"id": 400, "en": "Slowed", "vi": "Bị làm chậm"}
+{"id": 401, "en": "Stunned", "vi": "Bị choáng"}
+{"id": 402, "en": "Detected", "vi": "Bị phát hiện"}
+{"id": 403, "en": "Kotodama Severance", "vi": "Ngôn Linh Trảm Đoạn"}
+{"id": 404, "en": "Crimson Shield", "vi": "Khiên Đỏ"}
+{"id": 405, "en": "Super Added Weight Rock Jutsu", "vi": "Thuật Siêu Gia Trọng Nham"}
+{"id": 406, "en": "Super Entangle", "vi": "Siêu Quấn Trói"}
+{"id": 407, "en": "Super Light Weight Rock Jutsu", "vi": "Thuật Siêu Khinh Trọng Nham"}
+{"id": 408, "en": "Rinnegan", "vi": "Rinnegan"}
+{"id": 409, "en": "Haste", "vi": "Tăng tốc"}
+{"id": 410, "en": "Reverse.Four Symbols Seal", "vi": "Lý.Tứ Tượng Phong Ấn"}
+{"id": 411, "en": "Beast Spirit", "vi": "U Hồn Dã Thú"}
+{"id": 412, "en": "Gold Dust Wall", "vi": "Kim Sa Hộ Bích"}
+{"id": 413, "en": "Gold Dust Bind", "vi": "Kim Sa Trói Buộc"}
+{"id": 414, "en": "Gold Dust Gathering", "vi": "Kim Sa Tụ Tập"}
+{"id": 415, "en": "Target Locked", "vi": "Khóa mục tiêu"}
+{"id": 416, "en": "Defense Aura", "vi": "Hào quang Phòng thủ"}
+{"id": 417, "en": "Yin Seal: Release", "vi": "Âm Phong Ấn: Giải"}
+{"id": 418, "en": "Lightning-Paralysis", "vi": "Sấm sét-Tê liệt"}
+{"id": 419, "en": "Wrath of the Thunder God", "vi": "Cơn Thịnh Nộ Lôi Thần"}
+{"id": 420, "en": "Lightning Release: Reverse Willow", "vi": "Lôi Độn: Nghịch Dương"}
+{"id": 421, "en": "Lightning Release Chakra Max", "vi": "Lôi Độn Chakra Tối Đa"}
+{"id": 422, "en": "Thunder Clap", "vi": "Lôi Kích"}
+{"id": 423, "en": "Mist", "vi": "Sương mù"}
+{"id": 424, "en": "Frost Aura", "vi": "Hào quang Băng Giá"}
+{"id": 425, "en": "Super Armor", "vi": "Bá Thể"}
+{"id": 426, "en": "Storm Bolt", "vi": "Búa Bão"}
+{"id": 427, "en": "Bone Spike", "vi": "Gai Xương"}
+{"id": 428, "en": "Demon Moon Soul Slash", "vi": "Quỷ Nguyệt Diệt Hồn Trảm"}
+{"id": 429, "en": "Chakra Regen Aura", "vi": "Hào quang Hồi Chakra"}
+{"id": 430, "en": "Scale Powder Attack", "vi": "Tấn công Phấn Vảy"}
+{"id": 431, "en": "Scale Powder Paralysis", "vi": "Phấn Vảy Tê Liệt"}
+{"id": 432, "en": "Clay Doll", "vi": "Hình Nhân Đất Sét"}
+{"id": 433, "en": "Sage Staff-Yang", "vi": "Tiên Trượng-Dương"}
+{"id": 434, "en": "Sage Staff-Yin", "vi": "Tiên Trượng-Âm"}
+{"id": 435, "en": "Ritual-Self", "vi": "Nghi thức-Bản thân"}
+{"id": 436, "en": "Izanami", "vi": "Izanami"}
+{"id": 437, "en": "Creation Rebirth", "vi": "Sáng Tạo Tái Sinh"}
+{"id": 438, "en": "Kotoamatsukami", "vi": "Kotoamatsukami"}
+{"id": 439, "en": "Armor Shred", "vi": "Giảm giáp"}
+{"id": 440, "en": "Deadly Poison", "vi": "Kịch độc"}
+{"id": 441, "en": "Curse Mark of Heaven{0}", "vi": "Ấn chú Thiên{0}"}
+{"id": 442, "en": "Spores", "vi": "Bào tử"}
+{"id": 443, "en": "Perfect Freeze-Frozen", "vi": "Đóng Băng Hoàn Hảo-Đóng băng"}
+{"id": 444, "en": "Tailed Beast Sage Orb", "vi": "Tiên Ngọc Vĩ Thú"}
+{"id": 445, "en": "Genjutsu.Tsukuyomi", "vi": "Ảo thuật.Tsukuyomi"}
+{"id": 446, "en": "Tsukuyomi.Armor Reduction", "vi": "Tsukuyomi.Giảm giáp"}
+{"id": 447, "en": "Chakra Blade", "vi": "Đao Chakra"}
+{"id": 448, "en": "Phantom Sound Chains", "vi": "Mộng Ảo Âm Tỏa"}
+{"id": 449, "en": "Samurai's Creed", "vi": "Niềm Tin Samurai"}
+{"id": 450, "en": "Venom (Effect)", "vi": "Nọc độc (Hiệu ứng)"}
+{"id": 451, "en": "Poison Needles (Effect)", "vi": "Kim độc (Hiệu ứng)"}
+{"id": 452, "en": "Poison Mist", "vi": "Sương độc"}
+{"id": 453, "en": "Stone Mask-Defense Shred", "vi": "Mặt Nạ Quỷ Đá-Giảm phòng thủ"}
+{"id": 454, "en": "Stone Mask-Life", "vi": "Mặt Nạ Quỷ Đá-Sinh mệnh"}
+{"id": 455, "en": "Armor Break", "vi": "Phá giáp"}
+{"id": 456, "en": "Aerial Shackles (Caster)", "vi": "Xiềng Xích Trên Không (Người thi triển)"}
+{"id": 457, "en": "Curse.Bloodletting", "vi": "Nguyền rủa.Lấy máu"}
+{"id": 458, "en": "Wind Blade", "vi": "Phong Nhận"}
+{"id": 459, "en": "Kirin", "vi": "Kirin"}
+{"id": 460, "en": "Black Flames", "vi": "Hắc Viêm"}
+{"id": 461, "en": "({0}P)", "vi": "({0} người)"}
+{"id": 462, "en": "(Frozen)", "vi": "(Đóng băng)"}
+{"id": 463, "en": "(Ice Kill)", "vi": "(Băng sát)"}
+{"id": 464, "en": "(Attack)", "vi": "(Tấn công)"}
+{"id": 465, "en": "(Hostile)", "vi": "(Thù địch)"}
+{"id": 466, "en": "(Blood Thorn)", "vi": "(Gai Máu)"}
+{"id": 467, "en": "(Speed)", "vi": "(Tốc độ)"}
+{"id": 468, "en": "Iai Slash", "vi": "Trảm Iai"}
+{"id": 469, "en": "Tier 1 Base", "vi": "Căn cứ Cấp 1"}
+{"id": 470, "en": "Tier 3 Base", "vi": "Căn cứ Cấp 3"}
+{"id": 471, "en": "Tier 2 Base", "vi": "Căn cứ Cấp 2"}
+{"id": 472, "en": "Altar", "vi": "Tế đàn"}

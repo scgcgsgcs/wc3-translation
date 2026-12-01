@@ -1,0 +1,273 @@
+{"id": 0, "en": "|cffffcc00Level {0}|r - Increases move speed by -{1}% and attack speed by -{2}%.", "vi": "|cffffcc00Cấp {0}|r - Tăng -{1}% tốc độ di chuyển và -{2}% tốc độ đánh."}
+{"id": 1, "en": "|cffffcc00Level {0}|r - Increases move speed by {1}% and attack speed by {2}%.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1}% tốc độ di chuyển và {2}% tốc độ đánh."}
+{"id": 2, "en": "|cffffcc00Level {0}|r - Attack reduced by {1}%.", "vi": "|cffffcc00Cấp {0}|r - Giảm {1}% tấn công."}
+{"id": 3, "en": "|cffffcc00Level {0}|r - Each point of mana absorbs {1} damage.", "vi": "|cffffcc00Cấp {0}|r - Mỗi điểm năng lượng hấp thụ {1} sát thương."}
+{"id": 4, "en": "|cffffcc00Level {0}|r - Drains {1} per second.", "vi": "|cffffcc00Cấp {0}|r - Hút {1} điểm mỗi giây."}
+{"id": 5, "en": "|cffffcc00Level {0}|r -{1}% chance to evade attacks, {2}x normal attack bonus damage.", "vi": "|cffffcc00Cấp {0}|r -{1}% cơ hội né đòn, sát thương thêm gấp {2} lần đòn thường."}
+{"id": 6, "en": "|cffffcc00Level {0}|r -{1}% chance, {2}x normal attack damage.", "vi": "|cffffcc00Cấp {0}|r -{1}% cơ hội, sát thương gấp {2} lần đòn thường."}
+{"id": 7, "en": "|cffffcc00Level {0}|r -{1} attacks, each dealing {2} damage.", "vi": "|cffffcc00Cấp {0}|r -{1} đòn, mỗi đòn gây {2} sát thương."}
+{"id": 8, "en": "|cffffcc00Level {0}|r -{1} normal damage, {2} nova damage.", "vi": "|cffffcc00Cấp {0}|r -{1} sát thương thường, {2} sát thương vụ nổ."}
+{"id": 9, "en": "|cffffcc00Level {0}|r -{1} HP, {2}-{3} attack damage, with Critical Strike and Invisibility.", "vi": "|cffffcc00Cấp {0}|r -{1} máu, {2}-{3} sát thương đánh, có Chí mạng và Tàng hình."}
+{"id": 10, "en": "|cffffcc00Level {0}|r -{1} HP, {2}-{3} attack damage, with Critical Strike.", "vi": "|cffffcc00Cấp {0}|r -{1} máu, {2}-{3} sát thương đánh, có Chí mạng."}
+{"id": 11, "en": "|cffffcc00Level {0}|r -{1} HP, {2}-{3} attack damage.", "vi": "|cffffcc00Cấp {0}|r -{1} máu, {2}-{3} sát thương đánh."}
+{"id": 12, "en": "|cffffcc00Level {0}|r -Lasts {1} sec, {2} damage per second, then moderate damage over the next {3} sec.", "vi": "|cffffcc00Cấp {0}|r -Kéo dài {1} giây, {2} sát thương mỗi giây, sau đó gây sát thương vừa trong {3} giây tiếp theo."}
+{"id": 13, "en": "|cffffcc00Level {0}|r -Lasts {1} sec, {2} damage per second, then very slight damage over the next {3} sec.", "vi": "|cffffcc00Cấp {0}|r -Kéo dài {1} giây, {2} sát thương mỗi giây, sau đó gây sát thương rất nhẹ trong {3} giây tiếp theo."}
+{"id": 14, "en": "|cffffcc00Level {0}|r -Lasts {1} sec, {2} damage per second, then slight damage over the next {3} sec.", "vi": "|cffffcc00Cấp {0}|r -Kéo dài {1} giây, {2} sát thương mỗi giây, sau đó gây sát thương nhẹ trong {3} giây tiếp theo."}
+{"id": 15, "en": "|cffffcc00Level {0}|r -Each point of mana absorbs {1} damage.", "vi": "|cffffcc00Cấp {0}|r -Mỗi điểm năng lượng hấp thụ {1} sát thương."}
+{"id": 16, "en": "|cffffcc00Level {0}|r -Moderately increases mana regen of nearby allies.", "vi": "|cffffcc00Cấp {0}|r -Tăng vừa tốc độ hồi năng lượng cho đồng minh xung quanh."}
+{"id": 17, "en": "|cffffcc00Level {0}|r -Slightly increases mana regen of nearby allies.", "vi": "|cffffcc00Cấp {0}|r -Tăng nhẹ tốc độ hồi năng lượng cho đồng minh xung quanh."}
+{"id": 18, "en": "|cffffcc00Level {0}|r -Greatly increases mana regen of nearby allies.", "vi": "|cffffcc00Cấp {0}|r -Tăng mạnh tốc độ hồi năng lượng cho đồng minh xung quanh."}
+{"id": 19, "en": "|cffffcc00Level {0}|r - {1}% move speed slow, {2}% miss chance.", "vi": "|cffffcc00Cấp {0}|r - Giảm {1}% tốc độ di chuyển, {2}% tỉ lệ đánh trượt."}
+{"id": 20, "en": "|cffffcc00Can attack ground and air units.|r", "vi": "|cffffcc00Có thể tấn công mục tiêu mặt đất và trên không.|r"}
+{"id": 21, "en": "|cffffff00Requires more than one enemy|r", "vi": "|cffffff00Cần có nhiều hơn một kẻ địch|r"}
+{"id": 22, "en": "|r|cff00ffffClone Stats:|r Deals ({0}*skill level)% damage, takes ({1}-{2}*skill level)x damage", "vi": "|r|cff00ffffChỉ số phân thân:|r Gây ({0}*cấp kỹ năng)% sát thương, nhận ({1}-{2}*cấp kỹ năng) lần sát thương"}
+{"id": 23, "en": "|r|cff00ffffAttack Damage:|r 50/{0}/{1}/{2}/{3}", "vi": "|r|cff00ffffSát thương đánh:|r 50/{0}/{1}/{2}/{3}"}
+{"id": 24, "en": "|r|cff00ffffEffect 2:|r When attacked, {0}/{1}/{2}% chance to release Poison Mist, slowing enemies in {3} range by {4}% and dealing {5}*Jutsu over time (|cffff3333ninjutsu damage|r)", "vi": "|r|cff00ffffHiệu ứng 2:|r Khi bị tấn công, {0}/{1}/{2}% cơ hội phóng Sương độc, làm chậm {4}% kẻ địch trong phạm vi {3} và gây liên tục {5}*Thuật (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 25, "en": "|r|cff00ffffEffect:|r Damaging a target has a ({0}+{1}*skill level)% chance to deal ({2}*skill level+{3}*Jutsu) damage (|cffff3333ninjutsu damage|r), reducing the target's damage dealt by {4}% and giving {5}% attack miss. Lasts {6} sec.", "vi": "|r|cff00ffffHiệu ứng:|r Khi gây sát thương, ({0}+{1}*cấp kỹ năng)% cơ hội gây ({2}*cấp kỹ năng+{3}*Thuật) sát thương (|cffff3333sát thương nhẫn thuật|r), giảm {4}% sát thương gây ra và {5}% đánh trượt cho mục tiêu. Kéo dài {6} giây."}
+{"id": 26, "en": "|r|cff00ffffCast Type:|r Point AoE  |cffff3333chaos damage|r", "vi": "|r|cff00ffffKiểu thi triển:|r Vùng chỉ định  |cffff3333sát thương hỗn loạn|r"}
+{"id": 27, "en": "|r|cff00ffffCast Type:|r Self", "vi": "|r|cff00ffffKiểu thi triển:|r Bản thân"}
+{"id": 28, "en": "|r|cff00ffffCast Type:|r Self/Point AoE  |cffff3333chaos damage|r", "vi": "|r|cff00ffffKiểu thi triển:|r Bản thân/Vùng chỉ định  |cffff3333sát thương hỗn loạn|r"}
+{"id": 29, "en": "|r|cff00ffffCast Type:|r Self AoE |cffff3333chaos damage|r", "vi": "|r|cff00ffffKiểu thi triển:|r Vùng quanh bản thân |cffff3333sát thương hỗn loạn|r"}
+{"id": 30, "en": "|r|cff00ffffCast Range:|r150", "vi": "|r|cff00ffffTầm thi triển:|r150"}
+{"id": 31, "en": "|r|cff00ffffCast Range:|r500", "vi": "|r|cff00ffffTầm thi triển:|r500"}
+{"id": 32, "en": "|r|cff00ffffCast Range:|r600", "vi": "|r|cff00ffffTầm thi triển:|r600"}
+{"id": 33, "en": "|r|cff00ffffCast Range:|r700", "vi": "|r|cff00ffffTầm thi triển:|r700"}
+{"id": 34, "en": "|r|cff00ffffSpecial Effect:|r Reduces enemy move speed by {0}%", "vi": "|r|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}% tốc độ di chuyển của kẻ địch"}
+{"id": 35, "en": "|r|cff00ffffHP Bonus:|r300*skill level", "vi": "|r|cff00ffffMáu cộng thêm:|r300*cấp kỹ năng"}
+{"id": 36, "en": "|r|cff00ffffHP Bonus:|r3000/{0}/{1}", "vi": "|r|cff00ffffMáu cộng thêm:|r3000/{0}/{1}"}
+{"id": 37, "en": "|r|cff00ffffWhite Zetsu Damage:|r50*skill level", "vi": "|r|cff00ffffSát thương Zetsu Trắng:|r50*cấp kỹ năng"}
+{"id": 38, "en": "|r|cff00ffffMagic Damage Reduction:|r({0}*skill level)%", "vi": "|r|cff00ffffGiảm sát thương phép:|r({0}*cấp kỹ năng)%"}
+{"id": 39, "en": "|r|cff80ffffUse on self to move to the nearest mark|r", "vi": "|r|cff80ffffDùng lên bản thân để dịch chuyển tới dấu gần nhất|r"}
+{"id": 40, "en": "|r|cff80ffffSkill level rises at hero level {0}|r", "vi": "|r|cff80ffffCấp kỹ năng tăng khi nhân vật đạt cấp {0}|r"}
+{"id": 41, "en": "|r|cff80ffffScales with hero level|r", "vi": "|r|cff80ffffTăng theo cấp nhân vật|r"}
+{"id": 42, "en": "|r|cffd56a00Effect 1:|r|cffffae5eGrants {0} HP regen, reduces physical damage by {1}% and magic damage by {2}%, negates {3}% of damage taken, increases damage dealt by {4}%|r", "vi": "|r|cffd56a00Hiệu ứng 1:|r|cffffae5eTăng {0} hồi máu, giảm {1}% sát thương vật lý và {2}% sát thương phép, triệt tiêu {3}% sát thương nhận vào, tăng {4}% sát thương gây ra|r"}
+{"id": 43, "en": "The Rinnegan, foremost of the Three Great Dojutsu; attacks have a chance to unleash a dojutsu strike!", "vi": "Rinnegan, đứng đầu Tam Đại Đồng Thuật, khi tấn công có cơ hội tung đòn đồng thuật!"}
+{"id": 44, "en": "Go! Kurama~", "vi": "Lên nào! Kurama~"}
+{"id": 45, "en": "Fuses with the great sword Samehada, transforming into a fishman", "vi": "Hợp thể với đại đao Samehada, biến thành người cá"}
+{"id": 46, "en": "Full chuunibyou mode", "vi": "Chế độ trung nhị bật hết cỡ"}
+{"id": 47, "en": "Grants nearby allies bonus armor.", "vi": "Tăng thêm giáp cho đồng minh xung quanh."}
+{"id": 48, "en": "A colossal mass of chaos that devours all Five Natures and Yin-Yang alike, hiding the power to return the world to nothingness!!", "vi": "Khối hỗn mang khổng lồ nuốt chửng mọi tính chất Ngũ Hành và Âm Dương, ẩn chứa sức mạnh đưa thế giới về hư vô!!"}
+{"id": 49, "en": "Fires ultra-dense needles from the puppet's mouth.|cffff3333", "vi": "Bắn kim dày đặc từ miệng con rối.|cffff3333"}
+{"id": 50, "en": "Summons Black Flames from the Sharingan and controls them to burn enemies.", "vi": "Triệu hồi Hắc Viêm từ Sharingan và điều khiển để thiêu đốt kẻ địch."}
+{"id": 51, "en": "Releases branch-like purple lightning from both hands to strike enemies.", "vi": "Phóng tia sét tím như cành cây từ hai tay tấn công kẻ địch."}
+{"id": 52, "en": "Spits a straight Wind Blade from the mouth to slice the target", "vi": "Phun một Phong Nhận thẳng từ miệng chém mục tiêu"}
+{"id": 53, "en": "Spits lava balls from the mouth; many can be spat at once for a huge area of effect.", "vi": "Phun cầu dung nham từ miệng, có thể phun nhiều quả cùng lúc, phạm vi cực lớn."}
+{"id": 54, "en": "Spits a powerful Wind Release from the mouth.", "vi": "Phun Phong Độn cực mạnh từ miệng."}
+{"id": 55, "en": "Breathes an enormous fireball; a high-level Fire Release Ninjutsu strong enough to evaporate a pond in an instant.", "vi": "Phun quả cầu lửa cực mạnh từ miệng, Nhẫn thuật Hỏa Độn cao cấp, đủ sức làm bốc hơi cả ao nước trong nháy mắt."}
+{"id": 56, "en": "Violently spews a wave-like wall of water from the mouth, blocking all enemy attacks!", "vi": "Phun mạnh bức tường nước như sóng biển từ miệng, chặn mọi đòn tấn công của địch!"}
+{"id": 57, "en": "Grows a pair of Seven-Tails wings from the back.", "vi": "Mọc một đôi cánh Thất Vĩ sau lưng."}
+{"id": 58, "en": "Grows a pair of Seven-Tails wings from the back, enabling flight.", "vi": "Mọc một đôi cánh Thất Vĩ sau lưng, có thể bay."}
+{"id": 59, "en": "A 'laser' spat from the mouth: a chakra beam like the Water Release water gun, with great power.", "vi": "'Tia laser' phun từ miệng, tia chakra giống Thủy Độn Thủy Thương, uy lực mạnh."}
+{"id": 60, "en": "Sharpened bones sprout from the ground one after another to attack enemies.", "vi": "Xương nhọn liên tục mọc lên từ mặt đất tấn công đối thủ."}
+{"id": 61, "en": "Entangling roots burst from the ground, pinning the target in place and dealing damage over time.", "vi": "Rễ cây quấn trói trồi lên từ mặt đất, giữ chặt mục tiêu và gây sát thương liên tục."}
+{"id": 62, "en": "Burrows underground to the target point and hurls many explosive bombs all around.", "vi": "Đào xuyên lòng đất tới điểm chỉ định, ném rất nhiều bom nổ ra xung quanh."}
+{"id": 63, "en": "Fires bones from the palm; anyone pierced crumbles away like a reanimated body", "vi": "Bắn xương từ lòng bàn tay, ai bị đâm trúng sẽ dần sụp đổ như kẻ Uế Thổ Chuyển Sinh"}
+{"id": 64, "en": "Fires rockets from the arm, with great power.", "vi": "Bắn tên lửa từ cánh tay, uy lực cực lớn."}
+{"id": 65, "en": "Launches a flying kick straight at the enemy's front.|cffff3333", "vi": "Tung cú đá bay thẳng vào chính diện kẻ địch.|cffff3333"}
+{"id": 66, "en": "Grows forked branches beneath the enemy, then deals a powerful blow.", "vi": "Mọc chạc cây dưới chân kẻ địch, rồi giáng một đòn mạnh."}
+{"id": 67, "en": "Fires a canister of over a dozen poison needles from Hiruko's left arm, spraying senbon in all directions for full-coverage fire.|cffff3333", "vi": "Bắn ống chứa hơn chục kim độc từ tay trái Hiruko, ống phun kim senbon tứ phía để bắn toàn diện.|cffff3333"}
+{"id": 68, "en": "The giant serpent on the body spews poison gas.", "vi": "Con mãng xà trên người phun khí độc."}
+{"id": 69, "en": "Fires a bullet-like liquid from the fingertip to pierce enemies", "vi": "Bắn chất lỏng như đạn từ đầu ngón trỏ xuyên thủng kẻ địch"}
+{"id": 70, "en": "Traps a target under genjutsu inside a genjutsu barrier, immobilizing it.", "vi": "Nhốt mục tiêu trúng ảo thuật vào kết giới ảo thuật, khiến nó không thể cử động."}
+{"id": 71, "en": "Uses the power of the Six Paths to call down several sky-blotting meteors.", "vi": "Dùng sức mạnh Lục Đạo triệu hồi nhiều thiên thạch che trời rơi xuống."}
+{"id": 72, "en": "Uses the right eye to cast an offensive genjutsu like 'Tsukuyomi', dragging the enemy's mind into an illusion space under total control, dealing massive damage and instantly turning the enemy's mind to dust.", "vi": "Dùng mắt phải thi triển ảo thuật tấn công giống 'Tsukuyomi', kéo tinh thần kẻ địch vào không gian ảo thuật do mình chi phối, gây sát thương cực lớn, nghiền nát tinh thần địch trong chớp mắt."}
+{"id": 73, "en": "Uses Fire Release on a short tachi to form a blade of flame.", "vi": "Dùng Hỏa Độn lên đoản đao tạo lưỡi lửa tấn công."}
+{"id": 74, "en": "Unleashes rapid consecutive roundhouse kicks on the target.|cffff3333", "vi": "Tung liên hoàn cước xoay cực nhanh vào mục tiêu.|cffff3333"}
+{"id": 75, "en": "Uses chakra as propulsion to launch a forward impact punch.", "vi": "Dùng chakra làm động lực tung cú đấm xung kích về phía trước."}
+{"id": 76, "en": "Gathers a pool of water with chakra and attacks with a Giant Water Dragon Bullet, extremely powerful and lethal.", "vi": "Ngưng tụ vũng nước bằng chakra, dùng Đại Thủy Long Đạn tấn công kẻ địch, uy lực và sát thương cực cao."}
+{"id": 77, "en": "Water Clones formed with water as the medium; creates {0} clones.", "vi": "Thủy Phân Thân tạo từ nước, phân ra {0} phân thân."}
+{"id": 78, "en": "Water Clones formed with water as the medium; creates {0} clones. Higher skill level makes clones stronger", "vi": "Thủy Phân Thân tạo từ nước, phân ra {0} phân thân. Cấp kỹ năng càng cao phân thân càng mạnh"}
+{"id": 79, "en": "Raises a wall of water that protects the caster and damages nearby enemy units.", "vi": "Dựng tường nước bảo vệ người thi triển và gây sát thương lên đơn vị địch xung quanh."}
+{"id": 80, "en": "At the cost of life, continuously restores allies' HP!", "vi": "Lấy sinh mạng làm cái giá, liên tục hồi máu cho đồng minh!"}
+{"id": 81, "en": "Combines Body Flicker with Sword Leap Flame to fire three flame shockwaves in an instant at range.", "vi": "Kết hợp Thuấn Thân với Kiếm Dược Viêm, tung liền ba sóng xung kích lửa tấn công tầm xa."}
+{"id": 82, "en": "A multi-hit combo of precise, supple taijutsu.", "vi": "Chuỗi đòn liên tiếp bằng thể thuật chính xác và mềm mại."}
+{"id": 83, "en": "Uses own body as the medium to summon the ancient demon, Yamata no Orochi.", "vi": "Lấy bản thân làm môi giới, triệu hồi yêu vật thượng cổ Bát Kỳ Đại Xà."}
+{"id": 84, "en": "At the cost of one's own soul, summons the Death God to pull out the opponent's soul and seal it.", "vi": "Lấy linh hồn mình làm cái giá, triệu hồi Tử Thần rút linh hồn đối thủ và phong ấn."}
+{"id": 85, "en": "A chain of attacks combining graceful, wasteless taijutsu with bones.", "vi": "Chuỗi đòn kết hợp thể thuật nhẹ nhàng không thừa động tác với xương."}
+{"id": 86, "en": "A giant dragon flame unleashed in Susanoo form.", "vi": "Long hỏa khổng lồ thi triển trong trạng thái Susanoo."}
+{"id": 87, "en": "Knocks enemies back with a high-speed spinning kick.|cffff3333", "vi": "Đánh lùi kẻ địch bằng cú đá xoay tốc độ cao.|cffff3333"}
+{"id": 88, "en": "Damage formula: deals {0}+{1}*Tech+{2}*Body damage", "vi": "Công thức sát thương: gây {0}+{1}*Kỹ+{2}*Thể sát thương"}
+{"id": 89, "en": "Damage: deals {0} damage", "vi": "Sát thương: gây {0} sát thương"}
+{"id": 90, "en": "But the Shadow Hunter himself does not become invulnerable.", "vi": "Nhưng bản thân Shadow Hunter không trở nên bất khả xâm phạm."}
+{"id": 91, "en": "Pain unleashes Almighty Push with all his power, causing massive destruction.", "vi": "Pain dùng toàn bộ sức mạnh thi triển Thần La Thiên Chinh, gây phá hủy quy mô cực lớn."}
+{"id": 92, "en": "Forces the victim into a newly created world, then merges as an illusion with his own mirror image there to interfere with things in that world.", "vi": "Ép kẻ trúng thuật vào thế giới mới tạo, rồi hòa làm một với ảnh gương của chính mình dưới dạng ảo ảnh để can thiệp mọi thứ trong thế giới đó."}
+{"id": 93, "en": "Generates electricity and uses Water Release, electrifying the water to shock opponents.", "vi": "Phát ra dòng điện kết hợp Thủy Độn, truyền điện vào dòng nước để giật đối thủ."}
+{"id": 94, "en": "When the Tauren Chieftain is killed, he automatically revives. Reincarnation has a {0} sec cooldown.", "vi": "Khi Tauren Chieftain bị giết, sẽ tự động hồi sinh. Trùng sinh có thời gian hồi chiêu {0} giây."}
+{"id": 95, "en": "Causes a Bladestorm of destructive force around the Blademaster, dealing {0} damage per second to nearby enemy ground units.", "vi": "Tạo Bão Kiếm có sức công phá cực mạnh quanh Blademaster, gây {0} sát thương mỗi giây lên đơn vị mặt đất của địch xung quanh."}
+{"id": 96, "en": "The thrown kunai splits into many clones to attack enemies.", "vi": "Kunai ném ra phân thành nhiều phân thân tấn công kẻ địch."}
+{"id": 97, "en": "Drenches enemy units in alcohol, slowing their move speed and making their attacks miss. Units under Drunken Haze hit by Breath of Fire are ignited and take damage over time.", "vi": "Làm đơn vị địch ướt đẫm rượu, giảm tốc độ di chuyển và khiến đòn đánh dễ trượt. Đơn vị dính Drunken Haze bị Breath of Fire đánh trúng sẽ bốc cháy và mất máu theo thời gian."}
+{"id": 98, "en": "Releases chakra from the blade, forming a vacuum wave.", "vi": "Phóng chakra từ thân kiếm, tạo sóng chân không."}
+{"id": 99, "en": "Imbues the blade with chakra, increasing slash damage.", "vi": "Truyền chakra vào thân kiếm, tăng sát thương chém."}
+{"id": 100, "en": "Turns the splashed water into ice spikes that strike the target.", "vi": "Biến nước bắn lên thành cột băng nhọn đâm vào mục tiêu."}
+{"id": 101, "en": "Fuses Fire Release and Wind Release with the body, allowing direct use of Fire and Wind Release ninjutsu.", "vi": "Dung hợp Hỏa Độn và Phong Độn vào bản thân, có thể trực tiếp thi triển nhẫn thuật Hỏa Độn và Phong Độn."}
+{"id": 102, "en": "Uses Kurama's power.", "vi": "Sử dụng sức mạnh của Kurama."}
+{"id": 103, "en": "Uses the power of the Tailed Beasts within to unleash multiple Rasenshuriken of different natures at once.", "vi": "Dùng sức mạnh Vĩ thú trong cơ thể, cùng lúc tung nhiều Rasenshuriken mang các thuộc tính khác nhau."}
+{"id": 104, "en": "Uses the power of the Six Paths to create two Shadow Clones.", "vi": "Dùng sức mạnh Lục Đạo tạo ra hai Ảnh Phân Thân."}
+{"id": 105, "en": "Attacks with Deadly Poison.|cffff3333", "vi": "Tấn công bằng Kịch độc.|cffff3333"}
+{"id": 106, "en": "Uses the power of the Curse Mark to greatly increase own strength!", "vi": "Dùng sức mạnh Ấn chú, tăng mạnh sức mạnh bản thân!"}
+{"id": 107, "en": "Uses Earth Release: Earth Spear to harden the arms.|cffff3333", "vi": "Dùng Thổ Độn: Thổ Mâu làm cứng hai tay.|cffff3333"}
+{"id": 108, "en": "Uses Tailed Beast chakra and Lava Release to form Molten Armor.", "vi": "Dùng chakra Vĩ thú và Dung Độn tạo Giáp Dung Nham."}
+{"id": 109, "en": "Uses Wood Release to create a clone identical to the original.", "vi": "Dùng Mộc Độn tạo phân thân giống hệt bản thể."}
+{"id": 110, "en": "Uses the marked kunai.", "vi": "Sử dụng kunai đã đánh dấu."}
+{"id": 111, "en": "Creates a mirror of water that copies a clone of whatever target it reflects.", "vi": "Dùng nước tạo một tấm gương, sao chép phân thân của mục tiêu được phản chiếu."}
+{"id": 112, "en": "Uses Water Release to create {0} Water Clones.", "vi": "Dùng Thủy Độn tạo {0} Thủy Phân Thân."}
+{"id": 113, "en": "Swiftly wraps the body in iron sand, forming an absolute defense!", "vi": "Dùng sa thiết bao bọc bản thân thật nhanh, tạo thành phòng thủ tuyệt đối!"}
+{"id": 114, "en": "Slashes enemies using Flash Step.", "vi": "Dùng Thuấn Bộ chém kẻ địch."}
+{"id": 115, "en": "Uses space-time ninjutsu to dart back and forth at extreme speed, killing enemies in an instant.", "vi": "Dùng nhẫn thuật không gian, lao qua lại với tốc độ cực cao, hạ gục kẻ địch trong chớp mắt."}
+{"id": 116, "en": "Uses steam as propulsion to charge swiftly in the target direction.", "vi": "Dùng hơi nước làm động lực lao nhanh về hướng mục tiêu."}
+{"id": 117, "en": "Uses the Rinnegan's power to cast Planetary Devastation, adds Black Flames to burn, then detonates it with lightning.", "vi": "Dùng sức mạnh Rinnegan thi triển Địa Bạo Thiên Tinh, thêm Hắc Viêm thiêu đốt, rồi dùng sức mạnh sấm sét kích nổ."}
+{"id": 118, "en": "Slashes the target repeatedly with a scythe.", "vi": "Dùng lưỡi hái chém liên tục vào mục tiêu."}
+{"id": 119, "en": "Uses Flying Thunder God to teleport.|cffffff00", "vi": "Dùng Phi Lôi Thần để dịch chuyển không gian.|cffffff00"}
+{"id": 120, "en": "A combo unleashed at blinding speed with the Flying Thunder God formula!", "vi": "Liên chiêu tung ra với tốc độ cực nhanh nhờ thuật thức Phi Lôi Thần!"}
+{"id": 121, "en": "A combo using the Flying Thunder God formula together with clones!", "vi": "Liên chiêu kết hợp thuật thức Phi Lôi Thần với phân thân!"}
+{"id": 122, "en": "A combo using Flying Thunder God kunai with Rasengan!", "vi": "Liên chiêu kết hợp kunai Phi Lôi Thần với Rasengan!"}
+{"id": 123, "en": "Unleashes a frenzied eight-hit combo on enemies with Samehada.|cffff3333", "vi": "Dùng Samehada tung tám đòn liên hoàn điên cuồng vào kẻ địch.|cffff3333"}
+{"id": 124, "en": "Molds a rideable giant bird from clay.", "vi": "Dùng đất sét nặn một con chim lớn có thể cưỡi."}
+{"id": 125, "en": "Covers the target in a layer of frost protection that adds armor and slows melee attackers for a while.", "vi": "Phủ lên mục tiêu một lớp băng giá bảo vệ, tăng giáp và làm chậm kẻ địch cận chiến tấn công mục tiêu trong một thời gian."}
+{"id": 126, "en": "Enters invisibility; attacking breaks it and deals bonus damage.", "vi": "Bản thân vào trạng thái tàng hình, tấn công sẽ phá tàng hình và gây thêm sát thương."}
+{"id": 127, "en": "Charges the Kusanagi sword with lightning for high-speed slashes.", "vi": "Truyền sấm sét vào kiếm Kusanagi để chém tốc độ cao."}
+{"id": 128, "en": "Gold dust circles the body and automatically blocks incoming attacks.", "vi": "Kim sa bao quanh bản thân, tự động phòng thủ khi bị tấn công."}
+{"id": 129, "en": "Gathers bones into a Bone Spear that pierces enemies at extreme speed.", "vi": "Tụ xương thành Mâu Xương, xuyên thủng kẻ địch với tốc độ cực cao."}
+{"id": 130, "en": "Eyes full of hatred unleashed; what is a clan, anyway?", "vi": "Đôi mắt đầy hận thù được giải phóng, gia tộc là thứ gì chứ."}
+{"id": 131, "en": "Crosses both blades in front to charge electricity, then spreads them to unleash a wide lightning attack.", "vi": "Bắt chéo hai đao trước mặt để tích điện, rồi mở ra tung đòn sấm sét diện rộng."}
+{"id": 132, "en": "Blood sprays from the whole body; the Reverse Four Symbols Seal pre-drawn on the body swells into a sphere, sealing everything around.", "vi": "Máu toàn thân phun ra, Lý Tứ Tượng Phong Ấn khắc sẵn trên người phình thành khối cầu, phong ấn toàn bộ mọi thứ xung quanh."}
+{"id": 133, "en": "The Sage of Six Paths' Sword of Creation, the spear that made the first land, with which he created the world. Its master's will takes form on it, forging a sword of the heart", "vi": "Sáng Thế Thần Kiếm của Lục Đạo Tiên Nhân, cây giáo tạo ra mảnh đất đầu tiên, nhờ nó Lục Đạo Tiên Nhân tạo nên thế giới. Ý niệm mạnh mẽ của chủ nhân bám vào kiếm, tạo thành thanh kiếm của tâm"}
+{"id": 134, "en": "Zabuza first casts Hidden Mist Jutsu, then assassinates enemies in the mist, hiding his own sound and scent.", "vi": "Zabuza dùng Vụ Ẩn Thuật trước, rồi ám sát kẻ địch trong sương, có thể giấu cả âm thanh và mùi của mình."}
+{"id": 135, "en": "Spiral spatial distortion from the Sharingan accelerates the spread of the flames.", "vi": "Sharingan tạo xoáy không gian vặn xoắn giúp ngọn lửa lan nhanh hơn."}
+{"id": 136, "en": "Cooldown:|r70", "vi": "Hồi chiêu:|r70"}
+{"id": 137, "en": "Gathers massive chakra to release a vast ocean and kill enemies with countless sharks", "vi": "Ngưng tụ lượng lớn chakra tạo ra cả một đại dương, dùng vô số cá mập tiêu diệt kẻ địch"}
+{"id": 138, "en": "Gathers a mass of scale powder and throws it at the target; it bursts instantly, damaging enemies in the area.", "vi": "Ngưng tụ lượng lớn lân phấn ném vào mục tiêu, lân phấn nổ tung gây sát thương lên kẻ địch trong phạm vi."}
+{"id": 139, "en": "An energy blast of maximally concentrated Nine-Tails Chakra, with immense destructive power.", "vi": "Pháo năng lượng ngưng tụ Chakra Cửu Vĩ ở mức cao nhất, sức hủy diệt cực mạnh."}
+{"id": 140, "en": "An energy blast of maximally concentrated Tailed Beast chakra, with immense destructive power.", "vi": "Pháo năng lượng ngưng tụ chakra Vĩ thú ở mức cao nhất, sức hủy diệt cực mạnh."}
+{"id": 141, "en": "Shifts the terrain using the power of Earth Release.", "vi": "Dùng sức mạnh Thổ Độn làm biến động mặt đất."}
+{"id": 142, "en": "Knocks the target down, then follows up with consecutive strikes.", "vi": "Đánh ngã mục tiêu rồi đánh đuổi liên tục."}
+{"id": 143, "en": "High-speed punches ignite the air through friction; the resulting shockwaves and flames batter the opponent repeatedly.|cffff3333", "vi": "Tung cú đấm tốc độ cao ma sát với không khí sinh lửa, dùng sóng xung kích và lửa liên tục đánh đối thủ.|cffff3333"}
+{"id": 144, "en": "Splits off up to four shadows invisible to this world.", "vi": "Phân ra tối đa bốn cái bóng mà thế giới này không nhìn thấy."}
+{"id": 145, "en": "Slashes out multiple ice spikes to attack enemies; fast recovery but high chakra cost!", "vi": "Vạch ra nhiều cột băng tấn công kẻ địch, hồi chiêu nhanh nhưng tốn nhiều chakra!"}
+{"id": 146, "en": "Creates a giant barrier with a vast area and extreme durability.", "vi": "Tạo kết giới khổng lồ, phạm vi rộng và cực kỳ kiên cố."}
+{"id": 147, "en": "The First's chakra surpasses the Tailed Beasts and can heal his own wounds.", "vi": "Chakra của Đệ Nhất vượt trên Vĩ thú, có thể chữa lành vết thương bản thân."}
+{"id": 148, "en": "Body Flickers using frozen ice mirrors.", "vi": "Dùng Băng Kính ngưng tụ để Thuấn Thân."}
+{"id": 149, "en": "Uses a fan to unleash powerful Wind Release infused with fire chakra, empowering the technique.", "vi": "Dùng quạt tung Phong Độn cực mạnh, hòa thêm chakra hệ hỏa để tăng uy lực thuật."}
+{"id": 150, "en": "Binds enemies from beneath their feet with gold dust.", "vi": "Dùng kim sa trói kẻ địch từ dưới chân."}
+{"id": 151, "en": "Creates many wooden beams to attack enemies.", "vi": "Tạo nhiều thanh gỗ tấn công kẻ địch."}
+{"id": 152, "en": "Creates a wood clone, mainly for scouting.|cffffff00", "vi": "Tạo một phân thân gỗ, chủ yếu để trinh sát.|cffffff00"}
+{"id": 153, "en": "Creates an Ice Mirror to block enemy attacks.", "vi": "Tạo một Băng Kính để chặn đòn của địch."}
+{"id": 154, "en": "Creates illusions to confuse enemies. Also dispels all magic effects on the Blademaster.", "vi": "Tạo ảo ảnh để đánh lừa kẻ địch. Đồng thời xóa mọi hiệu ứng phép trên Blademaster."}
+{"id": 155, "en": "Raises a row of wooden pillars that curve from the ground into a protective dome.", "vi": "Tạo một hàng cột gỗ uốn cong từ mặt đất thành vòm bảo vệ bản thân."}
+{"id": 156, "en": "Creates a giant Wood Dragon.", "vi": "Tạo ra một con rồng gỗ khổng lồ."}
+{"id": 157, "en": "Creates a forest surrounding the opponent; some trees bear flowers that release pollen, and inhaling it drains all strength.", "vi": "Tạo khu rừng bao vây đối thủ, vài cây có hoa liên tục tỏa phấn, hít phải sẽ toàn thân rã rời."}
+{"id": 158, "en": "Creates a wooden shield shaped like a fanged demon face to block attacks.", "vi": "Tạo một tấm khiên gỗ hình mặt quỷ nanh nhọn để chặn đòn đối thủ."}
+{"id": 159, "en": "Creates a Wood Clone identical to oneself, harder to tell apart than a Shadow Clone.", "vi": "Tạo Mộc Phân Thân giống hệt bản thân, khó phân biệt hơn cả Ảnh Phân Thân."}
+{"id": 160, "en": "Creates several giant wooden hands to grab the opponent.", "vi": "Tạo nhiều bàn tay gỗ khổng lồ tóm lấy đối thủ."}
+{"id": 161, "en": "Creates a giant Wood Man whose size and power rival a Perfect Susanoo!", "vi": "Tạo Mộc Nhân khổng lồ, kích thước và sức chiến đấu sánh ngang Susanoo Hoàn Chỉnh!"}
+{"id": 162, "en": "Creates huge wooden pillars with great destructive power.", "vi": "Tạo cột gỗ khổng lồ có sức phá hoại mạnh."}
+{"id": 163, "en": "Creates a giant Buddha statue with countless arms, striking the opponent with all the arms of True Several Thousand Hands, with immense power.", "vi": "Tạo tượng Phật khổng lồ với vô số cánh tay, điều khiển toàn bộ tay của Chân Số Thiên Thủ đánh đối thủ, uy lực cực lớn."}
+{"id": 164, "en": "Creates clones identical to the original; chakra is split evenly among the Shadow Clones.", "vi": "Tạo phân thân giống hệt bản thể, chakra chia đều cho các Ảnh Phân Thân."}
+{"id": 165, "en": "Forms spears of rock to attack.", "vi": "Tạo giáo đá để tấn công."}
+{"id": 166, "en": "Creates a huge swamp that traps the opponent until they are buried.", "vi": "Tạo đầm lầy khổng lồ khiến đối thủ sa vào không thoát ra được, cho đến khi bị chôn vùi."}
+{"id": 167, "en": "A blade of light formed from the massive Lightning Release chakra the Second Hokage poured into it.", "vi": "Kiếm ánh sáng hình thành từ lượng chakra Lôi Độn khổng lồ Đệ Nhị Hokage truyền vào thân kiếm."}
+{"id": 168, "en": "Transforms into a rushing torrent and charges forward.", "vi": "Hóa thành dòng nước xiết lao về phía trước."}
+{"id": 169, "en": "Raises several rocks to boost own defense, and they can fight for you.", "vi": "Nâng nhiều khối đá lên tăng phòng thủ cho bản thân, đồng thời chiến đấu cho bạn."}
+{"id": 170, "en": "No matter how dark this world is, I am Konoha's Itachi Uchiha!", "vi": "Dù thế giới này có tăm tối đến đâu, ta vẫn là Uchiha Itachi của Konoha!"}
+{"id": 171, "en": "Ally Target - Creates a Water Prison Wall granting {1} armor in {0} range", "vi": "Mục tiêu đồng minh - Tạo Thủy Lao Bích tăng {1} giáp trong phạm vi {0}"}
+{"id": 172, "en": "Uses gravity to form several boulders and slam them into the ground.", "vi": "Dùng lực hấp dẫn tạo nhiều tảng đá lớn rồi nện xuống mặt đất."}
+{"id": 173, "en": "With this move the Fourth strikes at lightning speed, leaving enemies no chance to fight back; it earned him the title of Yellow Flash!", "vi": "Đệ Tứ dùng chiêu này tấn công nhanh như sấm chớp, khiến địch không kịp trả đòn, nhờ đó có danh hiệu Tia Chớp Vàng Konoha!"}
+{"id": 174, "en": "Launches Truth-Seeking Balls as support attacks.", "vi": "Phóng Cầu Đạo Ngọc tấn công hỗ trợ."}
+{"id": 175, "en": "Fires an energy wave forward, damaging enemies in a line.", "vi": "Phóng sóng năng lượng về phía trước, gây sát thương lên kẻ địch trên đường thẳng."}
+{"id": 176, "en": "Releases bubbles to attack enemies", "vi": "Thả bong bóng tấn công kẻ địch"}
+{"id": 177, "en": "In just an instant, turns 'every misfortune, including death' into a dream, and turns every fortune into reality.|cff80ffff", "vi": "Chỉ trong khoảnh khắc, biến 'mọi điều bất lợi kể cả cái chết' thành giấc mơ, và biến mọi điều có lợi thành hiện thực.|cff80ffff"}
+{"id": 178, "en": "Summons a vast sea of Black Flames, fiercely burning enemies in a large area!|cffff3333", "vi": "Triệu hồi biển Hắc Viêm, thiêu đốt dữ dội kẻ địch trong phạm vi lớn!|cffff3333"}
+{"id": 179, "en": "Summons Black Flames, fiercely burning enemies in the area.|cffff3333", "vi": "Triệu hồi Hắc Viêm, thiêu đốt dữ dội kẻ địch trong phạm vi.|cffff3333"}
+{"id": 180, "en": "Summons two giant snakes that lunge swiftly", "vi": "Triệu hồi hai đại xà lao tới đâm nhanh"}
+{"id": 181, "en": "Summons {0} Spirit Wolves to fight for you.", "vi": "Triệu hồi {0} Sói Linh chiến đấu cho bạn."}
+{"id": 182, "en": "Summons an immobile, magic-immune Serpent Ward to attack for the Shadow Hunter.", "vi": "Triệu hồi một Rắn Canh Gác đứng yên, miễn nhiễm phép, tấn công giúp Shadow Hunter."}
+{"id": 183, "en": "Summons a swarm of locusts to attack enemies. As they devour flesh they convert it into energy, which heals the Crypt Lord when they return.", "vi": "Triệu hồi bầy châu chấu tấn công kẻ địch. Khi cắn xé thịt địch, chúng chuyển hóa thành năng lượng, hồi máu cho Crypt Lord khi quay về."}
+{"id": 184, "en": "Calls down a massive flame that deals prolonged damage to enemy ground troops in the target area.", "vi": "Triệu hồi ngọn lửa lớn, gây sát thương kéo dài lên bộ binh địch trong vùng mục tiêu."}
+{"id": 185, "en": "Summons a bouncing wave of healing energy; each bounce weakens its healing.", "vi": "Triệu hồi sóng năng lượng chữa trị nảy giữa các mục tiêu, mỗi lần nảy giảm khả năng hồi máu."}
+{"id": 186, "en": "Summons several giant snakes to devour enemies, then detonates them with chakra.", "vi": "Triệu hồi nhiều cự xà nuốt chửng kẻ địch, rồi dùng chakra kích nổ chúng."}
+{"id": 187, "en": "Summons the Ten-Tails, gathering an enormous amount of chakra in its mouth and firing it as an energy blast.", "vi": "Triệu hồi Thập Vĩ, tụ lượng chakra cực lớn trong miệng rồi bắn ra dưới dạng pháo năng lượng."}
+{"id": 188, "en": "Summons the Gedo Statue to cast several phantom dragons; units they touch have their life force drained.|cff00ffff", "vi": "Triệu hồi Ngoại Đạo Ma Tượng phóng nhiều ảo long, đơn vị bị chạm vào sẽ bị hút cạn sinh lực.|cff00ffff"}
+{"id": 189, "en": "Summons a giant clam and conjures mist illusions to confuse enemies.", "vi": "Triệu hồi con sò khổng lồ, tạo nhiều màn sương ảo ảnh đánh lừa kẻ địch."}
+{"id": 190, "en": "Summons several giant snakes to attack enemies.", "vi": "Triệu hồi nhiều cự xà tấn công kẻ địch."}
+{"id": 191, "en": "Summons the dead to attack; when they meet enemies they slash all targets in an area.", "vi": "Triệu hồi người chết tấn công kẻ địch, khi gặp địch chúng sẽ chém các mục tiêu trong một phạm vi."}
+{"id": 192, "en": "Summons White Zetsu to fight for you.", "vi": "Triệu hồi Zetsu Trắng chiến đấu cho bạn."}
+{"id": 193, "en": "Summons the God Tree while firing four Tailed Beast Bombs.", "vi": "Triệu hồi Thần Thụ, đồng thời bắn bốn Vĩ Thú Ngọc."}
+{"id": 194, "en": "Summons a mass of water that swirls around oneself, then surges at the enemy; can use high-level Water Release even where there is no water.", "vi": "Triệu hồi lượng nước lớn xoáy quanh bản thân rồi ập toàn bộ vào địch, có thể dùng Thủy Độn cao cấp cả ở nơi không có nước."}
+{"id": 195, "en": "Can create and attract lightning to release even greater power.", "vi": "Có thể tạo và hút sấm sét để giải phóng sức mạnh lớn hơn."}
+{"id": 196, "en": "Usable.", "vi": "Có thể sử dụng."}
+{"id": 197, "en": "Creates bodies identical to the caster, with chakra split evenly among all clones.", "vi": "Tạo cơ thể giống hệt người thi triển, chakra chia đều cho từng phân thân."}
+{"id": 198, "en": "Can unleash powerful wind-nature attacks.", "vi": "Có thể tung đòn tấn công hệ phong cực mạnh."}
+{"id": 199, "en": "The right hand fuses with the Zanpakuto, unleashing a giant black slash that rends the sky and splits the earth.", "vi": "Tay phải dung hợp với Zanpakuto, tung nhát chém đen khổng lồ xé trời chẻ đất."}
+{"id": 200, "en": "Ninjutsu of five natures, Fire, Lightning, Water, Earth and Wind, unleashed at once.", "vi": "Nhẫn thuật năm thuộc tính Hỏa, Lôi, Thủy, Thổ, Phong tung ra cùng lúc."}
+{"id": 201, "en": "Breathes wide-ranging flames that engulf enemies.", "vi": "Phun lửa diện rộng nuốt chửng kẻ địch."}
+{"id": 202, "en": "Spews a mass of water to blast enemies.|cffff3333", "vi": "Phun lượng nước lớn tấn công kẻ địch.|cffff3333"}
+{"id": 203, "en": "Spits an extremely powerful fire spear.", "vi": "Phun ngọn giáo lửa uy lực cực mạnh."}
+{"id": 204, "en": "Releases a mass of paper forward.", "vi": "Phóng rất nhiều giấy về phía trước."}
+{"id": 205, "en": "Fires many fireballs in all directions.", "vi": "Bắn nhiều cầu lửa ra bốn phía."}
+{"id": 206, "en": "Throws the Fourth's special kunai at an enemy or ally.", "vi": "Ném kunai đặc chế của Đệ Tứ vào địch hoặc đồng minh."}
+{"id": 207, "en": "Throws a black rod at the target, disrupting its actions.", "vi": "Phóng một thanh gậy đen vào mục tiêu, gây nhiễu hành động."}
+{"id": 208, "en": "Throws a giant magic hammer at the target, dealing damage and stunning it.", "vi": "Ném búa phép khổng lồ vào mục tiêu, gây sát thương và làm choáng."}
+{"id": 209, "en": "Fires multiple magatama in the target direction, with immense destructive power.", "vi": "Bắn nhiều magatama về hướng mục tiêu, sức hủy diệt cực mạnh."}
+{"id": 210, "en": "Teleports in the target direction, leaving a clone behind.", "vi": "Dịch chuyển tức thời về hướng mục tiêu, để lại một phân thân tại chỗ."}
+{"id": 211, "en": "Hurls venomous snakes at the target area.", "vi": "Phóng rắn độc vào vùng mục tiêu."}
+{"id": 212, "en": "Absorbs all units in an area marked by the Seven Star Sword's word-soul.", "vi": "Hút toàn bộ đơn vị trong phạm vi bị ngôn linh Thất Tinh Kiếm đánh dấu."}
+{"id": 213, "en": "We fear because we have no form", "vi": "Chúng ta sợ hãi vì vô hình"}
+{"id": 214, "en": "Sprints by jetting steam, knocking every enemy along the way flying", "vi": "Phun lượng lớn hơi nước để chạy nhanh, hất tung mọi kẻ địch dọc đường"}
+{"id": 215, "en": "Sprays the enemy with sticky Toad Oil, reducing their mobility.", "vi": "Phun Dầu Cóc dính đầy người đối phương, giảm khả năng di chuyển."}
+{"id": 216, "en": "Jets steam to launch a flying kick.", "vi": "Phun hơi nước tung cú đá bay."}
+{"id": 217, "en": "A Kekkei Genkai formed by combining Earth Release and lightning-nature chakra", "vi": "Huyết kế giới hạn tạo thành từ việc kết hợp Thổ Độn và chakra hệ lôi"}
+{"id": 218, "en": "Calls down a powerful rain of energy over a wide area, healing allied units within by {0} HP per second.", "vi": "Triệu hồi cơn mưa năng lượng mạnh trên diện rộng, hồi {0} máu mỗi giây cho đơn vị đồng minh bên trong."}
+{"id": 219, "en": "Makes the Paladin immune to all attacks for a period of time.", "vi": "Khiến Paladin miễn nhiễm mọi đòn tấn công trong một khoảng thời gian."}
+{"id": 220, "en": "Spins while dashing, striking enemies in the path with lightning.", "vi": "Xoay tròn khi lao tới, dùng sấm sét đánh kẻ địch trên đường đi."}
+{"id": 221, "en": "Forms a water vortex in the hand, condenses it into a water javelin and hurls it; on contact it becomes a huge water tornado, powerful and spectacular.|cffff3333", "vi": "Tạo xoáy nước trong tay rồi nén thành ngọn lao nước, ném mạnh đi, chạm mục tiêu liền hóa thành vòi rồng nước khổng lồ, uy lực lớn lại hoa mỹ.|cffff3333"}
+{"id": 222, "en": "Gathers a mass of rapidly spinning chakra in the hand to strike; an explosive ninjutsu created by the Fourth Hokage!", "vi": "Tụ lượng lớn chakra xoay cực nhanh trong tay tấn công đối phương, nhẫn thuật bùng nổ cực mạnh do Đệ Tứ Hokage sáng tạo!"}
+{"id": 223, "en": "Gathers chakra in the palms and fires countless fists through the air.", "vi": "Tụ chakra trong lòng bàn tay, tung vô số nắm đấm vào không khí."}
+{"id": 224, "en": "Gathers Lightning Release chakra in the palm into a high-intensity current, making the hand a blade with immense piercing power.", "vi": "Tụ chakra Lôi Độn trong lòng bàn tay thành dòng điện cường độ cao, bàn tay sắc như lưỡi dao, sức xuyên phá cực mạnh."}
+{"id": 225, "en": "Creates a clay clone behind the enemy to grab them; the clone explodes after {0} sec.|cffff3333", "vi": "Tạo phân thân đất sét sau lưng kẻ địch để quấn chặt, phân thân tự nổ sau {0} giây.|cffff3333"}
+{"id": 226, "en": "Several snakes burst from beneath the enemy's feet behind them to bind them.|cffff3333", "vi": "Nhiều con rắn chui lên từ dưới chân phía sau kẻ địch để quấn chặt.|cffff3333"}
+{"id": 227, "en": "Forms multiple Ice Mirrors around the enemy; the user moves between them at light speed, striking with senbon at every opening.", "vi": "Ngưng tụ nhiều Băng Kính quanh kẻ địch, bản thân di chuyển giữa các gương với tốc độ ánh sáng, chớp thời cơ tấn công bằng senbon."}
+{"id": 228, "en": "Summons Enma at the target point to devour enemies ahead.", "vi": "Triệu hồi Diêm Vương tại điểm chỉ định nuốt chửng kẻ địch phía trước."}
+{"id": 229, "en": "Releases a mass of rapidly spinning paper at the target point, dealing continuous damage.", "vi": "Phóng lượng lớn giấy xoay cực nhanh tại điểm chỉ định, gây sát thương liên tục."}
+{"id": 230, "en": "Triggers an explosion beneath the target.", "vi": "Kích nổ dưới chân mục tiêu."}
+{"id": 231, "en": "Raises hard rock walls around oneself.", "vi": "Dựng đá cứng quanh bản thân."}
+{"id": 232, "en": "Releases many explosive tags around oneself that explode after a short time.|cffff3333", "vi": "Rải nhiều bùa nổ quanh bản thân, phát nổ sau một khoảng thời gian.|cffff3333"}
+{"id": 233, "en": "A technique adding wind nature transformation to the Super Big Ball Rasengan.", "vi": "Kỹ năng thêm biến đổi tính chất phong vào Siêu Đại Ngọc Rasengan."}
+{"id": 234, "en": "Planetary Devastation is an enhanced Universal Pull: chakra creates a star-like core that forcibly pulls in everything around over a wide area.", "vi": "Địa Bạo Thiên Tinh là bản nâng cấp của Vạn Tượng Thiên Dẫn, dùng chakra tạo vật thể như ngôi sao, cưỡng ép hút mọi vật xung quanh trên diện rộng."}
+{"id": 235, "en": "Increases nearby units' move and attack speed.", "vi": "Tăng tốc độ di chuyển và tốc độ đánh cho đơn vị xung quanh."}
+{"id": 236, "en": "Increases nearby allied units' move speed and HP regen.", "vi": "Tăng tốc độ di chuyển và tốc độ hồi máu cho đơn vị đồng minh xung quanh."}
+{"id": 237, "en": "Revives {0} fallen units for {1} sec.", "vi": "Hồi sinh {0} đơn vị đã tử trận, kéo dài {1} giây."}
+{"id": 238, "en": "Emits high-intensity sound waves over a wide area, scrambling the opponent's nerves.", "vi": "Phát sóng âm cường độ cao diện rộng, âm thanh làm rối loạn thần kinh đối thủ."}
+{"id": 239, "en": "Orochimaru's signature taijutsu: the body twists into eerie angles to strike like a snake; a Secret Technique.", "vi": "Thể thuật quen dùng của Orochimaru, cơ thể vặn thành góc kỳ dị, tấn công như rắn, thuộc Bí thuật."}
+{"id": 240, "en": "Protecting Konoha is the Hokage's duty!", "vi": "Bảo vệ Làng Lá là sứ mệnh của Hokage!"}
+{"id": 241, "en": "The Warden hurls sharp blades at nearby enemies.", "vi": "Warden phóng dao sắc vào kẻ địch xung quanh."}
+{"id": 242, "en": "Fully transforms into the Three-Tails, curling into a ball and rolling to ram enemies with its hard shell.", "vi": "Hoàn toàn hóa thành Tam Vĩ, cuộn tròn thân thành quả cầu, lăn dùng mai cứng húc kẻ địch."}
+{"id": 243, "en": "After full Tailed Beast transformation, knocks the target flying, then follows with a powerful stomp when it lands", "vi": "Sau khi Vĩ thú hóa hoàn toàn, hất tung mục tiêu, đợi nó rơi xuống rồi giáng một cú dậm mạnh"}
+{"id": 244, "en": "The 'ultimate power' dwelling in the Mangekyo Sharingan, with absolute defense and unmatched offense.", "vi": "'Sức mạnh tối thượng' ẩn trong Mangekyo Sharingan, vừa có phòng thủ tuyệt đối vừa có sức tấn công vô song."}
+{"id": 245, "en": "Curses an enemy whose blood was taken and begins the ritual.", "vi": "Nguyền rủa kẻ địch đã bị lấy máu và bắt đầu nghi thức."}
+{"id": 246, "en": "A focused ultra-fast straight punch: air is compressed and then released at once into a tiger-shaped air cannon of great power, its shockwave spreading for kilometers.", "vi": "Tung cú đấm thẳng siêu tốc tập trung một điểm, nén không khí rồi giải phóng một lần, pháo không khí hình mãnh hổ uy lực cực lớn, sóng xung kích lan xa hàng cây số."}
+{"id": 247, "en": "A focused ultra-fast straight punch that compresses air and releases it as a powerful tiger-shaped air cannon.|cffff3333", "vi": "Tung cú đấm thẳng siêu tốc tập trung một điểm, nén không khí rồi giải phóng thành pháo không khí hình mãnh hổ uy lực cực lớn.|cffff3333"}
+{"id": 248, "en": "Bombards an area with rockets, leaving targets", "vi": "Dùng tên lửa oanh tạc một khu vực, khiến mục tiêu"}
+{"id": 249, "en": "Bombards an area with rockets, stunning targets for {0} sec and dealing damage.", "vi": "Dùng tên lửa oanh tạc một khu vực, làm choáng mục tiêu trong {0} giây và gây sát thương."}
+{"id": 250, "en": "Unleashes consecutive attacks on the target.|cffffff00", "vi": "Tấn công liên tục vào mục tiêu.|cffffff00"}
+{"id": 251, "en": "Forms an invisible barrier around the target; space at its center warps and gradually devours everything, a seemingly flawless dojutsu.|cffff3333", "vi": "Tạo kết giới vô hình quanh mục tiêu, không gian ở tâm bị vặn xoắn, dần nuốt chửng mọi thứ, một đồng thuật tưởng như hoàn hảo.|cffff3333"}
+{"id": 252, "en": "Use on self to leave a mark at the current position.", "vi": "Dùng lên bản thân để tạo một dấu tại vị trí hiện tại."}
+{"id": 253, "en": "Places a death curse on an enemy whose blood was taken.|cffff3333", "vi": "Giáng lời nguyền tử vong lên kẻ địch đã bị lấy máu.|cffff3333"}
+{"id": 254, "en": "A Six Paths Senjutsu that infuses Rasengan with One-Tail Shukaku's Magnet Release chakra.", "vi": "Lục Đạo Tiên thuật dung nhập chakra Từ Độn của Nhất Vĩ 'Shukaku' vào Rasengan."}
+{"id": 255, "en": "Turns chakra into electrons to create an electric field, then fires them into the enemy's nervous system to disrupt their body control.", "vi": "Biến chakra trong cơ thể thành điện tử tạo điện trường, phóng điện tử vào hệ thần kinh kẻ địch để làm rối loạn khả năng điều khiển cơ thể."}
+{"id": 256, "en": "One who holds to their convictions to the end, sacrificing even their life, and keeps honing themselves will become a hero", "vi": "Người kiên trì niềm tin đến cùng, không tiếc hao mòn sinh mạng, không ngừng rèn luyện bản thân sẽ trở thành anh hùng"}
+{"id": 257, "en": "Swings out the blade's spiritual pressure, damaging nearby enemies.", "vi": "Vung linh áp trên đao ra, gây sát thương kẻ địch xung quanh."}
+{"id": 258, "en": "Compresses sword energy into a crescent slash, damaging enemies in a line", "vi": "Nén kiếm khí thành nhát chém trăng lưỡi liềm, gây sát thương kẻ địch trên đường thẳng"}
+{"id": 259, "en": "Silently sticks a single explosive tag on the enemy's vital point; it endlessly summons more tags that explode on one spot in an infinite chain.|cffff3333", "vi": "Lặng lẽ dán một lá bùa nổ vào chỗ hiểm kẻ địch, lá bùa liên tục thông linh thêm bùa nổ tụ vào một điểm, nổ liên hoàn bất tận.|cffff3333"}
+{"id": 260, "en": "Crosses both blades and calls down several lightning bolts through them.", "vi": "Bắt chéo hai đao, dùng sấm sét trên đao gọi xuống nhiều tia sét."}
+{"id": 261, "en": "Plants both blades in the ground, channeling sky lightning through them for a wide-area lightning strike.", "vi": "Cắm hai đao xuống đất, dùng điện trên đao dẫn sét trời, tạo đòn sét đánh diện rộng."}
+{"id": 262, "en": "Makes all allied units in an area near the Shadow Hunter invulnerable.", "vi": "Khiến mọi đơn vị đồng minh trong vùng gần Shadow Hunter trở nên bất khả xâm phạm."}
+{"id": 263, "en": "Turns water on the ground into a curtain for defense.|cffff3333", "vi": "Biến nước dưới đất thành màn chắn phòng thủ.|cffff3333"}
+{"id": 264, "en": "Controls a mass of water around the body, forming a huge water shield.", "vi": "Điều khiển lượng lớn nước quanh cơ thể, tạo thành khiên nước khổng lồ."}
+{"id": 265, "en": "Rains a mass of paper kunai from the sky onto enemies below", "vi": "Ném lượng lớn kunai giấy từ trên trời xuống tấn công kẻ địch bên dưới"}
+{"id": 266, "en": "Ninjutsu combining Shuriken Shadow Clone with Flying Thunder God: throws many formula-marked kunai around enemies and teleports to them mid-attack; also usable for guided tactics!", "vi": "Nhẫn thuật kết hợp Ảnh Phân Thân Shuriken với Phi Lôi Thần, ném nhiều kunai Phi Lôi Thần có thuật thức quanh kẻ địch, khi tấn công dùng Phi Lôi Thần, có thể dùng làm chiến thuật dẫn dụ!"}
+{"id": 267, "en": "Knocks the enemy into the air for a multi-hit combo", "vi": "Hất tung kẻ địch để tung chuỗi đòn liên hoàn"}
+{"id": 268, "en": "Pulls the enemy close and applies a Curse Mark.|cffff3333", "vi": "Kéo kẻ địch lại gần và áp Ấn chú lên.|cffff3333"}
+{"id": 269, "en": "Channels chakra into the ground, instantly sprouting several tree roots.", "vi": "Truyền chakra xuống đất, lập tức mọc lên nhiều rễ cây."}
+{"id": 270, "en": "Maximizes chakra activity and physical defense to withstand massive damage; called 'the strongest Release'.", "vi": "Tối đa hóa hoạt tính chakra và khả năng phòng ngự cơ thể, chịu được lượng lớn sát thương, được gọi là 'Độn mạnh nhất'."}
+{"id": 271, "en": "Channels chakra into the ground, instantly raising a wall.", "vi": "Truyền chakra xuống đất, lập tức nhô lên một bức tường."}
+{"id": 272, "en": "Concentrates chakra in the palm to pierce the enemy in one strike; Chidori can also be driven into the ground to send current at enemies.", "vi": "Tập trung chakra vào lòng bàn tay, một đòn xuyên thủng kẻ địch, còn có thể đánh Chidori xuống đất tạo dòng điện tấn công kẻ địch."}

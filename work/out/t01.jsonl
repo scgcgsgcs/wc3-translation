@@ -1,0 +1,521 @@
+{"id": 0, "en": "Learn Secret Technique: Heart Extraction (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Bí thuật: Đoạt Tim (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 1, "en": "Learn Secret Technique: Annihilating Water Needles (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Bí thuật: Diệt Sát Thủy Tường (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 2, "en": "Learn Secret Technique: Vessel Bind (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Bí thuật: Trói Huyết Quản (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 3, "en": "Learn Entangling Roots (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Rễ Quấn (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 4, "en": "Learn Paper Shuttle (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Xuyên Qua Giấy (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 5, "en": "Learn Cell Enhancement (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Cường hóa tế bào (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 6, "en": "Learn Wing Glide (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Lướt cánh (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 7, "en": "Learn Wing Blades (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Lưỡi cánh (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 8, "en": "Learn Endurance Aura (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Hào quang Bền bỉ (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 9, "en": "Learn Critical Strike (|cffffcc00C|r) - [|cffffcc00Level %d|r]", "vi": "Học Chí mạng (|cffffcc00C|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 10, "en": "Learn Steaming Danger Tyranny (|cffffcc00D|r)", "vi": "Học Chưng Nguy Bạo Uy (|cffffcc00D|r)"}
+{"id": 11, "en": "Learn Steam Boost (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Cường hóa Hơi Nước (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 12, "en": "Learn Steam Charge (|cffffcc00T|r)", "vi": "Học Hơi Nước Đột Tiến (|cffffcc00T|r)"}
+{"id": 13, "en": "Learn Toad Oil Bullet (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Đạn Dầu Cóc (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 14, "en": "Learn Locust Swarm (|cffffcc00L|r)", "vi": "Học Bầy Châu Chấu (|cffffcc00L|r)"}
+{"id": 15, "en": "Learn Rasengan (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Rasengan (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 16, "en": "Learn Rasengan (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Rasengan (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 17, "en": "Learn Curse: Ritual (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Nguyền rủa: Nghi thức (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 18, "en": "Learn Great Blaze Rasengan (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Hào Viêm Rasengan (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 19, "en": "Learn Explosive Bomb (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Đạn nổ (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 20, "en": "Learn Super Shinra Tensei (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Siêu Shinra Tensei (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 21, "en": "Learn Stomp Attack (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Đạp Kích (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 22, "en": "Learn Samsara Judgment (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Luân Hồi Phán Xét (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 23, "en": "Learn Rinnegan (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Rinnegan (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 24, "en": "Learn Brilliance Aura (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Hào quang Huy Hoàng (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 25, "en": "Learn Summoning Jutsu: Salamander (|cffffcc00T|r)", "vi": "Học Thông Linh Chi Thuật: Kỳ nhông (|cffffcc00T|r)"}
+{"id": 26, "en": "Learn Summoning Jutsu: Slug (|cffffcc00T|r)", "vi": "Học Thông Linh Chi Thuật: Sên (|cffffcc00T|r)"}
+{"id": 27, "en": "Learn Summoning Jutsu: Toad (|cffffcc00T|r)", "vi": "Học Thông Linh Chi Thuật: Cóc (|cffffcc00T|r)"}
+{"id": 28, "en": "Learn Summoning Jutsu: Baku (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Thông Linh Thuật: Baku (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 29, "en": "Learn Summoning Jutsu: Mirage Clam (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Thông Linh Thuật: Thận (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 30, "en": "Learn Summoning Rinnegan (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Thông Linh Rinnegan (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 31, "en": "Learn Unholy Aura (|cffffcc00U|r) - [|cffffcc00Level %d|r]", "vi": "Học Hào quang Tà ác (|cffffcc00U|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 32, "en": "Learn Evil God Mode (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Chế độ Tà Thần (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 33, "en": "Learn Evil Snake Arm Burst (|cffffcc00T|r)", "vi": "Học Tà Xà Oản Bạo (|cffffcc00T|r)"}
+{"id": 34, "en": "Learn Drunken Fist (|cffffcc00B|r) - [|cffffcc00Level %d|r]", "vi": "Học Túy Quyền (|cffffcc00B|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 35, "en": "Learn Drunken Mist (|cffffcc00D|r) - [|cffffcc00Level %d|r]", "vi": "Học Mây Mù Say (|cffffcc00D|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 36, "en": "Learn Reverse Lotus (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Lý Liên Hoa (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 37, "en": "Learn Chomei: Tailed Beast Bomb (|cffffcc00D|r)", "vi": "Học Chomei: Vĩ Thú Ngọc (|cffffcc00D|r)"}
+{"id": 38, "en": "Learn Reincarnation (|cffffcc00R|r)", "vi": "Học Trùng sinh (|cffffcc00R|r)"}
+{"id": 39, "en": "Learn Beast Spirit (|cffffcc00T|r) - [|cffffcc00Level %d|r]", "vi": "Học U Hồn Dã Thú (|cffffcc00T|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 40, "en": "Learn Iron Fist Judgment (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Thiết Quyền Chế Tài (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 41, "en": "Learn Mirror Image (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Ảnh gương (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 42, "en": "Learn Mirror Jutsu (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Thuật Gương (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 43, "en": "Learn Chain Lightning (|cffffcc00C|r) - [|cffffcc00Level %d|r]", "vi": "Học Chuỗi sét (|cffffcc00C|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 44, "en": "Learn Evasion (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Né tránh (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 45, "en": "Learn Zero-Range Cannon (|cffffcc00D|r)", "vi": "Học Pháo Cự Ly Không (|cffffcc00D|r)"}
+{"id": 46, "en": "Learn Lightning Transmission (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Truyền (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 47, "en": "Learn Lightning Sword Art: Falling Thunder (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Đao Thuật: Lạc Lôi (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 48, "en": "Learn Lightning Sword Art: Thunder Gate (|cffffcc00T|r)", "vi": "Học Lôi Đao Thuật: Lôi Môn (|cffffcc00T|r)"}
+{"id": 49, "en": "Learn Lightning Sword Art: Thunder Whip (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Đao Thuật: Lôi Tiên (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 50, "en": "Learn Lightning Blade (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Raikiri (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 51, "en": "Learn Lightning Spear (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Điện Mâu (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 52, "en": "Learn Thunder Tiger Slaughter (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Hổ Thông Sát (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 53, "en": "Learn Lightning Release: Stimulus Wave (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn: Cảm Kích Ba (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 54, "en": "Learn Lightning Release: Thunder Burst (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn: Bạo Lôi (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 55, "en": "Learn Lightning Release: Sky-Splitting Thunder Snake (|cffffcc00D|r)", "vi": "Học Lôi Độn: Liệt Thiên Lôi Xà (|cffffcc00D|r)"}
+{"id": 56, "en": "Learn Lightning Release: Reverse Willow (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn: Nghịch Dương (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 57, "en": "Learn Lightning Release: Thunder Fang (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn: Lôi Nha (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 58, "en": "Learn Lightning Release: Kirin (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn: Kirin (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 59, "en": "Learn Lightning Release: Black Panther (|cffffcc00T|r)", "vi": "Học Lôi Độn: Hắc Báo (|cffffcc00T|r)"}
+{"id": 60, "en": "Learn Lightning Release Turbulence (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Lôi Độn Loạn Lưu (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 61, "en": "Learn Hidden Mist Jutsu (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Vụ Ẩn Chi Thuật (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 62, "en": "Learn Shockwave (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Sóng chấn động (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 63, "en": "Learn Frost Armor (|cffffcc00F|r) - [|cffffcc00Level %d|r]", "vi": "Học Giáp Băng giá (|cffffcc00F|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 64, "en": "Learn Frost Nova (|cffffcc00N|r) - [|cffffcc00Level %d|r]", "vi": "Học Tân tinh Băng giá (|cffffcc00N|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 65, "en": "Learn Thunderbolt (|cffffcc00B|r), Level %d", "vi": "Học Sấm Sét (|cffffcc00B|r), Cấp %d"}
+{"id": 66, "en": "Learn Susanoo Slash (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Susanoo Trảm (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 67, "en": "Learn Susanoo Whirlwind Slash (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Susanoo Toàn Phong Trảm (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 68, "en": "Learn Susanoo (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Susanoo (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 69, "en": "Learn Susanoo (|cffffcc00T|r)", "vi": "Học Susanoo (|cffffcc00T|r)"}
+{"id": 70, "en": "Learn Extra Ninjutsu (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Nhẫn thuật Bổ sung (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 71, "en": "Learn Wind Blade (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Phong Nhận (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 72, "en": "Learn Wind Slash (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Phong Trảm (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 73, "en": "Learn Storm Bolt (|cffffcc00T|r) - [|cffffcc00Level %d|r]", "vi": "Học Búa Bão (|cffffcc00T|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 74, "en": "Learn Wind Release: Great Breakthrough (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Phong Độn: Đại Đột Phá (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 75, "en": "Learn Wind Release: Shuriken (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Phong Độn: Shuriken (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 76, "en": "Learn Wind Release: Vacuum Wave (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Phong Độn: Chân Không Ba (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 77, "en": "Learn Wind Release: Super Big Ball Rasenshuriken (|cffffcc00T|r)", "vi": "Học Phong Độn: Siêu Đại Ngọc Rasenshuriken (|cffffcc00T|r)"}
+{"id": 78, "en": "Learn Flying Sickle Quick Slash (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Phi Liêm Khoái Trảm (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 79, "en": "Learn Flying Thunder God Jutsu (|cffffcc00T|r)", "vi": "Học Phi Lôi Thần Chi Thuật (|cffffcc00T|r)"}
+{"id": 80, "en": "Learn Flying Thunder God: Second Step (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Phi Lôi Thần Nhị Đoạn (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 81, "en": "Learn Flying Thunder God Slaying Jutsu (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Phi Lôi Thần Trảm Sát Thuật (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 82, "en": "Learn Flying Thunder God Kunai (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Kunai Phi Lôi Thần (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 83, "en": "Learn Bird Riding (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Cưỡi Chim Bay (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 84, "en": "Learn Perfume Spray (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Xịt Nước Hoa (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 85, "en": "Learn Mana Shield (|cffffcc00N|r) - [|cffffcc00Level %d|r]", "vi": "Học Khiên Ma Pháp (|cffffcc00N|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 86, "en": "Learn Demonic Mirror Ice Wall (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Ma Kính Băng Bích (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 87, "en": "Learn Samehada Fusion (|cffffcc00D|r)", "vi": "Học Hợp Thể Samehada (|cffffcc00D|r)"}
+{"id": 88, "en": "Learn Scale Powder Impact (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Xung kích phấn vảy (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 89, "en": "Learn Scale Powder Attack (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Tấn công Phấn Vảy (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 90, "en": "Learn Scale Powder Shatter (|cffffcc00T|r)", "vi": "Học Phấn vảy nổ tung (|cffffcc00T|r)"}
+{"id": 91, "en": "Learn Clay - Little Bird (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Đất sét - Chim nhỏ (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 92, "en": "Learn Clay - Self-Destruct Clone (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Học Đất sét - Phân thân tự nổ (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 93, "en": "Learn Clay - Spider (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Học Đất sét - Nhện (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 94, "en": "Learn Black Fang Clash (|cffffcc00R|r) - [|cffffcc00Level %d|r]", "vi": "Học Hắc Nha Xung Đột (|cffffcc00R|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 95, "en": "Learn Rat Sphere (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Học Thử Cầu Ngọc (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 96, "en": "Uchiha Flame Formation (|cffffcc00R|r)", "vi": "Uchiha Hỏa Viêm Trận (|cffffcc00R|r)"}
+{"id": 97, "en": "Dust Release: Detachment of the Primitive World", "vi": "Trần Độn: Nguyên Giới Bác Ly"}
+{"id": 98, "en": "Dead Bone Pulse (|cffffcc00F|r)", "vi": "Thi Cốt Mạch (|cffffcc00F|r)"}
+{"id": 99, "en": "Tailed Beast Blast (|cffffcc00F|r)", "vi": "Vĩ Thú Pháo (|cffffcc00F|r)"}
+{"id": 100, "en": "Tailed Beast Blast (|cffffcc00R|r)", "vi": "Vĩ Thú Pháo (|cffffcc00R|r)"}
+{"id": 101, "en": "Tailed Beast Bomb (|cffffcc00D|r)", "vi": "Vĩ Thú Ngọc (|cffffcc00D|r)"}
+{"id": 102, "en": "Tailed Beast Bomb Rasenshuriken (|cffffcc00R|r)", "vi": "Vĩ Thú Ngọc Rasenshuriken (|cffffcc00R|r)"}
+{"id": 103, "en": "Tailed Beast Flash (|cffffcc00F|r)", "vi": "Vĩ Thú Thiểm Quang (|cffffcc00F|r)"}
+{"id": 104, "en": "Salamander Poison Mist (|cffffcc00W|r)", "vi": "Sương độc Kỳ nhông (|cffffcc00W|r)"}
+{"id": 105, "en": "Genjutsu Barrier (|cffffcc00E|r)", "vi": "Kết giới Ảo thuật (|cffffcc00E|r)"}
+{"id": 106, "en": "Phantom Dragon Nine Consuming Seals (|cffffcc00D|r)", "vi": "Huyễn Long Cửu Phong Tận (|cffffcc00D|r)"}
+{"id": 107, "en": "Shikigami Scatter (|cffffcc00F|r)", "vi": "Shikigami Tán Lạc (|cffffcc00F|r)"}
+{"id": 108, "en": "Shikigami Shower (|cffffcc00W|r)", "vi": "Shikigami Mưa Rào (|cffffcc00W|r)"}
+{"id": 109, "en": "Shadow Clone Jutsu (|cffffcc00Q|r)", "vi": "Ảnh Phân Thân Chi Thuật (|cffffcc00Q|r)"}
+{"id": 110, "en": "Golden Rope (|cffffcc00Q|r)", "vi": "Dây Thừng Vàng (|cffffcc00Q|r)"}
+{"id": 111, "en": "Dance of the Seedling Fern (|cffffcc00T|r)", "vi": "Tảo Quyết Chi Vũ (|cffffcc00T|r)"}
+{"id": 112, "en": "Wood Release: Giant Tree Pillar Jutsu (|cffffcc00D|r)", "vi": "Mộc Độn: Cự Mộc Trụ Chi Thuật (|cffffcc00D|r)"}
+{"id": 113, "en": "Wood Release: Wood Man Jutsu (|cffffcc00D|r)", "vi": "Mộc Độn: Mộc Nhân Chi Thuật (|cffffcc00D|r)"}
+{"id": 114, "en": "Wood Release: Wood Man Jutsu (|cffffcc00R|r)", "vi": "Mộc Độn: Mộc Nhân Chi Thuật (|cffffcc00R|r)"}
+{"id": 115, "en": "Wood Release: Wood Man Roar (|cffffcc00E|r)", "vi": "Mộc Độn: Mộc Nhân Gầm thét (|cffffcc00E|r)"}
+{"id": 116, "en": "Wood Release: Wood Dragon Jutsu (|cffffcc00W|r)", "vi": "Mộc Độn: Mộc Long Chi Thuật (|cffffcc00W|r)"}
+{"id": 117, "en": "Wood Release: Shield Jutsu (|cffffcc00F|r)", "vi": "Mộc Độn: Thuật Khiên (|cffffcc00F|r)"}
+{"id": 118, "en": "Wood Release: Flower Tree World Advent (|cffffcc00T|r)", "vi": "Mộc Độn: Hoa Thụ Giới Giáng Lâm (|cffffcc00T|r)"}
+{"id": 119, "en": "Water Prison Cage (|cffffcc00W|r)", "vi": "Lồng Thủy Lao (|cffffcc00W|r)"}
+{"id": 120, "en": "Water Release", "vi": "Thủy Độn"}
+{"id": 121, "en": "Water Release: Great Shark Missile (|cffffcc00F|r)", "vi": "Thủy Độn: Đại Giao Đạn (|cffffcc00F|r)"}
+{"id": 122, "en": "Water Release: Water Prison Jutsu (|cffffcc00F|r)", "vi": "Thủy Độn: Thủy Lao Chi Thuật (|cffffcc00F|r)"}
+{"id": 123, "en": "Water Release: Water Formation Wall (|cffffcc00E|r)", "vi": "Thủy Độn: Thủy Trận Bích (|cffffcc00E|r)"}
+{"id": 124, "en": "Water Release: Exploding Water Colliding Wave (|cffffcc00E|r)", "vi": "Thủy Độn: Bạo Thủy Xung Ba (|cffffcc00E|r)"}
+{"id": 125, "en": "Water Release: Hard Vortex Water Blade (|cffffcc00D|r)", "vi": "Thủy Độn: Ngạnh Qua Thủy Nhận (|cffffcc00D|r)"}
+{"id": 126, "en": "Water Release: Gunshot (|cffffcc00Q|r)", "vi": "Thủy Độn: Thiết Pháo Ngọc (|cffffcc00Q|r)"}
+{"id": 127, "en": "Water Release: Rain Formation (|cffffcc00F|r)", "vi": "Thủy Độn: Vũ Trận (|cffffcc00F|r)"}
+{"id": 128, "en": "Water Release: Shark Prison (|cffffcc00W|r)", "vi": "Thủy Độn: Giao Lao (|cffffcc00W|r)"}
+{"id": 129, "en": "Truth-Seeking Ball (|cffffcc00E|r)", "vi": "Cầu Đạo Ngọc (|cffffcc00E|r)"}
+{"id": 130, "en": "Sandstorm Grand Funeral", "vi": "Sa Bạo Đại Tống"}
+{"id": 131, "en": "Sand Waterfall Spear Funeral", "vi": "Sa Bộc Thương Táng"}
+{"id": 132, "en": "Sand Waterfall Rain{0}", "vi": "Sa Bộc Vũ{0}"}
+{"id": 133, "en": "Boil Release: Skilled Mist Technique", "vi": "Phí Độn: Xảo Vụ Chi Thuật"}
+{"id": 134, "en": "Hidden Shadow Snake Hands (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Tiềm Ảnh Xà Thủ (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 135, "en": "Fire Release", "vi": "Hỏa Độn"}
+{"id": 136, "en": "Fire Release: Great Flame Bullet (|cffffcc00Q|r)", "vi": "Hỏa Độn: Đại Viêm Đạn (|cffffcc00Q|r)"}
+{"id": 137, "en": "Fire Release: Storm Blaze (|cffffcc00Q|r)", "vi": "Hỏa Độn: Bạo Phong Liệt Diễm (|cffffcc00Q|r)"}
+{"id": 138, "en": "Fire Release: Blast Wind Wild Dance (|cffffcc00Q|r)", "vi": "Hỏa Độn: Bạo Phong Loạn Vũ (|cffffcc00Q|r)"}
+{"id": 139, "en": "Fire Release: Great Fireball (|cffffcc00Q|r)", "vi": "Hỏa Độn: Hào Hỏa Cầu (|cffffcc00Q|r)"}
+{"id": 140, "en": "Fire Release: Great Dragon Fire Jutsu (|cffffcc00Q|r)", "vi": "Hỏa Độn: Hào Long Hỏa Chi Thuật (|cffffcc00Q|r)"}
+{"id": 141, "en": "Fire Release: Great Dragon Fire Jutsu (|cffffcc00W|r)", "vi": "Hỏa Độn: Hào Long Hỏa Chi Thuật (|cffffcc00W|r)"}
+{"id": 142, "en": "Scorch Release", "vi": "Chước Độn"}
+{"id": 143, "en": "Scorch Release: Great Fireball (|cffffcc00Q|r)", "vi": "Chước Độn: Đại Hỏa Cầu (|cffffcc00Q|r)"}
+{"id": 144, "en": "Scorch Release: Extreme Steaming Murder (|cffffcc00W|r)", "vi": "Chước Độn: Quá Chưng Sát (|cffffcc00W|r)"}
+{"id": 145, "en": "Blaze Release: Susanoo Kagutsuchi (|cffffcc00R|r)", "vi": "Viêm Độn: Susanoo Kagutsuchi (|cffffcc00R|r)"}
+{"id": 146, "en": "Explosion Release", "vi": "Bạo Độn"}
+{"id": 147, "en": "Explosion Release: Landmine Fist (|cffffcc00W|r)", "vi": "Bạo Độn: Địa Lôi Quyền (|cffffcc00W|r)"}
+{"id": 148, "en": "Explosion Release: Exploding Fist (|cffffcc00Q|r)", "vi": "Bạo Độn: Bạo Quyền (|cffffcc00Q|r)"}
+{"id": 149, "en": "Berserk (|cffffcc00F|r)", "vi": "Cuồng bạo (|cffffcc00F|r)"}
+{"id": 150, "en": "Flash (|cffffcc00E|r)", "vi": "Thuấn Quang (|cffffcc00E|r)"}
+{"id": 151, "en": "Kamui (|cffffcc00D|r)", "vi": "Kamui (|cffffcc00D|r)"}
+{"id": 152, "en": "Kamui (|cffffcc00R|r)", "vi": "Kamui (|cffffcc00R|r)"}
+{"id": 153, "en": "Secret Technique: Demonic Ice Mirrors (|cffffcc00T|r)", "vi": "Bí thuật: Ma Kính Băng Tinh (|cffffcc00T|r)"}
+{"id": 154, "en": "Reanimation Jutsu (|cffffcc00T|r)", "vi": "Uế Thổ Chuyển Sinh (|cffffcc00T|r)"}
+{"id": 155, "en": "Space Rift (|cffffcc00W|r)", "vi": "Khe Nứt Không Gian (|cffffcc00W|r)"}
+{"id": 156, "en": "Crimson Gourd (|cffffcc00W|r)", "vi": "Hồ Lô Đỏ (|cffffcc00W|r)"}
+{"id": 157, "en": "Lethal Poison (|cffffcc00E|r) - [|cffffcc00Level %d|r]", "vi": "Kịch Độc Chí Mạng (|cffffcc00E|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 158, "en": "Sticky Acid Tongue (|cffffcc00E|r)", "vi": "Lưỡi Axit Dính (|cffffcc00E|r)"}
+{"id": 159, "en": "Banana Fan (|cffffcc00W|r)", "vi": "Quạt Ba Tiêu (|cffffcc00W|r)"}
+{"id": 160, "en": "Vines and Blossoms (|cffffcc00D|r)", "vi": "Dây Leo và Hoa (|cffffcc00D|r)"}
+{"id": 161, "en": "Cero (|cffffcc00Q|r)", "vi": "Cero (|cffffcc00Q|r)"}
+{"id": 162, "en": "Cero.Shatter (|cffffcc00R|r)", "vi": "Cero.Băng Liệt (|cffffcc00R|r)"}
+{"id": 163, "en": "Toad Chant (|cffffcc00E|r)", "vi": "Tiếng Hát Cóc (|cffffcc00E|r)"}
+{"id": 164, "en": "Toad Oil Flame Bullet (|cffffcc00E|r)", "vi": "Đạn Lửa Dầu Cóc (|cffffcc00E|r)"}
+{"id": 165, "en": "Toad Short Blade Slash (|cffffcc00W|r)", "vi": "Đoản Đao Cóc Trảm (|cffffcc00W|r)"}
+{"id": 166, "en": "Scorpion Tail Combo (|cffffcc00Q|r) - [|cffffcc00Level %d|r]", "vi": "Liên kích Đuôi Bọ Cạp (|cffffcc00Q|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 167, "en": "Sky-Rending Heavenly Light Void Flash Zero (|cffffcc00D|r)", "vi": "Liệt Không Thiên Quang Trảm Không Thiểm Linh Thức (|cffffcc00D|r)"}
+{"id": 168, "en": "Serious Mode (|cffffcc00R|r)", "vi": "Trạng thái Nghiêm túc (|cffffcc00R|r)"}
+{"id": 169, "en": "Sasori of the Red Sand [|cffff0000D|r]", "vi": "Sasori Cát Đỏ [|cffff0000D|r]"}
+{"id": 170, "en": "Explosive Flame Formation (|cffffcc00Q|r)", "vi": "Khởi Bạo Viêm Trận (|cffffcc00Q|r)"}
+{"id": 171, "en": "Rinne Sharingan (|cffffcc00E|r)", "vi": "Rinne Sharingan (|cffffcc00E|r)"}
+{"id": 172, "en": "Limbo: Border Jail (|cffffcc00R|r)", "vi": "Luân Mộ: Biên Ngục (|cffffcc00R|r)"}
+{"id": 173, "en": "Limbo: Chain Prison (|cffffcc00E|r)", "vi": "Luân Mộ: Liên Ngục (|cffffcc00E|r)"}
+{"id": 174, "en": "Summoning: Earth Release: Fanged Pursuit Jutsu (|cffffcc00F|r)", "vi": "Thông linh: Thổ Độn: Truy Nha Chi Thuật (|cffffcc00F|r)"}
+{"id": 175, "en": "Summoning: Statue Lightning (|cffffcc00F|r)", "vi": "Thông linh: Ma Tượng Lôi Điện (|cffffcc00F|r)"}
+{"id": 176, "en": "Evil God Power", "vi": "Sức Mạnh Tà Thần"}
+{"id": 177, "en": "Reverse.Four Symbols Seal (|cffffcc00D|r)", "vi": "Lý.Tứ Tượng Phong Ấn (|cffffcc00D|r)"}
+{"id": 178, "en": "Heavy Armor Crush (|cffffcc00F|r)", "vi": "Trọng Giáp Nghiền Ép (|cffffcc00F|r)"}
+{"id": 179, "en": "Eight Needle Wave (|cffffcc00W|r) - [|cffffcc00Level %d|r]", "vi": "Châm Bát Ba (|cffffcc00W|r) - [|cffffcc00Cấp %d|r]"}
+{"id": 180, "en": "Burrow (|cffffcc00Q|r)", "vi": "Chui đất (|cffffcc00Q|r)"}
+{"id": 181, "en": "Dance of the Clematis (|cffffcc00Q|r)", "vi": "Thiết Tuyến Hoa Chi Vũ (|cffffcc00Q|r)"}
+{"id": 182, "en": "Dance of the Clematis (|cffffcc00R|r)", "vi": "Thiết Tuyến Hoa Chi Vũ (|cffffcc00R|r)"}
+{"id": 183, "en": "Mastery of the Flash [|cffff0000G|r]", "vi": "Tinh Hoa của Tia Chớp [|cffff0000G|r]"}
+{"id": 184, "en": "Flash Body Flicker (|cffffcc00W|r)", "vi": "Thiểm Quang Thuấn Thân (|cffffcc00W|r)"}
+{"id": 185, "en": "Limited Tsukuyomi (|cffffcc00T|r)", "vi": "Tsukuyomi Giới Hạn (|cffffcc00T|r)"}
+{"id": 186, "en": "Lightning Release", "vi": "Lôi Độn"}
+{"id": 187, "en": "Lightning Release: Liger Bomb", "vi": "Lôi Độn: Lôi Ngã Bạo Đạn"}
+{"id": 188, "en": "Lightning Release: Lightning Oppression Horizontal Chop", "vi": "Lôi Độn: Lôi Ngược Thủy Bình Thiên Đại Vũ"}
+{"id": 189, "en": "Susanoo Flame Bullet (|cffffcc00E|r)", "vi": "Susanoo Viêm Đạn (|cffffcc00E|r)"}
+{"id": 190, "en": "Susanoo: Tsukumo (|cffffcc00Q|r)", "vi": "Susanoo: Tsukumo (|cffffcc00Q|r)"}
+{"id": 191, "en": "Susanoo: Tsukumo (|cffffcc00R|r)", "vi": "Susanoo: Tsukumo (|cffffcc00R|r)"}
+{"id": 192, "en": "Susanoo Wind Blade (|cffffcc00W|r)", "vi": "Susanoo Phong Nhận (|cffffcc00W|r)"}
+{"id": 193, "en": "Wind Release: Great Breakthrough", "vi": "Phong Độn: Đại Đột Phá"}
+{"id": 194, "en": "Flying Thunder God (|cffffcc00C|r)", "vi": "Phi Lôi Thần (|cffffcc00C|r)"}
+{"id": 195, "en": "Flying Thunder God: Flash (|cffffcc00E|r)", "vi": "Phi Lôi Thần: Thiểm Quang (|cffffcc00E|r)"}
+{"id": 196, "en": "Flying Thunder God: Third Form (|cffffcc00T|r)", "vi": "Phi Lôi Thần Tam Thức (|cffffcc00T|r)"}
+{"id": 197, "en": "Flying Thunder God Kunai (|cffffcc00W|r)", "vi": "Kunai Phi Lôi Thần (|cffffcc00W|r)"}
+{"id": 198, "en": "Flying Thunder God: Zero Form (|cffffcc00R|r)", "vi": "Phi Lôi Thần Linh Thức (|cffffcc00R|r)"}
+{"id": 199, "en": "Demon (|cffffcc00D|r)", "vi": "Quỷ Nhân (|cffffcc00D|r)"}
+{"id": 200, "en": "Demon Moon Soul Slash (|cffffcc00D|r)", "vi": "Quỷ Nguyệt Diệt Hồn Trảm (|cffffcc00D|r)"}
+{"id": 201, "en": "Black Zetsu Split (|cffffcc00D|r)", "vi": "Zetsu Đen phân tách (|cffffcc00D|r)"}
+{"id": 202, "en": "--Level {0}: White Zetsu Split - chance on attack to split off a White Zetsu; the skill disappears after splitting.", "vi": "--Cấp {0}: Zetsu Trắng phân tách - khi đánh có tỉ lệ tách ra một Zetsu Trắng, kỹ năng biến mất sau khi tách."}
+{"id": 203, "en": "[Curse Jutsu: Death Ruling Possessed Blood deals no damage to self and adds {0}% damage]|r", "vi": "[Chú thuật: Tử Tư Bằng Huyết không gây sát thương cho bản thân và tăng {0}% sát thương]|r"}
+{"id": 204, "en": "[Blood-drawing range greatly increased by {0}]", "vi": "[Phạm vi lấy máu tăng mạnh thêm {0}]"}
+{"id": 205, "en": "[+{0}% max HP]", "vi": "[+{0}% Máu tối đa]"}
+{"id": 206, "en": "Level {0}-{1}: Root Strike - adds {2}*Tech of the main body as damage", "vi": "Cấp {0}-{1}: Rễ cây đập - cộng thêm sát thương bằng {2}*Kỹ của bản thể"}
+{"id": 207, "en": "Level {0}-{1}: Life Drain - converts {2}% of damage dealt into own HP", "vi": "Cấp {0}-{1}: Hút máu - hút {2}% sát thương thành Máu bản thân"}
+{"id": 208, "en": "|cff00ff40Heal:|r Restores {0}*skill level+{1}*Jutsu HP", "vi": "|cff00ff40Hồi phục:|r Hồi {0}*cấp kỹ năng+{1}*Thuật Máu"}
+{"id": 209, "en": "|cff00ffffTeleport:|r Click the ground to instantly move to the mark nearest the cast point.", "vi": "|cff00ffffDịch chuyển:|r Nhấp xuống đất để dịch chuyển tức thời đến dấu gần điểm thi triển nhất."}
+{"id": 210, "en": "|cff00ffffDamage Bonus:|r Chaos +{0}", "vi": "|cff00ffffTăng sát thương:|r Hỗn loạn +{0}"}
+{"id": 211, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Jutsu+{4}*Tech damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật+{4}*Kỹ sát thương liên tục"}
+{"id": 212, "en": "|cff00ffffDamage:|r 300*skill level+{0}/{1}/{2}*Jutsu+Tech", "vi": "|cff00ffffSát thương:|r 300*cấp kỹ năng+{0}/{1}/{2}*Thuật+Kỹ"}
+{"id": 213, "en": "|cff00ffffDamage:|r Damage the target takes while affected; capped at {0}*Jutsu", "vi": "|cff00ffffSát thương:|r Sát thương mục tiêu nhận trong thời gian trúng thuật, tối đa {0}*Thuật"}
+{"id": 214, "en": "|cff00ffffDamage:|r Initially deals {0}*skill level+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Ban đầu gây {0}*cấp kỹ năng+{1}*Thuật sát thương"}
+{"id": 215, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage to enemies in its path", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương lên kẻ địch trên đường đi"}
+{"id": 216, "en": "|cff00ffffDamage:|r Removes {0}*skill level+{1}*Body HP over time", "vi": "|cff00ffffSát thương:|r Liên tục trừ {0}*cấp kỹ năng+{1}*Thể Máu"}
+{"id": 217, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương liên tục"}
+{"id": 218, "en": "|cff00ffffDamage:|r Deals {0}*[Shikigami Jutsu-Flight] level+Tech+{1}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp [Thuật Shikigami-Bay]+Kỹ+{1}*Thuật sát thương liên tục"}
+{"id": 219, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*(Jutsu+Tech) damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*(Thuật+Kỹ) sát thương liên tục"}
+{"id": 220, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*skill level*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*cấp kỹ năng*Thuật sát thương liên tục"}
+{"id": 221, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật sát thương liên tục"}
+{"id": 222, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật sát thương liên tục"}
+{"id": 223, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật sát thương liên tục"}
+{"id": 224, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương liên tục"}
+{"id": 225, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage over time, random explosions deal {3}+{4}*Jutsu damage in a {2} area", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương liên tục, nổ ngẫu nhiên gây {3}+{4}*Thuật sát thương trong phạm vi {2}"}
+{"id": 226, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+{2}*Tech damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+{2}*Kỹ sát thương liên tục"}
+{"id": 227, "en": "|cff00ffffDamage:|r Slash deals {0}*skill level+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Đòn chém gây {0}*cấp kỹ năng+{1}*Thuật sát thương"}
+{"id": 228, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage when the jutsu ends", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương khi kết thúc thuật"}
+{"id": 229, "en": "|cff00ffffDamage:|r Each cylinder deals {0}+{1}/{2}*Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi ống trụ gây {0}+{1}/{2}*Kỹ sát thương"}
+{"id": 230, "en": "|cff00ffffDamage:|r Each Susanoo sword deals {0}+{1}*Tech damage, area damage {2}+{3}*Jutsu", "vi": "|cff00ffffSát thương:|r Mỗi kiếm Susanoo gây {0}+{1}*Kỹ sát thương, sát thương diện rộng {2}+{3}*Thuật"}
+{"id": 231, "en": "|cff00ffffDamage:|r Each attack deals {0}*skill level+{1}/{2}/{3}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn đánh gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật sát thương"}
+{"id": 232, "en": "|cff00ffffDamage:|r Each slash deals skill level*{0}*Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi đòn chém gây cấp kỹ năng*{0}*Kỹ sát thương"}
+{"id": 233, "en": "|cff00ffffDamage:|r Each explosion deals {0}+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Mỗi vụ nổ gây {0}+{1}*Thuật sát thương"}
+{"id": 234, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Tech damage per hit", "vi": "|cff00ffffSát thương:|r Mỗi lần gây {0}+{1}*Kỹ sát thương"}
+{"id": 235, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+{2}*Tech damage per hit", "vi": "|cff00ffffSát thương:|r Mỗi lần gây {0}+{1}*Thuật+{2}*Kỹ sát thương"}
+{"id": 236, "en": "|cff00ffffDamage:|r Each gate deals {0}*skill level+{1}/{2}/{3}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Mỗi cánh cổng gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật+Kỹ sát thương"}
+{"id": 237, "en": "|cff00ffffDamage:|r Each meteor deals {0}+{1}*Jutsu damage and stuns", "vi": "|cff00ffffSát thương:|r Mỗi thiên thạch gây {0}+{1}*Thuật sát thương và gây choáng"}
+{"id": 238, "en": "|cff00ffffDamage:|r Single target - deals skill level*Jutsu damage", "vi": "|cff00ffffSát thương:|r Đơn mục tiêu - gây cấp kỹ năng*Thuật sát thương"}
+{"id": 239, "en": "|cff00ffffDamage:|r Removes {0}*skill level+{1}*Jutsu HP", "vi": "|cff00ffffSát thương:|r Trừ {0}*cấp kỹ năng+{1}*Thuật Máu"}
+{"id": 240, "en": "|cff00ffffDamage:|r First meteor deals {0}+{1}*Jutsu damage and slows", "vi": "|cff00ffffSát thương:|r Thiên thạch đầu tiên gây {0}+{1}*Thuật sát thương và làm chậm"}
+{"id": 241, "en": "|cff00ffffDamage:|r Deals {0}*(Jutsu+Tech) damage", "vi": "|cff00ffffSát thương:|r Gây {0}*(Thuật+Kỹ) sát thương"}
+{"id": 242, "en": "|cff00ffffDamage:|r Deals {0}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thể sát thương"}
+{"id": 243, "en": "|cff00ffffDamage:|r Deals {0}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Kỹ sát thương"}
+{"id": 244, "en": "|cff00ffffDamage:|r Deals {0}*Tech*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Kỹ*cấp kỹ năng sát thương"}
+{"id": 245, "en": "|cff00ffffDamage:|r Deals {0}*skill level*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng*Thuật+Kỹ sát thương"}
+{"id": 246, "en": "|cff00ffffDamage:|r Deals {0}*skill level+({1}+{2}*skill level)*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+({1}+{2}*cấp kỹ năng)*Thuật sát thương"}
+{"id": 247, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*(Tech+Jutsu) damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*(Kỹ+Thuật) sát thương"}
+{"id": 248, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thể sát thương"}
+{"id": 249, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Body+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thể+Kỹ sát thương"}
+{"id": 250, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Kỹ sát thương"}
+{"id": 251, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Tech+Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Kỹ+Thể sát thương"}
+{"id": 252, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Tech+Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Kỹ+Thuật sát thương"}
+{"id": 253, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*skill level*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*cấp kỹ năng*Thuật sát thương"}
+{"id": 254, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*skill level*Jutsu+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*cấp kỹ năng*Thuật+{2}*Thuật sát thương"}
+{"id": 255, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*skill level*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*cấp kỹ năng*Thuật+Kỹ sát thương"}
+{"id": 256, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật sát thương"}
+{"id": 257, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật*cấp kỹ năng sát thương"}
+{"id": 258, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}*Thuật+Kỹ sát thương"}
+{"id": 259, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Body+{4}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thể+{4}*Kỹ sát thương"}
+{"id": 260, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Body+{4}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thể+{4}*Thuật sát thương"}
+{"id": 261, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Kỹ sát thương"}
+{"id": 262, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Tech+{4}Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Kỹ+{4}Thuật sát thương"}
+{"id": 263, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật sát thương"}
+{"id": 264, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Jutsu+{4}*Body+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật+{4}*Thể+Kỹ sát thương"}
+{"id": 265, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}*Jutsu+{4}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}*Thuật+{4}*Kỹ sát thương"}
+{"id": 266, "en": "|cff00ffffDamage:|r Deals {0}*skill level+{1}/{2}/{3}Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+{1}/{2}/{3}Thuật*cấp kỹ năng sát thương"}
+{"id": 267, "en": "|cff00ffffDamage:|r Deals {0}*skill level+Body+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+Thể+Kỹ sát thương"}
+{"id": 268, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*{1}*Thuật sát thương"}
+{"id": 269, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*Thể sát thương"}
+{"id": 270, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*Body+Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*Thể+Thuật sát thương"}
+{"id": 271, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*Kỹ sát thương"}
+{"id": 272, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*Thuật sát thương"}
+{"id": 273, "en": "|cff00ffffDamage:|r Deals {0}*skill level+skill level*Jutsu+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+cấp kỹ năng*Thuật+{1}*Kỹ sát thương"}
+{"id": 274, "en": "|cff00ffffDamage:|r Deals {0}*skill level+Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây {0}*cấp kỹ năng+Thuật*cấp kỹ năng sát thương"}
+{"id": 275, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật sát thương"}
+{"id": 276, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu damage; detonated clay deals the same damage as Clay Spider", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật sát thương; đất sét kích nổ gây sát thương bằng Nhện đất sét"}
+{"id": 277, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu*skill level+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật*cấp kỹ năng+{1}*Kỹ sát thương"}
+{"id": 278, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu+{1}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật+{1}*Thể sát thương"}
+{"id": 279, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật+{1}*Kỹ sát thương"}
+{"id": 280, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật+Kỹ sát thương"}
+{"id": 281, "en": "|cff00ffffDamage:|r Deals {0}+{1}*(Tech+Jutsu) damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*(Kỹ+Thuật) sát thương"}
+{"id": 282, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể sát thương"}
+{"id": 283, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body+{2}*(Tech+Jutsu) damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể+{2}*(Kỹ+Thuật) sát thương"}
+{"id": 284, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body+{2}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể+{2}*Kỹ sát thương"}
+{"id": 285, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể+{2}*Thuật sát thương"}
+{"id": 286, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Body+{2}Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thể+{2}Thuật sát thương"}
+{"id": 287, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Kỹ sát thương"}
+{"id": 288, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Kỹ sát thương"}
+{"id": 289, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Tech+{2}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Kỹ+{2}*Thể sát thương"}
+{"id": 290, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Tech+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Kỹ+{2}*Thuật sát thương"}
+{"id": 291, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật"}
+{"id": 292, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương"}
+{"id": 293, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương"}
+{"id": 294, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu damage, then {2}+{3}*Jutsu damage over time", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật sát thương, sau đó gây {2}+{3}*Thuật sát thương liên tục"}
+{"id": 295, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+{2}*Body damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+{2}*Thể sát thương"}
+{"id": 296, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+{2}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+{2}*Kỹ sát thương"}
+{"id": 297, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+Kỹ sát thương"}
+{"id": 298, "en": "|cff00ffffDamage:|r Deals {0}+{1}~{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}~{2}*Thuật sát thương"}
+{"id": 299, "en": "|cff00ffffDamage:|r Deals {0}+{1}Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}Thuật sát thương"}
+{"id": 300, "en": "|cff00ffffDamage:|r Deals {0}/{1}/{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}/{1}/{2}*Thuật sát thương"}
+{"id": 301, "en": "|cff00ffffDamage:|r Deals {0}~{1}+{2}~{3}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}~{1}+{2}~{3}*Thuật sát thương"}
+{"id": 302, "en": "|cff00ffffDamage:|r Deals Body*skill level+Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây Thể*cấp kỹ năng+Thuật sát thương"}
+{"id": 303, "en": "|cff00ffffDamage:|r Deals {0}% of remaining HP+{1}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}% Máu còn lại+{1}*Thuật sát thương"}
+{"id": 304, "en": "|cff00ffffDamage:|r Deals Tech*skill level+Body damage", "vi": "|cff00ffffSát thương:|r Gây Kỹ*cấp kỹ năng+Thể sát thương"}
+{"id": 305, "en": "|cff00ffffDamage:|r Deals skill level*Tech damage", "vi": "|cff00ffffSát thương:|r Gây cấp kỹ năng*Kỹ sát thương"}
+{"id": 306, "en": "|cff00ffffDamage:|r Deals skill level*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây cấp kỹ năng*Thuật sát thương"}
+{"id": 307, "en": "|cff00ffffDamage:|r Deals skill level*Jutsu+{0}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây cấp kỹ năng*Thuật+{0}*Kỹ sát thương"}
+{"id": 308, "en": "|cff00ffffDamage:|r Deals skill level*Jutsu+Body damage", "vi": "|cff00ffffSát thương:|r Gây cấp kỹ năng*Thuật+Thể sát thương"}
+{"id": 309, "en": "|cff00ffffDamage:|r Deals skill level*Jutsu+Tech damage", "vi": "|cff00ffffSát thương:|r Gây cấp kỹ năng*Thuật+Kỹ sát thương"}
+{"id": 310, "en": "|cff00ffffDamage:|r Deals Jutsu*skill level damage", "vi": "|cff00ffffSát thương:|r Gây Thuật*cấp kỹ năng sát thương"}
+{"id": 311, "en": "|cff00ffffDamage:|r Deals {0}% of own max HP+{1}*Body+{2}*Jutsu damage", "vi": "|cff00ffffSát thương:|r Gây {0}% Máu tối đa bản thân+{1}*Thể+{2}*Thuật sát thương"}
+{"id": 312, "en": "|cff00ffffDamage:|r Deals {0}+{1}*Jutsu+{2}*Tech damage", "vi": "|cff00ffffSát thương:|r Gây {0}+{1}*Thuật+{2}*Kỹ sát thương"}
+{"id": 313, "en": "|cff00ffffDamage:|r Deals {0}*Jutsu*skill level+{1}*Body damage per hit", "vi": "|cff00ffffSát thương:|r Gây {0}*Thuật*cấp kỹ năng+{1}*Thể sát thương mỗi lần"}
+{"id": 314, "en": "|cff00ffffDamage:|r Deals {0}~{1}*skill level+{2}*Body damage per slash", "vi": "|cff00ffffSát thương:|r Gây {0}~{1}*cấp kỹ năng+{2}*Thể sát thương mỗi nhát chém"}
+{"id": 315, "en": "|cff00ffffArea of Effect:|r 1000", "vi": "|cff00ffffPhạm vi tác dụng:|r 1000"}
+{"id": 316, "en": "|cff00ffffArea of Effect:|r 1200", "vi": "|cff00ffffPhạm vi tác dụng:|r 1200"}
+{"id": 317, "en": "|cff00ffffArea of Effect:|r 150", "vi": "|cff00ffffPhạm vi tác dụng:|r 150"}
+{"id": 318, "en": "|cff00ffffArea of Effect:|r 150+{0}*skill level", "vi": "|cff00ffffPhạm vi tác dụng:|r 150+{0}*cấp kỹ năng"}
+{"id": 319, "en": "|cff00ffffArea of Effect:|r 1500", "vi": "|cff00ffffPhạm vi tác dụng:|r 1500"}
+{"id": 320, "en": "|cff00ffffArea of Effect:|r 200", "vi": "|cff00ffffPhạm vi tác dụng:|r 200"}
+{"id": 321, "en": "|cff00ffffArea of Effect:|r 200+{0}*skill level", "vi": "|cff00ffffPhạm vi tác dụng:|r 200+{0}*cấp kỹ năng"}
+{"id": 322, "en": "|cff00ffffArea of Effect:|r 2200", "vi": "|cff00ffffPhạm vi tác dụng:|r 2200"}
+{"id": 323, "en": "|cff00ffffArea of Effect:|r 250", "vi": "|cff00ffffPhạm vi tác dụng:|r 250"}
+{"id": 324, "en": "|cff00ffffArea of Effect:|r 2500", "vi": "|cff00ffffPhạm vi tác dụng:|r 2500"}
+{"id": 325, "en": "|cff00ffffArea of Effect:|r 300", "vi": "|cff00ffffPhạm vi tác dụng:|r 300"}
+{"id": 326, "en": "|cff00ffffArea of Effect:|r 330", "vi": "|cff00ffffPhạm vi tác dụng:|r 330"}
+{"id": 327, "en": "|cff00ffffArea of Effect:|r 350", "vi": "|cff00ffffPhạm vi tác dụng:|r 350"}
+{"id": 328, "en": "|cff00ffffArea of Effect:|r 360", "vi": "|cff00ffffPhạm vi tác dụng:|r 360"}
+{"id": 329, "en": "|cff00ffffArea of Effect:|r 400", "vi": "|cff00ffffPhạm vi tác dụng:|r 400"}
+{"id": 330, "en": "|cff00ffffArea of Effect:|r 450", "vi": "|cff00ffffPhạm vi tác dụng:|r 450"}
+{"id": 331, "en": "|cff00ffffArea of Effect:|r 500", "vi": "|cff00ffffPhạm vi tác dụng:|r 500"}
+{"id": 332, "en": "|cff00ffffArea of Effect:|r 550", "vi": "|cff00ffffPhạm vi tác dụng:|r 550"}
+{"id": 333, "en": "|cff00ffffArea of Effect:|r 600", "vi": "|cff00ffffPhạm vi tác dụng:|r 600"}
+{"id": 334, "en": "|cff00ffffArea of Effect:|r 650", "vi": "|cff00ffffPhạm vi tác dụng:|r 650"}
+{"id": 335, "en": "|cff00ffffArea of Effect:|r 700", "vi": "|cff00ffffPhạm vi tác dụng:|r 700"}
+{"id": 336, "en": "|cff00ffffArea of Effect:|r 750", "vi": "|cff00ffffPhạm vi tác dụng:|r 750"}
+{"id": 337, "en": "|cff00ffffArea of Effect:|r 800", "vi": "|cff00ffffPhạm vi tác dụng:|r 800"}
+{"id": 338, "en": "|cff00ffffArea of Effect:|r 800/{0} (Active/Auto)", "vi": "|cff00ffffPhạm vi tác dụng:|r 800/{0} (Chủ động/Tự động)"}
+{"id": 339, "en": "|cff00ffffArea of Effect:|r 850", "vi": "|cff00ffffPhạm vi tác dụng:|r 850"}
+{"id": 340, "en": "|cff00ffffArea of Effect:|r 900", "vi": "|cff00ffffPhạm vi tác dụng:|r 900"}
+{"id": 341, "en": "|cff00ffffArea of Effect:|r {0} of the cylinder", "vi": "|cff00ffffPhạm vi tác dụng:|r {0} của ống trụ"}
+{"id": 342, "en": "|cff00ffffEffect:|r", "vi": "|cff00ffffHiệu ứng:|r"}
+{"id": 343, "en": "|cff00ffffEffect:|r Turns self invisible, reduces nearby enemies' attack and move speed by {0}%; each attack deals bonus damage.", "vi": "|cff00ffffHiệu ứng:|r Tàng hình bản thân, giảm {0}% tốc độ đánh và di chuyển của kẻ địch trong phạm vi, mỗi đòn đánh gây thêm sát thương."}
+{"id": 344, "en": "|cff00ffffEffect:|r Reduces damage taken by {0}%; recast during the effect to restore |cff80ff80{1}%|r HP, deal |cffff8080{2}*Jutsu|r (|cffff3333chaos damage|r) in an area and reset the cooldowns of |cffffff80[Wind Release: Shuriken]|r and |cffffff80[Wind Release: Vacuum Wave]|r; cooldown {3}s. Lasts {4}s.", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% sát thương nhận vào; dùng lại trong trạng thái để hồi |cff80ff80{1}%|r Máu, gây |cffff8080{2}*Thuật|r (|cffff3333sát thương hỗn loạn|r) trong phạm vi và làm mới hồi chiêu |cffffff80[Phong Độn: Shuriken]|r và |cffffff80[Phong Độn: Chân Không Ba]|r; hồi chiêu {3} giây. Kéo dài {4} giây."}
+{"id": 345, "en": "|cff00ffffEffect:|r Reduces damage taken by {0}%; recast during the effect to restore |cff80ff80{1}%|r HP and reset the cooldowns of |cffffff80[Wind Release: Shuriken]|r and |cffffff80[Wind Release: Vacuum Wave]|r; cooldown {2}s. Lasts {3}s.", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% sát thương nhận vào; dùng lại trong trạng thái để hồi |cff80ff80{1}%|r Máu và làm mới hồi chiêu |cffffff80[Phong Độn: Shuriken]|r và |cffffff80[Phong Độn: Chân Không Ba]|r; hồi chiêu {2} giây. Kéo dài {3} giây."}
+{"id": 346, "en": "|cff00ffffEffect:|r Units that die under the effect may turn into White Zetsu (linked to the White Zetsu summon skill)", "vi": "|cff00ffffHiệu ứng:|r Đơn vị chết khi chịu hiệu ứng có tỉ lệ hóa thành Zetsu Trắng (liên quan kỹ năng triệu hồi Zetsu Trắng)"}
+{"id": 347, "en": "|cff00ffffEffect:|r Summons an Oil Clone that explodes every {0}s.", "vi": "|cff00ffffHiệu ứng:|r Triệu hồi một Phân thân Dầu, cứ {0} giây phát nổ một lần."}
+{"id": 348, "en": "|cff00ffffEffect:|r Can switch to any ability", "vi": "|cff00ffffHiệu ứng:|r Có thể chuyển sang bất kỳ năng lực nào"}
+{"id": 349, "en": "|cff00ffffEffect:|r Sheds the damaged body for a new one, but takes {1}x damage for {0}s.", "vi": "|cff00ffffHiệu ứng:|r Lột bỏ cơ thể bị thương để có cơ thể mới, nhưng nhận gấp {1} lần sát thương trong {0} giây."}
+{"id": 350, "en": "|cff00ffffEffect:|r Spreads when actively cast or automatically on death, but auto-spread has a smaller radius", "vi": "|cff00ffffHiệu ứng:|r Lan truyền khi chủ động dùng hoặc tự động khi chết, nhưng tự lan có phạm vi nhỏ hơn"}
+{"id": 351, "en": "|cff00ffffEffect:|r Absorbs ({0}+skill level)% of damage as HP, increases damage by ({1}+skill level)%, deals {3}*skill level+{4}*Jutsu damage over time in a {2} area around self (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng:|r Hấp thụ ({0}+cấp kỹ năng)% sát thương thành Máu, tăng ({1}+cấp kỹ năng)% sát thương, liên tục gây {3}*cấp kỹ năng+{4}*Thuật sát thương trong phạm vi {2} quanh bản thân (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 352, "en": "|cff00ffffEffect:|r Increases armor by ({0}*skill level) and attack/move speed by ({1}*skill level)%", "vi": "|cff00ffffHiệu ứng:|r Tăng ({0}*cấp kỹ năng) giáp, tăng ({1}*cấp kỹ năng)% tốc độ đánh và di chuyển"}
+{"id": 353, "en": "|cff00ffffEffect:|r Increases attack damage by ({0}*skill level); physical attacks deal ({1}*skill level)% bonus damage", "vi": "|cff00ffffHiệu ứng:|r Tăng ({0}*cấp kỹ năng) sát thương đánh, đòn vật lý gây thêm ({1}*cấp kỹ năng)% sát thương"}
+{"id": 354, "en": "|cff00ffffEffect:|r Increases attack damage by {0}%, HP regen by {1} and ninjutsu resistance by {2}%", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% sát thương đánh, {1} hồi máu và {2}% kháng nhẫn thuật"}
+{"id": 355, "en": "|cff00ffffEffect:|r Increases attack damage by {0}%; physical attacks deal current attack damage+({1}*skill level*Jutsu) as area damage", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% sát thương đánh, đòn vật lý gây sát thương diện rộng bằng sát thương đánh hiện tại+({1}*cấp kỹ năng*Thuật)"}
+{"id": 356, "en": "|cff00ffffEffect:|r Increases HP regen by {0}% and damage dealt by {1}%", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% hồi máu, tăng {1}% sát thương gây ra"}
+{"id": 357, "en": "|cff00ffffEffect:|r Increases HP regen by {0}/{1}/{2}% for {3}s.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}/{1}/{2}% tốc độ hồi máu trong {3} giây."}
+{"id": 358, "en": "|cff00ffffEffect:|r Increases HP regen by {0}/{1}/{2}+{3}/{4}/{5}%, attack damage by {6}/{7}/{8}% and {9}/{10}/{11}; physical attacks have a {12}/{13}/{14}% chance to land a Monstrous Strength hit dealing {15}/{16}/{17}*(Body+Tech) damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}/{1}/{2}+{3}/{4}/{5}% tốc độ hồi máu, tăng {6}/{7}/{8}% sát thương đánh và {9}/{10}/{11}; đòn vật lý có {12}/{13}/{14}% tỉ lệ tung đòn Quái Lực, gây {15}/{16}/{17}*(Thể+Kỹ) sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 359, "en": "|cff00ffffEffect:|r On an ally: instantly move to them. On self: leaves a mark lasting {0}s at your position. On an enemy: must be within {1} range to mark; enemy marks are permanent. Click the ground to instantly move to the mark nearest that point.", "vi": "|cff00ffffHiệu ứng:|r Dùng lên đồng minh: dịch chuyển tức thời đến chỗ đồng minh. Dùng lên bản thân: tạo một dấu tại chỗ kéo dài {0} giây. Dùng lên kẻ địch: phải trong cự ly {1} mới tạo dấu, dấu trên kẻ địch tồn tại vĩnh viễn. Nhấp xuống đất để dịch chuyển tức thời đến dấu gần điểm đó nhất."}
+{"id": 360, "en": "|cff00ffffEffect:|r Forms a cage that traps enemies or makes allies invulnerable for {0}s.", "vi": "|cff00ffffHiệu ứng:|r Tạo một lồng giam, nhốt kẻ địch hoặc giúp đồng minh vô địch trong {0} giây."}
+{"id": 361, "en": "|cff00ffffEffect:|r Negates {0}% of damage", "vi": "|cff00ffffHiệu ứng:|r Triệt tiêu {0}% sát thương"}
+{"id": 362, "en": "|cff00ffffEffect:|r Negates {0}% of physical damage, damage negation ({1}+skill level)%, attacks deal {2}% splash, armor +{3}*skill level, attack +{4}*skill level", "vi": "|cff00ffffHiệu ứng:|r Triệt tiêu {0}% sát thương vật lý, giảm sát thương ({1}+cấp kỹ năng)%, đòn đánh gây {2}% sát thương lan, giáp +{3}*cấp kỹ năng, tấn công +{4}*cấp kỹ năng"}
+{"id": 363, "en": "|cff00ffffEffect:|r Negates {0}% of magic and physical damage, damage negation ({1}+skill level)%, increases damage dealt by ({2}+skill level)%", "vi": "|cff00ffffHiệu ứng:|r Triệt tiêu {0}% sát thương phép và vật lý, giảm sát thương ({1}+cấp kỹ năng)%, tăng ({2}+cấp kỹ năng)% sát thương gây ra"}
+{"id": 364, "en": "|cff00ffffEffect:|r Increases armor by ({0}*skill level), attack damage by ({1}*skill level)%, negates ({2}+skill level)% of damage, increases skill damage by ({3}+skill level)%", "vi": "|cff00ffffHiệu ứng:|r Tăng ({0}*cấp kỹ năng) giáp, ({1}*cấp kỹ năng)% sát thương đánh, triệt tiêu ({2}+cấp kỹ năng)% sát thương, tăng ({3}+cấp kỹ năng)% sát thương kỹ năng"}
+{"id": 365, "en": "|cff00ffffEffect:|r Increases attack and move speed by ({0}+{1}*skill level)%", "vi": "|cff00ffffHiệu ứng:|r Tăng ({0}+{1}*cấp kỹ năng)% tốc độ đánh và di chuyển"}
+{"id": 366, "en": "|cff00ffffEffect:|r Increases damage negation by {0}/{1}/{2}/{3}/{4}% and damage dealt by {5}/{6}/{7}/{8}/{9}% for {10}s.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}/{1}/{2}/{3}/{4}% giảm sát thương và {5}/{6}/{7}/{8}/{9}% sát thương gây ra trong {10} giây."}
+{"id": 367, "en": "|cff00ffffEffect:|r Increases skill damage of allies within the lava sea by {0}%", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}% sát thương kỹ năng cho đồng minh trong biển dung nham"}
+{"id": 368, "en": "|cff00ffffEffect:|r Temporarily invulnerable; Paper Shuttle does not go on cooldown", "vi": "|cff00ffffHiệu ứng:|r Tạm thời vô địch, Xuyên Qua Giấy không bị tính hồi chiêu"}
+{"id": 369, "en": "|cff00ffffEffect:|r Temporarily increases own armor by {0}", "vi": "|cff00ffffHiệu ứng:|r Tạm thời tăng {0} giáp cho bản thân"}
+{"id": 370, "en": "|cff00ffffEffect:|r ({0}*skill level)% chance to summon the Six Paths to fight", "vi": "|cff00ffffHiệu ứng:|r Có ({0}*cấp kỹ năng)% tỉ lệ triệu hồi Lục Đạo chiến đấu"}
+{"id": 371, "en": "|cff00ffffEffect:|r Each slash drains damage to restore own HP (linked to the great sword Samehada)", "vi": "|cff00ffffHiệu ứng:|r Mỗi đòn chém hút sát thương hồi Máu bản thân (liên quan đại đao Samehada)"}
+{"id": 372, "en": "|cff00ffffEffect:|r Physical attacks deal {0}x critical strikes; increases damage dealt by {1}%", "vi": "|cff00ffffHiệu ứng:|r Đòn vật lý gây chí mạng gấp {0} lần, tăng {1}% sát thương gây ra"}
+{"id": 373, "en": "|cff00ffffEffect:|r Negates some lethal damage during the effect, increases ninjutsu and physical resistance by {0}%, +{1} Tech, +{2}% attack damage and +{3} armor", "vi": "|cff00ffffHiệu ứng:|r Trong trạng thái triệt tiêu một phần sát thương chí tử, tăng {0}% kháng nhẫn thuật và kháng vật lý, thêm {1} Kỹ, tăng {2}% sát thương đánh và {3} giáp"}
+{"id": 374, "en": "|cff00ffffEffect:|r Target has its blood drawn and the ritual begins. During the ritual, when you take damage the one whose blood was drawn also takes damage. Ritual lasts ({0}+skill level)s.", "vi": "|cff00ffffHiệu ứng:|r Mục tiêu bị lấy máu, khởi động nghi thức. Trong nghi thức, khi chịu sát thương thì người bị lấy máu cũng chịu sát thương. Nghi thức kéo dài ({0}+cấp kỹ năng) giây."}
+{"id": 375, "en": "|cff00ffffEffect:|r Silences for {0}s (same-type silences overwrite each other)", "vi": "|cff00ffffHiệu ứng:|r Cấm phép {0} giây (cấm phép cùng loại ghi đè lẫn nhau)"}
+{"id": 376, "en": "|cff00ffffEffect:|r Moves to the marked target position", "vi": "|cff00ffffHiệu ứng:|r Di chuyển đến vị trí mục tiêu đã đánh dấu"}
+{"id": 377, "en": "|cff00ffffEffect:|r Removes {0}% of life to restore own HP; units that die under the effect turn into White Zetsu (linked to the White Zetsu summon skill). Use on an ally to continuously transfer own HP", "vi": "|cff00ffffHiệu ứng:|r Trừ {0}% Máu để hồi Máu bản thân, đơn vị chết khi chịu hiệu ứng hóa thành Zetsu Trắng (liên quan kỹ năng triệu hồi Zetsu Trắng). Dùng lên đồng minh để liên tục truyền Máu bản thân"}
+{"id": 378, "en": "|cff00ffffEffect:|r Self takes {0}% damage, restores {2}% HP after {1}s (no ritual effect; only self takes damage, and no regen effect)", "vi": "|cff00ffffHiệu ứng:|r Bản thân chịu {0}% sát thương, sau {1} giây hồi {2}% Máu (không có hiệu ứng nghi thức, chỉ bản thân chịu sát thương, không có hiệu ứng hồi máu)"}
+{"id": 379, "en": "|cff00ffffEffect:|r Greatly reduces attack and move speed of units in the area, reduces armor by {0} and causes continuous interference", "vi": "|cff00ffffHiệu ứng:|r Giảm mạnh tốc độ đánh và di chuyển của đơn vị trong phạm vi, giảm {0} giáp, liên tục gây nhiễu"}
+{"id": 380, "en": "|cff00ffffEffect:|r Reduces attack and move speed of enemies in the area by {0}%", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% tốc độ đánh và di chuyển của kẻ địch trong phạm vi"}
+{"id": 381, "en": "|cff00ffffEffect:|r Reduces move speed of enemies in the area by {0}% and armor by {1}. Increases own evasion by {2}%", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% tốc độ di chuyển và {1} giáp của kẻ địch trong phạm vi. Tăng {2}% né tránh cho bản thân"}
+{"id": 382, "en": "|cff00ffffEffect:|r Knocks back targets in the area and slows them by {0}%", "vi": "|cff00ffffHiệu ứng:|r Đẩy lùi mục tiêu trong phạm vi một đoạn, làm chậm {0}%"}
+{"id": 383, "en": "|cff00ffffEffect:|r The Mirage Clam continuously releases mist over enemies in range, reduces damage taken by allies within {0} by {1}/{2}/{3}% and deals damage. Within the Clam's range, self is immune to {4}/{5}/{6}% of damage. The Clam lasts {7}s.", "vi": "|cff00ffffHiệu ứng:|r Thận liên tục phun sương mù lên kẻ địch trong phạm vi, giảm {1}/{2}/{3}% sát thương nhận vào cho đồng minh trong phạm vi {0} và gây sát thương. Trong phạm vi Thận, bản thân miễn nhiễm {4}/{5}/{6}% sát thương. Thận tồn tại {7} giây."}
+{"id": 384, "en": "|cff00ffffEffect:|r Severed Kotodama are recorded", "vi": "|cff00ffffHiệu ứng:|r Ngôn linh bị chém đứt sẽ được ghi lại"}
+{"id": 385, "en": "|cff00ffffEffect:|r Damage dealt reduced by {0}%, damage taken increased by {1}%", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}% sát thương gây ra, tăng {1}% sát thương nhận vào"}
+{"id": 386, "en": "|cff00ffffEffect:|r Enters a sealing state; activate again to cast on the target", "vi": "|cff00ffffHiệu ứng:|r Vào trạng thái phong ấn, kích hoạt lại để thi triển lên mục tiêu"}
+{"id": 387, "en": "|cff00ffffEffect:|r Randomly summons {0} reanimated ninja that fully inherit the summoner's stats.", "vi": "|cff00ffffHiệu ứng:|r Triệu hồi ngẫu nhiên {0} ninja Uế Thổ Chuyển Sinh, kế thừa toàn bộ thuộc tính của người triệu hồi."}
+{"id": 388, "en": "|cff00ffffUse:|r Resets QWE skill cooldowns after {0}s", "vi": "|cff00ffffSử dụng:|r Làm mới hồi chiêu kỹ năng QWE sau {0} giây"}
+{"id": 389, "en": "|cff00ffffUse:|r Increases HP and Chakra regen by {0}x for {1}s.", "vi": "|cff00ffffSử dụng:|r Tăng gấp {0} lần tốc độ hồi Máu và Chakra trong {1} giây."}
+{"id": 390, "en": "|cff00ffffUse:|r Target enters a Genjutsu state", "vi": "|cff00ffffSử dụng:|r Mục tiêu rơi vào trạng thái Ảo thuật"}
+{"id": 391, "en": "|cff00ffffFormula:|r Deals {0}+{1}*Jutsu+{2}*Tech damage", "vi": "|cff00ffffCông thức:|r Gây {0}+{1}*Thuật+{2}*Kỹ sát thương"}
+{"id": 392, "en": "|cff00ffffCooldown:|r 1", "vi": "|cff00ffffThời gian hồi chiêu:|r 1"}
+{"id": 393, "en": "|cff00ffffCooldown:|r 10", "vi": "|cff00ffffThời gian hồi chiêu:|r 10"}
+{"id": 394, "en": "|cff00ffffCooldown:|r 100", "vi": "|cff00ffffThời gian hồi chiêu:|r 100"}
+{"id": 395, "en": "|cff00ffffCooldown:|r 105", "vi": "|cff00ffffThời gian hồi chiêu:|r 105"}
+{"id": 396, "en": "|cff00ffffCooldown:|r 11", "vi": "|cff00ffffThời gian hồi chiêu:|r 11"}
+{"id": 397, "en": "|cff00ffffCooldown:|r 110", "vi": "|cff00ffffThời gian hồi chiêu:|r 110"}
+{"id": 398, "en": "|cff00ffffCooldown:|r 118", "vi": "|cff00ffffThời gian hồi chiêu:|r 118"}
+{"id": 399, "en": "|cff00ffffCooldown:|r 12", "vi": "|cff00ffffThời gian hồi chiêu:|r 12"}
+{"id": 400, "en": "|cff00ffffCooldown:|r 120", "vi": "|cff00ffffThời gian hồi chiêu:|r 120"}
+{"id": 401, "en": "|cff00ffffCooldown:|r 120-{0}*skill level", "vi": "|cff00ffffThời gian hồi chiêu:|r 120-{0}*cấp kỹ năng"}
+{"id": 402, "en": "|cff00ffffCooldown:|r 125", "vi": "|cff00ffffThời gian hồi chiêu:|r 125"}
+{"id": 403, "en": "|cff00ffffCooldown:|r 13", "vi": "|cff00ffffThời gian hồi chiêu:|r 13"}
+{"id": 404, "en": "|cff00ffffCooldown:|r 135", "vi": "|cff00ffffThời gian hồi chiêu:|r 135"}
+{"id": 405, "en": "|cff00ffffCooldown:|r 14", "vi": "|cff00ffffThời gian hồi chiêu:|r 14"}
+{"id": 406, "en": "|cff00ffffCooldown:|r 145", "vi": "|cff00ffffThời gian hồi chiêu:|r 145"}
+{"id": 407, "en": "|cff00ffffCooldown:|r 15", "vi": "|cff00ffffThời gian hồi chiêu:|r 15"}
+{"id": 408, "en": "|cff00ffffCooldown:|r 15/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 15/{0}/{1}"}
+{"id": 409, "en": "|cff00ffffCooldown:|r 150", "vi": "|cff00ffffThời gian hồi chiêu:|r 150"}
+{"id": 410, "en": "|cff00ffffCooldown:|r 16", "vi": "|cff00ffffThời gian hồi chiêu:|r 16"}
+{"id": 411, "en": "|cff00ffffCooldown:|r 160", "vi": "|cff00ffffThời gian hồi chiêu:|r 160"}
+{"id": 412, "en": "|cff00ffffCooldown:|r 18", "vi": "|cff00ffffThời gian hồi chiêu:|r 18"}
+{"id": 413, "en": "|cff00ffffCooldown:|r 2", "vi": "|cff00ffffThời gian hồi chiêu:|r 2"}
+{"id": 414, "en": "|cff00ffffCooldown:|r 20", "vi": "|cff00ffffThời gian hồi chiêu:|r 20"}
+{"id": 415, "en": "|cff00ffffCooldown:|r 22", "vi": "|cff00ffffThời gian hồi chiêu:|r 22"}
+{"id": 416, "en": "|cff00ffffCooldown:|r 22/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 22/{0}/{1}"}
+{"id": 417, "en": "|cff00ffffCooldown:|r 23", "vi": "|cff00ffffThời gian hồi chiêu:|r 23"}
+{"id": 418, "en": "|cff00ffffCooldown:|r 24", "vi": "|cff00ffffThời gian hồi chiêu:|r 24"}
+{"id": 419, "en": "|cff00ffffCooldown:|r 24/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 24/{0}/{1}"}
+{"id": 420, "en": "|cff00ffffCooldown:|r 25", "vi": "|cff00ffffThời gian hồi chiêu:|r 25"}
+{"id": 421, "en": "|cff00ffffCooldown:|r 25/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 25/{0}/{1}"}
+{"id": 422, "en": "|cff00ffffCooldown:|r 26", "vi": "|cff00ffffThời gian hồi chiêu:|r 26"}
+{"id": 423, "en": "|cff00ffffCooldown:|r 26/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 26/{0}/{1}"}
+{"id": 424, "en": "|cff00ffffCooldown:|r 27/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 27/{0}/{1}"}
+{"id": 425, "en": "|cff00ffffCooldown:|r 28", "vi": "|cff00ffffThời gian hồi chiêu:|r 28"}
+{"id": 426, "en": "|cff00ffffCooldown:|r 28/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 28/{0}/{1}"}
+{"id": 427, "en": "|cff00ffffCooldown:|r 29", "vi": "|cff00ffffThời gian hồi chiêu:|r 29"}
+{"id": 428, "en": "|cff00ffffCooldown:|r 29/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 29/{0}/{1}"}
+{"id": 429, "en": "|cff00ffffCooldown:|r 30", "vi": "|cff00ffffThời gian hồi chiêu:|r 30"}
+{"id": 430, "en": "|cff00ffffCooldown:|r 30/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 30/{0}/{1}"}
+{"id": 431, "en": "|cff00ffffCooldown:|r 31", "vi": "|cff00ffffThời gian hồi chiêu:|r 31"}
+{"id": 432, "en": "|cff00ffffCooldown:|r 32", "vi": "|cff00ffffThời gian hồi chiêu:|r 32"}
+{"id": 433, "en": "|cff00ffffCooldown:|r 32/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 32/{0}/{1}"}
+{"id": 434, "en": "|cff00ffffCooldown:|r 33", "vi": "|cff00ffffThời gian hồi chiêu:|r 33"}
+{"id": 435, "en": "|cff00ffffCooldown:|r 34", "vi": "|cff00ffffThời gian hồi chiêu:|r 34"}
+{"id": 436, "en": "|cff00ffffCooldown:|r 34/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 34/{0}/{1}"}
+{"id": 437, "en": "|cff00ffffCooldown:|r 35", "vi": "|cff00ffffThời gian hồi chiêu:|r 35"}
+{"id": 438, "en": "|cff00ffffCooldown:|r 35/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 35/{0}/{1}"}
+{"id": 439, "en": "|cff00ffffCooldown:|r 4", "vi": "|cff00ffffThời gian hồi chiêu:|r 4"}
+{"id": 440, "en": "|cff00ffffCooldown:|r 40", "vi": "|cff00ffffThời gian hồi chiêu:|r 40"}
+{"id": 441, "en": "|cff00ffffCooldown:|r 45", "vi": "|cff00ffffThời gian hồi chiêu:|r 45"}
+{"id": 442, "en": "|cff00ffffCooldown:|r 5", "vi": "|cff00ffffThời gian hồi chiêu:|r 5"}
+{"id": 443, "en": "|cff00ffffCooldown:|r 50", "vi": "|cff00ffffThời gian hồi chiêu:|r 50"}
+{"id": 444, "en": "|cff00ffffCooldown:|r 50/{0}", "vi": "|cff00ffffThời gian hồi chiêu:|r 50/{0}"}
+{"id": 445, "en": "|cff00ffffCooldown:|r 50/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 50/{0}/{1}"}
+{"id": 446, "en": "|cff00ffffCooldown:|r 55", "vi": "|cff00ffffThời gian hồi chiêu:|r 55"}
+{"id": 447, "en": "|cff00ffffCooldown:|r 55/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 55/{0}/{1}"}
+{"id": 448, "en": "|cff00ffffCooldown:|r 57", "vi": "|cff00ffffThời gian hồi chiêu:|r 57"}
+{"id": 449, "en": "|cff00ffffCooldown:|r 6", "vi": "|cff00ffffThời gian hồi chiêu:|r 6"}
+{"id": 450, "en": "|cff00ffffCooldown:|r 60", "vi": "|cff00ffffThời gian hồi chiêu:|r 60"}
+{"id": 451, "en": "|cff00ffffCooldown:|r 65", "vi": "|cff00ffffThời gian hồi chiêu:|r 65"}
+{"id": 452, "en": "|cff00ffffCooldown:|r 7", "vi": "|cff00ffffThời gian hồi chiêu:|r 7"}
+{"id": 453, "en": "|cff00ffffCooldown:|r 70", "vi": "|cff00ffffThời gian hồi chiêu:|r 70"}
+{"id": 454, "en": "|cff00ffffCooldown:|r 70/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 70/{0}/{1}"}
+{"id": 455, "en": "|cff00ffffCooldown:|r 75", "vi": "|cff00ffffThời gian hồi chiêu:|r 75"}
+{"id": 456, "en": "|cff00ffffCooldown:|r 8", "vi": "|cff00ffffThời gian hồi chiêu:|r 8"}
+{"id": 457, "en": "|cff00ffffCooldown:|r 80", "vi": "|cff00ffffThời gian hồi chiêu:|r 80"}
+{"id": 458, "en": "|cff00ffffCooldown:|r 85", "vi": "|cff00ffffThời gian hồi chiêu:|r 85"}
+{"id": 459, "en": "|cff00ffffCooldown:|r 9", "vi": "|cff00ffffThời gian hồi chiêu:|r 9"}
+{"id": 460, "en": "|cff00ffffCooldown:|r 90", "vi": "|cff00ffffThời gian hồi chiêu:|r 90"}
+{"id": 461, "en": "|cff00ffffCooldown:|r 90/{0}/{1}", "vi": "|cff00ffffThời gian hồi chiêu:|r 90/{0}/{1}"}
+{"id": 462, "en": "|cff00ffffCooldown:|r 95", "vi": "|cff00ffffThời gian hồi chiêu:|r 95"}
+{"id": 463, "en": "|cff00ffffCooldown:|r 10", "vi": "|cff00ffffHồi chiêu:|r 10"}
+{"id": 464, "en": "|cff00ffffCooldown:|r 12", "vi": "|cff00ffffHồi chiêu:|r 12"}
+{"id": 465, "en": "|cff00ffffCooldown:|r 15", "vi": "|cff00ffffHồi chiêu:|r 15"}
+{"id": 466, "en": "|cff00ffffCooldown:|r 160", "vi": "|cff00ffffHồi chiêu:|r 160"}
+{"id": 467, "en": "|cff00ffffCooldown:|r 18", "vi": "|cff00ffffHồi chiêu:|r 18"}
+{"id": 468, "en": "|cff00ffffCooldown:|r 180", "vi": "|cff00ffffHồi chiêu:|r 180"}
+{"id": 469, "en": "|cff00ffffCooldown:|r 20", "vi": "|cff00ffffHồi chiêu:|r 20"}
+{"id": 470, "en": "|cff00ffffCooldown:|r 200", "vi": "|cff00ffffHồi chiêu:|r 200"}
+{"id": 471, "en": "|cff00ffffCooldown:|r 40/{0}/{1}", "vi": "|cff00ffffHồi chiêu:|r 40/{0}/{1}"}
+{"id": 472, "en": "|cff00ffffCooldown:|r 60", "vi": "|cff00ffffHồi chiêu:|r 60"}
+{"id": 473, "en": "|cff00ffffCooldown:|r 7", "vi": "|cff00ffffHồi chiêu:|r 7"}
+{"id": 474, "en": "|cff00ffffCooldown:|r 8", "vi": "|cff00ffffHồi chiêu:|r 8"}
+{"id": 475, "en": "|cff00ffffCooldown:|r 85", "vi": "|cff00ffffHồi chiêu:|r 85"}
+{"id": 476, "en": "|cff00ffffChance:|r 15+skill level%", "vi": "|cff00ffffTỉ lệ:|r 15+cấp kỹ năng%"}
+{"id": 477, "en": "|cff00ffffClone Stats:|r Deals ({0}*skill level)% damage, takes ({1}-{2}*skill level)x damage", "vi": "|cff00ffffThuộc tính phân thân:|r Gây ({0}*cấp kỹ năng)% sát thương, nhận ({1}-{2}*cấp kỹ năng) lần sát thương"}
+{"id": 478, "en": "|cff00ffffClone Armor:|r 600", "vi": "|cff00ffffGiáp phân thân:|r 600"}
+{"id": 479, "en": "|cff00ffffClone Attack Damage:|r 3500", "vi": "|cff00ffffSát thương đánh phân thân:|r 3500"}
+{"id": 480, "en": "|cff00ffffClone Count:|r 2+skill level", "vi": "|cff00ffffSố phân thân:|r 2+cấp kỹ năng"}
+{"id": 481, "en": "|cff00ffffClone HP:|r 400000", "vi": "|cff00ffffMáu phân thân:|r 400000"}
+{"id": 482, "en": "|cff00ffffActivation Effect:|r Increases skill damage by {0}/{1}/{2}/{3}/{4}%, {5}% chance to call lightning dealing {6}/{7}/{8}/{9}/{10}+{11}/{12}/{13}/{14}/{15}*Jutsu damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng kích hoạt:|r Tăng {0}/{1}/{2}/{3}/{4}% sát thương kỹ năng, {5}% tỉ lệ phóng sét gây {6}/{7}/{8}/{9}/{10}+{11}/{12}/{13}/{14}/{15}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 483, "en": "|cff00ffffMax Stacks:|r 3/{0}/{1}", "vi": "|cff00ffffCộng dồn tối đa:|r 3/{0}/{1}"}
+{"id": 484, "en": "|cff00ffffSummon Stats:|r Damage reduction +{0}%", "vi": "|cff00ffffThuộc tính triệu hồi:|r Giảm sát thương +{0}%"}
+{"id": 485, "en": "|cff00ffffSummon Count:|r 8", "vi": "|cff00ffffSố lượng triệu hồi:|r 8"}
+{"id": 486, "en": "|cff00ffffSummon Count:|r +1 every {0} levels|cffccffff", "vi": "|cff00ffffSố lượng triệu hồi:|r +1 con mỗi {0} cấp|cffccffff"}
+{"id": 487, "en": "|cff00ffffStats:|r Body+{0}", "vi": "|cff00ffffThuộc tính:|r Thể+{0}"}
+{"id": 488, "en": "|cff00ffffStats:|r HP Regen+{0}/{1}/{2}", "vi": "|cff00ffffThuộc tính:|r Hồi máu+{0}/{1}/{2}"}
+{"id": 489, "en": "|cff00ffffStats:|r Tech+{0}", "vi": "|cff00ffffThuộc tính:|r Kỹ+{0}"}
+{"id": 490, "en": "|cff00ffffStats:|r Jutsu+{0}/{1}/{2}", "vi": "|cff00ffffThuộc tính:|r Thuật+{0}/{1}/{2}"}
+{"id": 491, "en": "|cff00ffffStats:|r Jutsu+{0}/{1}/{2}/{3}/{4} Skill damage+{5}/{6}/{7}/{8}/{9}%", "vi": "|cff00ffffThuộc tính:|r Thuật+{0}/{1}/{2}/{3}/{4} Sát thương kỹ năng+{5}/{6}/{7}/{8}/{9}%"}
+{"id": 492, "en": "|cff00ffffStats:|r +{0} Body per point", "vi": "|cff00ffffThuộc tính:|r +{0} Thể mỗi điểm"}
+{"id": 493, "en": "|cff00ffffStats:|r +{0} Tech per point", "vi": "|cff00ffffThuộc tính:|r +{0} Kỹ mỗi điểm"}
+{"id": 494, "en": "|cff00ffffStats:|r +{0} Jutsu per point", "vi": "|cff00ffffThuộc tính:|r +{0} Thuật mỗi điểm"}
+{"id": 495, "en": "|cff00ffffIllusion Stats:|r Deals ({0}*skill level)% damage, takes ({1}-{2}*skill level)x damage", "vi": "|cff00ffffThuộc tính ảo ảnh:|r Gây ({0}*cấp kỹ năng)% sát thương, nhận ({1}-{2}*cấp kỹ năng) lần sát thương"}
+{"id": 496, "en": "|cff00ffffIllusion Stats:|r Deals ({0}+{1}*skill level)% damage, takes ({2}-{3}*skill level)x damage", "vi": "|cff00ffffThuộc tính ảo ảnh:|r Gây ({0}+{1}*cấp kỹ năng)% sát thương, nhận ({2}-{3}*cấp kỹ năng) lần sát thương"}
+{"id": 497, "en": "|cff00ffffIllusion Stats:|r Deals {0}% damage, takes {1}x damage", "vi": "|cff00ffffThuộc tính ảo ảnh:|r Gây {0}% sát thương, nhận {1} lần sát thương"}
+{"id": 498, "en": "|cff00ffffIllusion Stats:|r Deals {0}/{1}/{2}% damage, takes {3}/{4}/{5}x damage", "vi": "|cff00ffffThuộc tính ảo ảnh:|r Gây {0}/{1}/{2}% sát thương, nhận {3}/{4}/{5} lần sát thương"}
+{"id": 499, "en": "|cff00ffffToggle Effect:|r Negates {0}/{1}/{2}/{3}/{4}% of damage taken, increases All Stats by {5}/{6}/{7}/{8}/{9}% and attack/move speed by {10}%, drains {11}% HP per second; turns off automatically when HP runs low. HP regen stops while active.", "vi": "|cff00ffffHiệu ứng khi bật:|r Triệt tiêu {0}/{1}/{2}/{3}/{4}% sát thương nhận vào, tăng {5}/{6}/{7}/{8}/{9}% Toàn thuộc tính, tăng {10}% tốc độ đánh và di chuyển, mỗi giây tiêu hao {11}% Máu, tự tắt khi không đủ Máu, trong thời gian này ngừng hồi máu."}
+{"id": 500, "en": "|cff00ffffShadow Effect:|r |cffff80ffRecast|r to use |cffff80ffshadow skills|r. When farther than |cffff80ff{0}|r from the main body it will |cffff80ffauto-follow|r; beyond |cffff80ff{1}|r it will |cffff80ffinstantly move|r to the |cffff80ffmain body's position|r. The shadow is immune to |cffff80ffphysical damage|r and |cffff80ffninjutsu damage|r, and reduces |cffff80ffdamage taken|r by |cffff80ff{2}%|r. When the main body takes |cffff80fflethal damage|r, it is fully negated and the shadow restores |cffff80ff{3}%|r |cffff80ffHP|r.", "vi": "|cff00ffffHiệu ứng bóng:|r |cffff80ffDùng lại|r để thi triển |cffff80ffkỹ năng bóng|r, khi cách bản thể quá |cffff80ff{0}|r sẽ |cffff80fftự động đi theo|r, quá |cffff80ff{1}|r sẽ |cffff80ffdịch chuyển ngay|r đến |cffff80ffvị trí bản thể|r. Bóng miễn nhiễm |cffff80ffsát thương vật lý|r và |cffff80ffsát thương nhẫn thuật|r, giảm |cffff80ff{2}%|r |cffff80ffsát thương nhận vào|r. Khi bản thể chịu |cffff80ffsát thương chí tử|r, bóng triệt tiêu toàn bộ và hồi |cffff80ff{3}%|r |cffff80ffMáu|r."}
+{"id": 501, "en": "|cff00ffffSkill Damage Bonus:|r 3/{0}/{1}%", "vi": "|cff00ffffTăng sát thương kỹ năng:|r 3/{0}/{1}%"}
+{"id": 502, "en": "|cff00ffffSkill Cooldown:|r 65", "vi": "|cff00ffffHồi chiêu kỹ năng:|r 65"}
+{"id": 503, "en": "|cff00ffffArmor Bonus:|r 50", "vi": "|cff00ffffCộng giáp:|r 50"}
+{"id": 504, "en": "|cff00ffffArmor Increase:|r 150", "vi": "|cff00ffffTăng giáp:|r 150"}
+{"id": 505, "en": "|cff00ffffArmor Increase:|r 300", "vi": "|cff00ffffTăng giáp:|r 300"}
+{"id": 506, "en": "|cff00ffffArmor Increase:|r Tailed Beast armor+{0}", "vi": "|cff00ffffTăng giáp:|r Giáp Vĩ thú+{0}"}
+{"id": 507, "en": "|cff00ffffArmor:|r 10/{0}/{1}/{2}/{3}", "vi": "|cff00ffffGiáp:|r 10/{0}/{1}/{2}/{3}"}
+{"id": 508, "en": "|cff00ffffDuration:|r 10", "vi": "|cff00ffffThời gian duy trì:|r 10"}
+{"id": 509, "en": "|cff00ffffDuration:|r 12", "vi": "|cff00ffffThời gian duy trì:|r 12"}
+{"id": 510, "en": "|cff00ffffDuration:|r 13", "vi": "|cff00ffffThời gian duy trì:|r 13"}
+{"id": 511, "en": "|cff00ffffDuration:|r 15", "vi": "|cff00ffffThời gian duy trì:|r 15"}
+{"id": 512, "en": "|cff00ffffDuration:|r 16", "vi": "|cff00ffffThời gian duy trì:|r 16"}
+{"id": 513, "en": "|cff00ffffDuration:|r 18", "vi": "|cff00ffffThời gian duy trì:|r 18"}
+{"id": 514, "en": "|cff00ffffDuration:|r 2", "vi": "|cff00ffffThời gian duy trì:|r 2"}
+{"id": 515, "en": "|cff00ffffDuration:|r 20", "vi": "|cff00ffffThời gian duy trì:|r 20"}
+{"id": 516, "en": "|cff00ffffDuration:|r 20+{0}*skill level", "vi": "|cff00ffffThời gian duy trì:|r 20+{0}*cấp kỹ năng"}
+{"id": 517, "en": "|cff00ffffDuration:|r 25", "vi": "|cff00ffffThời gian duy trì:|r 25"}
+{"id": 518, "en": "|cff00ffffDuration:|r 3", "vi": "|cff00ffffThời gian duy trì:|r 3"}
+{"id": 519, "en": "|cff00ffffDuration:|r 30", "vi": "|cff00ffffThời gian duy trì:|r 30"}
+{"id": 520, "en": "|cff00ffffDuration:|r 30/{0}/{1}", "vi": "|cff00ffffThời gian duy trì:|r 30/{0}/{1}"}

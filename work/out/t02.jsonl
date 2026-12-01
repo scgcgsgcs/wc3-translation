@@ -1,0 +1,408 @@
+{"id": 0, "en": "|cff00ffffDuration:|r 4", "vi": "|cff00ffffThời gian duy trì:|r 4"}
+{"id": 1, "en": "|cff00ffffDuration:|r 40", "vi": "|cff00ffffThời gian duy trì:|r 40"}
+{"id": 2, "en": "|cff00ffffDuration:|r 45", "vi": "|cff00ffffThời gian duy trì:|r 45"}
+{"id": 3, "en": "|cff00ffffDuration:|r 4|cff00ffff", "vi": "|cff00ffffThời gian duy trì:|r 4|cff00ffff"}
+{"id": 4, "en": "|cff00ffffDuration:|r 5", "vi": "|cff00ffffThời gian duy trì:|r 5"}
+{"id": 5, "en": "|cff00ffffDuration:|r 5+skill level", "vi": "|cff00ffffThời gian duy trì:|r 5+cấp kỹ năng"}
+{"id": 6, "en": "|cff00ffffDuration:|r 50", "vi": "|cff00ffffThời gian duy trì:|r 50"}
+{"id": 7, "en": "|cff00ffffDuration:|r 55", "vi": "|cff00ffffThời gian duy trì:|r 55"}
+{"id": 8, "en": "|cff00ffffDuration:|r 6", "vi": "|cff00ffffThời gian duy trì:|r 6"}
+{"id": 9, "en": "|cff00ffffDuration:|r 6+skill level", "vi": "|cff00ffffThời gian duy trì:|r 6+cấp kỹ năng"}
+{"id": 10, "en": "|cff00ffffDuration:|r 60", "vi": "|cff00ffffThời gian duy trì:|r 60"}
+{"id": 11, "en": "|cff00ffffDuration:|r 60/{0}/{1}", "vi": "|cff00ffffThời gian duy trì:|r 60/{0}/{1}"}
+{"id": 12, "en": "|cff00ffffDuration:|r 65", "vi": "|cff00ffffThời gian duy trì:|r 65"}
+{"id": 13, "en": "|cff00ffffDuration:|r 70", "vi": "|cff00ffffThời gian duy trì:|r 70"}
+{"id": 14, "en": "|cff00ffffDuration:|r 70 (effect only ends when the duration expires)", "vi": "|cff00ffffThời gian duy trì:|r 70 (hiệu ứng chỉ mất khi hết thời gian)"}
+{"id": 15, "en": "|cff00ffffDuration:|r 8", "vi": "|cff00ffffThời gian duy trì:|r 8"}
+{"id": 16, "en": "|cff00ffffDuration:|r 85", "vi": "|cff00ffffThời gian duy trì:|r 85"}
+{"id": 17, "en": "|cff00ffffDuration:|r 20", "vi": "|cff00ffffThời gian duy trì:|r 20"}
+{"id": 18, "en": "|cff00ffffDuration:|r 20/{0}/{1}", "vi": "|cff00ffffThời gian duy trì:|r 20/{0}/{1}"}
+{"id": 19, "en": "|cff00ffffDuration:|r 35", "vi": "|cff00ffffThời gian duy trì:|r 35"}
+{"id": 20, "en": "|cff00ffffDuration:|r 4", "vi": "|cff00ffffThời gian duy trì:|r 4"}
+{"id": 21, "en": "|cff00ffffArmor Granted (Self/Allies):|r 150({0})/{1}({2})/{3}({4})", "vi": "|cff00ffffGiáp cung cấp (Bản thân/Đồng minh):|r 150({0})/{1}({2})/{3}({4})"}
+{"id": 22, "en": "|cff00ffffArmor Granted (Self/Allies):|r 200({0})/{1}({2})/{3}({4})", "vi": "|cff00ffffGiáp cung cấp (Bản thân/Đồng minh):|r 200({0})/{1}({2})/{3}({4})"}
+{"id": 23, "en": "|cff00ffffRange:|r 400", "vi": "|cff00ffffPhạm vi:|r 400"}
+{"id": 24, "en": "|cff00ffffAttack/Move Speed:|r +({0}+{1}*skill level)%", "vi": "|cff00ffffTốc độ đánh/di chuyển:|r +({0}+{1}*cấp kỹ năng)%"}
+{"id": 25, "en": "|cff00ffffAttack Damage Bonus:|r 10/{0}/{1}%", "vi": "|cff00ffffTăng sát thương đánh:|r 10/{0}/{1}%"}
+{"id": 26, "en": "|cff00ffffAttack Damage:|r +{0}*skill level|cffccffff", "vi": "|cff00ffffSát thương đánh:|r +{0}*cấp kỹ năng|cffccffff"}
+{"id": 27, "en": "|cff00ffffAttack Bonus:|r 150", "vi": "|cff00ffffCộng tấn công:|r 150"}
+{"id": 28, "en": "|cff00ffffAttack Bonus:|r 80+{0}*skill level", "vi": "|cff00ffffCộng tấn công:|r 80+{0}*cấp kỹ năng"}
+{"id": 29, "en": "|cff00ffffAttack Increase:|r Senjutsu attack+{0}", "vi": "|cff00ffffTăng tấn công:|r Tấn công Tiên thuật+{0}"}
+{"id": 30, "en": "|cff00ffffAttack Increase:|r Chaos armor+{0}", "vi": "|cff00ffffTăng tấn công:|r Giáp Hỗn loạn+{0}"}
+{"id": 31, "en": "|cff00ffffAttack Increase:|r Chaos attack+{0}", "vi": "|cff00ffffTăng tấn công:|r Tấn công Hỗn loạn+{0}"}
+{"id": 32, "en": "|cff00ffffAttack Boost:|r 6000", "vi": "|cff00ffffTăng tấn công:|r 6000"}
+{"id": 33, "en": "|cff00ffffAttack Targets:|r +{0}", "vi": "|cff00ffffMục tiêu tấn công:|r +{0}"}
+{"id": 34, "en": "|cff00ffffAttack Speed Bonus:|r 15/{0}/{1}%", "vi": "|cff00ffffTăng tốc độ đánh:|r 15/{0}/{1}%"}
+{"id": 35, "en": "|cff00ffffEffect 1:|r Reduces damage taken by {0}% and physical damage by {1}%", "vi": "|cff00ffffHiệu ứng 1:|r Giảm {0}% sát thương nhận vào, giảm {1}% sát thương vật lý"}
+{"id": 36, "en": "|cff00ffffEffect 1:|r Increases attack and move speed by {0}/{1}%, {2}/{3}% chance to evade physical attacks", "vi": "|cff00ffffHiệu ứng 1:|r Tăng {0}/{1}% tốc độ đánh và di chuyển, {2}/{3}% tỉ lệ né đòn vật lý"}
+{"id": 37, "en": "|cff00ffffEffect 1:|r Increases evasion chance by {0}/{1}/{2}%, +{3}/{4}/{5} All Stats|cffccffff", "vi": "|cff00ffffHiệu ứng 1:|r Tăng {0}/{1}/{2}% tỉ lệ né tránh, +{3}/{4}/{5} Toàn thuộc tính|cffccffff"}
+{"id": 38, "en": "|cff00ffffEffect 1:|r Increases HP regen by {0}/{1}/{2}, reduces physical and ninjutsu damage by {3}/{4}/{5}%", "vi": "|cff00ffffHiệu ứng 1:|r Tăng {0}/{1}/{2} hồi máu, giảm {3}/{4}/{5}% sát thương vật lý và nhẫn thuật"}
+{"id": 39, "en": "|cff00ffffEffect 1:|r Attacks have a {0}% chance to call down a powerful lightning bolt, dealing {1}*Jutsu damage around the target (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng 1:|r Đòn đánh có {0}% tỉ lệ giáng một tia sét mạnh, gây {1}*Thuật sát thương quanh mục tiêu (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 40, "en": "|cff00ffffEffect 1:|r Increases HP regen by {0}/{1}/{2}, reduces physical damage by {3}/{4}/{5}%", "vi": "|cff00ffffHiệu ứng 1:|r Tăng {0}/{1}/{2} hồi máu, giảm {3}/{4}/{5}% sát thương vật lý"}
+{"id": 41, "en": "|cff00ffffEffect 3:|r Damage to enemies from non-frontal angles +{0}%, from behind +{1}%", "vi": "|cff00ffffHiệu ứng 3:|r Sát thương lên kẻ địch không từ chính diện +{0}%, từ phía sau +{1}%"}
+{"id": 42, "en": "|cff00ffffEffect 3:|r Damage to enemies deals an extra {0}*Jutsu damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng 3:|r Gây sát thương lên kẻ địch sẽ gây thêm {0}*Thuật sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 43, "en": "|cff00ffffEffect 3:|r Skill damage+{0}/{1}/{2}%", "vi": "|cff00ffffHiệu ứng 3:|r Sát thương kỹ năng+{0}/{1}/{2}%"}
+{"id": 44, "en": "|cff00ffffEffect 3:|r Physical attacks never miss", "vi": "|cff00ffffHiệu ứng 3:|r Đòn vật lý không bao giờ trượt"}
+{"id": 45, "en": "|cff00ffffEffect 3:|r Automatically enters Tailed Beast Mode 2 when HP falls below {0}/{1}/{2}%", "vi": "|cff00ffffHiệu ứng 3:|r Tự động vào trạng thái Vĩ thú hóa 2 khi Máu dưới {0}/{1}/{2}%"}
+{"id": 46, "en": "|cff00ffffEffect 2:|r Increases damage dealt by {0}%", "vi": "|cff00ffffHiệu ứng 2:|r Tăng {0}% sát thương gây ra"}
+{"id": 47, "en": "|cff00ffffEffect 2:|r Increases Wing Blade damage by {0}/{1}%, with a {2}/{3}% chance to trigger again", "vi": "|cff00ffffHiệu ứng 2:|r Tăng {0}/{1}% sát thương Cánh Kiếm, có {2}/{3}% tỉ lệ phát động liên tiếp"}
+{"id": 48, "en": "|cff00ffffEffect 2:|r Increases own skill damage by {0}%", "vi": "|cff00ffffHiệu ứng 2:|r Tăng {0}% sát thương kỹ năng bản thân"}
+{"id": 49, "en": "|cff00ffffEffect 2:|r Attacks have a {0}% chance to deal an extra {1}/{2}/{3}*Tech damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng 2:|r Đòn đánh có {0}% tỉ lệ gây thêm {1}/{2}/{3}*Kỹ sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 50, "en": "|cff00ffffEffect 2:|r Automatically enters Tailed Beast Mode 2 when HP falls below {0}/{1}/{2}%.", "vi": "|cff00ffffHiệu ứng 2:|r Tự động vào trạng thái Vĩ thú hóa 2 khi Máu dưới {0}/{1}/{2}%."}
+{"id": 51, "en": "|cff00ffffEffect:|r Reduces physical damage taken by {0}/{1}/{2}/{3}/{4}%, +{5}/{6}/{7}/{8}/{9} HP regen; below {10}/{11}/{12}/{13}/{14}% HP, regenerates HP at {15}/{16}/{17}/{18}/{19}% speed", "vi": "|cff00ffffHiệu ứng:|r Giảm {0}/{1}/{2}/{3}/{4}% sát thương vật lý nhận vào, +{5}/{6}/{7}/{8}/{9} hồi máu; khi Máu dưới {10}/{11}/{12}/{13}/{14}%, hồi Máu với tốc độ {15}/{16}/{17}/{18}/{19}%"}
+{"id": 52, "en": "|cff00ffffEffect:|r Splits off Black Zetsu. Black Zetsu cannot die, returns to the main body via a skill and has no means of attack", "vi": "|cff00ffffHiệu ứng:|r Tách ra Zetsu Đen. Zetsu Đen không thể chết, trở về bản thể bằng kỹ năng và không có khả năng tấn công"}
+{"id": 53, "en": "|cff00ffffEffect:|r Switches the Q and W skills to Great Fireball", "vi": "|cff00ffffHiệu ứng:|r Chuyển kỹ năng QW thành Hào Hỏa Cầu"}
+{"id": 54, "en": "|cff00ffffEffect:|r Marks the target; use Flash to reach the marked target position,", "vi": "|cff00ffffHiệu ứng:|r Đánh dấu mục tiêu, có thể dùng Thuấn Quang để đến vị trí mục tiêu đã đánh dấu,"}
+{"id": 55, "en": "|cff00ffffEffect:|r Increases damage dealt by {0}/{1}/{2}%", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}/{1}/{2}% sát thương gây ra"}
+{"id": 56, "en": "|cff00ffffEffect:|r Increases damage dealt and damage negation by {0}/{1}/{2}%, instantly resets Getsuga Tensho and amplifies skill effects.", "vi": "|cff00ffffHiệu ứng:|r Tăng {0}/{1}/{2}% sát thương gây ra và giảm sát thương, làm mới ngay Getsuga Tensho và khuếch đại hiệu ứng kỹ năng."}
+{"id": 57, "en": "|cff00ffffEffect:|r Negates {0}% of damage taken, +{1} Body+Tech, maximizes attack and move speed, drains {2}% HP per second; HP regen stops meanwhile.", "vi": "|cff00ffffHiệu ứng:|r Triệt tiêu {0}% sát thương nhận vào, +{1} Thể+Kỹ, tốc độ đánh và di chuyển tối đa, mỗi giây tiêu hao {2}% Máu, ngừng hồi máu trong thời gian này."}
+{"id": 58, "en": "|cff00ffffEffect:|r Raises the level of all E skills; abilities are switched via the Rinnegan.", "vi": "|cff00ffffHiệu ứng:|r Tăng cấp tất cả kỹ năng E, năng lực chuyển đổi qua Rinnegan."}
+{"id": 59, "en": "|cff00ffffEffect:|r Raises the level of all Q skills; abilities are switched via the Rinnegan.", "vi": "|cff00ffffHiệu ứng:|r Tăng cấp tất cả kỹ năng Q, năng lực chuyển đổi qua Rinnegan."}
+{"id": 60, "en": "|cff00ffffEffect:|r Raises the level of all R skills.", "vi": "|cff00ffffHiệu ứng:|r Tăng cấp tất cả kỹ năng R."}
+{"id": 61, "en": "|cff00ffffEffect:|r Raises the level of all W skills; abilities are switched via the Rinnegan.", "vi": "|cff00ffffHiệu ứng:|r Tăng cấp tất cả kỹ năng W, năng lực chuyển đổi qua Rinnegan."}
+{"id": 62, "en": "|cff00ffffEffect:|r Instantly revives on death and is invulnerable for {0}s.", "vi": "|cff00ffffHiệu ứng:|r Hồi sinh ngay khi chết, vô địch trong {0} giây."}
+{"id": 63, "en": "|cff00ffffEffect:|r Physical attacks deal {0}/{1}/{2}% more damage and have a {3}% chance to deal an extra {4}/{5}/{6}*Body damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng:|r Đòn vật lý tăng {0}/{1}/{2}% sát thương, khi đánh có {3}% tỉ lệ gây thêm {4}/{5}/{6}*Thể sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 64, "en": "|cff00ffffEffect:|r Physical attacks deal {0}/{1}/{2}/{3}/{4}% more damage, {5}/{6}/{7}/{8}/{9}% chance to deal {10}/{11}/{12}/{13}/{14}% splash damage", "vi": "|cff00ffffHiệu ứng:|r Đòn vật lý tăng {0}/{1}/{2}/{3}/{4}% sát thương, {5}/{6}/{7}/{8}/{9}% tỉ lệ gây {10}/{11}/{12}/{13}/{14}% sát thương lan"}
+{"id": 65, "en": "|cff00ffffEffect:|r Physical attacks have a {0}% chance to hit {1} targets", "vi": "|cff00ffffHiệu ứng:|r Đòn vật lý có {0}% tỉ lệ đánh {1} mục tiêu"}
+{"id": 66, "en": "|cff00ffffEffect:|r Instantly resets QWE cooldowns; physical attacks drain {0}% of damage as HP; on death, Kakuzu revives instantly if an ally is within {1}", "vi": "|cff00ffffHiệu ứng:|r Làm mới ngay hồi chiêu QWE, đòn vật lý hút {0}% sát thương hồi Máu; khi chết, Kakuzu hồi sinh ngay nếu có đồng minh trong phạm vi {1}"}
+{"id": 67, "en": "|cff00ffffEffect:|r All allies in the area (including buildings) are continuously healed; allied heroes who die revive instantly (beside the caster). The caster dies when the cast ends.", "vi": "|cff00ffffHiệu ứng:|r Mọi đồng minh trong phạm vi (kể cả công trình) được hồi phục liên tục, anh hùng đồng minh chết sẽ hồi sinh ngay (bên cạnh người thi triển). Kết thúc thi triển, người thi triển tử vong."}
+{"id": 68, "en": "|cff00ffffEffect:|r Makes allies within {0} invulnerable for {1}s.", "vi": "|cff00ffffHiệu ứng:|r Giúp đồng minh trong phạm vi {0} vô địch trong {1} giây."}
+{"id": 69, "en": "|cff00ffffEffect:|r Strikes {0}~{1} times, dealing area damage", "vi": "|cff00ffffHiệu ứng:|r Liên kích {0}~{1} lần, gây sát thương diện rộng"}
+{"id": 70, "en": "|cff00ffffSlash Count:|r Current skill level", "vi": "|cff00ffffSố nhát chém:|r Cấp kỹ năng hiện tại"}
+{"id": 71, "en": "|cff00ffffCast Special:|r Each use of Water Release: Water Gun Jutsu increases damage by ({0}*skill level)%, up to {1}%", "vi": "|cff00ffffĐặc biệt:|r Mỗi lần dùng Thủy Độn: Thủy Thiết Pháo tăng ({0}*cấp kỹ năng)% sát thương, tối đa {1}%"}
+{"id": 72, "en": "|cff00ffffCast Special:|r Immune to all damage while teleporting", "vi": "|cff00ffffĐặc biệt:|r Miễn nhiễm mọi sát thương khi dịch chuyển"}
+{"id": 73, "en": "|cff00ffffCast Type:|r Switch", "vi": "|cff00ffffLoại thi triển:|r Chuyển đổi"}
+{"id": 74, "en": "|cff00ffffCast Type:|r Unit Target |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Mục tiêu đơn vị |cffff3333sát thương hỗn loạn|r"}
+{"id": 75, "en": "|cff00ffffCast Type:|r Unit AoE |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn vị diện rộng |cffff3333sát thương nhẫn thuật|r"}
+{"id": 76, "en": "|cff00ffffCast Type:|r Unit AoE |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn vị diện rộng |cffff3333sát thương hỗn loạn|r"}
+{"id": 77, "en": "|cff00ffffCast Type:|r Unit AoE/Ally|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn vị diện rộng/Đồng minh|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 78, "en": "|cff00ffffCast Type:|r Unit AoE|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn vị diện rộng|cffff3333 sát thương hỗn loạn|r"}
+{"id": 79, "en": "|cff00ffffCast Type:|r Single Target |cffff3333ninjutsu damage", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương nhẫn thuật"}
+{"id": 80, "en": "|cff00ffffCast Type:|r Single Target |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương nhẫn thuật|r"}
+{"id": 81, "en": "|cff00ffffCast Type:|r Single Target |cffff3333chaos damage", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương hỗn loạn"}
+{"id": 82, "en": "|cff00ffffCast Type:|r Single Target |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương hỗn loạn|r"}
+{"id": 83, "en": "|cff00ffffCast Type:|r Single Target |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương vật lý|r"}
+{"id": 84, "en": "|cff00ffffCast Type:|r Single Target/Ally", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Đồng minh"}
+{"id": 85, "en": "|cff00ffffCast Type:|r Single Target/Ally |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Đồng minh |cffff3333sát thương nhẫn thuật|r"}
+{"id": 86, "en": "|cff00ffffCast Type:|r Single Target/Ally |cffff3333HP removal|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Đồng minh |cffff3333trừ máu|r"}
+{"id": 87, "en": "|cff00ffffCast Type:|r Single Target/Ally/Self", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Đồng minh/Bản thân"}
+{"id": 88, "en": "|cff00ffffCast Type:|r Single Target/Ally/Self  |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Đồng minh/Bản thân  |cffff3333sát thương nhẫn thuật|r"}
+{"id": 89, "en": "|cff00ffffCast Type:|r Single Target/Point |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Vị trí điểm |cffff3333sát thương nhẫn thuật|r"}
+{"id": 90, "en": "|cff00ffffCast Type:|r Single Target/Self|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu/Bản thân|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 91, "en": "|cff00ffffCast Type:|r Single Target|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 92, "en": "|cff00ffffCast Type:|r Single Target|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu|cffff3333 sát thương hỗn loạn|r"}
+{"id": 93, "en": "|cff00ffffCast Type:|r Single Target|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu|cffff3333 sát thương vật lý|r"}
+{"id": 94, "en": "|cff00ffffCast Type:|r Single Target|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 95, "en": "|cff00ffffCast Type:|r Single Target AoE  |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng  |cffff3333sát thương nhẫn thuật|r"}
+{"id": 96, "en": "|cff00ffffCast Type:|r Single Target AoE |cffff3333ninjutsu damage", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng |cffff3333sát thương nhẫn thuật"}
+{"id": 97, "en": "|cff00ffffCast Type:|r Single Target AoE |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng |cffff3333sát thương nhẫn thuật|r"}
+{"id": 98, "en": "|cff00ffffCast Type:|r Single Target AoE |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng |cffff3333sát thương hỗn loạn|r"}
+{"id": 99, "en": "|cff00ffffCast Type:|r Single Target AoE |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng |cffff3333sát thương vật lý|r"}
+{"id": 100, "en": "|cff00ffffCast Type:|r Single Target AoE|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 101, "en": "|cff00ffffCast Type:|r Single Target AoE|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu diện rộng|cffff3333 sát thương hỗn loạn|r"}
+{"id": 102, "en": "|cff00ffffCast Type:|r Summon", "vi": "|cff00ffffLoại thi triển:|r Triệu hồi"}
+{"id": 103, "en": "|cff00ffffCast Type:|r Summon |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Triệu hồi |cffff3333sát thương nhẫn thuật|r"}
+{"id": 104, "en": "|cff00ffffCast Type:|r Summon |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Triệu hồi |cffff3333sát thương hỗn loạn|r"}
+{"id": 105, "en": "|cff00ffffCast Type:|r Toggle", "vi": "|cff00ffffLoại thi triển:|r Bật/tắt"}
+{"id": 106, "en": "|cff00ffffCast Type:|r Directional |cffff3333senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng |cffff3333sát thương tiên thuật|r"}
+{"id": 107, "en": "|cff00ffffCast Type:|r Directional |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng |cffff3333sát thương nhẫn thuật|r"}
+{"id": 108, "en": "|cff00ffffCast Type:|r Directional |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng |cffff3333sát thương hỗn loạn|r"}
+{"id": 109, "en": "|cff00ffffCast Type:|r Directional |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng |cffff3333sát thương vật lý|r"}
+{"id": 110, "en": "|cff00ffffCast Type:|r Directional |cffff3333magic damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng |cffff3333sát thương phép|r"}
+{"id": 111, "en": "|cff00ffffCast Type:|r Directional/Single Target|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng/Đơn mục tiêu|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 112, "en": "|cff00ffffCast Type:|r Directional/Single Target|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng/Đơn mục tiêu|cffff3333 sát thương vật lý|r"}
+{"id": 113, "en": "|cff00ffffCast Type:|r Directional|cffff3333 senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng|cffff3333 sát thương tiên thuật|r"}
+{"id": 114, "en": "|cff00ffffCast Type:|r Directional|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 115, "en": "|cff00ffffCast Type:|r Directional|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng|cffff3333 sát thương hỗn loạn|r"}
+{"id": 116, "en": "|cff00ffffCast Type:|r Directional|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng|cffff3333 sát thương vật lý|r"}
+{"id": 117, "en": "|cff00ffffCast Type:|r Directional|cffff3333 HP removal|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng|cffff3333 trừ máu|r"}
+{"id": 118, "en": "|cff00ffffCast Type:|r Point Target", "vi": "|cff00ffffLoại thi triển:|r Điểm mục tiêu"}
+{"id": 119, "en": "|cff00ffffCast Type:|r Point Target  |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm mục tiêu  |cffff3333sát thương nhẫn thuật|r"}
+{"id": 120, "en": "|cff00ffffCast Type:|r Point AoE", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng"}
+{"id": 121, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333sát thương tiên thuật|r"}
+{"id": 122, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333ninjutsu damage", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333sát thương nhẫn thuật"}
+{"id": 123, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333sát thương nhẫn thuật|r"}
+{"id": 124, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333sát thương hỗn loạn|r"}
+{"id": 125, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333sát thương vật lý|r"}
+{"id": 126, "en": "|cff00ffffCast Type:|r Point AoE |cffff3333HP removal|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng |cffff3333trừ máu|r"}
+{"id": 127, "en": "|cff00ffffCast Type:|r Point AoE|cffff3333 senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng|cffff3333 sát thương tiên thuật|r"}
+{"id": 128, "en": "|cff00ffffCast Type:|r Point AoE|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 129, "en": "|cff00ffffCast Type:|r Point AoE|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Điểm diện rộng|cffff3333 sát thương hỗn loạn|r"}
+{"id": 130, "en": "|cff00ffffCast Type:|r Point Direction|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Định hướng điểm|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 131, "en": "|cff00ffffCast Type:|r Status", "vi": "|cff00ffffLoại thi triển:|r Trạng thái"}
+{"id": 132, "en": "|cff00ffffCast Type:|r Single Target |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương nhẫn thuật|r"}
+{"id": 133, "en": "|cff00ffffCast Type:|r Single Target |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương hỗn loạn|r"}
+{"id": 134, "en": "|cff00ffffCast Type:|r Single Target |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu |cffff3333sát thương vật lý|r"}
+{"id": 135, "en": "|cff00ffffCast Type:|r Single Target|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Đơn mục tiêu|cffff3333 sát thương vật lý|r"}
+{"id": 136, "en": "|cff00ffffCast Type:|r Target Direction |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Hướng mục tiêu |cffff3333sát thương nhẫn thuật|r"}
+{"id": 137, "en": "|cff00ffffCast Type:|r Target Direction|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Hướng mục tiêu|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 138, "en": "|cff00ffffCast Type:|r Target Area  Enemy/Ally |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu  Kẻ địch/Đồng minh |cffff3333sát thương nhẫn thuật|r"}
+{"id": 139, "en": "|cff00ffffCast Type:|r Target Area |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu |cffff3333sát thương nhẫn thuật|r"}
+{"id": 140, "en": "|cff00ffffCast Type:|r Target Area |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu |cffff3333sát thương hỗn loạn|r"}
+{"id": 141, "en": "|cff00ffffCast Type:|r Target Area|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 142, "en": "|cff00ffffCast Type:|r Target Area|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu|cffff3333 sát thương hỗn loạn|r"}
+{"id": 143, "en": "|cff00ffffCast Type:|r Target Area|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Vùng mục tiêu|cffff3333 sát thương vật lý|r"}
+{"id": 144, "en": "|cff00ffffCast Type:|r Instant", "vi": "|cff00ffffLoại thi triển:|r Tức thời"}
+{"id": 145, "en": "|cff00ffffCast Type:|r Instant |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời |cffff3333sát thương nhẫn thuật|r"}
+{"id": 146, "en": "|cff00ffffCast Type:|r Instant |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời |cffff3333sát thương hỗn loạn|r"}
+{"id": 147, "en": "|cff00ffffCast Type:|r Instant/Summon |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời/Triệu hồi |cffff3333sát thương hỗn loạn|r"}
+{"id": 148, "en": "|cff00ffffCast Type:|r Instant|cffff3333 senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời|cffff3333 sát thương tiên thuật|r"}
+{"id": 149, "en": "|cff00ffffCast Type:|r Instant|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 150, "en": "|cff00ffffCast Type:|r Instant|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Tức thời|cffff3333 sát thương hỗn loạn|r"}
+{"id": 151, "en": "|cff00ffffCast Type:|r Instant|cffff3333 physical damage |r", "vi": "|cff00ffffLoại thi triển:|r Tức thời|cffff3333 sát thương vật lý |r"}
+{"id": 152, "en": "|cff00ffffCast Type:|r Self", "vi": "|cff00ffffLoại thi triển:|r Bản thân"}
+{"id": 153, "en": "|cff00ffffCast Type:|r Self|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Bản thân|cffff3333 sát thương vật lý|r"}
+{"id": 154, "en": "|cff00ffffCast Type:|r Self AoE |cffff3333ninjutsu damage", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân |cffff3333sát thương nhẫn thuật"}
+{"id": 155, "en": "|cff00ffffCast Type:|r Self AoE |cffff3333ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân |cffff3333sát thương nhẫn thuật|r"}
+{"id": 156, "en": "|cff00ffffCast Type:|r Self AoE |cffff3333chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân |cffff3333sát thương hỗn loạn|r"}
+{"id": 157, "en": "|cff00ffffCast Type:|r Self AoE |cffff3333physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân |cffff3333sát thương vật lý|r"}
+{"id": 158, "en": "|cff00ffffCast Type:|r Self AoE|cffff3333 senjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân|cffff3333 sát thương tiên thuật|r"}
+{"id": 159, "en": "|cff00ffffCast Type:|r Self AoE|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 160, "en": "|cff00ffffCast Type:|r Self AoE|cffff3333 chaos damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân|cffff3333 sát thương hỗn loạn|r"}
+{"id": 161, "en": "|cff00ffffCast Type:|r Self AoE|cffff3333 physical damage|r", "vi": "|cff00ffffLoại thi triển:|r Diện rộng quanh bản thân|cffff3333 sát thương vật lý|r"}
+{"id": 162, "en": "|cff00ffffCast Type:|r Choice", "vi": "|cff00ffffLoại thi triển:|r Lựa chọn"}
+{"id": 163, "en": "|cff00ffffCast Range:|r 1000", "vi": "|cff00ffffTầm thi triển:|r 1000"}
+{"id": 164, "en": "|cff00ffffCast Range:|r 1100", "vi": "|cff00ffffTầm thi triển:|r 1100"}
+{"id": 165, "en": "|cff00ffffCast Range:|r 1200", "vi": "|cff00ffffTầm thi triển:|r 1200"}
+{"id": 166, "en": "|cff00ffffCast Range:|r 1300", "vi": "|cff00ffffTầm thi triển:|r 1300"}
+{"id": 167, "en": "|cff00ffffCast Range:|r 1350", "vi": "|cff00ffffTầm thi triển:|r 1350"}
+{"id": 168, "en": "|cff00ffffCast Range:|r 1400", "vi": "|cff00ffffTầm thi triển:|r 1400"}
+{"id": 169, "en": "|cff00ffffCast Range:|r 150", "vi": "|cff00ffffTầm thi triển:|r 150"}
+{"id": 170, "en": "|cff00ffffCast Range:|r 1500", "vi": "|cff00ffffTầm thi triển:|r 1500"}
+{"id": 171, "en": "|cff00ffffCast Range:|r 200", "vi": "|cff00ffffTầm thi triển:|r 200"}
+{"id": 172, "en": "|cff00ffffCast Range:|r 250", "vi": "|cff00ffffTầm thi triển:|r 250"}
+{"id": 173, "en": "|cff00ffffCast Range:|r 2800", "vi": "|cff00ffffTầm thi triển:|r 2800"}
+{"id": 174, "en": "|cff00ffffCast Range:|r 300", "vi": "|cff00ffffTầm thi triển:|r 300"}
+{"id": 175, "en": "|cff00ffffCast Range:|r 350", "vi": "|cff00ffffTầm thi triển:|r 350"}
+{"id": 176, "en": "|cff00ffffCast Range:|r 400", "vi": "|cff00ffffTầm thi triển:|r 400"}
+{"id": 177, "en": "|cff00ffffCast Range:|r 450", "vi": "|cff00ffffTầm thi triển:|r 450"}
+{"id": 178, "en": "|cff00ffffCast Range:|r 500", "vi": "|cff00ffffTầm thi triển:|r 500"}
+{"id": 179, "en": "|cff00ffffCast Range:|r 550", "vi": "|cff00ffffTầm thi triển:|r 550"}
+{"id": 180, "en": "|cff00ffffCast Range:|r 600", "vi": "|cff00ffffTầm thi triển:|r 600"}
+{"id": 181, "en": "|cff00ffffCast Range:|r 650", "vi": "|cff00ffffTầm thi triển:|r 650"}
+{"id": 182, "en": "|cff00ffffCast Range:|r 680", "vi": "|cff00ffffTầm thi triển:|r 680"}
+{"id": 183, "en": "|cff00ffffCast Range:|r 700", "vi": "|cff00ffffTầm thi triển:|r 700"}
+{"id": 184, "en": "|cff00ffffCast Range:|r 750", "vi": "|cff00ffffTầm thi triển:|r 750"}
+{"id": 185, "en": "|cff00ffffCast Range:|r 800", "vi": "|cff00ffffTầm thi triển:|r 800"}
+{"id": 186, "en": "|cff00ffffCast Range:|r 850", "vi": "|cff00ffffTầm thi triển:|r 850"}
+{"id": 187, "en": "|cff00ffffCast Range:|r 900", "vi": "|cff00ffffTầm thi triển:|r 900"}
+{"id": 188, "en": "|cff00ffffCast Range:|r 950", "vi": "|cff00ffffTầm thi triển:|r 950"}
+{"id": 189, "en": "|cff00ffffCast Range:|r Global", "vi": "|cff00ffffTầm thi triển:|r Toàn bản đồ"}
+{"id": 190, "en": "|cff00ffffCast Range:|r Melee", "vi": "|cff00ffffTầm thi triển:|r Cận chiến"}
+{"id": 191, "en": "|cff00ffffMax Range:|r 1600", "vi": "|cff00ffffKhoảng cách tối đa:|r 1600"}
+{"id": 192, "en": "|cff00ffffChakra Cost:|r 15*skill level+{0}%", "vi": "|cff00ffffTiêu hao Chakra:|r 15*cấp kỹ năng+{0}%"}
+{"id": 193, "en": "|cff00ffffMark:|r Marks an ally/enemy; used on self, leaves a mark at the current spot. Units must be within {0} range to be marked. Lasts {1}s.", "vi": "|cff00ffffĐánh dấu:|r Đánh dấu đồng minh/kẻ địch; dùng lên bản thân sẽ để lại dấu tại chỗ. Mục tiêu phải trong khoảng cách {0} mới bị đánh dấu. Duy trì {1} giây."}
+{"id": 194, "en": "|cff00ffffCost:|r 20% HP", "vi": "|cff00ffffTiêu hao:|r 20% Máu"}
+{"id": 195, "en": "|cff00ffffCost:|r 30% HP", "vi": "|cff00ffffTiêu hao:|r 30% Máu"}
+{"id": 196, "en": "|cff00ffffPhysical Resistance:|r 30/{0}/{1}%", "vi": "|cff00ffffKháng vật lý:|r 30/{0}/{1}%"}
+{"id": 197, "en": "|cff00ffffPhysical Resistance:|r 40/{0}/{1}%", "vi": "|cff00ffffKháng vật lý:|r 40/{0}/{1}%"}
+{"id": 198, "en": "|cff00ffffSpecial Effect:|r Increases armor of nearby allies by {0}", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {0} giáp cho đồng minh trong phạm vi"}
+{"id": 199, "en": "|cff00ffffSpecial Skill:|r", "vi": "|cff00ffffKỹ năng đặc biệt:|r"}
+{"id": 200, "en": "|cff00ffffSpecial Effect:|r ({0}*Rinnegan level)% chance to deal {1}x damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r ({0}*cấp Rinnegan)% tỉ lệ gây {1} lần sát thương"}
+{"id": 201, "en": "|cff00ffffSpecial Effect:|r Nullifies all enemy attacks within 1500; when the Clam vanishes, deals damage in a {0} area", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Vô hiệu mọi đòn tấn công của kẻ địch trong phạm vi 1500, khi Sò Thận biến mất gây sát thương trong phạm vi {0}"}
+{"id": 202, "en": "|cff00ffffSpecial Effect:|r 25% chance to deal {0}*Jutsu damage and cause Paralysis.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r 25% tỉ lệ gây {0}*Thuật sát thương và gây Tê liệt."}
+{"id": 203, "en": "|cff00ffffSpecial Effect:|r 30% chance to deal {0}x damage, {1}% chance to deal {2}x damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r 30% tỉ lệ gây {0} lần sát thương, {1}% tỉ lệ gây {2} lần sát thương"}
+{"id": 204, "en": "|cff00ffffSpecial Effect:|r 6/{0}% chance to reset skill cooldown once", "vi": "|cff00ffffHiệu ứng đặc biệt:|r 6/{0}% tỉ lệ làm mới hồi chiêu kỹ năng một lần"}
+{"id": 205, "en": "|cff00ffffSpecial Effect:|r Reduces move speed within 650 by {0}%, with knockback", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}% tốc độ di chuyển trong phạm vi 650, kèm đẩy lùi"}
+{"id": 206, "en": "|cff00ffffSpecial Effect:|r Gives allies in the area {0} defense and slows enemy move speed by {1}% for {2}s.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {0} phòng thủ cho đồng minh trong phạm vi, giảm {1}% tốc độ di chuyển kẻ địch, trong {2} giây."}
+{"id": 207, "en": "|cff00ffffSpecial Effect:|r Stuns the main target for {0}s, reduces armor of units hit by {1}*skill level for {2}s.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng mục tiêu chính {0} giây, giảm {1}*cấp kỹ năng giáp của đơn vị trúng đòn trong {2} giây."}
+{"id": 208, "en": "|cff00ffffSpecial Effect:|r Ice Mirrors give allies in the area {0} armor and {1}% damage negation, and slow enemies by {2}%. Deal some damage when shattered.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Băng Kính cho đồng minh trong phạm vi {0} giáp và giảm {1}% sát thương, làm chậm kẻ địch {2}%. Gây sát thương khi vỡ."}
+{"id": 209, "en": "|cff00ffffSpecial Effect:|r Reduces enemy move speed by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}% tốc độ di chuyển kẻ địch"}
+{"id": 210, "en": "|cff00ffffSpecial Effect:|r Reduces target attack/move speed by ({0}*skill level)%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm ({0}*cấp kỹ năng)% tốc độ đánh/di chuyển của mục tiêu"}
+{"id": 211, "en": "|cff00ffffSpecial Effect:|r Reduces target attack/move speed by {0}%*level and attack damage by {1}%*level for {2}/{3}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}%*cấp tốc độ đánh/di chuyển và {1}%*cấp sát thương đánh của mục tiêu trong {2}/{3} giây"}
+{"id": 212, "en": "|cff00ffffSpecial Effect:|r Reduces target attack damage and attack/move speed by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}% sát thương đánh và tốc độ đánh/di chuyển của mục tiêu"}
+{"id": 213, "en": "|cff00ffffSpecial Effect:|r Reduces target attack/move speed by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giảm {0}% tốc độ đánh/di chuyển của mục tiêu"}
+{"id": 214, "en": "|cff00ffffSpecial Effect:|r On hit, drains {0}% of the target Chakra and converts it to damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi trúng kẻ địch, hút {0}% Chakra của mục tiêu chuyển thành sát thương"}
+{"id": 215, "en": "|cff00ffffSpecial Effect:|r Stuns enemies within {0}, reduces damage taken by allies in the area by {1}*skill level+{2}%, slows attack/move speed of enemies entering the area by {3}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng kẻ địch trong phạm vi {0}, giảm {1}*cấp kỹ năng+{2}% sát thương đồng minh trong phạm vi nhận vào, giảm {3}% tốc độ đánh/di chuyển kẻ địch đi vào phạm vi"}
+{"id": 216, "en": "|cff00ffffSpecial Effect:|r Stuns the target and reduces its physical and ninjutsu resistance by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng mục tiêu và giảm {0}% kháng vật lý và nhẫn thuật"}
+{"id": 217, "en": "|cff00ffffSpecial Effect:|r Splitting Dogs split on death.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Chó phân tách sẽ phân tách khi chết."}
+{"id": 218, "en": "|cff00ffffSpecial Effect:|r Clones can use Big Ball Rasengan", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Phân thân có thể dùng Đại Ngọc Rasengan"}
+{"id": 219, "en": "|cff00ffffSpecial Effect:|r Clones can use Water Dragon Bullet and Water Prison", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Phân thân có thể dùng Thủy Long Đạn và Thủy Lao"}
+{"id": 220, "en": "|cff00ffffSpecial Effect:|r On activation, detonates all living Giant Snakes, dealing {0}*Jutsu damage. Consumes {1}% of own HP when finished", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi phát động, kích nổ mọi Đại Xà còn sống, gây {0}*Thuật sát thương. Kết thúc tiêu hao {1}% Máu bản thân"}
+{"id": 221, "en": "|cff00ffffSpecial Effect:|r Consumes {0}% of own HP when it ends", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Kết thúc tiêu hao {0}% Máu bản thân"}
+{"id": 222, "en": "|cff00ffffSpecial Effect:|r After using Hidden Lotus, this skill can be used on the target immediately", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Sau khi dùng Ura Renge, kỹ năng này có thể dùng ngay lên mục tiêu"}
+{"id": 223, "en": "|cff00ffffSpecial Effect:|r After using Flying Thunder God Slash, this skill can be used on the target immediately", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Sau khi dùng Phi Lôi Thần Trảm, kỹ năng này có thể dùng ngay lên mục tiêu"}
+{"id": 224, "en": "|cff00ffffSpecial Effect:|r Takes no damage for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Không nhận sát thương trong {0} giây"}
+{"id": 225, "en": "|cff00ffffSpecial Effect:|r Petrifies enemies in the area over {0}s; fully petrified enemies are stunned for {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Hóa đá kẻ địch trong phạm vi trong {0} giây, khi hóa đá hoàn toàn bị choáng {1} giây"}
+{"id": 226, "en": "|cff00ffffSpecial Effect:|r +{0}% skill damage, reduces enemy attack/move speed by {1}%, heals for {2}% of damage dealt to enemies", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {0}% sát thương kỹ năng, giảm {1}% tốc độ đánh/di chuyển kẻ địch, hồi Máu bằng {2}% sát thương gây lên kẻ địch"}
+{"id": 227, "en": "|cff00ffffSpecial Effect:|r Increases armor of allies in the area by {0}", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {0} giáp cho đồng minh trong phạm vi"}
+{"id": 228, "en": "|cff00ffffSpecial Effect:|r While in Water Formation Wall, nearby enemies also take skill damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi ở trạng thái Thủy Trận Bích, kẻ địch quanh bản thân cũng nhận sát thương kỹ năng"}
+{"id": 229, "en": "|cff00ffffSpecial Effect:|r Deals {1}% damage to enemies within {0}", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Gây {1}% sát thương lên kẻ địch trong phạm vi {0}"}
+{"id": 230, "en": "|cff00ffffSpecial Effect:|r Stuns enemies within {0} for {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng kẻ địch trong phạm vi {0} trong {1} giây"}
+{"id": 231, "en": "|cff00ffffSpecial Effect:|r Slows within {0} for {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Làm chậm trong phạm vi {0} trong {1} giây"}
+{"id": 232, "en": "|cff00ffffSpecial Effect:|r Stuns within {0} for {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng trong phạm vi {0} trong {1} giây"}
+{"id": 233, "en": "|cff00ffffSpecial Effect:|r Grabs the target when used on it; enemies take {0}*Tech damage continuously", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Dùng lên mục tiêu sẽ tóm lấy, nếu là kẻ địch sẽ liên tục gây {0}*Kỹ sát thương"}
+{"id": 234, "en": "|cff00ffffSpecial Effect:|r Stuns the target for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng mục tiêu {0} giây"}
+{"id": 235, "en": "|cff00ffffSpecial Effect:|r Paralyzes the target", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Gây Tê liệt mục tiêu"}
+{"id": 236, "en": "|cff00ffffSpecial Effect:|r Paralyzes the target; if it is already paralyzed, stuns it", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Gây Tê liệt mục tiêu, nếu mục tiêu đang Tê liệt thì gây choáng"}
+{"id": 237, "en": "|cff00ffffSpecial Effect:|r Used on self, forms a large shield that temporarily blocks {0}% of damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Dùng lên bản thân tạo khiên lớn, tạm thời chặn {0}% sát thương"}
+{"id": 238, "en": "|cff00ffffSpecial Effect:|r With multiple enemies in the area, the Tiger instantly moves to the next enemy and deals ({0}*Jutsu+Tech) damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi có nhiều kẻ địch trong phạm vi, Hổ lập tức lao đến kẻ địch kế tiếp, gây ({0}*Thuật+Kỹ) sát thương (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 239, "en": "|cff00ffffSpecial Effect:|r Restores {0}*Jutsu HP to self, stuns within {1} for {2}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Hồi {0}*Thuật Máu cho bản thân, choáng trong phạm vi {1} trong {2} giây"}
+{"id": 240, "en": "|cff00ffffSpecial Effect:|r Launched snakes attack the target, dealing {0}*Tech damage for {1}s. (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Rắn phóng ra tấn công mục tiêu, gây {0}*Kỹ sát thương trong {1} giây. (|cffff3333sát thương vật lý|r)"}
+{"id": 241, "en": "|cff00ffffSpecial Effect:|r Drains all target Chakra; on a |cffffff80Tailed Beast|r, permanently absorbs {0} Jutsu (once per target). Each use permanently converts {1} Body into Jutsu.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Hút cạn Chakra mục tiêu; dùng lên |cffffff80Vĩ thú|r hấp thụ vĩnh viễn {0} Thuật, mỗi mục tiêu chỉ một lần. Mỗi lần dùng chuyển vĩnh viễn {1} Thể thành Thuật."}
+{"id": 242, "en": "|cff00ffffSpecial Effect:|r Using Wind Slash during Parry interrupts this skill, but Wind Slash gains {0}% of this skill damage (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Dùng Phong Trảm khi đang Đỡ đòn sẽ ngắt kỹ năng này, nhưng Phong Trảm được cộng {0}% sát thương của kỹ năng này (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 243, "en": "|cff00ffffSpecial Effect:|r With Dojutsu: Black Flames, leaves Black Flames that deal Dojutsu: Black Flames damage over time", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi có Đồng Thuật: Hắc Viêm sẽ tạo Hắc Viêm, sát thương bằng sát thương duy trì của Đồng Thuật: Hắc Viêm"}
+{"id": 244, "en": "|cff00ffffSpecial Effect:|r +{0}% evasion, negates {1}% damage; each attack has a {2}% chance to release a shockwave dealing {3}*Jutsu damage in an area (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {0}% né tránh, triệt tiêu {1}% sát thương, mỗi đòn đánh có {2}% tỉ lệ tạo xung kích gây {3}*Thuật sát thương diện rộng (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 245, "en": "|cff00ffffSpecial Effect:|r +{0} armor, |cff80ffffcan be thrown|r", "vi": "|cff00ffffHiệu ứng đặc biệt:|r +{0} giáp, |cff80ffffcó thể phóng ra|r"}
+{"id": 246, "en": "|cff00ffffSpecial Effect:|r Attacks have a {0}% chance to deal ({1}+{2}*skill level)x Body damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đòn đánh có {0}% tỉ lệ gây ({1}+{2}*cấp kỹ năng) lần Thể sát thương"}
+{"id": 247, "en": "|cff00ffffSpecial Effect:|r Invulnerable while casting; units affected by Kotoamatsukami stop all actions. Max {0} targets.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Vô địch trong lúc thi triển, đơn vị chịu ảnh hưởng Kotoamatsukami sẽ ngừng mọi hành động. Tối đa {0} mục tiêu."}
+{"id": 248, "en": "|cff00ffffSpecial Effect:|r Normal units die instantly; absorbed units are trapped for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đơn vị thường chết ngay, đơn vị bị hấp thụ bị giam {0} giây"}
+{"id": 249, "en": "|cff00ffffSpecial Effect:|r Temporarily +{0}% attack damage for {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tạm thời tăng {0}% sát thương đánh trong {1} giây"}
+{"id": 250, "en": "|cff00ffffSpecial Effect:|r Each attack has a {0}% chance to deal {1}*(Tech+Jutsu) damage in an area (|cffff3333ninjutsu damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mỗi đòn đánh có {0}% tỉ lệ gây {1}*(Kỹ+Thuật) sát thương diện rộng (|cffff3333sát thương nhẫn thuật|r)"}
+{"id": 251, "en": "|cff00ffffSpecial Effect:|r Each attack has a {0}% chance to deal {1}*(Tech+Jutsu) damage in an area (|cffff3333chaos damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mỗi đòn đánh có {0}% tỉ lệ gây {1}*(Kỹ+Thuật) sát thương diện rộng (|cffff3333sát thương hỗn loạn|r)"}
+{"id": 252, "en": "|cff00ffffSpecial Effect:|r Each smash stuns for {0}s and reduces the target Chakra by {1}%.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mỗi cú đập gây choáng {0} giây và giảm {1}% Chakra mục tiêu."}
+{"id": 253, "en": "|cff00ffffSpecial Effect:|r Gains {1} charge(s) every {0}s, up to {2}", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mỗi {0} giây nạp {1} lần, tối đa {2} lần"}
+{"id": 254, "en": "|cff00ffffSpecial Effect:|r Consumes {0}% HP and Chakra, deals {1}% extra damage to normal units.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tiêu hao {0}% Máu và Chakra, gây thêm {1}% sát thương lên đơn vị thường."}
+{"id": 255, "en": "|cff00ffffSpecial Effect:|r Physical attacks have a {0}% chance to trigger a Body Flicker strike, dealing ({1}*skill level*Tech) damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đòn vật lý có {0}% tỉ lệ phát động đòn Thuấn Thân, gây ({1}*cấp kỹ năng*Kỹ) sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 256, "en": "|cff00ffffSpecial Effect:|r Physical attacks deal extra damage equal to {0}% of damage dealt (|cffff3333chaos damage|r)", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đòn vật lý gây thêm sát thương bằng {0}% sát thương gây ra (|cffff3333sát thương hỗn loạn|r)"}
+{"id": 257, "en": "|cff00ffffSpecial Effect:|r +{1}% skill damage while HP is below {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Tăng {1}% sát thương kỹ năng khi Máu dưới {0}%"}
+{"id": 258, "en": "|cff00ffffSpecial Effect:|r Leaves paper that damages enemies and slows them by {0}%; paper lasts {1}s; own move speed +{2}%.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Để lại giấy gây sát thương lên kẻ địch và làm chậm {0}%, giấy tồn tại {1} giây, tốc độ di chuyển bản thân tăng {2}%."}
+{"id": 259, "en": "|cff00ffffSpecial Effect:|r Stuns within {0} of the target; Ice Mirrors created while casting act like Demonic Ice Mirrors at half damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng trong phạm vi {0} quanh mục tiêu, Băng Kính tạo ra khi thi triển có hiệu ứng như Ma Kính Băng Tinh, sát thương giảm một nửa"}
+{"id": 260, "en": "|cff00ffffSpecial Effect:|r Targets under Dance of the Shikigami take {0}% extra damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mục tiêu đang chịu Vũ Điệu Thức Chỉ nhận thêm {0}% sát thương"}
+{"id": 261, "en": "|cff00ffffSpecial Effect:|r Target takes {0}% more damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Mục tiêu nhận thêm {0}% sát thương"}
+{"id": 262, "en": "|cff00ffffSpecial Effect:|r Stuns the target for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng mục tiêu {0} giây"}
+{"id": 263, "en": "|cff00ffffSpecial Effect:|r Stuns the target for {0}s, deals half damage to enemies in a small area around it.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng mục tiêu {0} giây, gây một nửa sát thương lên kẻ địch trong phạm vi nhỏ quanh mục tiêu."}
+{"id": 264, "en": "|cff00ffffSpecial Effect:|r Stuns for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng {0} giây"}
+{"id": 265, "en": "|cff00ffffSpecial Effect:|r Stuns enemies within {0}, dealing an extra {1}*Body damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Choáng kẻ địch trong phạm vi {0}, gây thêm {1}*Thể sát thương"}
+{"id": 266, "en": "|cff00ffffSpecial Effect:|r Can be used {0} times in quick succession, regaining {2} charge(s) every {1}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Có thể dùng {0} lần trong thời gian ngắn, mỗi {1} giây hồi {2} lần"}
+{"id": 267, "en": "|cff00ffffSpecial Effect:|r Instantly resets Space Rift", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Làm mới ngay Khe Nứt Không Gian"}
+{"id": 268, "en": "|cff00ffffSpecial Effect:|r Instantly kills non-hero units below level {0}; killing a hero grants a heart; on death, revives instantly with more than {1} hearts.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giết ngay đơn vị không phải anh hùng dưới cấp {0}, giết anh hùng nhận một trái tim, khi chết nếu có trên {1} trái tim sẽ hồi sinh ngay."}
+{"id": 269, "en": "|cff00ffffSpecial Effect:|r {0}% chance to deal {1}x damage and stun", "vi": "|cff00ffffHiệu ứng đặc biệt:|r {0}% tỉ lệ gây {1} lần sát thương và choáng"}
+{"id": 270, "en": "|cff00ffffSpecial Effect:|r Rashomon absorbs {1}% of damage taken by allies within {0}", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Rashomon hấp thụ {1}% sát thương mà đồng minh trong phạm vi {0} nhận vào"}
+{"id": 271, "en": "|cff00ffffSpecial Effect:|r Restores Chakra to allies equal to half the heal amount; on enemies, deals equal |cffff3333ninjutsu damage|r", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Hồi Chakra cho đồng minh bằng một nửa lượng hồi máu, dùng lên kẻ địch gây |cffff3333sát thương nhẫn thuật|r tương đương"}
+{"id": 272, "en": "|cff00ffffSpecial Effect:|r Immune to damage taken for {0}s", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Miễn nhiễm sát thương trong {0} giây"}
+{"id": 273, "en": "|cff00ffffSpecial Effect:|r Can bring allies into the dimension.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Có thể đưa đồng minh vào không gian."}
+{"id": 274, "en": "|cff00ffffSpecial Effect:|r Enemies in the area are slowed by {0}% and take {1}% more damage from fire", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Kẻ địch trong phạm vi bị chậm {0}%, chịu ảnh hưởng lửa sẽ nhận thêm {1}% sát thương"}
+{"id": 275, "en": "|cff00ffffSpecial Effect:|r Enemies in the area lose {0}% move speed", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Kẻ địch trong phạm vi giảm {0}% tốc độ di chuyển"}
+{"id": 276, "en": "|cff00ffffSpecial Effect:|r Slows the area by {0}%, reduces armor by {1} and attack damage by {2}%.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Làm chậm {0}% trong phạm vi, giảm {1} giáp và {2}% sát thương đánh."}
+{"id": 277, "en": "|cff00ffffSpecial Effect:|r Kills the invaded target outright if its HP is below |cffff0000{0}*Jutsu|r", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Giết ngay mục tiêu bị xâm nhập nếu Máu dưới |cffff0000{0}*Thuật|r"}
+{"id": 278, "en": "|cff00ffffSpecial Effect:|r Units hit lose {0}% attack/move speed and {1}% ninjutsu resistance", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đơn vị trúng đòn giảm {0}% tốc độ đánh/di chuyển và {1}% kháng nhẫn thuật"}
+{"id": 279, "en": "|cff00ffffSpecial Effect:|r Units hit are stunned for {0}s.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Đơn vị trúng đòn bị choáng {0} giây."}
+{"id": 280, "en": "|cff00ffffSpecial Effect:|r Enemies hit are slowed by {1}% for {0}s and take {2}% more damage", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Kẻ địch trúng đòn bị chậm {1}% trong {0} giây, nhận thêm {2}% sát thương"}
+{"id": 281, "en": "|cff00ffffSpecial Effect:|r Inflicts Deadly Poison, creating Poison Mist that deals {0}% of this skill damage around the target for {1}s.", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Gây Kịch độc lên mục tiêu, tạo Sương độc liên tục gây {0}% sát thương kỹ năng này quanh mục tiêu trong {1} giây."}
+{"id": 282, "en": "|cff00ffffSpecial Effect:|r When the duration ends or after use on the target, consumes {0}% of own HP and Chakra", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Khi hết thời gian hoặc sau khi dùng lên mục tiêu, tiêu hao {0}% Máu và Chakra bản thân"}
+{"id": 283, "en": "|cff00ffffSpecial Effect:|r Slows by {0}%", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Làm chậm {0}%"}
+{"id": 284, "en": "|cff00ffffSpecial Effect:|r Reuse R to trigger puppet skills", "vi": "|cff00ffffHiệu ứng đặc biệt:|r Dùng lại R để phát động kỹ năng con rối"}
+{"id": 285, "en": "|cff00ffffSpecial:|r Can use Evening Elephant and Night Guy", "vi": "|cff00ffffĐặc biệt:|r Có thể dùng Tịch Tượng và Dạ Khải"}
+{"id": 286, "en": "|cff00ffffStatus Skill:|r +{0} attack damage, can use Fire Release: Searing Migraine, Wind Release: Pressure Damage and Strange Mask: Purgatory", "vi": "|cff00ffffKỹ năng trạng thái:|r +{0} sát thương đánh, có thể dùng Hỏa Độn: Đầu Khắc Khổ, Phong Độn: Áp Hại và Kỳ Diện: Luyện Ngục"}
+{"id": 287, "en": "|cff00ffffStatus Skill:|r Rock Statue Attack", "vi": "|cff00ffffKỹ năng trạng thái:|r Ma Tượng Đá Tấn Công"}
+{"id": 288, "en": "|cff00ffffStatus Skill:|r Dance of the Clematis", "vi": "|cff00ffffKỹ năng trạng thái:|r Thiết Tuyến Hoa Chi Vũ"}
+{"id": 289, "en": "|cff00ffffStatus Skill:|r Staggered Claw Flash Strike", "vi": "|cff00ffffKỹ năng trạng thái:|r Thác Trảo Thuấn Tập"}
+{"id": 290, "en": "|cff00ffffStatus Skill:|r Clay C3 No.18|cffccffff", "vi": "|cff00ffffKỹ năng trạng thái:|r Đất Sét C3 Số 18|cffccffff"}
+{"id": 291, "en": "|cff00ffffHP Increase:|r 3000/{0}/{1}", "vi": "|cff00ffffTăng Máu:|r 3000/{0}/{1}"}
+{"id": 292, "en": "|cff00ffffHP:|r 500/{0}/{1}/{2}/{3}", "vi": "|cff00ffffMáu:|r 500/{0}/{1}/{2}/{3}"}
+{"id": 293, "en": "|cff00ffffHP Recovery:|r 20*skill level", "vi": "|cff00ffffHồi máu:|r 20*cấp kỹ năng"}
+{"id": 294, "en": "|cff00ffffHP Increase:|r 10000", "vi": "|cff00ffffTăng Máu:|r 10000"}
+{"id": 295, "en": "|cff00ffffHP Increase:|r 15000", "vi": "|cff00ffffTăng Máu:|r 15000"}
+{"id": 296, "en": "|cff00ffffHP Increase:|r 18000", "vi": "|cff00ffffTăng Máu:|r 18000"}
+{"id": 297, "en": "|cff00ffffHP Increase:|r 2000/{0}/{1}", "vi": "|cff00ffffTăng Máu:|r 2000/{0}/{1}"}
+{"id": 298, "en": "|cff00ffffHP Increase:|r 20000", "vi": "|cff00ffffTăng Máu:|r 20000"}
+{"id": 299, "en": "|cff00ffffHP Increase:|r 25000", "vi": "|cff00ffffTăng Máu:|r 25000"}
+{"id": 300, "en": "|cff00ffffHP Increase:|r 60000", "vi": "|cff00ffffTăng Máu:|r 60000"}
+{"id": 301, "en": "|cff00ffffHP Increase:|r 8000", "vi": "|cff00ffffTăng Máu:|r 8000"}
+{"id": 302, "en": "|cff00ffffHP Regen Rate:|r 20/{0}/{1}/{2}/{3}", "vi": "|cff00ffffTốc độ hồi máu:|r 20/{0}/{1}/{2}/{3}"}
+{"id": 303, "en": "|cff00ffffHP Regen:|r 3/{0}/{1}%", "vi": "|cff00ffffHồi máu:|r 3/{0}/{1}%"}
+{"id": 304, "en": "|cff00ffffHP Regen:|r 500", "vi": "|cff00ffffHồi máu:|r 500"}
+{"id": 305, "en": "|cff00ffffWhite Zetsu Armor:|r 5+{0}*skill level", "vi": "|cff00ffffGiáp Zetsu Trắng:|r 5+{0}*cấp kỹ năng"}
+{"id": 306, "en": "|cff00ffffWhite Zetsu HP:|r 100+{0}*skill level", "vi": "|cff00ffffMáu Zetsu Trắng:|r 100+{0}*cấp kỹ năng"}
+{"id": 307, "en": "|cff00ffffType:|r Single Target", "vi": "|cff00ffffLoại:|r Đơn mục tiêu"}
+{"id": 308, "en": "|cff00ffffType:|r Single Target /magic damage", "vi": "|cff00ffffLoại:|r Đơn mục tiêu /sát thương phép"}
+{"id": 309, "en": "|cff00ffffType:|r Single Target/Ally/Self", "vi": "|cff00ffffLoại:|r Đơn mục tiêu/Đồng minh/Bản thân"}
+{"id": 310, "en": "|cff00ffffType:|r Single Target AoE/Ally |cff5eaeffMagic Attack, Magic Damage|r", "vi": "|cff00ffffLoại:|r Đơn mục tiêu diện rộng/Đồng minh |cff5eaeffTấn công phép, Sát thương phép|r"}
+{"id": 311, "en": "|cff00ffffType:|r Single Target AoE|cffff3333 ninjutsu damage|r", "vi": "|cff00ffffLoại:|r Đơn mục tiêu diện rộng|cffff3333 sát thương nhẫn thuật|r"}
+{"id": 312, "en": "|cff00ffffType:|r Toggle", "vi": "|cff00ffffLoại:|r Bật/tắt"}
+{"id": 313, "en": "|cff00ffffType:|r Enhance", "vi": "|cff00ffffLoại:|r Cường hóa"}
+{"id": 314, "en": "|cff00ffffType:|r Directional", "vi": "|cff00ffffLoại:|r Định hướng"}
+{"id": 315, "en": "|cff00ffffType:|r Directional /true damage", "vi": "|cff00ffffLoại:|r Định hướng /sát thương chuẩn"}
+{"id": 316, "en": "|cff00ffffType:|r Instant", "vi": "|cff00ffffLoại:|r Tức thời"}
+{"id": 317, "en": "|cff00ffffType:|r Instant  /Recovery", "vi": "|cff00ffffLoại:|r Tức thời  /Hồi phục"}
+{"id": 318, "en": "|cff00ffffType:|r Self", "vi": "|cff00ffffLoại:|r Bản thân"}
+{"id": 319, "en": "|cff00ffffSelf Effect:|r Temporarily +{0} armor", "vi": "|cff00ffffHiệu ứng bản thân:|r Tạm thời tăng {0} giáp"}
+{"id": 320, "en": "|cff00ffffSelf:|r All Stats+{0}/{1}/{2}/{3}/{4}|cffccffff", "vi": "|cff00ffffBản thân:|r Toàn thuộc tính+{0}/{1}/{2}/{3}/{4}|cffccffff"}
+{"id": 321, "en": "|cff00ffffRange:|r 500", "vi": "|cff00ffffPhạm vi:|r 500"}
+{"id": 322, "en": "|cff00ffffRange:|r 6000", "vi": "|cff00ffffPhạm vi:|r 6000"}
+{"id": 323, "en": "|cff00ffffPassive Effect:|r 18% chance to deal {0}*Intelligence*skill level damage", "vi": "|cff00ffffHiệu ứng bị động:|r 18% tỉ lệ gây {0}*Trí tuệ*cấp kỹ năng sát thương"}
+{"id": 324, "en": "|cff00ffffPassive Effect:|r +{0}/{1}/{2}% skill damage, negates {3}/{4}/{5}% physical damage", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng {0}/{1}/{2}% sát thương kỹ năng, triệt tiêu {3}/{4}/{5}% sát thương vật lý"}
+{"id": 325, "en": "|cff00ffffPassive Effect:|r +{0}/{1}/{2}% attack damage, negates {3}/{4}/{5}% physical damage", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng {0}/{1}/{2}% sát thương đánh, triệt tiêu {3}/{4}/{5}% sát thương vật lý"}
+{"id": 326, "en": "|cff00ffffPassive Effect:|r +{0}/{1}/{2} attack damage, +{3}/{4}/{5}% Flying Thunder God Slash damage", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng {0}/{1}/{2} sát thương đánh, tăng {3}/{4}/{5}% sát thương Phi Lôi Thần Trảm"}
+{"id": 327, "en": "|cff00ffffPassive Effect:|r Damage dealt to enemies applies Deadly Poison, dealing {1}*skill level*Jutsu damage over {0}s.", "vi": "|cff00ffffHiệu ứng bị động:|r Sát thương lên kẻ địch kèm Kịch độc, gây {1}*cấp kỹ năng*Thuật sát thương trong {0} giây."}
+{"id": 328, "en": "|cff00ffffPassive Effect:|r Negates {0}/{1}/{2}/{3}/{4}% physical damage and {5}/{6}/{7}/{8}/{9}% magic damage", "vi": "|cff00ffffHiệu ứng bị động:|r Triệt tiêu {0}/{1}/{2}/{3}/{4}% sát thương vật lý và {5}/{6}/{7}/{8}/{9}% sát thương phép"}
+{"id": 329, "en": "|cff00ffffPassive Effect:|r Negates {0}/{1}/{2}/{3}/{4}% physical damage, +{5}/{6}/{7}/{8}/{9} Body and Tech", "vi": "|cff00ffffHiệu ứng bị động:|r Triệt tiêu {0}/{1}/{2}/{3}/{4}% sát thương vật lý, tăng thêm {5}/{6}/{7}/{8}/{9} Thể và Kỹ"}
+{"id": 330, "en": "|cff00ffffPassive Effect:|r +{0}% attack damage, +{1}% chance of {2}x skill crits ({3}% while active)", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng {0}% sát thương đánh, tăng {1}% tỉ lệ chí mạng kỹ năng {2} lần, trong trạng thái tỉ lệ là {3}%"}
+{"id": 331, "en": "|cff00ffffPassive Effect:|r +{0}/{1}/{2}% evasion, physical attacks have a {3}/{4}/{5}% chance to crit for {6}/{7}/{8}x", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng {0}/{1}/{2}% tỉ lệ né tránh, đòn vật lý có {3}/{4}/{5}% tỉ lệ chí mạng {6}/{7}/{8} lần"}
+{"id": 332, "en": "|cff00ffffPassive Effect:|r Instantly revives on death and is invulnerable for {0}s", "vi": "|cff00ffffHiệu ứng bị động:|r Hồi sinh ngay khi chết, vô địch trong {0} giây"}
+{"id": 333, "en": "|cff00ffffPassive Effect:|r Physical attacks have a {0}/{1}/{2}% chance to land a Super Strength blow, stunning the target for {3}s and dealing {4}/{5}/{6}*(Body+Tech) damage (|cffff3333physical damage|r)", "vi": "|cff00ffffHiệu ứng bị động:|r Đòn vật lý có {0}/{1}/{2}% tỉ lệ tung đòn Quái Lực, choáng mục tiêu {3} giây và gây {4}/{5}/{6}*(Thể+Kỹ) sát thương (|cffff3333sát thương vật lý|r)"}
+{"id": 334, "en": "|cff00ffffPassive Effect:|r Physical attacks have a {0}/{1}/{2}/{3}/{4}% chance to paralyze, +{5}/{6}/{7}/{8}/{9} attack damage", "vi": "|cff00ffffHiệu ứng bị động:|r Đòn vật lý có {0}/{1}/{2}/{3}/{4}% tỉ lệ gây Tê liệt, tăng thêm {5}/{6}/{7}/{8}/{9} sát thương đánh"}
+{"id": 335, "en": "|cff00ffffPassive Effect:|r +{0}/{1}/{2}/{3}/{4} Jutsu, reduces physical damage taken by {5}/{6}/{7}/{8}/{9}%, +{10}/{11}/{12}/{13}/{14}% evasion,", "vi": "|cff00ffffHiệu ứng bị động:|r Tăng thêm {0}/{1}/{2}/{3}/{4} Thuật, giảm {5}/{6}/{7}/{8}/{9}% sát thương vật lý nhận vào, tăng {10}/{11}/{12}/{13}/{14}% né tránh,"}
+{"id": 336, "en": "|cff00ffffPassive:|r +{0}/{1}/{2}/{3}/{4}% evasion, {5}% chance to deal {6}/{7}/{8}/{9}/{10}*Tech damage", "vi": "|cff00ffffBị động:|r Tăng {0}/{1}/{2}/{3}/{4}% tỉ lệ né tránh, {5}% tỉ lệ gây {6}/{7}/{8}/{9}/{10}*Kỹ sát thương"}
+{"id": 337, "en": "|cff00ffffPassive:|r Physical attacks drain {0}/{1}/{2}/{3}/{4}% of damage as HP, {5}% chance to drain {6}/{7}/{8}/{9}/{10} Chakra", "vi": "|cff00ffffBị động:|r Đòn vật lý hút {0}/{1}/{2}/{3}/{4}% sát thương hồi Máu, {5}% tỉ lệ hút {6}/{7}/{8}/{9}/{10} Chakra"}
+{"id": 338, "en": "|cff00ffffPassive:|r When attacked, ({0}+skill level)% chance to enter Hollowfication, {1}% chance to deal ({2}*skill level)x Intelligence damage", "vi": "|cff00ffffBị động:|r Khi bị tấn công có ({0}+cấp kỹ năng)% tỉ lệ vào Hư hóa, {1}% tỉ lệ gây ({2}*cấp kỹ năng) lần Trí tuệ sát thương"}
+{"id": 339, "en": "|cff00ffffDistance:|r 1350", "vi": "|cff00ffffKhoảng cách:|r 1350"}
+{"id": 340, "en": "|cff00ffffDistance:|r 1500", "vi": "|cff00ffffKhoảng cách:|r 1500"}
+{"id": 341, "en": "|cff00ffffDistance:|r 400", "vi": "|cff00ffffKhoảng cách:|r 400"}
+{"id": 342, "en": "|cff00ffffDistance:|r 450", "vi": "|cff00ffffKhoảng cách:|r 450"}
+{"id": 343, "en": "|cff00ffffDistance:|r 500", "vi": "|cff00ffffKhoảng cách:|r 500"}
+{"id": 344, "en": "|cff00ffffDistance:|r 700", "vi": "|cff00ffffKhoảng cách:|r 700"}
+{"id": 345, "en": "|cff00ffffDamage Output:|r 10/{0}/{1}%", "vi": "|cff00ffffSát thương gây ra:|r 10/{0}/{1}%"}
+{"id": 346, "en": "|cff00ffffDamage Output:|r 12%", "vi": "|cff00ffffSát thương gây ra:|r 12%"}
+{"id": 347, "en": "|cff00ffffDamage Output:|r 20%", "vi": "|cff00ffffSát thương gây ra:|r 20%"}
+{"id": 348, "en": "|cff00ffffDamage Output:|r 20/{0}/{1}%", "vi": "|cff00ffffSát thương gây ra:|r 20/{0}/{1}%"}
+{"id": 349, "en": "|cff00ffffEvasion Chance:|r 70%", "vi": "|cff00ffffTỉ lệ né tránh:|r 70%"}
+{"id": 350, "en": "|cff00ffffBonus Skill:|r Paper Shower|cffccffff", "vi": "|cff00ffffKỹ năng kèm theo:|r Mưa Thức Chỉ|cffccffff"}
+{"id": 351, "en": "|cff00ffffExtra Damage:|r Deals an extra {0}*Tech damage to non-heroes and {1}*Tech damage to heroes (|cffff3131physical damage|r)", "vi": "|cff00ffffSát thương thêm:|r Gây thêm {0}*Kỹ sát thương lên đơn vị thường, {1}*Kỹ sát thương lên anh hùng (|cffff3131sát thương vật lý|r)"}
+{"id": 352, "en": "|cff00ffffChakra Cost:|r 250-({0}*level)/s", "vi": "|cff00ffffTiêu hao Chakra:|r 250-({0}*cấp)/giây"}
+{"id": 353, "en": "|cff5eaeffChaos Attack, True Damage, Ignores Magic Immunity|r", "vi": "|cff5eaeffTấn công hỗn loạn, Sát thương chuẩn, Bỏ qua miễn phép|r"}
+{"id": 354, "en": "|cff5eaeffChaos Attack, True Damage|r", "vi": "|cff5eaeffTấn công hỗn loạn, Sát thương chuẩn|r"}
+{"id": 355, "en": "|cff5eaeffMagic Attack, Holy Damage, No effect on magic immune|r", "vi": "|cff5eaeffTấn công phép, Sát thương thần thánh, Vô hiệu với miễn phép|r"}
+{"id": 356, "en": "|cff5eaeffMagic Attack, Magic Damage, No effect on magic immune|r", "vi": "|cff5eaeffTấn công phép, Sát thương phép, Vô hiệu với miễn phép|r"}
+{"id": 357, "en": "|cff64ffffDamage type is|r |cffff3333(HP removal)|r|cff5bffff, not counted as damage|r", "vi": "|cff64ffffLoại sát thương là|r |cffff3333(trừ máu)|r|cff5bffff, không tính vào sát thương|r"}
+{"id": 358, "en": "|cff80ff80Heal:|r Heals {0}*Jutsu HP over time", "vi": "|cff80ff80Hồi máu:|r Hồi liên tục {0}*Thuật Máu"}
+{"id": 359, "en": "|cff80ffffCooldown:|r 13", "vi": "|cff80ffffThời gian hồi chiêu:|r 13"}
+{"id": 360, "en": "|cff80ffffSkill level increases at hero level {0}|r", "vi": "|cff80ffffCấp kỹ năng tăng khi nhân vật đạt cấp {0}|r"}
+{"id": 361, "en": "|cff80ffffDamage over Time:|r {0}+Body/{1} per second", "vi": "|cff80ffffSát thương duy trì:|r Mỗi giây {0}+Thể/{1}"}
+{"id": 362, "en": "|cff80ffffA Clam must be within cast range|r", "vi": "|cff80ffffPhải có Sò Thận trong tầm thi triển|r"}
+{"id": 363, "en": "|cff80ffffCast Range:|r 650", "vi": "|cff80ffffTầm thi triển:|r 650"}
+{"id": 364, "en": "|cff80ffffScales with hero level", "vi": "|cff80ffffTăng theo cấp nhân vật"}
+{"id": 365, "en": "|cff80ffffScales with hero level|r", "vi": "|cff80ffffTăng theo cấp nhân vật|r"}
+{"id": 366, "en": "|cffff0000[{0}% Critical Strike, damage x{1}. Evasion {2}%]", "vi": "|cffff0000[{0}% Chí mạng, hệ số sát thương {1}. Né tránh {2}%]"}
+{"id": 367, "en": "|cffff2d2dBecome the Ten-Tails Jinchuriki: immense vitality, a tough body and Yin-Yang Release|r|cffccffff", "vi": "|cffff2d2dTrở thành Jinchuriki Thập Vĩ, nhận sinh lực cực mạnh, thân thể cứng rắn và dùng được Âm Dương Độn|r|cffccffff"}
+{"id": 368, "en": "|cffff3333 physical damage|r", "vi": "|cffff3333 sát thương vật lý|r"}
+{"id": 369, "en": "|cffff3333Single use, irreversible", "vi": "|cffff3333Dùng một lần, không thể đảo ngược"}
+{"id": 370, "en": "|cffff3333Physical Attack, True Damage, Ignores Magic Immunity|r", "vi": "|cffff3333Tấn công vật lý, Sát thương chuẩn, Bỏ qua miễn phép|r"}
+{"id": 371, "en": "|cffff8040Effect 2:|r |cffffaf60Attacks have a {0}% chance to deal an extra {1}*Tech damage|r (|cffff3333chaos damage|r)", "vi": "|cffff8040Hiệu ứng 2:|r |cffffaf60Đòn đánh có {0}% tỉ lệ gây thêm {1}*Kỹ sát thương|r (|cffff3333sát thương hỗn loạn|r)"}
+{"id": 372, "en": "|cffffcc00Level {0}|r -", "vi": "|cffffcc00Cấp {0}|r -"}
+{"id": 373, "en": "|cffffcc00Level {0}|r - {1} attack damage.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương đánh."}
+{"id": 374, "en": "|cffffcc00Level {0}|r - {1} damage over {2}s.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, trong {2} giây."}
+{"id": 375, "en": "|cffffcc00Level {0}|r - {1} damage over {2}s.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, trong {2} giây."}
+{"id": 376, "en": "|cffffcc00Level {0}|r - {1} initial damage, {2} damage over time.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương ban đầu, {2} sát thương duy trì."}
+{"id": 377, "en": "|cffffcc00Level {0}|r - {1}% chance to dodge enemy attacks.", "vi": "|cffffcc00Cấp {0}|r - {1}% tỉ lệ né đòn đánh của kẻ địch."}
+{"id": 378, "en": "|cffffcc00Level {0}|r - {1}% move speed and {2}% attack speed.", "vi": "|cffffcc00Cấp {0}|r - {1}% tốc độ di chuyển và {2}% tốc độ đánh."}
+{"id": 379, "en": "|cffffcc00Level {0}|r - {1} damage/sec for {2}s.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương/giây trong {2} giây."}
+{"id": 380, "en": "|cffffcc00Level {0}|r - {1} damage.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương."}
+{"id": 381, "en": "|cffffcc00Level {0}|r - {1} damage, {2}s stun.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, choáng {2} giây."}
+{"id": 382, "en": "|cffffcc00Level {0}|r - {1} damage, {2}s stun.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, choáng {2} giây."}
+{"id": 383, "en": "|cffffcc00Level {0}|r - {1} damage, stun lasts {2}s.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, choáng kéo dài {2} giây."}
+{"id": 384, "en": "|cffffcc00Level {0}|r - {1} damage, {2} bounces.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương, nảy {2} lần."}
+{"id": 385, "en": "|cffffcc00Level {0}|r - {1} initial damage, {2} damage over time.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương ban đầu, {2} sát thương duy trì."}
+{"id": 386, "en": "|cffffcc00Level {0}|r - {1} initial damage, {2} damage over time.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương ban đầu, {2} sát thương duy trì."}
+{"id": 387, "en": "|cffffcc00Level {0}|r - {1} HP, {2} - {3} attack damage.", "vi": "|cffffcc00Cấp {0}|r - {1} Máu, {2} - {3} sát thương đánh."}
+{"id": 388, "en": "|cffffcc00Level {0}|r - {1} damage.", "vi": "|cffffcc00Cấp {0}|r - {1} sát thương."}
+{"id": 389, "en": "|cffffcc00Level {0}|r - Slows move speed by {1}%, {2}% chance to miss.", "vi": "|cffffcc00Cấp {0}|r - Giảm {1}% tốc độ di chuyển, {2}% tỉ lệ đánh trượt."}
+{"id": 390, "en": "|cffffcc00Level {0}|r - Creates {1} illusions.", "vi": "|cffffcc00Cấp {0}|r - Tạo ra {1} ảo ảnh."}
+{"id": 391, "en": "|cffffcc00Level {0}|r - Increases", "vi": "|cffffcc00Cấp {0}|r - Tăng"}
+{"id": 392, "en": "|cffffcc00Level {0}|r - +{1}% move speed and moderate HP regen.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1}% tốc độ di chuyển và hồi máu vừa phải."}
+{"id": 393, "en": "|cffffcc00Level {0}|r - +{1}% move speed and high HP regen.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1}% tốc độ di chuyển và hồi máu mạnh."}
+{"id": 394, "en": "|cffffcc00Level {0}|r - +{1}% move speed and low HP regen.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1}% tốc độ di chuyển và hồi máu nhẹ."}
+{"id": 395, "en": "|cffffcc00Level {0}|r - +{1} armor.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1} giáp."}
+{"id": 396, "en": "|cffffcc00Level {0}|r - +{1} armor.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1} giáp."}
+{"id": 397, "en": "|cffffcc00Level {0}|r - An extra {1} points.", "vi": "|cffffcc00Cấp {0}|r - Tăng thêm {1} điểm."}
+{"id": 398, "en": "|cffffcc00Level {0}|r - +{1} to all stats.", "vi": "|cffffcc00Cấp {0}|r - Tăng {1} điểm toàn thuộc tính."}
+{"id": 399, "en": "|cffffcc00Level {0}|r - {1} damage to each target.", "vi": "|cffffcc00Cấp {0}|r - Gây {1} sát thương lên mỗi mục tiêu."}
+{"id": 400, "en": "|cffffcc00Level {0}|r - Restores", "vi": "|cffffcc00Cấp {0}|r - Hồi"}
+{"id": 401, "en": "|cffffcc00Level {0}|r - Restores {1} HP.", "vi": "|cffffcc00Cấp {0}|r - Hồi {1} Máu."}
+{"id": 402, "en": "|cffffcc00Level {0}|r - Restores {1} HP, {2} bounces.", "vi": "|cffffcc00Cấp {0}|r - Hồi {1} Máu, nảy {2} lần."}
+{"id": 403, "en": "|cffffcc00Level {0}|r - Heals allied units", "vi": "|cffffcc00Cấp {0}|r - Hồi máu đơn vị đồng minh"}
+{"id": 404, "en": "|cffffcc00Level {0}|r - Heals allied units for {1} HP.", "vi": "|cffffcc00Cấp {0}|r - Hồi {1} Máu cho đơn vị đồng minh."}
+{"id": 405, "en": "|cffffcc00Level {0}|r - Lasts", "vi": "|cffffcc00Cấp {0}|r - Duy trì"}
+{"id": 406, "en": "|cffffcc00Level {0}|r - Lasts {1}s.", "vi": "|cffffcc00Cấp {0}|r - Duy trì {1} giây."}
+{"id": 407, "en": "|cffffcc00Level {0}|r - Increases", "vi": "|cffffcc00Cấp {0}|r - Tăng"}

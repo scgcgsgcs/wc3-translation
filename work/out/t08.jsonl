@@ -1,0 +1,504 @@
+{"id": 0, "en": "Revive Lich(|cffffcc00L|r)", "vi": "Hồi sinh Lich(|cffffcc00L|r)"}
+{"id": 1, "en": "Revive Dreadlord(|cffffcc00E|r)", "vi": "Hồi sinh Ma Vương Kinh Hoàng(|cffffcc00E|r)"}
+{"id": 2, "en": "Revive Demon Hunter(|cffffcc00D|r)", "vi": "Hồi sinh Thợ Săn Quỷ(|cffffcc00D|r)"}
+{"id": 3, "en": "Revive Priestess of the Moon(|cffffcc00P|r)", "vi": "Hồi sinh Nữ Tư Tế Mặt Trăng(|cffffcc00P|r)"}
+{"id": 4, "en": "Revive Death Knight(|cffffcc00D|r)", "vi": "Hồi sinh Hiệp Sĩ Tử Thần(|cffffcc00D|r)"}
+{"id": 5, "en": "Revive Pit Lord(|cffffcc00I|r)", "vi": "Hồi sinh Chúa Tể Vực Sâu(|cffffcc00I|r)"}
+{"id": 6, "en": "Revive Ranger(|cffffcc00R|r)", "vi": "Hồi sinh Du Hiệp(|cffffcc00R|r)"}
+{"id": 7, "en": "Revive Pandaren Brewmaster(|cffffcc00N|r)", "vi": "Hồi sinh Tửu Tiên Gấu Trúc(|cffffcc00N|r)"}
+{"id": 8, "en": "Revive Tauren Chieftain(|cffffcc00T|r)", "vi": "Hồi sinh Tù Trưởng Tauren(|cffffcc00T|r)"}
+{"id": 9, "en": "Revive Blood Mage(|cffffcc00B|r)", "vi": "Hồi sinh Pháp Sư Máu(|cffffcc00B|r)"}
+{"id": 10, "en": "Revive Cenarius(|cffffcc00C|r)", "vi": "Hồi sinh Cenarius(|cffffcc00C|r)"}
+{"id": 11, "en": "Revive Beastmaster(|cffffcc00B|r)", "vi": "Hồi sinh Chúa Tể Muông Thú(|cffffcc00B|r)"}
+{"id": 12, "en": "Revive Dark Ranger(|cffffcc00D|r)", "vi": "Hồi sinh Du Hiệp Bóng Tối(|cffffcc00D|r)"}
+{"id": 13, "en": "Revive Dark Ranger(|cffffcc00R|r)", "vi": "Hồi sinh Du Hiệp Bóng Tối(|cffffcc00R|r)"}
+{"id": 14, "en": "Adept", "vi": "Chuyên gia"}
+{"id": 15, "en": "Apprentice", "vi": "Sơ cấp"}
+{"id": 16, "en": "Master", "vi": "Đại sư"}
+{"id": 17, "en": "- Ancestral Spirit", "vi": "- Linh Hồn Tổ Tiên"}
+{"id": 18, "en": "- Purge", "vi": "- Thanh tẩy"}
+{"id": 19, "en": "- Slow", "vi": "- Làm chậm"}
+{"id": 20, "en": "- Healing Ward", "vi": "- Trạm chữa trị"}
+{"id": 21, "en": "- Possession", "vi": "- Chiếm hữu"}
+{"id": 22, "en": "- Anti-magic Shell", "vi": "- Vỏ Phản Phép"}
+{"id": 23, "en": "- Polymorph", "vi": "- Biến hình"}
+{"id": 24, "en": "- Bear Form", "vi": "- Hóa gấu"}
+{"id": 25, "en": "- Roar", "vi": "- Gầm thét"}
+{"id": 26, "en": "- Bloodlust", "vi": "- Khát máu"}
+{"id": 27, "en": "- Raise Dead", "vi": "- Hồi sinh xác chết"}
+{"id": 28, "en": "- Sentry Ward", "vi": "- Trạm canh gác"}
+{"id": 29, "en": "- Cripple", "vi": "- Tàn phế"}
+{"id": 30, "en": "- Healing Ward", "vi": "- Trạm hồi máu"}
+{"id": 31, "en": "- Abolish Magic", "vi": "- Xóa phép"}
+{"id": 32, "en": "- Agile Chain", "vi": "- Xích Linh Hoạt"}
+{"id": 33, "en": "- Soul Chain", "vi": "- Xích linh hồn"}
+{"id": 34, "en": "- HP Regen", "vi": "- Hồi máu"}
+{"id": 35, "en": "- Faerie Fire", "vi": "- Lửa Tiên"}
+{"id": 36, "en": "- Ethereal Form", "vi": "- Hình thái hư vô"}
+{"id": 37, "en": "- Curse", "vi": "- Nguyền rủa"}
+{"id": 38, "en": "- Unholy Frenzy", "vi": "- Cuồng nhiệt Tà ác"}
+{"id": 39, "en": "- Lightning Shield", "vi": "- Khiên Sét"}
+{"id": 40, "en": "- Invisibility", "vi": "- Thuật tàng hình"}
+{"id": 41, "en": "- Thunderbolt", "vi": "- Sấm Sét"}
+{"id": 42, "en": "- Stasis Trap", "vi": "- Bẫy Tĩnh Lặng"}
+{"id": 43, "en": "- Storm Crow Form", "vi": "- Hóa Quạ Bão"}
+{"id": 44, "en": "- Cyclone", "vi": "- Lốc xoáy"}
+{"id": 45, "en": "A building made to store food.", "vi": "Công trình dùng để trữ lương thực."}
+{"id": 46, "en": "Lets you take full advantage of Goblin technology.", "vi": "Cho phép tận dụng tối đa công nghệ Goblin."}
+{"id": 47, "en": "Lets you summon mighty Red Dragons.", "vi": "Cho phép triệu hồi Rồng Đỏ hùng mạnh."}
+{"id": 48, "en": "Lets you summon mighty Blue Dragons.", "vi": "Cho phép triệu hồi Rồng Lam hùng mạnh."}
+{"id": 49, "en": "Allows you to summon Nether Dragons.", "vi": "Cho phép triệu hồi Rồng Hư Không."}
+{"id": 50, "en": "Teleports units to another Way Gate.", "vi": "Dịch chuyển đơn vị đến một cổng khác."}
+{"id": 51, "en": "Ships can be bought here.", "vi": "Có thể mua thuyền tại đây."}
+{"id": 52, "en": "Rapidly restores mana of nearby non-mechanical units.", "vi": "Hồi nhanh mana cho đơn vị không phải máy móc xung quanh."}
+{"id": 53, "en": "Lets you buy all kinds of items.", "vi": "Cho phép mua đủ loại vật phẩm."}
+{"id": 54, "en": "Lets you hire a variety of heroes.", "vi": "Cho phép thuê nhiều loại anh hùng."}
+{"id": 55, "en": "Lets you hire a variety of mercenaries.", "vi": "Cho phép thuê nhiều loại lính đánh thuê."}
+{"id": 56, "en": "Lets you summon Green Dragons.", "vi": "Cho phép triệu hồi Rồng Lục."}
+{"id": 57, "en": "All kinds of magic items are sold here.", "vi": "Nơi bán đủ loại vật phẩm phép thuật."}
+{"id": 58, "en": "Full of rotting grain.", "vi": "Bên trong toàn ngũ cốc mục nát."}
+{"id": 59, "en": "The main source of gold.", "vi": "Nguồn vàng chính."}
+{"id": 60, "en": "Revive Crypt Lord(|cffffcc00C|r)", "vi": "Hồi sinh Chúa Tể Hầm Mộ(|cffffcc00C|r)"}
+{"id": 61, "en": "(|cffffcc00G|r)Build High Elven Guard Tower", "vi": "(|cffffcc00G|r)Xây Tháp Canh Tiên Tộc"}
+{"id": 62, "en": "(|cffffcc00X|r)Summon Alchemist", "vi": "(|cffffcc00X|r)Triệu hồi Nhà Giả Kim"}
+{"id": 63, "en": "(|cffffcc00Z|r)Summon Tinker", "vi": "(|cffffcc00Z|r)Triệu hồi Thợ Máy"}
+{"id": 64, "en": "(|cffffcc00o|r)Summon Fire Troll", "vi": "(|cffffcc00o|r)Triệu hồi Troll Lửa"}
+{"id": 65, "en": "|cffff8000Key Quest|r Seven-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Thất Vĩ"}
+{"id": 66, "en": "|cffff8000Key Quest|r Three-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Tam Vĩ"}
+{"id": 67, "en": "|cffff8000Key Quest|r Two-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Nhị Vĩ"}
+{"id": 68, "en": "|cffff8000Key Quest|r Five-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Ngũ Vĩ"}
+{"id": 69, "en": "|cffff8000Key Quest|r Six-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Lục Vĩ"}
+{"id": 70, "en": "|cffff8000Key Quest|r Four-Tails Sighted", "vi": "|cffff8000Nhiệm vụ quan trọng|r Phát hiện Tứ Vĩ"}
+{"id": 71, "en": "Treasure-Filled Golden Land", "vi": "Xứ Hoàng Kim đầy bảo vật"}
+{"id": 72, "en": "Upgrade |cff00ffffAkatsuki Set|r(|cffffcc00F|r)", "vi": "Nâng cấp |cff00ffffBộ Akatsuki|r(|cffffcc00F|r)"}
+{"id": 73, "en": "Upgrade to Main City(|cffffcc00U|r)", "vi": "Nâng cấp lên Thành chính(|cffffcc00U|r)"}
+{"id": 74, "en": "Upgrade to Castle(|cffffcc00U|r)", "vi": "Nâng cấp lên Lâu đài(|cffffcc00U|r)"}
+{"id": 75, "en": "Upgrade to Spirit Tower(|cffffcc00T|r)", "vi": "Nâng cấp lên Tháp U Hồn(|cffffcc00T|r)"}
+{"id": 76, "en": "Upgrade to Tree of Eternity(|cffffcc00U|r)", "vi": "Nâng cấp lên Cây Vĩnh Hằng(|cffffcc00U|r)"}
+{"id": 77, "en": "Upgrade to Tree of Ages(|cffffcc00U|r)", "vi": "Nâng cấp lên Cây Viễn Cổ(|cffffcc00U|r)"}
+{"id": 78, "en": "Upgrade to Guard Tower(|cffffcc00G|r)", "vi": "Nâng cấp lên Tháp Phòng Thủ(|cffffcc00G|r)"}
+{"id": 79, "en": "Upgrade Base(|cffffcc00Q|r)", "vi": "Nâng cấp căn cứ(|cffffcc00Q|r)"}
+{"id": 80, "en": "Upgrade to Nerubian Tower(|cffffcc00N|r)", "vi": "Nâng cấp Tháp Mạng Nhện(|cffffcc00N|r)"}
+{"id": 81, "en": "Upgrade to Advanced Frost Tower(|cffffcc00U|r)", "vi": "Nâng cấp Tháp Băng Giá Cao Cấp(|cffffcc00U|r)"}
+{"id": 82, "en": "Upgrade to Advanced Boulder Tower(|cffffcc00U|r)", "vi": "Nâng cấp Tháp Đá Tảng Cao Cấp(|cffffcc00U|r)"}
+{"id": 83, "en": "Upgrade to Advanced Death Tower(|cffffcc00U|r)", "vi": "Nâng cấp Tháp Tử Vong Cao Cấp(|cffffcc00U|r)"}
+{"id": 84, "en": "Upgrade to Advanced Flame Tower(|cffffcc00U|r)", "vi": "Nâng cấp Tháp Lửa Cao Cấp(|cffffcc00U|r)"}
+{"id": 85, "en": "Upgrade to Advanced Energy Tower(|cffffcc00U|r)", "vi": "Nâng cấp Tháp Năng Lượng Cao Cấp(|cffffcc00U|r)"}
+{"id": 86, "en": "Morph into Destroyer(|cffffcc00T|r)", "vi": "Biến thành Kẻ Hủy Diệt(|cffffcc00T|r)"}
+{"id": 87, "en": "Summon Penguin", "vi": "Triệu hồi Chim cánh cụt"}
+{"id": 88, "en": "Summon Albatross", "vi": "Triệu hồi Hải âu lớn"}
+{"id": 89, "en": "Summon Far Seer(|cffffcc00F|r)", "vi": "Triệu hồi Nhà Tiên Tri(|cffffcc00F|r)"}
+{"id": 90, "en": "Summon Blademaster(|cffffcc00B|r)", "vi": "Triệu hồi Kiếm Thánh(|cffffcc00B|r)"}
+{"id": 91, "en": "Summon Tomb of Relics(|cffffcc00R|r)", "vi": "Triệu hồi Lăng Mộ Cổ(|cffffcc00R|r)"}
+{"id": 92, "en": "Summon Crypt(|cffffcc00C|r)", "vi": "Triệu hồi Hầm Mộ(|cffffcc00C|r)"}
+{"id": 93, "en": "Summon Graveyard(|cffffcc00V|r)", "vi": "Triệu hồi Nghĩa Địa(|cffffcc00V|r)"}
+{"id": 94, "en": "Summon Boneyard(|cffffcc00B|r)", "vi": "Triệu hồi Bãi Xương(|cffffcc00B|r)"}
+{"id": 95, "en": "Summon Necropolis(|cffffcc00N|r)", "vi": "Triệu hồi Đại Mộ Địa(|cffffcc00N|r)"}
+{"id": 96, "en": "Summon Naga Sea Witch(|cffffcc00G|r)", "vi": "Triệu hồi Phù Thủy Biển Naga(|cffffcc00G|r)"}
+{"id": 97, "en": "Summon Slaughterhouse(|cffffcc00H|r)", "vi": "Triệu hồi Lò Mổ(|cffffcc00H|r)"}
+{"id": 98, "en": "Summon Lich(|cffffcc00L|r)", "vi": "Triệu hồi Lich(|cffffcc00L|r)"}
+{"id": 99, "en": "Summon Monster Lure Ward", "vi": "Triệu hồi Trạm dụ quái"}
+{"id": 100, "en": "Summon Priestess of the Moon(|cffffcc00P|r)", "vi": "Triệu hồi Nữ Tư Tế Mặt Trăng(|cffffcc00P|r)"}
+{"id": 101, "en": "Summon Death Knight(|cffffcc00D|r)", "vi": "Triệu hồi Hiệp Sĩ Tử Thần(|cffffcc00D|r)"}
+{"id": 102, "en": "Summon Seal", "vi": "Triệu hồi Hải cẩu"}
+{"id": 103, "en": "Summon Pit Lord(|cffffcc00I|r)", "vi": "Triệu hồi Chúa Tể Vực Sâu(|cffffcc00I|r)"}
+{"id": 104, "en": "Summon Pandaren Brewmaster(|cffffcc00N|r)", "vi": "Triệu hồi Tửu Tiên Gấu Trúc(|cffffcc00N|r)"}
+{"id": 105, "en": "Summon Sacrificial Pit(|cffffcc00S|r)", "vi": "Triệu hồi Hố Hiến Tế(|cffffcc00S|r)"}
+{"id": 106, "en": "Summon Vulture", "vi": "Triệu hồi Kền kền"}
+{"id": 107, "en": "Summon Sheep", "vi": "Triệu hồi Cừu"}
+{"id": 108, "en": "Summon Rat", "vi": "Triệu hồi Chuột"}
+{"id": 109, "en": "Summon Spider", "vi": "Triệu hồi Nhện"}
+{"id": 110, "en": "Summon Crab", "vi": "Triệu hồi Cua"}
+{"id": 111, "en": "Summon Crab Hermit", "vi": "Triệu hồi Ẩn sĩ cua"}
+{"id": 112, "en": "Summon Temple of the Damned(|cffffcc00T|r)", "vi": "Triệu hồi Đền Nguyền Rủa(|cffffcc00T|r)"}
+{"id": 113, "en": "Summon Ancient Wendigo", "vi": "Triệu hồi Wendigo Cổ Đại"}
+{"id": 114, "en": "Summon Ziggurat(|cffffcc00Z|r)", "vi": "Triệu hồi Tháp Ziggurat(|cffffcc00Z|r)"}
+{"id": 115, "en": "Summon Boar", "vi": "Triệu hồi Lợn rừng"}
+{"id": 116, "en": "Summon Snow Hawk", "vi": "Triệu hồi Ưng tuyết"}
+{"id": 117, "en": "Summon Beastmaster(|cffffcc00B|r)", "vi": "Triệu hồi Chúa Tể Muông Thú(|cffffcc00B|r)"}
+{"id": 118, "en": "Summon Skeleton Warrior", "vi": "Triệu hồi Chiến binh xương"}
+{"id": 119, "en": "Summon Skeleton Mage", "vi": "Triệu hồi Pháp sư xương"}
+{"id": 120, "en": "Summon Dark Ranger(|cffffcc00D|r)", "vi": "Triệu hồi Du Hiệp Bóng Tối(|cffffcc00D|r)"}
+{"id": 121, "en": "Summon Dark Ranger(|cffffcc00R|r)", "vi": "Triệu hồi Du Hiệp Bóng Tối(|cffffcc00R|r)"}
+{"id": 122, "en": "Can be raised {0} times", "vi": "Nâng được {0} lần"}
+{"id": 123, "en": "Combine |cFFFF0000Shigure|r(|cffffcc00X|r)", "vi": "Ghép |cFFFF0000Shigure|r(|cffffcc00X|r)"}
+{"id": 124, "en": "Combine |cFFFF0000Calamity Tachi|r(|cffffcc00V|r)", "vi": "Ghép |cFFFF0000Họa Thái Đao|r(|cffffcc00V|r)"}
+{"id": 125, "en": "Combine |cFFFF0000Hiten|r(|cffffcc00C|r)", "vi": "Ghép |cFFFF0000Hiten|r(|cffffcc00C|r)"}
+{"id": 126, "en": "Combine |cff00ffffYata Mirror|r(|cffffcc00S|r)", "vi": "Ghép |cff00ffffGương Yata|r(|cffffcc00S|r)"}
+{"id": 127, "en": "Combine |cff00ffffItegumo|r(|cffffcc00A|r)", "vi": "Ghép |cff00ffffItegumo|r(|cffffcc00A|r)"}
+{"id": 128, "en": "Combine |cff00ffffTotsuka Blade|r(|cffffcc00W|r)", "vi": "Ghép |cff00ffffKiếm Totsuka|r(|cffffcc00W|r)"}
+{"id": 129, "en": "Combine |cff00ffffIzumi|r(|cffffcc00R|r)", "vi": "Ghép |cff00ffffIzumi|r(|cffffcc00R|r)"}
+{"id": 130, "en": "Combine |cff00ffffSacred Beast Set|r(|cffffcc00F|r)", "vi": "Ghép |cff00ffffBộ Thánh Thú|r(|cffffcc00F|r)"}
+{"id": 131, "en": "Combine |cff00ffffAme no Murakumo|r(|cffffcc00Q|r)", "vi": "Ghép |cff00ffffThiên Tùng Vân|r(|cffffcc00Q|r)"}
+{"id": 132, "en": "Combine |cff00ffffAkatsuki Cloak: Final|r(|cffffcc00F|r)", "vi": "Ghép |cff00ffffÁo Akatsuki: Chung Cực|r(|cffffcc00F|r)"}
+{"id": 133, "en": "Combine |cff00ffffAkatsuki Set|r(|cffffcc00F|r)", "vi": "Ghép |cff00ffffBộ Akatsuki|r(|cffffcc00F|r)"}
+{"id": 134, "en": "Combine |cff00ffffChakra Tactical Set|r(|cffffcc00E|r)", "vi": "Ghép |cff00ffffBộ Chiến Thuật Chakra|r(|cffffcc00E|r)"}
+{"id": 135, "en": "Combine |cff00ffffRashomon Ring|r(|cffffcc00D|r)", "vi": "Ghép |cff00ffffNhẫn Rashomon|r(|cffffcc00D|r)"}
+{"id": 136, "en": "Combine |cff00ffffKagero|r(|cffffcc00S|r)", "vi": "Ghép |cff00ffffDương Viêm|r(|cffffcc00S|r)"}
+{"id": 137, "en": "Combine |cff00ffffRaijin Sword|r(|cffffcc00E|r)", "vi": "Ghép |cff00ffffKiếm Lôi Thần|r(|cffffcc00E|r)"}
+{"id": 138, "en": "Combine |cff80ff80Ninjutsu Battle Armor|r(|cffffcc00W|r)", "vi": "Ghép |cff80ff80Chiến Giáp Nhẫn Thuật|r(|cffffcc00W|r)"}
+{"id": 139, "en": "Combine |cff80ff80Chakra Cleaver|r(|cffffcc00Q|r)", "vi": "Ghép |cff80ff80Trảm Đao Chakra|r(|cffffcc00Q|r)"}
+{"id": 140, "en": "Combine |cff99cc00Yasaka Magatama|r(|cffffcc00A|r)", "vi": "Ghép |cff99cc00Yasaka Magatama|r(|cffffcc00A|r)"}
+{"id": 141, "en": "Combine |cff99cc00Akatsuki Cloak|r(|cffffcc00R|r)", "vi": "Ghép |cff99cc00Áo Akatsuki|r(|cffffcc00R|r)"}
+{"id": 142, "en": "Combine |cffff0000Ultimate Artifact|r(|cffffcc00D|r)", "vi": "Ghép |cffff0000Thần Khí Tối Thượng|r(|cffffcc00D|r)"}
+{"id": 143, "en": "Combine |cffff80ffYamata Scale Armor|r(|cffffcc00R|r)", "vi": "Ghép |cffff80ffGiáp Vảy Bát Kỳ|r(|cffffcc00R|r)"}
+{"id": 144, "en": "Combine |cffffff00Amaterasu|r(|cffffcc00C|r)", "vi": "Ghép |cffffff00Amaterasu|r(|cffffcc00C|r)"}
+{"id": 145, "en": "Combine Twin Blades: Hiramekarei(|cffffcc00A|r)", "vi": "Ghép Song Đao: Hiramekarei(|cffffcc00A|r)"}
+{"id": 146, "en": "Combine Great Sword: Samehada(|cffffcc00E|r)", "vi": "Ghép Đại Đao: Samehada(|cffffcc00E|r)"}
+{"id": 147, "en": "Combine Blastsword: Shibuki(|cffffcc00R|r)", "vi": "Ghép Bạo Đao: Shibuki(|cffffcc00R|r)"}
+{"id": 148, "en": "Combine Blunt Sword: Kabutowari(|cffffcc00W|r)", "vi": "Ghép Độn Đao: Kabutowari(|cffffcc00W|r)"}
+{"id": 149, "en": "Combine Longsword: Nuibari(|cffffcc00D|r)", "vi": "Ghép Trường Đao: Nuibari(|cffffcc00D|r)"}
+{"id": 150, "en": "Combine Lightning Blade Sword: Kiba(|cffffcc00S|r)", "vi": "Ghép Lôi Đao: Kiba(|cffffcc00S|r)"}
+{"id": 151, "en": "Scout Tower(|cffffcc00T|r)", "vi": "Tháp Trinh Sát(|cffffcc00T|r)"}
+{"id": 152, "en": "Base Invulnerable(|cffffcc00W|r)", "vi": "Căn cứ vô địch(|cffffcc00W|r)"}
+{"id": 153, "en": "Lich King", "vi": "Lich King"}
+{"id": 154, "en": "Build Spawning Grounds(|cffffcc00S|r)", "vi": "Xây Bãi Đẻ Trứng(|cffffcc00S|r)"}
+{"id": 155, "en": "Build Lumber Mill(|cffffcc00L|r)", "vi": "Xây Xưởng Gỗ(|cffffcc00L|r)"}
+{"id": 156, "en": "Build Way Gate", "vi": "Xây Cổng Dịch Chuyển"}
+{"id": 157, "en": "Build Barracks(|cffffcc00B|r)", "vi": "Xây Doanh Trại(|cffffcc00B|r)"}
+{"id": 158, "en": "Build Farm(|cffffcc00F|r)", "vi": "Xây Nông Trại(|cffffcc00F|r)"}
+{"id": 159, "en": "Build Obsidian Statue(|cffffcc00O|r)", "vi": "Xây Tượng Hắc Diện Thạch(|cffffcc00O|r)"}
+{"id": 160, "en": "Build Altar of Kings(|cffffcc00A|r)", "vi": "Xây Tế Đàn Quân Vương(|cffffcc00A|r)"}
+{"id": 161, "en": "Build Goblin Merchant", "vi": "Xây Cửa Hàng Goblin"}
+{"id": 162, "en": "Build Chimaera Roost(|cffffcc00C|r)", "vi": "Xây Tổ Chimaera(|cffffcc00C|r)"}
+{"id": 163, "en": "Build Ancient of Wonders(|cffffcc00D|r)", "vi": "Xây Cổ Thụ Kỳ Diệu(|cffffcc00D|r)"}
+{"id": 164, "en": "Build Guardian(|cffffcc00D|r)", "vi": "Xây Hộ Vệ(|cffffcc00D|r)"}
+{"id": 165, "en": "Build Boulder Tower(|cffffcc00B|r)", "vi": "Xây Tháp Đá Tảng(|cffffcc00B|r)"}
+{"id": 166, "en": "Build Marketplace", "vi": "Xây Chợ"}
+{"id": 167, "en": "Build Ancient of War(|cffffcc00R|r)", "vi": "Xây Cổ Thụ Chiến Tranh(|cffffcc00R|r)"}
+{"id": 168, "en": "Build Moon Well(|cffffcc00M|r)", "vi": "Xây Giếng Trăng(|cffffcc00M|r)"}
+{"id": 169, "en": "Build Death Tower(|cffffcc00D|r)", "vi": "Xây Tháp Tử Vong(|cffffcc00D|r)"}
+{"id": 170, "en": "Build Altar of the Depths(|cffffcc00L|r)", "vi": "Xây Tế Đàn Vực Sâu(|cffffcc00L|r)"}
+{"id": 171, "en": "Build Temple of Tides(|cffffcc00T|r)", "vi": "Xây Đền Thủy Triều(|cffffcc00T|r)"}
+{"id": 172, "en": "Build Flame Tower(|cffffcc00F|r)", "vi": "Xây Tháp Lửa(|cffffcc00F|r)"}
+{"id": 173, "en": "Build Gryphon Aviary(|cffffcc00G|r)", "vi": "Xây Chuồng Sư Thứu(|cffffcc00G|r)"}
+{"id": 174, "en": "Build Hunter's Hall(|cffffcc00H|r)", "vi": "Xây Sảnh Thợ Săn(|cffffcc00H|r)"}
+{"id": 175, "en": "Build Coral Bed(|cffffcc00C|r)", "vi": "Xây Rạn San Hô(|cffffcc00C|r)"}
+{"id": 176, "en": "Build Tree of Life(|cffffcc00T|r)", "vi": "Xây Cây Sự Sống(|cffffcc00T|r)"}
+{"id": 177, "en": "Build Ancient of Lore(|cffffcc00L|r)", "vi": "Xây Cổ Thụ Tri Thức(|cffffcc00L|r)"}
+{"id": 178, "en": "Build Arcane Vault(|cffffcc00V|r)", "vi": "Xây Kho Báu Bí Ẩn(|cffffcc00V|r)"}
+{"id": 179, "en": "Build Red Dragon Roost", "vi": "Xây Hang Rồng Đỏ"}
+{"id": 180, "en": "Build Green Dragon Roost", "vi": "Xây Hang Rồng Lục"}
+{"id": 181, "en": "Build Energy Tower(|cffffcc00E|r)", "vi": "Xây Tháp Năng Lượng(|cffffcc00E|r)"}
+{"id": 182, "en": "Build Rotten Granary", "vi": "Xây Kho Lúa Mục"}
+{"id": 183, "en": "Build Shrine of Azshara(|cffffcc00A|r)", "vi": "Xây Đền Nữ Hoàng Azshara(|cffffcc00A|r)"}
+{"id": 184, "en": "Build Granary", "vi": "Xây Kho Lúa"}
+{"id": 185, "en": "Build Workshop(|cffffcc00W|r)", "vi": "Xây Xưởng Máy(|cffffcc00W|r)"}
+{"id": 186, "en": "Build Ancient Protector(|cffffcc00P|r)", "vi": "Xây Cổ Thụ Bảo Hộ(|cffffcc00P|r)"}
+{"id": 187, "en": "Build Ancient Guardian(|cffffcc00R|r)", "vi": "Xây Cổ Thụ Thủ Hộ(|cffffcc00R|r)"}
+{"id": 188, "en": "Build Fel Orc Burrow(|cffffcc00O|r)", "vi": "Xây Hang Orc Tà Ác(|cffffcc00O|r)"}
+{"id": 189, "en": "Build Gold Mine", "vi": "Xây Mỏ Vàng"}
+{"id": 190, "en": "Build Blacksmith(|cffffcc00S|r)", "vi": "Xây Lò Rèn(|cffffcc00S|r)"}
+{"id": 191, "en": "Build Altar of Elders(|cffffcc00A|r)", "vi": "Xây Tế Đàn Trưởng Lão(|cffffcc00A|r)"}
+{"id": 192, "en": "Build Mercenary Camp", "vi": "Xây Trại Lính Đánh Thuê"}
+{"id": 193, "en": "Build Ancient of Wind(|cffffcc00W|r)", "vi": "Xây Cổ Thụ Gió(|cffffcc00W|r)"}
+{"id": 194, "en": "Build Dragon Roost", "vi": "Xây Tổ Rồng"}
+{"id": 195, "en": "Open Way Gate", "vi": "Mở Cổng Dịch Chuyển"}
+{"id": 196, "en": "Intel Gathering (Repeatable)(|cffffcc00A|r)", "vi": "Thu thập tình báo (Lặp lại)(|cffffcc00A|r)"}
+{"id": 197, "en": "Buy Finished Items(|cffffcc00Z|r)", "vi": "Mua đồ hoàn chỉnh(|cffffcc00Z|r)"}
+{"id": 198, "en": "I Want Fresh Crab Meat(|cffffcc00Q|r)", "vi": "Tôi muốn thịt cua tươi(|cffffcc00Q|r)"}
+{"id": 199, "en": "Normal Gacha(|cffffcc00Q|r)", "vi": "Gacha Thường(|cffffcc00Q|r)"}
+{"id": 200, "en": "Special Intel (One-time)", "vi": "Tình báo đặc biệt (Một lần)"}
+{"id": 201, "en": "Sacrifice Fresh Crab Meat(|cffffcc00Q|r)", "vi": "Hiến tế thịt cua tươi(|cffffcc00Q|r)"}
+{"id": 202, "en": "Train Peasant(|cffffcc00P|r)", "vi": "Huấn luyện Nông Dân(|cffffcc00P|r)"}
+{"id": 203, "en": "Train Footman(|cffffcc00F|r)", "vi": "Huấn luyện Bộ Binh(|cffffcc00F|r)"}
+{"id": 204, "en": "Train Rifleman(|cffffcc00R|r)", "vi": "Huấn luyện Lính Súng Người Lùn(|cffffcc00R|r)"}
+{"id": 205, "en": "Train Flying Machine(|cffffcc00F|r)", "vi": "Chế tạo Máy Bay(|cffffcc00F|r)"}
+{"id": 206, "en": "Mystic Sanctuary(|cffffcc00R|r)", "vi": "Thánh Địa Thần Bí(|cffffcc00R|r)"}
+{"id": 207, "en": "Repairman(|cffffcc00E|r)", "vi": "Thợ sửa chữa(|cffffcc00E|r)"}
+{"id": 208, "en": "Entangle Gold Mine( |cffffcc00G|r)", "vi": "Quấn Mỏ Vàng( |cffffcc00G|r)"}
+{"id": 209, "en": "Shipyard(|cffffcc00H|r)", "vi": "Xưởng Đóng Tàu(|cffffcc00H|r)"}
+{"id": 210, "en": "Shaman (|cffffcc00S|r)", "vi": "Pháp Sư Shaman (|cffffcc00S|r)"}
+{"id": 211, "en": "Crab Meat for EXP(Q)", "vi": "Thịt cua đổi kinh nghiệm(Q)"}
+{"id": 212, "en": "Crab Meat for Gold(W)", "vi": "Thịt cua đổi vàng(W)"}
+{"id": 213, "en": "Combine Equipment(|cffffcc00X|r)", "vi": "Ghép trang bị(|cffffcc00X|r)"}
+{"id": 214, "en": "Train Acolyte(|cffffcc00C|r)", "vi": "Huấn luyện Tư Tế Tập Sự(|cffffcc00C|r)"}
+{"id": 215, "en": "Train Grunt(|cffffcc00G|r)", "vi": "Huấn luyện Bộ Binh Orc(|cffffcc00G|r)"}
+{"id": 216, "en": "Train Druid of the Claw(|cffffcc00C|r)", "vi": "Huấn luyện Druid Móng Vuốt(|cffffcc00C|r)"}
+{"id": 217, "en": "Train Swordsman(|cffffcc00S|r)", "vi": "Huấn luyện Kiếm Sĩ(|cffffcc00S|r)"}
+{"id": 218, "en": "Train Banshee(|cffffcc00S|r)", "vi": "Huấn luyện Nữ Yêu(|cffffcc00S|r)"}
+{"id": 219, "en": "Train Wisp(|cffffcc00W|r)", "vi": "Huấn luyện Tinh Linh(|cffffcc00W|r)"}
+{"id": 220, "en": "Train Mountain Giant(|cffffcc00G|r)", "vi": "Huấn luyện Khổng Lồ Núi(|cffffcc00G|r)"}
+{"id": 221, "en": "Train Worker(|cffffcc00W|r)", "vi": "Huấn luyện Công Nhân(|cffffcc00W|r)"}
+{"id": 222, "en": "Train Troll Berserker(|cffffcc00T|r)", "vi": "Huấn luyện Troll Cuồng Chiến(|cffffcc00T|r)"}
+{"id": 223, "en": "Train Troll Headhunter(|cffffcc00T|r)", "vi": "Huấn luyện Troll Săn Đầu(|cffffcc00T|r)"}
+{"id": 224, "en": "Train Troll Batrider(|cffffcc00B|r)", "vi": "Huấn luyện Troll Cưỡi Dơi(|cffffcc00B|r)"}
+{"id": 225, "en": "Train Archer(|cffffcc00A|r)", "vi": "Huấn luyện Cung Thủ(|cffffcc00A|r)"}
+{"id": 226, "en": "Train Archer(|cffffcc00R|r)", "vi": "Huấn luyện Cung Thủ(|cffffcc00R|r)"}
+{"id": 227, "en": "Train Abomination(|cffffcc00A|r)", "vi": "Huấn luyện Quái Ghép(|cffffcc00A|r)"}
+{"id": 228, "en": "Train Glaive Thrower(|cffffcc00T|r)", "vi": "Chế tạo Xe Ném Lưỡi(|cffffcc00T|r)"}
+{"id": 229, "en": "Train Warlock(|cffffcc00Y|r)", "vi": "Huấn luyện Thuật Sĩ(|cffffcc00Y|r)"}
+{"id": 230, "en": "Train Dryad(|cffffcc00D|r)", "vi": "Huấn luyện Thụ Yêu(|cffffcc00D|r)"}
+{"id": 231, "en": "Train Spirit Walker(|cffffcc00T|r)", "vi": "Huấn luyện Linh Hành Giả(|cffffcc00T|r)"}
+{"id": 232, "en": "Train Tauren(|cffffcc00T|r)", "vi": "Huấn luyện Tauren(|cffffcc00T|r)"}
+{"id": 233, "en": "Train Priest(|cffffcc00C|r)", "vi": "Huấn luyện Mục Sư(|cffffcc00C|r)"}
+{"id": 234, "en": "Train Gryphon Rider(|cffffcc00G|r)", "vi": "Huấn luyện Kỵ Sĩ Sư Thứu(|cffffcc00G|r)"}
+{"id": 235, "en": "Train Druid of the Talon(|cffffcc00T|r)", "vi": "Huấn luyện Druid Móng Chim(|cffffcc00T|r)"}
+{"id": 236, "en": "Train Gargoyle(|cffffcc00A|r)", "vi": "Huấn luyện Thạch Quỷ(|cffffcc00A|r)"}
+{"id": 237, "en": "Train Kodo Beast(|cffffcc00K|r)", "vi": "Huấn luyện Thú Kodo(|cffffcc00K|r)"}
+{"id": 238, "en": "Train Crypt Fiend(|cffffcc00F|r)", "vi": "Huấn luyện Quỷ Hầm Mộ(|cffffcc00F|r)"}
+{"id": 239, "en": "Train Siege Engine(|cffffcc00D|r)", "vi": "Chế tạo Cỗ Máy Công Thành(|cffffcc00D|r)"}
+{"id": 240, "en": "Train Faerie Dragon(|cffffcc00F|r)", "vi": "Huấn luyện Rồng Tiên(|cffffcc00F|r)"}
+{"id": 241, "en": "Train Peon(|cffffcc00P|r)", "vi": "Huấn luyện Nô Lệ Orc(|cffffcc00P|r)"}
+{"id": 242, "en": "Train Steam Tank(|cffffcc00E|r)", "vi": "Chế tạo Xe Tăng Hơi Nước(|cffffcc00E|r)"}
+{"id": 243, "en": "Train Blood Elf Lieutenant(|cffffcc00L|r)", "vi": "Huấn luyện Trung Úy Huyết Tinh Linh(|cffffcc00L|r)"}
+{"id": 244, "en": "Train Blood Elf Engineer(|cffffcc00E|r)", "vi": "Huấn luyện Kỹ Sư Huyết Tinh Linh(|cffffcc00E|r)"}
+{"id": 245, "en": "Train Hippogryph(|cffffcc00H|r)", "vi": "Huấn luyện Ưng Mã(|cffffcc00H|r)"}
+{"id": 246, "en": "Train Mortar Team(|cffffcc00M|r)", "vi": "Huấn luyện Đội Súng Cối(|cffffcc00M|r)"}
+{"id": 247, "en": "Train Shade", "vi": "Huấn luyện Bóng Ma"}
+{"id": 248, "en": "Train Wind Rider(|cffffcc00W|r)", "vi": "Huấn luyện Kỵ Sĩ Gió(|cffffcc00W|r)"}
+{"id": 249, "en": "Train Knight(|cffffcc00K|r)", "vi": "Huấn luyện Hiệp Sĩ(|cffffcc00K|r)"}
+{"id": 250, "en": "Train Spell Breaker(|cffffcc00B|r)", "vi": "Huấn luyện Kẻ Phá Phép(|cffffcc00B|r)"}
+{"id": 251, "en": "Train Dragonhawk Rider(|cffffcc00D|r)", "vi": "Huấn luyện Kỵ Sĩ Long Ưng(|cffffcc00D|r)"}
+{"id": 252, "en": "Call Rabbit", "vi": "Gọi Thỏ"}
+{"id": 253, "en": "Call Chick", "vi": "Gọi Gà con"}
+{"id": 254, "en": "Call Raccoon", "vi": "Gọi Gấu mèo"}
+{"id": 255, "en": "Call Frog", "vi": "Gọi Ếch"}
+{"id": 256, "en": "Buy Body Scroll +{0}(|cffffcc00A|r)", "vi": "Mua Quyển Thể +{0}(|cffffcc00A|r)"}
+{"id": 257, "en": "Buy Body Scroll +{0}(|cffffcc00Q|r)", "vi": "Mua Quyển Thể +{0}(|cffffcc00Q|r)"}
+{"id": 258, "en": "Buy Large Chakra Element(|cffffcc00R|r)", "vi": "Mua Nguyên tố Chakra lớn(|cffffcc00R|r)"}
+{"id": 259, "en": "Buy Large Life Element(|cffffcc00E|r)", "vi": "Mua Nguyên tố sinh mệnh lớn(|cffffcc00E|r)"}
+{"id": 260, "en": "Buy Tech Scroll +{0}(|cffffcc00S|r)", "vi": "Mua Quyển Kỹ +{0}(|cffffcc00S|r)"}
+{"id": 261, "en": "Buy Tech Scroll +{0}(|cffffcc00W|r)", "vi": "Mua Quyển Kỹ +{0}(|cffffcc00W|r)"}
+{"id": 262, "en": "Buy Jutsu Scroll +{0}(|cffffcc00D|r)", "vi": "Mua Quyển Thuật +{0}(|cffffcc00D|r)"}
+{"id": 263, "en": "Buy Jutsu Scroll +{0}(|cffffcc00E|r)", "vi": "Mua Quyển Thuật +{0}(|cffffcc00E|r)"}
+{"id": 264, "en": "Buy Chakra Element(|cffffcc00W|r)", "vi": "Mua Nguyên tố Chakra(|cffffcc00W|r)"}
+{"id": 265, "en": "Buy Life Scroll +{0}(|cffffcc00F|r)", "vi": "Mua Quyển Sinh Mệnh +{0}(|cffffcc00F|r)"}
+{"id": 266, "en": "Buy Life Element(|cffffcc00Q|r)", "vi": "Mua Nguyên tố sinh mệnh(|cffffcc00Q|r)"}
+{"id": 267, "en": "Buy Forbidden Scroll +{0}(|cffffcc00A|r)", "vi": "Mua Quyển Cấm Kỵ +{0}(|cffffcc00A|r)"}
+{"id": 268, "en": "Buy EXP Scroll(|cffffcc00R|r)", "vi": "Mua Quyển Kinh Nghiệm(|cffffcc00R|r)"}
+{"id": 269, "en": "Buy Energy Scroll(|cffffcc00Z|r)", "vi": "Mua Quyển Năng Lượng(|cffffcc00Z|r)"}
+{"id": 270, "en": "Back(|cffffcc00V|r)", "vi": "Quay lại(|cffffcc00V|r)"}
+{"id": 271, "en": "Haunted Gold Mine(|cffffcc00G|r)", "vi": "Mỏ Vàng Ma Ám(|cffffcc00G|r)"}
+{"id": 272, "en": "Hidden Secret (One-time)", "vi": "Bí mật ẩn giấu (Một lần)"}
+{"id": 273, "en": "Hire Battleship(|cffffcc00B|r)", "vi": "Thuê Chiến Hạm(|cffffcc00B|r)"}
+{"id": 274, "en": "Hire Frigate(|cffffcc00F|r)", "vi": "Thuê Tàu Hộ Tống(|cffffcc00F|r)"}
+{"id": 275, "en": "Hire Night Elf Transport Ship(|cffffcc00T|r)", "vi": "Thuê Tàu Vận Tải Tinh Linh Đêm(|cffffcc00T|r)"}
+{"id": 276, "en": "Hire Transport Ship(|cffffcc00T|r)", "vi": "Thuê Tàu Vận Tải(|cffffcc00T|r)"}
+{"id": 277, "en": "Mount Hippogryph(|cffffcc00R|r)", "vi": "Cưỡi Ưng Mã(|cffffcc00R|r)"}
+{"id": 278, "en": "Black Citadel(|cffffcc00U|r)", "vi": "Thành Lũy Đen(|cffffcc00U|r)"}
+{"id": 279, "en": "+{0} Body", "vi": "+{0} Thể"}
+{"id": 280, "en": "+{0} Body & Tech|cffffff80", "vi": "+{0} Thể & Kỹ|cffffff80"}
+{"id": 281, "en": "+{0} Body & Jutsu|cffffff80", "vi": "+{0} Thể & Thuật|cffffff80"}
+{"id": 282, "en": "+{0} Body & Tech", "vi": "+{0} Thể và Kỹ"}
+{"id": 283, "en": "+{0} All Stats", "vi": "+{0} Toàn thuộc tính"}
+{"id": 284, "en": "+{0} All Stats|cffffff80", "vi": "+{0} Toàn thuộc tính|cffffff80"}
+{"id": 285, "en": "+{0} Tech", "vi": "+{0} Kỹ"}
+{"id": 286, "en": "+{0} Tech & Jutsu", "vi": "+{0} Kỹ & Thuật"}
+{"id": 287, "en": "+{0} Tech & Jutsu", "vi": "+{0} Kỹ và Thuật"}
+{"id": 288, "en": "+{0} Tech & Jutsu|cff80ffff", "vi": "+{0} Kỹ và Thuật|cff80ffff"}
+{"id": 289, "en": "+{0} Tech & Jutsu|cffff80c0", "vi": "+{0} Kỹ và Thuật|cffff80c0"}
+{"id": 290, "en": "+{0} Armor", "vi": "+{0} Giáp"}
+{"id": 291, "en": "+{0} Armor|cffffff80", "vi": "+{0} Giáp|cffffff80"}
+{"id": 292, "en": "+{0} Attack Damage", "vi": "+{0} Sát thương đánh"}
+{"id": 293, "en": "+{0} Jutsu", "vi": "+{0} Thuật"}
+{"id": 294, "en": "+{0} HP", "vi": "+{0} Máu"}
+{"id": 295, "en": "+{0} HP|cffffff80", "vi": "+{0} Máu|cffffff80"}
+{"id": 296, "en": "+{0} HP Regen", "vi": "+{0} Hồi máu"}
+{"id": 297, "en": "+{0} HP Regen|cffff80c0", "vi": "+{0} Hồi máu|cffff80c0"}
+{"id": 298, "en": "+{0} HP Regen|cffffff80", "vi": "+{0} Hồi máu|cffffff80"}
+{"id": 299, "en": "+{0} Move Speed", "vi": "+{0} Tốc độ di chuyển"}
+{"id": 300, "en": "+{0}% Lifesteal", "vi": "+{0}% Hút máu"}
+{"id": 301, "en": "+{0}% Attack Speed", "vi": "+{0}% Tốc độ đánh"}
+{"id": 302, "en": "+{0}(+{1}) All Stats", "vi": "+{0}(+{1}) Toàn thuộc tính"}
+{"id": 303, "en": "+{0}(+{1}) Armor", "vi": "+{0}(+{1}) Giáp"}
+{"id": 304, "en": "+{0}(+{1}) Move Speed", "vi": "+{0}(+{1}) Tốc độ di chuyển"}
+{"id": 305, "en": "-Buy some finished items directly-", "vi": "-Mua thẳng một số đồ hoàn chỉnh-"}
+{"id": 306, "en": "-Enter Equipment Combining-", "vi": "-Vào Ghép trang bị-"}
+{"id": 307, "en": "B-rank-{0}  B-rank-{1} A-rank-{2} S-rank-{3}", "vi": "Hạng B-{0}  Hạng B-{1} Hạng A-{2} Hạng S-{3}"}
+{"id": 308, "en": "|Cffffcc00Can attack ground and air units.|r", "vi": "|Cffffcc00Tấn công được mục tiêu mặt đất và trên không.|r"}
+{"id": 309, "en": "|cff00ffffReward:|r 15000 Gold and {0} Treasure", "vi": "|cff00ffffPhần thưởng:|r 15000 Vàng và {0} Bí bảo"}
+{"id": 310, "en": "|cff00ffffReward:|r 5000 Gold and {0} EXP", "vi": "|cff00ffffPhần thưởng:|r 5000 Vàng và {0} kinh nghiệm"}
+{"id": 311, "en": "|cff00ffffReward:|r 8888 Gold or {0} Treasure", "vi": "|cff00ffffPhần thưởng:|r 8888 Vàng hoặc {0} Bí bảo"}
+{"id": 312, "en": "|cff00ffffReward:|r a data book + break the Level {0} cap", "vi": "|cff00ffffPhần thưởng:|r một cuốn tư liệu + phá giới hạn Cấp {0}"}
+{"id": 313, "en": "|cff00ffffReward:|r Gacha Coin", "vi": "|cff00ffffPhần thưởng:|r Xu Gacha"}
+{"id": 314, "en": "|cff00ffffReward:|r target rank*{0}~{1} Gold + target rank*{2} EXP", "vi": "|cff00ffffPhần thưởng:|r hạng mục tiêu*{0}~{1} Vàng + hạng mục tiêu*{2} kinh nghiệm"}
+{"id": 315, "en": "|cff00ffffReward:|r access to the Sage Mindscape (some characters gain transformed skills)", "vi": "|cff00ffffPhần thưởng:|r quyền vào Tâm Cảnh Tiên Nhân (một số nhân vật nhận kỹ năng chuyển đổi)"}
+{"id": 316, "en": "|cff00ffffReward:|r Crab Meat*{0}", "vi": "|cff00ffffPhần thưởng:|r Thịt Cua*{0}"}
+{"id": 317, "en": "|cff00ffffReward:|r Crab Meat*{0} EXP and Crab Meat*{1} Gold", "vi": "|cff00ffffPhần thưởng:|r Thịt Cua*{0} kinh nghiệm và Thịt Cua*{1} Vàng"}
+{"id": 318, "en": "|cff00ffffEquipment Stats|r", "vi": "|cff00ffffThuộc tính trang bị|r"}
+{"id": 319, "en": "|cff00ffffEquipment Stats|r|cffffff80", "vi": "|cff00ffffThuộc tính trang bị|r|cffffff80"}
+{"id": 320, "en": "|cff80ffffMultiplier Fire Orb (Active):|r Fires a map-wide energy blast, dealing {1}+{2}*Body damage in a {0} area; heroes take an extra {3}*their own Body damage. Stuns {4}s, cooldown {5}s(|cffe10000Chaos damage|r).", "vi": "|cff80ffffHỏa Ngọc Bội Số (Chủ động):|r Phóng luồng xung kích toàn bản đồ, gây {1}+{2}*Thể sát thương trong phạm vi {0}, anh hùng chịu thêm {3}*Thể của chính nó. Choáng {4} giây, hồi chiêu {5} giây(|cffe10000Sát thương hỗn loạn|r)."}
+{"id": 321, "en": "|cff80ffffFoe Slayer (Passive):|r Physical attacks deal +({0}/{1})% damage to (Hero/Normal) units, with a {2}% chance to deal an extra {3}+{4}*Body ninjutsu damage.", "vi": "|cff80ffffKhắc Địch (Bị động):|r Đòn vật lý tăng ({0}/{1})% sát thương lên đơn vị (Anh hùng/Thường), {2}% cơ hội gây thêm {3}+{4}*Thể sát thương nhẫn thuật."}
+{"id": 322, "en": "|cff80ffffFoe Slayer (Passive):|r Physical attacks deal +({0}/{1})% damage to (Hero/Normal) units, with a {2}% chance to deal an extra {3}+Body damage.", "vi": "|cff80ffffKhắc Địch (Bị động):|r Đòn vật lý tăng ({0}/{1})% sát thương lên đơn vị (Anh hùng/Thường), {2}% cơ hội gây thêm {3}+Thể sát thương."}
+{"id": 323, "en": "|cff80ffffDevour (Passive):|r Gain {0}% lifesteal and {1} chakra drain.", "vi": "|cff80ffffHấp Thụ (Bị động):|r Nhận {0}% hút máu và hút {1} Chakra."}
+{"id": 324, "en": "|cff80ffffPerfect Freeze (Active):|r Restores {0}% of own HP and damage reduction, invulnerable for {1}s, deals {3}*Jutsu damage in a {2} area around self and slows by {4}% for {5}s. Cooldown {6}s(|cffe10000Chaos damage|r).", "vi": "|cff80ffffĐóng Băng Hoàn Hảo (Chủ động):|r Hồi {0}% máu và giảm sát thương cho bản thân, vô địch {1} giây, gây {3}*Thuật sát thương trong phạm vi {2} quanh mình và làm chậm {4}% trong {5} giây. Hồi chiêu {6} giây(|cffe10000Sát thương hỗn loạn|r)."}
+{"id": 325, "en": "|cff80ffffSeal (Active):|r Target cannot use ninjutsu, loses {0}% attack damage and attack speed, and takes {1}% more damage. Lasts {2}s, cooldown {3}s.", "vi": "|cff80ffffPhong ấn (Chủ động):|r Mục tiêu không thể dùng nhẫn thuật, giảm {0}% sát thương và tốc độ đánh, chịu thêm {1}% sát thương. Kéo dài {2} giây, hồi chiêu {3} giây."}
+{"id": 326, "en": "|cff80ffffEmpowering Light (Aura):|r Allies within {0} gain {1}% attack damage", "vi": "|cff80ffffÁnh Sáng Cường Hóa (Hào quang):|r Đồng minh trong phạm vi {0} tăng {1}% sát thương đánh"}
+{"id": 327, "en": "|cff80ffffNinjutsu Boost (Passive):|r +{0}% skill damage", "vi": "|cff80ffffTăng Nhẫn Thuật (Bị động):|r Tăng {0}% sát thương kỹ năng"}
+{"id": 328, "en": "|cff80ffffNinjutsu Boost (Passive):|r +{0}% skill damage (excludes passive and item skills)", "vi": "|cff80ffffTăng Nhẫn Thuật (Bị động):|r Tăng {0}% sát thương kỹ năng (trừ kỹ năng bị động và kỹ năng vật phẩm)"}
+{"id": 329, "en": "|cff80ffffNinjutsu Boost (Passive):|r +{0}(+{1})% skill damage", "vi": "|cff80ffffTăng Nhẫn Thuật (Bị động):|r Tăng {0}(+{1})% sát thương kỹ năng"}
+{"id": 330, "en": "|cff80ffffResist (Passive):|r Reduces physical damage by {0}%", "vi": "|cff80ffffChống Đỡ (Bị động):|r Giảm {0}% sát thương vật lý"}
+{"id": 331, "en": "|cff80ffffResist (Passive):|r Reduces physical damage by {0}%; physical attacks taken are reduced by {1} damage", "vi": "|cff80ffffChống Đỡ (Bị động):|r Giảm {0}% sát thương vật lý, mỗi đòn vật lý nhận vào giảm {1} sát thương"}
+{"id": 332, "en": "|cff80ffffResist (Passive):|r Reduces physical damage by {0}(+{1})%", "vi": "|cff80ffffChống Đỡ (Bị động):|r Giảm {0}(+{1})% sát thương vật lý"}
+{"id": 333, "en": "|cff80ffffClear Mirror (Passive):|r Negates {0}% of damage taken, +{1}% move speed|cffc0c0c0", "vi": "|cff80ffffMinh Kính (Bị động):|r Triệt tiêu {0}% sát thương nhận vào, tăng {1}% tốc độ di chuyển|cffc0c0c0"}
+{"id": 334, "en": "|cff80ffffCritical Strike (Passive):|r Physical attacks have a {0}% chance to deal {1}% damage", "vi": "|cff80ffffChí mạng (Bị động):|r Đòn vật lý có {0}% cơ hội gây {1}% sát thương"}
+{"id": 335, "en": "|cff80ffffCritical Strike (Passive):|r Physical attacks have a {0}% chance to deal {1}% damage|cffffff80", "vi": "|cff80ffffChí mạng (Bị động):|r Đòn vật lý có {0}% cơ hội gây {1}% sát thương|cffffff80"}
+{"id": 336, "en": "|cff80ffffDeep Freeze (Active):|r Deals {1}*Jutsu damage in a {0} area around self and slows by {2}%. Cooldown {3}s(|cffe10000Ninjutsu damage|r).", "vi": "|cff80ffffCực Hàn (Chủ động):|r Gây {1}*Thuật sát thương trong phạm vi {0} quanh mình và làm chậm {2}%. Hồi chiêu {3} giây(|cffe10000Sát thương nhẫn thuật|r)."}
+{"id": 337, "en": "|cff80ffffDeep Freeze (Aura):|r Enemies within {0} lose {1}% attack and move speed; dealing damage has a {2}% chance to deal {4} damage in a {3} area and slow by {5}%", "vi": "|cff80ffffCực Hàn (Hào quang):|r Kẻ địch trong phạm vi {0} giảm {1}% tốc độ đánh và di chuyển, gây sát thương có {2}% cơ hội gây {4} sát thương trong phạm vi {3} và làm chậm {5}%"}
+{"id": 338, "en": "|cff80ffffBounty targets of different ranks appear based on your level", "vi": "|cff80ffffMục tiêu truy nã các hạng khác nhau xuất hiện theo cấp của bạn"}
+{"id": 339, "en": "|cff80ffffBlock (Passive):|r Blocks {0} physical attack damage|cffc0c0c0", "vi": "|cff80ffffĐỡ Đòn (Bị động):|r Chặn {0} sát thương đòn vật lý|cffc0c0c0"}
+{"id": 340, "en": "|cff80ffffAnnihilate (Passive):|r Reduces target armor by {0} and ninjutsu resistance by {1}% for {2}s. Physical attacks have a {3}% chance to deal {4}% damage|cffffff80", "vi": "|cff80ffffHủy Diệt (Bị động):|r Giảm {0} giáp và {1}% kháng nhẫn thuật của mục tiêu trong {2} giây. Đòn vật lý có {3}% cơ hội gây {4}% sát thương|cffffff80"}
+{"id": 341, "en": "|cff80ffffWater Splash (Passive):|r Physical attacks deal {0}% damage and splash {1}% to nearby enemies. Recharges in {2}s.", "vi": "|cff80ffffThủy Tiễn (Bị động):|r Đòn vật lý gây {0}% sát thương, lan {1}% lên kẻ địch xung quanh. Nạp lại {2} giây."}
+{"id": 342, "en": "|cff80ffffInvigorate Aura (Aura):|r Allies within {0} gain {1} HP regen|cffc0c0c0", "vi": "|cff80ffffHào quang Hoạt Huyết (Hào quang):|r Đồng minh trong phạm vi {0} tăng {1} hồi máu|cffc0c0c0"}
+{"id": 343, "en": "|cff80ffffExplosion (Passive):|r Physical attacks explode, dealing {0} chaos damage in a small area. Up to {1} explosions in a row, recharges in {2}s.", "vi": "|cff80ffffNổ (Bị động):|r Đòn vật lý gây nổ, gây {0} sát thương hỗn loạn trong phạm vi nhỏ. Nổ liên tiếp tối đa {1} lần, nạp lại {2} giây."}
+{"id": 344, "en": "|cff80ffffSacrifice (Active):|r Consumes {0}% of an allied hero's HP to increase own damage output by {1}%. Lasts {2}s, cooldown {3}s.", "vi": "|cff80ffffHiến Tế (Chủ động):|r Tiêu hao {0}% máu của một anh hùng đồng minh để tăng {1}% sát thương gây ra. Kéo dài {2} giây, hồi chiêu {3} giây."}
+{"id": 345, "en": "|cff80ffffPierce (Passive):|r Physical attacks have a {0}% chance to deal {1} extra damage", "vi": "|cff80ffffXuyên Thủng (Bị động):|r Đòn vật lý có {0}% cơ hội gây thêm {1} sát thương"}
+{"id": 346, "en": "|cff80ffffPierce (Passive):|r Physical attacks have a {0}% chance to deal {1} extra damage|cffc0c0c0", "vi": "|cff80ffffXuyên Thủng (Bị động):|r Đòn vật lý có {0}% cơ hội gây thêm {1} sát thương|cffc0c0c0"}
+{"id": 347, "en": "|cff80ffffEntangle (Passive):|r Physical attacks root the target for {0}s|cffffff80", "vi": "|cff80ffffQuấn trói (Bị động):|r Đòn vật lý khiến mục tiêu không thể di chuyển trong {0} giây|cffffff80"}
+{"id": 348, "en": "|cff80ffffFusion (Active):|r Consume this item to permanently gain its stats.", "vi": "|cff80ffffDung hợp (Chủ động):|r Tiêu hao vật phẩm này để nhận vĩnh viễn thuộc tính của nó."}
+{"id": 349, "en": "|cff80ffffChain Lightning (Passive):|r Physical attacks have a {0}% chance to release Chain Lightning that bounces between {1} targets, dealing {2} ninjutsu damage.|cffffff80", "vi": "|cff80ffffChuỗi sét (Bị động):|r Đòn vật lý có {0}% cơ hội phóng chuỗi sét nảy qua {1} mục tiêu, gây {2} sát thương nhẫn thuật.|cffffff80"}
+{"id": 350, "en": "|cff80ffffLightning Attack (Passive):|r Physical attacks have a {0}% chance to release Chain Lightning that bounces between {1} targets, dealing ({2}*All Stats) ninjutsu damage.", "vi": "|cff80ffffTấn công sét (Bị động):|r Đòn vật lý có {0}% cơ hội phóng chuỗi sét nảy qua {1} mục tiêu, gây ({2}*Toàn thuộc tính) sát thương nhẫn thuật."}
+{"id": 351, "en": "|cff80ffffDefense Aura (Aura):|r Allies within {0} gain {1} armor", "vi": "|cff80ffffHào quang Phòng thủ (Hào quang):|r Đồng minh trong phạm vi {0} tăng {1} giáp"}
+{"id": 352, "en": "|cff80ffffArmor Break (Passive):|r Reduces target armor by {0} and ninjutsu resistance by {1}% for {2}s|cffc0c0c0", "vi": "|cff80ffffPhá Phòng Ngự (Bị động):|r Giảm {0} giáp và {1}% kháng nhẫn thuật của mục tiêu trong {2} giây|cffc0c0c0"}
+{"id": 353, "en": "|cff80ffffArmor Break (Passive):|r Reduces target armor by {0} and magic resistance by {1}% for {2}s|cffffff80", "vi": "|cff80ffffPhá Phòng Ngự (Bị động):|r Giảm {0} giáp và {1}% kháng phép của mục tiêu trong {2} giây|cffffff80"}
+{"id": 354, "en": "|cff80ffffKagero Strike (Active):|r Fires an energy wave at enemies, dealing {0}+{1}*Body damage and stunning for {2}s. Cooldown {3}s(|cffe10000Ninjutsu damage|r).|cffc0c0c0", "vi": "|cff80ffffDương Viêm Xung Kích (Chủ động):|r Phóng sóng năng lượng vào kẻ địch, gây {0}+{1}*Thể sát thương, choáng {2} giây. Hồi chiêu {3} giây(|cffe10000Sát thương nhẫn thuật|r).|cffc0c0c0"}
+{"id": 355, "en": "|cff80ffffLightning Impact (Active):|r Deals ({0}*All Stats) ninjutsu damage to the target. Cooldown {1}s.", "vi": "|cff80ffffXung kích Sấm sét (Chủ động):|r Gây ({0}*Toàn thuộc tính) sát thương nhẫn thuật lên mục tiêu. Hồi chiêu {1} giây."}
+{"id": 356, "en": "|cff80ffffFrost Chill (Aura):|r Enemies within {0} lose {1}% attack and move speed; every {2}s strikes a nearby enemy for {3} ninjutsu damage.", "vi": "|cff80ffffSương Lạnh (Hào quang):|r Kẻ địch trong phạm vi {0} giảm {1}% tốc độ đánh và di chuyển, mỗi {2} giây tấn công một kẻ địch gần đó gây {3} sát thương nhẫn thuật."}
+{"id": 357, "en": "|cff80ffffFrost (Passive):|r Physical attacks have a {0}% chance to deal {1} damage in a small area and slow by {2}%.", "vi": "|cff80ffffBăng giá (Bị động):|r Đòn vật lý có {0}% cơ hội gây {1} sát thương trong phạm vi nhỏ và làm chậm {2}%."}
+{"id": 358, "en": "|cff80ffffBlood Sacrifice (Active):|r Deals {1}*All Stats damage to enemies within {0}, heals self for the damage dealt, and reduces their physical and ninjutsu resistance by {2}%. Lasts {3}s. Cooldown {4}s(|cffe10000Ninjutsu damage|r).", "vi": "|cff80ffffHuyết Tế (Chủ động):|r Gây {1}*Toàn thuộc tính sát thương lên kẻ địch trong phạm vi {0}, hồi máu theo sát thương gây ra, giảm {2}% kháng vật lý và nhẫn thuật của chúng. Kéo dài {3} giây. Hồi chiêu {4} giây(|cffe10000Sát thương nhẫn thuật|r)."}
+{"id": 359, "en": "|cff80ffffInspire (Active):|r Heals allied heroes within {0} for {1}% HP and grants {2}% damage reduction and bonus attack and move speed for {3}s. Cooldown {4}s.|cffc0c0c0", "vi": "|cff80ffffCổ vũ (Chủ động):|r Hồi {1}% máu cho anh hùng đồng minh trong phạm vi {0}, giảm {2}% sát thương, tăng tốc độ đánh và di chuyển trong {3} giây. Hồi chiêu {4} giây.|cffc0c0c0"}
+{"id": 360, "en": "|cff80ffffInspire (Active):|r Heals allied heroes within {0} for {1}% HP and grants {2}% damage reduction, maxing their attack and move speed for {3}s. Cooldown {4}s.", "vi": "|cff80ffffCổ vũ (Chủ động):|r Hồi {1}% máu cho anh hùng đồng minh trong phạm vi {0}, giảm {2}% sát thương, tốc độ đánh và di chuyển đạt tối đa trong {3} giây. Hồi chiêu {4} giây."}
+{"id": 361, "en": "|cffc0c0c0Yata Mirror     [Combine Equipment]({0})", "vi": "|cffc0c0c0Gương Yata     [Ghép trang bị]({0})"}
+{"id": 362, "en": "|cffc0c0c0Yasaka Magatama [Combine Equipment]({0})", "vi": "|cffc0c0c0Yasaka Magatama [Ghép trang bị]({0})"}
+{"id": 363, "en": "|cffc0c0c0Itegumo    [Orochimaru]({0})", "vi": "|cffc0c0c0Itegumo    [Orochimaru]({0})"}
+{"id": 364, "en": "|cffc0c0c0Totsuka Blade     [Orochimaru]({0})", "vi": "|cffc0c0c0Kiếm Totsuka     [Orochimaru]({0})"}
+{"id": 365, "en": "|cffc0c0c0Totsuka Blade  [Orochimaru]({0})", "vi": "|cffc0c0c0Kiếm Totsuka  [Orochimaru]({0})"}
+{"id": 366, "en": "|cffc0c0c0Greatsword: Samehada  [Kabuto Yakushi]({0})", "vi": "|cffc0c0c0Đại Đao: Samehada  [Yakushi Kabuto]({0})"}
+{"id": 367, "en": "|cffc0c0c0Tachi        [Buy Finished Items]({0})", "vi": "|cffc0c0c0Thái Đao        [Mua đồ hoàn chỉnh]({0})"}
+{"id": 368, "en": "|cffc0c0c0Tachi      [Buy Finished Items]({0})", "vi": "|cffc0c0c0Thái Đao      [Mua đồ hoàn chỉnh]({0})"}
+{"id": 369, "en": "|cffc0c0c0Ninja Robe      [Upgrade Equipment]({0})", "vi": "|cffc0c0c0Áo Ninja      [Nâng cấp trang bị]({0})"}
+{"id": 370, "en": "|cffc0c0c0Ninjutsu Battle Armor   [Combine Equipment]({0})", "vi": "|cffc0c0c0Chiến Giáp Nhẫn Thuật   [Ghép trang bị]({0})"}
+{"id": 371, "en": "|cffc0c0c0Ninjutsu Battle Armor [Combine Equipment]({0})", "vi": "|cffc0c0c0Chiến Giáp Nhẫn Thuật [Ghép trang bị]({0})"}
+{"id": 372, "en": "|cffc0c0c0Ninja Sword     [Soul Infusion]({0})", "vi": "|cffc0c0c0Kiếm Ninja     [Truyền hồn]({0})"}
+{"id": 373, "en": "|cffc0c0c0Ninja Sword.Body Soul [Soul Infusion]({0})", "vi": "|cffc0c0c0Kiếm Ninja.Hồn Thể [Truyền hồn]({0})"}
+{"id": 374, "en": "|cffc0c0c0Ninja Sword.Body Soul [Soul Infusion]({0})|r", "vi": "|cffc0c0c0Kiếm Ninja.Hồn Thể [Truyền hồn]({0})|r"}
+{"id": 375, "en": "|cffc0c0c0Ninja Sword.Tech Soul [Soul Infusion]({0})", "vi": "|cffc0c0c0Kiếm Ninja.Hồn Kỹ [Truyền hồn]({0})"}
+{"id": 376, "en": "|cffc0c0c0Ninja Sword.Jutsu Soul [Soul Infusion]({0})", "vi": "|cffc0c0c0Kiếm Ninja.Hồn Thuật [Truyền hồn]({0})"}
+{"id": 377, "en": "|cffc0c0c0Ninja Robe.Body Soul [Soul Infusion]({0})|r", "vi": "|cffc0c0c0Áo Ninja.Hồn Thể [Truyền hồn]({0})|r"}
+{"id": 378, "en": "|cffc0c0c0Ninja Robe.Tech Soul [Soul Infusion]({0})", "vi": "|cffc0c0c0Áo Ninja.Hồn Kỹ [Truyền hồn]({0})"}
+{"id": 379, "en": "|cffc0c0c0Uchigatana         [Buy Finished Items]({0})", "vi": "|cffc0c0c0Đả Đao         [Mua đồ hoàn chỉnh]({0})"}
+{"id": 380, "en": "|cffc0c0c0Severing Blade: Kubikiribocho  [Kabuto Yakushi]({0})", "vi": "|cffc0c0c0Đoạn Đao: Kubikiribocho  [Yakushi Kabuto]({0})"}
+{"id": 381, "en": "|cffc0c0c0Akatsuki Cloak       ({0})", "vi": "|cffc0c0c0Áo Akatsuki       ({0})"}
+{"id": 382, "en": "|cffc0c0c0Akatsuki Cloak       [Equipment Shop]({0})", "vi": "|cffc0c0c0Áo Akatsuki       [Tiệm trang bị]({0})"}
+{"id": 383, "en": "|cffc0c0c0Akatsuki Set       ({0})", "vi": "|cffc0c0c0Bộ Akatsuki       ({0})"}
+{"id": 384, "en": "|cffc0c0c0Suzaku Feather  [Challenge Quest]", "vi": "|cffc0c0c0Lông Vũ Chu Tước  [Nhiệm vụ thử thách]"}
+{"id": 385, "en": "|cffc0c0c0Chakra Tactical Set [Combine Equipment]({0})", "vi": "|cffc0c0c0Bộ Chiến Thuật Chakra [Ghép trang bị]({0})"}
+{"id": 386, "en": "|cffc0c0c0Chakra Cleaver [Combine Equipment]({0})", "vi": "|cffc0c0c0Trảm Đao Chakra [Ghép trang bị]({0})"}
+{"id": 387, "en": "|cffc0c0c0Chakra Cleaver [Combine Equipment]({0})|r", "vi": "|cffc0c0c0Trảm Đao Chakra [Ghép trang bị]({0})|r"}
+{"id": 388, "en": "|cffc0c0c0Longsword: Nuibari  [Kabuto Yakushi]({0})", "vi": "|cffc0c0c0Trường Đao: Nuibari  [Yakushi Kabuto]({0})"}
+{"id": 389, "en": "|cffc0c0c0Limit: {0} times per player|r", "vi": "|cffc0c0c0Giới hạn: {0} lần mỗi người chơi|r"}
+{"id": 390, "en": "|cffc0c0c0Lightning Blade: Kiba    [Kabuto Yakushi]({0})", "vi": "|cffc0c0c0Lôi Đao: Kiba    [Yakushi Kabuto]({0})"}
+{"id": 391, "en": "|cffc0c0c0Requires:|r 1~{0}-Tails, Obito/Madara", "vi": "|cffc0c0c0Yêu cầu:|r 1~{0} Vĩ, Obito/Madara"}
+{"id": 392, "en": "|cffc0c0c0Requires:|r Intercept the enemy spy", "vi": "|cffc0c0c0Yêu cầu:|r Chặn bắt gián điệp địch"}
+{"id": 393, "en": "|cffc0c0c0Requires:|r Hero level above {0}", "vi": "|cffc0c0c0Yêu cầu:|r Cấp anh hùng trên {0}"}
+{"id": 394, "en": "|cffc0c0c0Requires:|r Obtain the treasure", "vi": "|cffc0c0c0Yêu cầu:|r Lấy được bảo vật"}
+{"id": 395, "en": "|cffc0c0c0Requires:|r Fresh Crab Meat", "vi": "|cffc0c0c0Yêu cầu:|r Thịt Cua Tươi"}
+{"id": 396, "en": "|cffc0c0c0Requires:|r Fresh Crab Meat*{0}+", "vi": "|cffc0c0c0Yêu cầu:|r Thịt Cua Tươi*{0}+"}
+{"id": 397, "en": "|cffff0000Only one can be carried", "vi": "|cffff0000Chỉ được mang một cái"}
+{"id": 398, "en": "|cffff0000Only one can be carried|r|cffc0c0c0", "vi": "|cffff0000Chỉ được mang một cái|r|cffc0c0c0"}
+{"id": 399, "en": "|cffff0000Same-type effects overwrite each other|r|cffc0c0c0", "vi": "|cffff0000Trạng thái cùng loại sẽ ghi đè nhau|r|cffc0c0c0"}
+{"id": 400, "en": "|cffff0000Each hero can only use one", "vi": "|cffff0000Mỗi anh hùng chỉ dùng được một cái"}
+{"id": 401, "en": "|cffff0000Note: If the Jinchuriki escapes, the quest fails and temporarily disappears.|r", "vi": "|cffff0000Chú ý: Nếu Jinchuriki trốn thoát, nhiệm vụ sẽ thất bại và tạm thời biến mất.|r"}
+{"id": 402, "en": "|cffff0000Note: If the Tailed Beast escapes, the quest fails and temporarily disappears.|r", "vi": "|cffff0000Chú ý: Nếu Vĩ thú trốn thoát, nhiệm vụ sẽ thất bại và tạm thời biến mất.|r"}
+{"id": 403, "en": "|cffff0000Ranged attacks do not trigger the explosion|r", "vi": "|cffff0000Đòn đánh xa không kích hoạt hiệu ứng nổ|r"}
+{"id": 404, "en": "|cffff0000Pay an extra {0} Gold to buy directly|r", "vi": "|cffff0000Trả thêm {0} Vàng để mua trực tiếp|r"}
+{"id": 405, "en": "|cffff3333Only one player-summoned Ten-Tails can exist", "vi": "|cffff3333Chỉ tồn tại một Thập Vĩ do người chơi triệu hồi"}
+{"id": 406, "en": "|cffffcc00Attacks ground units|r", "vi": "|cffffcc00Tấn công mục tiêu mặt đất|r"}
+{"id": 407, "en": "|cffffcc00Attacks ground units.|r", "vi": "|cffffcc00Tấn công mục tiêu mặt đất.|r"}
+{"id": 408, "en": "|cffffcc00Attacks ground units and trees.|r", "vi": "|cffffcc00Tấn công mục tiêu mặt đất và cây.|r"}
+{"id": 409, "en": "|cffffcc00Attacks ground and air units|r", "vi": "|cffffcc00Tấn công mục tiêu mặt đất và trên không|r"}
+{"id": 410, "en": "|cffffcc00Attacks ground and air units.|r", "vi": "|cffffcc00Tấn công mục tiêu mặt đất và trên không.|r"}
+{"id": 411, "en": "|cffffcc00Can attack ground units.", "vi": "|cffffcc00Tấn công được mục tiêu mặt đất."}
+{"id": 412, "en": "|cffffcc00Can attack ground units.|r", "vi": "|cffffcc00Tấn công được mục tiêu mặt đất.|r"}
+{"id": 413, "en": "|cffffcc00Can attack ground units and trees.|r", "vi": "|cffffcc00Tấn công được mục tiêu mặt đất và cây.|r"}
+{"id": 414, "en": "|cffffcc00Can attack ground and air units.|r", "vi": "|cffffcc00Tấn công được mục tiêu mặt đất và trên không.|r"}
+{"id": 415, "en": "|cffffcc00Can attack buildings.|r", "vi": "|cffffcc00Tấn công được công trình.|r"}
+{"id": 416, "en": "|cffffcc00Can attack air units.|r", "vi": "|cffffcc00Tấn công được mục tiêu trên không.|r"}
+{"id": 417, "en": "|r+{0} Attack Damage", "vi": "|r+{0} Sát thương đánh"}
+{"id": 418, "en": "|r|cff80ffffResistance (Passive):|r Reduces physical damage taken by {0}%|cffffff80", "vi": "|r|cff80ffffKháng (Bị động):|r Giảm {0}% sát thương vật lý nhận vào|cffffff80"}
+{"id": 419, "en": "|r|cff80ffffResistance (Passive):|r Negates {0}% of ninjutsu damage", "vi": "|r|cff80ffffKháng (Bị động):|r Triệt tiêu {0}% sát thương nhẫn thuật"}
+{"id": 420, "en": "|r|cff80ffffResistance (Passive):|r Negates {0}% of ninjutsu damage and {1}% of all damage taken, +{2}% move speed", "vi": "|r|cff80ffffKháng (Bị động):|r Triệt tiêu {0}% sát thương nhẫn thuật và {1}% sát thương nhận vào, tăng {2}% tốc độ di chuyển"}
+{"id": 421, "en": "|r|cff80ffffResistance (Passive):|r Negates {0}% of physical and ninjutsu damage.", "vi": "|r|cff80ffffKháng (Bị động):|r Triệt tiêu {0}% sát thương vật lý và nhẫn thuật."}
+{"id": 422, "en": "|r|cff80ffffCritical Strike (Passive):|r Physical attacks have a {0}% chance to deal {1}% damage", "vi": "|r|cff80ffffChí mạng (Bị động):|r Đòn vật lý có {0}% cơ hội gây {1}% sát thương"}
+{"id": 423, "en": "|r|cff80ffffBlock (Passive):|r Physical attacks taken are reduced by {0} damage|cffc0c0c0", "vi": "|r|cff80ffffĐỡ Đòn (Bị động):|r Đòn vật lý nhận vào giảm {0} sát thương|cffc0c0c0"}
+{"id": 424, "en": "|r|cff80ffffBleed (Passive):|r Physical attacks have a {0}% chance to deal {1} extra damage, slow by {2}% and deal {3} damage over time for {4}s.", "vi": "|r|cff80ffffChảy máu (Bị động):|r Đòn vật lý có {0}% cơ hội gây thêm {1} sát thương, làm chậm {2}% và gây {3} sát thương liên tục trong {4} giây."}
+{"id": 425, "en": "|r|cff80ffffDefense Aura (Aura):|r Allies within {0} gain {1} armor|cffc0c0c0", "vi": "|r|cff80ffffHào quang Phòng thủ (Hào quang):|r Đồng minh trong phạm vi {0} tăng {1} giáp|cffc0c0c0"}
+{"id": 426, "en": "|r|cffc0c0c0Requires:|r Kill the bounty target|cffc0c0c0(party allowed)|r", "vi": "|r|cffc0c0c0Yêu cầu:|r Hạ mục tiêu truy nã|cffc0c0c0(có thể đi nhiều người)|r"}
+{"id": 427, "en": "|r|cffff0000Only one can be carried", "vi": "|r|cffff0000Chỉ được mang một cái"}
+{"id": 428, "en": "|rRecipe:", "vi": "|rCông thức ghép:"}
+{"id": 429, "en": "|rRecipe:|cffc0c0c0", "vi": "|rCông thức ghép:|cffc0c0c0"}
+{"id": 430, "en": "An eternally invisible spirit that can see other invisible units but cannot attack.", "vi": "Linh hồn tàng hình vĩnh viễn, nhìn thấy đơn vị tàng hình khác nhưng không thể tấn công."}
+{"id": 431, "en": "A mystical hero, adept at controlling magic and ranged assaults. Can learn Flame Strike, Banish, Siphon Mana and Fire Phoenix.", "vi": "Anh hùng thần bí, giỏi điều khiển phép thuật và tấn công tầm xa. Học được Bão lửa, Trục Xuất, Hút Mana và Hỏa Phượng Hoàng."}
+{"id": 432, "en": "A mystical hero, adept at ranged combat. Can learn Forked Lightning, Frost Arrows, Mana Shield and Tornado.", "vi": "Anh hùng thần bí, giỏi chiến đấu tầm xa. Học được Sét Chẻ, Tên Băng, Khiên Mana và Vòi Rồng."}
+{"id": 433, "en": "Initially casts Slow, which reduces enemy movement and attack speed; can later learn Invisibility and Polymorph.", "vi": "Ban đầu thi triển Làm chậm, giảm tốc độ di chuyển và tấn công của địch; về sau học được Thuật tàng hình và Biến hình."}
+{"id": 434, "en": "A sturdy statue that helps restore your troops' HP and mana. Has Spirit Touch and Essence of Blight, and can learn Destroyer Form.", "vi": "Bức tượng kiên cố giúp hồi máu và mana cho quân. Có Linh Hồn Chạm và Tinh Chất Tàn Lụi, học được Hình thái Kẻ Hủy Diệt."}
+{"id": 435, "en": "An agile hero, adept at one-on-one combat. Can learn Mirror Image, Wind Walk, Critical Strike and Bladestorm.", "vi": "Anh hùng linh hoạt, giỏi đấu tay đôi. Học được Ảnh gương, Tật Phong Bộ, Chí mạng và Bão Kiếm."}
+{"id": 436, "en": "An agile hero. Can learn Immolation, Evasion, Mana Burn and Metamorphosis.", "vi": "Anh hùng linh hoạt. Học được Thiêu Đốt, Né Tránh, Đốt Mana và Biến thân."}
+{"id": 437, "en": "A cunning hero, adept at controlling the battlefield. Can learn Carrion Swarm, Sleep, Vampiric Aura and Inferno.", "vi": "Anh hùng xảo quyệt, giỏi khống chế chiến trường. Học được Bầy Dơi Thối, Ngủ, Hào quang Hút máu và Hỏa Ngục."}
+{"id": 438, "en": "A mystical hero, adept at ranged attacks and scouting. Can learn Chain Lightning, Far Sight, Beast Spirit and Earthquake.", "vi": "Anh hùng thần bí, giỏi tấn công tầm xa và trinh sát. Học được Chuỗi sét, Thấu Thị, U Hồn Dã Thú và Động Đất."}
+{"id": 439, "en": "A mystical hero. Can learn Frost Armor, Frost Nova, Dark Ritual and Death and Decay.", "vi": "Anh hùng thần bí. Học được Giáp Băng giá, Tân tinh Băng giá, Nghi thức Hắc Ám và Tử Vong Điêu Linh."}
+{"id": 440, "en": "A fairly agile hero, adept at one-on-one combat. Can learn Mirror Image, Wind Walk, Critical Strike and Bladestorm.", "vi": "Anh hùng khá linh hoạt, giỏi đấu tay đôi. Học được Ảnh gương, Tật Phong Bộ, Chí mạng và Bão Kiếm."}
+{"id": 441, "en": "A highly mobile flying unit, excellent at scouting. Can gain the Envenomed Weapons upgrade.", "vi": "Đơn vị bay cơ động cao, giỏi trinh sát. Có thể nâng cấp Vũ khí tẩm độc."}
+{"id": 442, "en": "The Undead's basic worker. Can summon buildings, mine gold and repair. Acolytes sacrificed at the Sacrificial Pit become Shades.", "vi": "Công nhân cơ bản của Undead. Triệu hồi công trình, khai thác vàng và sửa chữa. Hiến tế tại Hố Hiến Tế sẽ thành Bóng Ma."}
+{"id": 443, "en": "The Undead's basic building. Trains Acolytes and stores harvested lumber. Upgrading to Halls of the Dead and Black Citadel unlocks many new buildings and units.", "vi": "Công trình cơ bản của Undead. Huấn luyện Tư Tế Tập Sự và trữ gỗ. Nâng lên Sảnh Tử Thần và Thành Lũy Đen mở khóa nhiều công trình và đơn vị mới."}
+{"id": 444, "en": "Main building; trains Mur'gul Slaves and Mur'gul Reavers and stores resources. Also holds the Naga weapon, armor and Submerge upgrades.", "vi": "Công trình chính, huấn luyện Nô Lệ Mur'gul, Mur'gul Cướp Bóc và trữ tài nguyên. Kèm nâng cấp vũ khí, phòng thủ Naga và Lặn."}
+{"id": 445, "en": "The main unit-producing building.", "vi": "Công trình sản xuất quân chính."}
+{"id": 446, "en": "The main unit-producing building; trains Ghouls, Crypt Fiends and Gargoyles. Also researches Ghoul Frenzy, Cannibalize, Stone Form, Web and Burrow.", "vi": "Công trình sản xuất quân chính, huấn luyện Quỷ Ăn Xác, Quỷ Hầm Mộ và Thạch Quỷ. Nghiên cứu Cuồng Nộ Xác Sống, Ăn Xác, Hóa Đá, Mạng nhện và Độn Thổ."}
+{"id": 447, "en": "The main defensive building.", "vi": "Công trình phòng thủ chính."}
+{"id": 448, "en": "The Human basic worker. Mines gold and lumber, builds and repairs. Can turn into Militia in emergencies.", "vi": "Công nhân cơ bản của Loài Người. Khai thác vàng, gỗ, xây và sửa công trình. Khi khẩn cấp có thể hóa Dân Quân."}
+{"id": 449, "en": "You can summon a boar spirit to protect you.", "vi": "Có thể triệu hồi linh hồn lợn rừng để bảo vệ bạn."}
+{"id": 450, "en": "Use the skill -Six Paths Ten-Tails Coffin Seal- to become the Ten-Tails Jinchuriki|r", "vi": "Dùng kỹ năng -Lục Đạo Thập Vĩ Cữu Ấn- để trở thành Jinchuriki Thập Vĩ|r"}
+{"id": 451, "en": "Let's get one in first!!", "vi": "Làm một phát trước đã!!"}
+{"id": 452, "en": "Yata Mirror     [Combine Equipment]({0})", "vi": "Gương Yata     [Ghép trang bị]({0})"}
+{"id": 453, "en": "Yasaka Magatama   ({0})", "vi": "Yasaka Magatama   ({0})"}
+{"id": 454, "en": "The Orc basic worker. Mines gold and lumber, builds and repairs. Can fight back against invaders from inside a burrow.", "vi": "Công nhân cơ bản của Orc. Khai thác vàng, gỗ, xây và sửa công trình. Có thể chui vào hang để phản công kẻ địch."}
+{"id": 455, "en": "Inside intel! An enemy spy is lurking in the deep forest!", "vi": "Tin nội bộ! Có một gián điệp địch đang ẩn nấp trong rừng sâu!"}
+{"id": 456, "en": "Roots sprout and entangle the gold mine so Wisps can harvest it.", "vi": "Mọc rễ quấn quanh mỏ vàng để Tinh Linh khai thác được."}
+{"id": 457, "en": "Scout for intel in the forest across the way!", "vi": "Sang khu rừng đối diện dò la tình báo!"}
+{"id": 458, "en": "Fires ice shards faster; excels at slowing enemies. Immune to magic.", "vi": "Bắn mảnh băng nhanh hơn, giỏi làm chậm kẻ địch, miễn nhiễm phép."}
+{"id": 459, "en": "A nimble flying unit ridden by an elven warrior. Has Aerial Shackles to temporarily bind and cripple enemy air units. Can learn Beast Taming and Cloud.", "vi": "Đơn vị bay nhanh nhẹn do chiến binh Tinh Linh cưỡi. Có Xiềng Trên Không, tạm thời trói và làm tàn phế đơn vị bay địch. Học được Thuần Thú và Mây Đen."}
+{"id": 460, "en": "Upgrading to Main City lets you build many new buildings and units.", "vi": "Nâng lên Thành chính để xây được nhiều công trình và đơn vị mới."}
+{"id": 461, "en": "Upgrading to Halls of the Dead lets you build many new buildings and units.", "vi": "Nâng lên Sảnh Tử Thần để xây được nhiều công trình và đơn vị mới."}
+{"id": 462, "en": "Upgrading to Tree of Eternity lets you build many new buildings and units.", "vi": "Nâng lên Cây Vĩnh Hằng để xây được nhiều công trình và đơn vị mới."}
+{"id": 463, "en": "Upgrading to Tree of Ages lets you build many new buildings and units.", "vi": "Nâng lên Cây Viễn Cổ để xây được nhiều công trình và đơn vị mới."}
+{"id": 464, "en": "Upgrading to Castle lets you build many new buildings and units.", "vi": "Nâng lên Lâu đài để xây được nhiều công trình và đơn vị mới."}
+{"id": 465, "en": "Upgrades to a defensive building that deals frost damage and slows enemy units.", "vi": "Nâng thành công trình phòng thủ, gây sát thương băng và làm chậm đơn vị địch."}
+{"id": 466, "en": "Twin Swords: Hiramekarei  [Kabuto Yakushi]({0})", "vi": "Song Đao: Hiramekarei  [Yakushi Kabuto]({0})"}
+{"id": 467, "en": "Rogue Ninja Headband     [Challenge Quest]", "vi": "Băng Trán Ninja Đào Tẩu     [Nhiệm vụ thử thách]"}
+{"id": 468, "en": "Rogue Ninja Proof     [Challenge Quest]", "vi": "Chứng Nhận Ninja Đào Tẩu     [Nhiệm vụ thử thách]"}
+{"id": 469, "en": "Rogue Ninja Proof   [Challenge Quest]", "vi": "Chứng Nhận Ninja Đào Tẩu   [Nhiệm vụ thử thách]"}
+{"id": 470, "en": "Another ordinary trial!", "vi": "Lại là một thử thách bình thường!"}
+{"id": 471, "en": "Summons a terrifying Rabbit to help you.", "vi": "Triệu hồi một con Thỏ đáng sợ giúp bạn."}
+{"id": 472, "en": "Summons a terrifying Chick to help you.", "vi": "Triệu hồi một con Gà con đáng sợ giúp bạn."}
+{"id": 473, "en": "Summons a terrifying Raccoon to help you.", "vi": "Triệu hồi một con Gấu mèo đáng sợ giúp bạn."}
+{"id": 474, "en": "Summons a terrifying Frog to help you.", "vi": "Triệu hồi một con Ếch đáng sợ giúp bạn."}
+{"id": 475, "en": "Summons a rat spirit to rescue you.", "vi": "Triệu hồi linh hồn chuột đến cứu bạn."}
+{"id": 476, "en": "Summons a snow hawk spirit to rescue you.", "vi": "Triệu hồi linh hồn ưng tuyết đến cứu bạn."}
+{"id": 477, "en": "Summon new heroes or revive fallen heroes.", "vi": "Triệu hồi anh hùng mới hoặc hồi sinh anh hùng đã chết."}
+{"id": 478, "en": "Summons a seal spirit to protect you.", "vi": "Triệu hồi linh hồn hải cẩu bảo vệ bạn."}
+{"id": 479, "en": "Summons a sheep spirit to save you.", "vi": "Triệu hồi linh hồn cừu đến cứu bạn."}
+{"id": 480, "en": "Summon heroes and revive fallen heroes.", "vi": "Triệu hồi anh hùng, hồi sinh anh hùng tử trận."}
+{"id": 481, "en": "You can summon a vulture spirit to protect you.", "vi": "Có thể triệu hồi linh hồn kền kền bảo vệ bạn."}
+{"id": 482, "en": "Teleports you to the treasure-filled Golden Land", "vi": "Dịch chuyển bạn đến Xứ Hoàng Kim đầy bảo vật"}
+{"id": 483, "en": "Teleports you to the wilds", "vi": "Dịch chuyển bạn ra vùng hoang dã"}
+{"id": 484, "en": "Instantly makes the Statue invulnerable for {0}s.", "vi": "Khiến Ma Tượng lập tức vô địch trong {0} giây."}
+{"id": 485, "en": "Combine cost({0})", "vi": "Phí ghép({0})"}
+{"id": 486, "en": "Recipe:", "vi": "Công thức ghép:"}
+{"id": 487, "en": "Recipe:|cffc0c0c0", "vi": "Công thức ghép:|cffc0c0c0"}
+{"id": 488, "en": "Izumi    [Orochimaru]({0})", "vi": "Izumi    [Orochimaru]({0})"}
+{"id": 489, "en": "Izumi  [Orochimaru]({0})", "vi": "Izumi  [Orochimaru]({0})"}
+{"id": 490, "en": "Sacred Beast Heart    [Challenge any Sacred Beast]", "vi": "Tim Thánh Thú    [Thách đấu Thánh Thú bất kỳ]"}
+{"id": 491, "en": "Sacred Beast Heart    [Challenge any Sacred Beast]", "vi": "Tim Thánh Thú    [Thách đấu Thánh Thú bất kỳ]"}
+{"id": 492, "en": "Sacred Beast Set       [Combine Equipment]({0})", "vi": "Bộ Thánh Thú       [Ghép trang bị]({0})"}
+{"id": 493, "en": "Sacred Beast Set [Combine Equipment]({0})", "vi": "Bộ Thánh Thú [Ghép trang bị]({0})"}
+{"id": 494, "en": "Acolytes can only mine gold after the mine has been haunted.", "vi": "Tư Tế Tập Sự chỉ khai thác được vàng sau khi mỏ bị ma ám."}
+{"id": 495, "en": "Basic scouting building; can upgrade to Cannon Tower or Guard Tower and learn Magic Sentry.", "vi": "Công trình trinh sát cơ bản, nâng được thành Tháp Pháo hoặc Tháp Phòng Thủ, học được Canh Gác Ma Thuật."}
+{"id": 496, "en": "Basic Orc ground unit. Can gain the Berserker Strength upgrade.", "vi": "Đơn vị mặt đất cơ bản của Orc. Có thể nâng cấp Sức Mạnh Cuồng Bạo."}
+{"id": 497, "en": "Basic worker unit. Can build and repair structures.", "vi": "Công nhân cơ bản. Xây và sửa công trình."}
+{"id": 498, "en": "Basic ranged unit.", "vi": "Đơn vị tấn công tầm xa cơ bản."}
+{"id": 499, "en": "Basic ranged unit. Can learn Marksmanship, Improved Bows and Hippogryph Taming.", "vi": "Đơn vị tầm xa cơ bản. Học được Thiện Xạ, Cung Cứng và Thuần Hóa Ưng Mã."}
+{"id": 500, "en": "Basic defensive building; can learn Magic Sentry.", "vi": "Công trình phòng thủ cơ bản, học được Canh Gác Ma Thuật."}
+{"id": 501, "en": "Increases flame jet damage; excels at destroying nearby enemies. Immune to magic.", "vi": "Tăng sát thương phun lửa, giỏi tiêu diệt kẻ địch áp sát, miễn nhiễm phép."}
+{"id": 502, "en": "Increases boulder damage; excels against ground units. Immune to magic.", "vi": "Tăng sát thương ném đá, giỏi đối phó mục tiêu mặt đất, miễn nhiễm phép."}
+{"id": 503, "en": "Increases energy bolt damage; excels against enemy air units. Immune to magic.", "vi": "Tăng sát thương tia năng lượng, giỏi đối phó mục tiêu bay của địch, miễn nhiễm phép."}

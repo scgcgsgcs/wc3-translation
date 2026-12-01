@@ -1,0 +1,272 @@
+{"id": 0, "cn": "将查克拉集中于拳头，击中目标发生爆炸。", "ctx": "Researchubertip,Ubertip", "full": "将查克拉集中于拳头，击中目标发生爆炸。|n|n|cff00ffff施法类型：|r单体范围 |cffff3333忍术伤害|n|r|cff00ffff施法距离：|r500|n|cff00ffff作用范围：|r300|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 1500+3*术 的伤害"}
+{"id": 1, "cn": "将查克拉集中于武器上，向对手发出强力斩击!", "ctx": "Researchubertip,Ubertip"}
+{"id": 2, "cn": "将查克拉集中在体表，瞬间弹开周围敌人.", "ctx": "Researchubertip,Ubertip", "full": "将查克拉集中在体表，瞬间弹开周围敌人.|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff特殊效果：|r对300范围敌人造成2秒眩晕|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 140*技能等级+2*术+技 的伤害"}
+{"id": 3, "cn": "将查克拉集中在手上，以不规则的方向不停流动，并加以压缩，形成成手掌般大小的查克拉球，袭向对方。", "ctx": "Researchubertip,Ubertip", "full": "将查克拉集中在手上，以不规则的方向不停流动，并加以压缩，形成成手掌般大小的查克拉球，袭向对方。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 80*技能等级+术*技能等级 的伤害"}
+{"id": 4, "cn": "将查克拉集中在手上，迅速燃烧之后爆发出来，当手落空到地面会产生无数的裂痕。", "ctx": "Researchubertip,Ubertip", "full": "将查克拉集中在手上，迅速燃烧之后爆发出来，当手落空到地面会产生无数的裂痕。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff特殊效果：|r对300范围造成3秒减速|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 100*技能等级+2*体+技 的伤害"}
+{"id": 5, "cn": "将查克拉集中在腿上，重踏于地上，便能使土崩山裂的怪力型攻击。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "将查克拉集中在腿上，重踏于地上，便能使土崩山裂的怪力型攻击。|cffff3333|n|r|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r造成 600*技能等级+12/15/18*体+3*术 的伤害"}
+{"id": 6, "cn": "将死者的灵魂召回人世，并对其加以控制。", "ctx": "Researchubertip,Ubertip", "full": "将死者的灵魂召回人世，并对其加以控制。|n|n|cff00ffff施法类型：|r召唤|n|cff00ffff使用效果：|r随机召唤2个秽土转生的忍者，完全继承召唤者属性。|n|cff00ffff持续时间：|r70|n|cff00ffff冷却时间：|r125"}
+{"id": 7, "cn": "将水凝聚成水球再喷射出去。", "ctx": "Researchubertip,Ubertip", "full": "将水凝聚成水球再喷射出去。|n|n|cff00ffff施法类型：|r目标范围|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 3000+5*术 的伤害"}
+{"id": 8, "cn": "将水遁查克拉聚集在空中发射出去，速度如子弹一般，威力很强，从天而降的水炮向四处发射并贯穿攻击敌人，攻击范围会应查克拉量而改变，亦是类似于暴雨的术。", "ctx": "Researchubertip,Ubertip"}
+{"id": 9, "cn": "将求道玉在双手形成巨大的拳头攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "将求道玉在双手形成巨大的拳头攻击敌人。|n|n|cff00ffff施法类型：|r点方向|cffff3333 混乱伤害|r|n|cff00ffff特殊效果：|r眩晕3秒|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r造成 3000+20*术 的伤害"}
+{"id": 10, "cn": "将求道玉在双手形成武器攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "将求道玉在双手形成武器攻击敌人。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r造成 2000+8*术 的伤害"}
+{"id": 11, "cn": "将灵压凝聚成球状，然后瞬间朝敌人喷射出去的技能。", "ctx": "Researchubertip,Ubertip", "full": "将灵压凝聚成球状，然后瞬间朝敌人喷射出去的技能。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r1400|n|cff00ffff冷却时间：|r40|n|n|cff00ffff伤害：|r造成 5000+16*体 的伤害"}
+{"id": 12, "cn": "将目标击飞，凝聚查克拉于手上直接攻击目标要害。", "ctx": "Researchubertip,Ubertip", "full": "将目标击飞，凝聚查克拉于手上直接攻击目标要害。|n|n|cff00ffff施法类型：|r目标单体 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r150|n|cff00ffff冷却时间：|r75|n|n|cff00ffff伤害：|r造成 3000+22*体+3*术 的伤害"}
+{"id": 13, "cn": "将目标踢到空中，并快速连续的攻击敌人，每次攻击都会产生大量火球。", "ctx": "Researchubertip"}
+{"id": 14, "cn": "将自己的查克拉当做生命之源，在周围的地上快速生长出树木。", "ctx": "Researchubertip,Ubertip", "full": "将自己的查克拉当做生命之源，在周围的地上快速生长出树木。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 150*技能等级+2*术 的伤害"}
+{"id": 15, "cn": "将螺旋丸加上火的性质变化，增强其破坏力的同时附加灼烧能力。", "ctx": "Researchubertip,Ubertip", "full": "将螺旋丸加上火的性质变化，增强其破坏力的同时附加灼烧能力。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r30|n|n|cff00ffff伤害：|r造成 900*技能等级+11/15/19术*技能等级 的伤害"}
+{"id": 16, "cn": "将血管刺穿敌人或给队友进行治疗。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "将血管刺穿敌人或给队友进行治疗。|cffff3333|n|r|n|cff00ffff施法类型：|r单体/友军 |cffff3333生命移除|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r移除 180*技能等级+3*术 的生命值|n|cff00ff40治疗：|r恢复 300*技能等级+3*术 的生命值"}
+{"id": 17, "cn": "将身体插入地底，利用强化细胞长出数条坚硬的树根。", "ctx": "Researchubertip,Ubertip"}
+{"id": 18, "cn": "将轮回写轮眼倒映在月球表面上，利用月光散发忍术，光辉穿透，凡是被光照射的人都会中幻术。", "ctx": "Researchubertip,Ubertip", "full": "将轮回写轮眼倒映在月球表面上，利用月光散发忍术，光辉穿透，凡是被光照射的人都会中幻术。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 仙术伤害|r|n|cff00ffff作用范围：|r2200|n|cff00ffff持续时间：|r12|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r持续造成 500+2*术 的伤害"}
+{"id": 19, "cn": "将集中的雷电向目标方向打出，扩散成多道电流。", "ctx": "Researchubertip,Ubertip", "full": "将集中的雷电向目标方向打出，扩散成多道电流。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 160*技能等级+2*术 的伤害"}
+{"id": 20, "cn": "将雷切进行形态变化，化作狼的形状对敌人展开攻击。", "ctx": "Researchubertip,Ubertip", "full": "将雷切进行形态变化，化作狼的形状对敌人展开攻击。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r850|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 160*技能等级+3*术 的伤害"}
+{"id": 21, "cn": "将雷电集中在刀上再挥出。", "ctx": "Researchubertip,Ubertip", "full": "将雷电集中在刀上再挥出。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r被击中单位减少45%的攻击移动速度和22%的忍术抗性|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 120*技能等级+3*术 的伤害"}
+{"id": 22, "cn": "将雷遁查克拉集中于一指，达到最强攻击力，能够轻易刺穿大部分坚硬物体，被称为「最强之矛」。", "ctx": "Researchubertip,Ubertip"}
+{"id": 23, "cn": "将雷遁查克拉集中于全身，从而使全身覆盖着闪电，增强自身防御和速度。", "ctx": "Researchubertip,Ubertip"}
+{"id": 24, "cn": "将雷遁查克拉集中在指尖，使用四根手指进行攻击。", "ctx": "Researchubertip,Ubertip", "full": "将雷遁查克拉集中在指尖，使用四根手指进行攻击。|n|n|cff00ffff施法类型：|r单体|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却：|r8|n|n|cff00ffff伤害：|r造成 技能等级*术+体 的伤害"}
+{"id": 25, "cn": "将须佐能乎的胸甲打开，从中心发射出无数的绿色查克拉箭矢进行远程攻击。", "ctx": "Researchubertip,Ubertip", "full": "将须佐能乎的胸甲打开，从中心发射出无数的绿色查克拉箭矢进行远程攻击。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r1200|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 1500+6*术 的伤害"}
+{"id": 26, "cn": "将风遁融入手里剑进行投射。", "ctx": "Researchubertip,Ubertip", "full": "将风遁融入手里剑进行投射。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 0.8*技能等级*术+技 的伤害"}
+{"id": 27, "cn": "将风遁附在苦无，增强锋利程度和攻击范围。", "ctx": "Researchubertip,Ubertip", "full": "将风遁附在苦无，增强锋利程度和攻击范围。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r增加60%的攻击力，物理攻击造成当前攻击力+(0.2*技能等级*术)的范围伤害|n|cff00ffff持续时间：|r10|n|cff00ffff冷却时间：|r16"}
+{"id": 28, "cn": "将鳞粉挤压成月刃，对一线上的敌人造成伤害", "ctx": "Researchubertip,Ubertip", "full": "将鳞粉挤压成月刃，对一线上的敌人造成伤害|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r5|n|n|cff00ffff伤害：|r造成 60*技能等级+0.6*技能等级*术+技 的伤害"}
+{"id": 29, "cn": "尽情享受杀戮！", "ctx": "Researchubertip,Ubertip", "full": "尽情享受杀戮！|n|cff00ffff类型：|r自身|n|cff00ffff物理抗性：|r40/60/80%|n|cff00ffff输出伤害：|r20/30/40%|n|cff00ffff持续时间：|r30/40/50|n|cff00ffff冷却时间：|r70/80/90"}
+{"id": 30, "cn": "建立一个护盾，用女海巫的魔法能量来吸收伤害。", "ctx": "Researchubertip", "full": "建立一个护盾，用女海巫的魔法能量来吸收伤害。|n|n|cffffcc00等级 1|r - 每一点魔法能量能吸收1点的伤害。|n|cffffcc00等级 2|r -每一点魔法能量能吸收1.5点的伤害。|n|cffffcc00等级 3|r - 每一点魔法能量能吸收2点的伤害。"}
+{"id": 31, "cn": "开启空间裂缝，并从异空间召唤出沸水攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "开启空间裂缝，并从异空间召唤出沸水攻击敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 2500+2*术 的伤害"}
+{"id": 32, "cn": "引发天上的霹雳闪电劈到敌人的头上，至敌人于死地！", "ctx": "Researchubertip,Ubertip"}
+{"id": 33, "cn": "强制打开体内八门限制，借此引出比原本的威力强上数十倍的绝招，但在获得力量的同时，施术者本身有可能会遭到损伤。", "ctx": "Researchubertip,Ubertip,Unubertip", "full": "强制打开体内八门限制，借此引出比原本的威力强上数十倍的绝招，但在获得力量的同时，施术者本身有可能会遭到损伤。|n|cff80ffff已达到最高等级|r|n|n|cff00ffff施法类型：|r被动|n|cff00ffff被动效果：|r抵消50%的物理伤害，额外提升140的力和技|n"}
+{"id": 34, "cn": "当生命值低于{0}%时发动", "ctx": "Researchubertip,Ubertip", "full": "当生命值低于30%时发动"}
+{"id": 35, "cn": "影分身-水阵壁-瞬水", "ctx": "Researchubertip", "full": "可使用。|n影分身-水阵壁-瞬水"}
+{"id": 36, "cn": "快速挥动须佐能乎的巨刃发出战击！", "ctx": "Researchubertip,Ubertip", "full": "快速挥动须佐能乎的巨刃发出战击！|n|n|cff00ffff施法类型：|r自身范围|cffff3333 忍术伤害|r|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r32/34/36|n|n|cff00ffff伤害：|r造成 600*技能等级+10/14/18*术+2*技 的伤害"}
+{"id": 37, "cn": "快速结印，放出数百条身体围绕着雷电的小蛇以超快的速度爬向敌人，进行数百次的电击，拥有极高几率电死敌人。", "ctx": "Researchubertip,Ubertip", "full": "快速结印，放出数百条身体围绕着雷电的小蛇以超快的速度爬向敌人，进行数百次的电击，拥有极高几率电死敌人。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 混乱伤害|r|n|cff00ffff作用范围：|r1000|n|cff00ffff冷却时间：|r145|n|n|cff00ffff伤害：|r造成 3000+23*术+4*技 的伤害"}
+{"id": 38, "cn": "我不认为自己的判断一定是正确的，说到底忍者世界究竟有没有所谓正义都说不清楚。", "ctx": "Researchubertip,Ubertip"}
+{"id": 39, "cn": "我只是一个没有成为傀儡的人类。", "ctx": "Researchubertip,Ubertip", "full": "我只是一个没有成为傀儡的人类。|n|cffff3333一次性使用，无法逆转|n替换为新状态|r"}
+{"id": 40, "cn": "我是个复仇者，我是为复仇而生的，为了复仇我可以放弃一切。", "ctx": "Researchubertip,Ubertip"}
+{"id": 41, "cn": "我的理想，我的野心，绝不会让任何人阻碍我。|cff80ffff", "ctx": "Researchubertip,Ubertip", "full": "我的理想，我的野心，绝不会让任何人阻碍我。|cff80ffff|n|r|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r抵消100%的伤害|n|cff00ffff持续时间：|r25|n|cff00ffff冷却时间：|r100"}
+{"id": 42, "cn": "所有的黑暗所有的罪，就由我一人承受。", "ctx": "Researchubertip,Ubertip"}
+{"id": 43, "cn": "扔出带有剧毒的镰刀，集中目标瞬间释放毒雾。", "ctx": "Researchubertip,Ubertip", "full": "扔出带有剧毒的镰刀，集中目标瞬间释放毒雾。|n|n|cff00ffff施法类型：|r单体范围|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r26|n|n|cff00ffff伤害：|r造成 650*技能等级+10/13/16*术+4*技 的伤害"}
+{"id": 44, "cn": "把地面变成泥土，让敌人无法行动，并且强大的冲击力给以敌人极大的伤害。", "ctx": "Researchubertip,Ubertip"}
+{"id": 45, "cn": "把大量的式纸压缩成巨枪飞向目标点能造成惊人的爆炸力。", "ctx": "Researchubertip,Ubertip"}
+{"id": 46, "cn": "把查克拉练成的油含在口中，吐出的同时用火遁术使其燃烧。以炎弹的形状进行攻击的忍术。", "ctx": "Researchubertip,Ubertip", "full": "把查克拉练成的油含在口中，吐出的同时用火遁术使其燃烧。以炎弹的形状进行攻击的忍术。|n|n|cff00ffff施法类型：|r点范方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r16|n|n|cff00ffff伤害：|r造成 3000+8*术 的伤害"}
+{"id": 47, "cn": "把目标拉到面前控制尾巴连续刺杀敌人。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "把目标拉到面前控制尾巴连续刺杀敌人。|cffff3333|n|r|n|cff00ffff施法类型：|r单体 |cffff3333物理伤害|r|n|cff00ffff施法距离：|r400|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 技*技能等级+力 的伤害"}
+{"id": 48, "cn": "投射多枚岩浆球。", "ctx": "Researchubertip,Ubertip", "full": "\"投射多枚岩浆球。|n|n|cff00ffff施法类型：|r目标范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r主目标造成2秒眩晕,削弱击中单位5*技能等级的护甲,持续4秒.|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 80*技能等级+技能等级*术 的伤害\""}
+{"id": 49, "cn": "投掷出一把毒性的匕首，能对敌方的地面单位造成巨大的伤害。最初造成很大的伤害，随后每秒造成一定的伤害。匕首上的毒素能在短时间内减慢目标单位的攻击速度和移动速度。", "ctx": "Researchubertip"}
+{"id": 50, "cn": "投掷出一道能进行跳跃的闪电。每次跳跃都会减小闪电的攻击力。", "ctx": "Researchubertip", "full": "投掷出一道能进行跳跃的闪电。每次跳跃都会减小闪电的攻击力。|n|n|cffffcc00等级 1|r - "}
+{"id": 51, "cn": "投掷数个火鼠球，对一定范围进行轰炸。", "ctx": "Researchubertip,Ubertip", "full": "投掷数个火鼠球，对一定范围进行轰炸。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r350|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 160*技能等级+3*术 的伤害"}
+{"id": 52, "cn": "投掷数个起爆弹，有敌人接触时发动爆炸。", "ctx": "Researchubertip,Ubertip", "full": "投掷数个起爆弹，有敌人接触时发动爆炸。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 50*技能等级+0.7*技 的伤害"}
+{"id": 53, "cn": "抽出脊梁骨绑住敌人.", "ctx": "Researchubertip,Ubertip", "full": "抽出脊梁骨绑住敌人.|n|n|cff00ffff施法类型：|r单体|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r650|n|cff00ffff冷却时间：|r15|n|n|cff00ffff伤害：|r造成 3*术+技 的伤害"}
+{"id": 54, "cn": "抽取目标的灵魂，从灵魂处获取目标能量。", "ctx": "Researchubertip,Ubertip", "full": "抽取目标的灵魂，从灵魂处获取目标能量。|n|n|cff00ffff类型：|r单体 /魔法伤害|n|cff00ffff距离：|r400|n|cff00ffff冷却：|r18|n|n造成250*技能等级+1.1倍智力*技能等级的伤害"}
+{"id": 55, "cn": "拔即斩，非拔不斩，此刀唯有斩时方为刃物，在守候中看穿刹那的机会才是居合的真髓。", "ctx": "Researchubertip,Ubertip", "full": "拔即斩，非拔不斩，此刀唯有斩时方为刃物，在守候中看穿刹那的机会才是居合的真髓。|n|n|cff00ffff施法类型：|r单体|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r57|n|n|cff00ffff伤害：|r造成 4500+25*技+3*术 的伤害"}
+{"id": 56, "cn": "拥有如金刚般硬度与自由自在伸缩能力特征的金刚如意棒。|cffffff00", "ctx": "Researchubertip,Ubertip"}
+{"id": 57, "cn": "拥有尾兽的力量，肉体能力得到提升。", "ctx": "Researchubertip,Ubertip", "full": "拥有尾兽的力量，肉体能力得到提升。|n|cff80ffff随人物等级提升而提升|n|r|n|cff00ffff效果一：|r特殊50/150/300的生命恢复，减少15/25/35%的物理伤害|n|cff00ffff效果二：|r生命值低于20/30/40%自动变成尾兽化状态二。"}
+{"id": 58, "cn": "拥有能控制尾兽的能力，可凭自己意志进入尾兽形态", "ctx": "Researchubertip,Ubertip", "full": "拥有能控制尾兽的能力，可凭自己意志进入尾兽形态|n|cff00ffff类型：|r自身|n|cff00ffff生命值增加：|r3000/6000/9000|n|cff00ffff生命恢复：|r3/4/5%|n|cff00ffff物理抗性：|r40/60/80%|n|cff00ffff输出伤害：|r20%|n|cff00ffff持续时间：|r30|n|cff00ffff冷却时间：|r70/60/50"}
+{"id": 59, "cn": "持续", "ctx": "Researchubertip", "full": "汲取目标单位一定点数的生命值并将其给予黑暗游侠。|n持续"}
+{"id": 60, "cn": "持续 {0} 秒。", "ctx": "Researchubertip,Ubertip", "full": "让一个单位处于烈焰的包围之中，对其造成每秒7点的伤害，让其不能施放魔法，并减少其50%的攻击力。|n持续 14 秒。\""}
+{"id": 61, "cn": "持续{0}秒。", "ctx": "Researchubertip,Ubertip", "full": "能造成每秒4点的毒性伤害。|n持续25秒。\""}
+{"id": 62, "cn": "持续{0}秒钟", "ctx": "Researchubertip", "full": "使敌方单位被酒精溅湿，造成其移动速度减慢，并使其攻击容易落空。当单位被施以醉酒云雾后再被火焰吐息积中，他们会被点燃并随着时间的流逝而受到伤害。|n持续6秒钟 |n|n|cffffcc00等级1|r - 5000%移动速度减缓，0%落空机率。|n|cffffcc00等级2|r - 30%移动速度减缓，65%落空机率。|n|cffffcc00等级3|r - 50%移动速度减缓，80%落空机率。\""}
+{"id": 63, "cn": "持续秒。", "ctx": "Researchubertip", "full": "深渊魔王发出恐怖的嚎叫，使周围敌人在恐惧中战栗，丢失当前的魔法效果，减少他们的伤害力。|n持续秒。|n|n|cffffcc00等级 1|r - 攻击减少90%。|n|cffffcc00等级 2|r - 攻击减少40%。|n|cffffcc00等级 3|r - 攻击减少50%。\""}
+{"id": 64, "cn": "持续造成 {0}*技能等级+{1}*术 的伤害", "ctx": "Researchubertip,Ubertip"}
+{"id": 65, "cn": "持续造成 {0}/{1}/{2}/{3}/{4}+{5}*术 的伤害", "ctx": "Researchubertip"}
+{"id": 66, "cn": "挥出强烈的剑波切割敌人。", "ctx": "Researchubertip,Ubertip", "full": "挥出强烈的剑波切割敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 0.8*技能等级*术+技 的伤害"}
+{"id": 67, "cn": "接受现实吧，蝼蚁...", "ctx": "Researchubertip,Ubertip"}
+{"id": 68, "cn": "控制头发形成一个坚硬的护壁。", "ctx": "Researchubertip,Ubertip", "full": "控制头发形成一个坚硬的护壁。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff自身效果：|r暂时提升9999点护甲|n|cff00ffff作用范围：|r250|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r造成 2*技 的伤害"}
+{"id": 69, "cn": "掺入了最高程度的查克拉「C3」而制成，有十分强大的破坏力.|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "掺入了最高程度的查克拉「C3」而制成，有十分强大的破坏力.|cffff3333|n|r|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r450|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r20|n|n|cff00ffff伤害：|r造成 800+10*术 的伤害"}
+{"id": 70, "cn": "提升所有E技能等级", "ctx": "Researchubertip", "full": "提升所有E技能等级|n|n|cff00ffff类型：|r强化|n|cff00ffff属性：|r每点+5术|n|cff00ffff效果：|r提升所有E技能等级，能力通过轮回眼切换。"}
+{"id": 71, "cn": "提升所有Q技能等级", "ctx": "Researchubertip", "full": "提升所有Q技能等级|n|n|cff00ffff类型：|r强化|n|cff00ffff属性：|r每点+5体|n|cff00ffff效果：|r提升所有Q技能等级，能力通过轮回眼切换。"}
+{"id": 72, "cn": "提升所有R技能等级", "ctx": "Researchubertip", "full": "提升所有R技能等级|n|n|cff00ffff类型：|r强化|n|cff00ffff效果：|r提升所有R技能等级。"}
+{"id": 73, "cn": "提升所有W技能等级", "ctx": "Researchubertip", "full": "提升所有W技能等级|n|n|cff00ffff类型：|r强化|n|cff00ffff属性：|r每点+5技|n|cff00ffff效果：|r提升所有W技能等级，能力通过轮回眼切换。"}
+{"id": 74, "cn": "提升自身的反应力和灵敏度，能够发动顶级幻术月读。", "ctx": "Researchubertip,Ubertip"}
+{"id": 75, "cn": "操纵三代风影进行战斗。", "ctx": "Researchubertip,Ubertip", "full": "操纵三代风影进行战斗。|n|n|cff00ffff施法类型：|r召唤|n|cff00ffff特殊效果：|r重复使用R发动傀儡技能|n|cff00ffff持续时间：|r50|n|cff00ffff冷却时间：|r70"}
+{"id": 76, "cn": "操纵岩石形成拳头发动攻击。", "ctx": "Researchubertip,Ubertip", "full": "操纵岩石形成拳头发动攻击。|n|cffccffff|n|r|cff00ffff施法类型：|r点范围  |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r4|n|n|cff00ffff伤害：|r300*技能等级+3/4.5/6*术+技"}
+{"id": 77, "cn": "操纵影子发动连续攻击.", "ctx": "Researchubertip,Ubertip", "full": "操纵影子发动连续攻击.|n|n|cff00ffff施法类型：|r单体|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r650|n|cff00ffff冷却时间：|r30|n|n|cff00ffff伤害：|r造成 3000+8*术 的伤害"}
+{"id": 78, "cn": "操纵火球的灼烧敌人。", "ctx": "Researchubertip,Ubertip", "full": "操纵火球的灼烧敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333魔法伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 1200+2*术 的伤害"}
+{"id": 79, "cn": "操纵金沙把敌人聚集一团，通过磁遁的压力使其瞬间爆开。", "ctx": "Researchubertip,Ubertip", "full": "操纵金沙把敌人聚集一团，通过磁遁的压力使其瞬间爆开。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r32/30/30|n|n|cff00ffff伤害：|r造成 600*技能等级+12/15/18*术 的伤害"}
+{"id": 80, "cn": "改变骨格的构成因素，使其变成强硬武器之术", "ctx": "Researchubertip,Ubertip", "full": "改变骨格的构成因素，使其变成强硬武器之术|n|n|cff00ffff施法类型：|r状态|n|cff00ffff使用效果：|r物理攻击造成4倍暴击，增加20%的伤害输出|n|cff00ffff持续时间：|r20|n|cff00ffff冷却时间：|r45|n"}
+{"id": 81, "cn": "攻击中附带无数粒鳞粉，能够麻痹对方行动以及妨碍对方视线。", "ctx": "Researchubertip,Ubertip"}
+{"id": 82, "cn": "攻击威力大幅度提升。", "ctx": "Researchubertip,Ubertip", "full": "攻击威力大幅度提升。|n|cff80ffff技能等级在人物20级时提升|r|n|cff00ffff属性：|r回血+30/100/200|n|cff00ffff效果：|r物理攻击增加20/40/60%的伤害，攻击时有35%几率额外造成0.5/0.9/1.3*体的伤害(|cffff3333物理伤害|r)"}
+{"id": 83, "cn": "攻击有几率发动连击。", "ctx": "Researchubertip,Ubertip", "full": "攻击有几率发动连击。|n|cffff3333 物理伤害|r|n|cff00ffff效果：|r连击1~5次，造成范围伤害|n|cff00ffff几率：|r15+技能等级%|n|cff00ffff伤害：|r造成 40*技能等级+0.4*技 的伤害"}
+{"id": 84, "cn": "攻击范围呈立方体，可以把对手分离成原子状态灰飞烟灭。", "ctx": "Researchubertip,Ubertip", "full": "攻击范围呈立方体，可以把对手分离成原子状态灰飞烟灭。|n|n|cff00ffff施法类型：|r单体|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 80*技能等级+技能等级*术+2*技 的伤害"}
+{"id": 85, "cn": "放出多个查克拉团，控制方向并对敌人施以爆炸火焰攻击。", "ctx": "Researchubertip,Ubertip", "full": "放出多个查克拉团，控制方向并对敌人施以爆炸火焰攻击。|n|n|cff00ffff施法类型：|r目标范围|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 130*技能等级+技能等级*术 的伤害"}
+{"id": 86, "cn": "放出多条蛇攻击对方。", "ctx": "Researchubertip,Ubertip", "full": "放出多条蛇攻击对方。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r80|n|n|cff00ffff伤害：|r造成 3000+24*术 的伤害"}
+{"id": 87, "cn": "放出的查可拉以惊异的回复速度治疗内伤外伤。", "ctx": "Researchubertip,Ubertip", "full": "放出的查可拉以惊异的回复速度治疗内伤外伤。|n|n|cff00ffff施法类型：|r单体/友军|n|cff00ffff特殊效果：|r能为友军恢复治疗量一半的查克拉，对敌人使用造成同等的|cffff3333忍术伤害|r|n|cff00ffff冷却时间：|r9|n|n|cff00ff40治疗：|r恢复 200*技能等级+3*术 的生命值"}
+{"id": 88, "cn": "放出直线型的火焰，速度和威力都是一等一的", "ctx": "Researchubertip,Ubertip", "full": "放出直线型的火焰，速度和威力都是一等一的|n|n|cff00ffff施法类型：|r点范方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 150*技能等级+2*术 的伤害"}
+{"id": 89, "cn": "放出蛇对敌人进行攻击，缠绕敌人和自己，然后进行爆炸，是一种两败俱伤的究极奥义。", "ctx": "Researchubertip,Ubertip"}
+{"id": 90, "cn": "斑和须佐能乎同时结{0}个不同的印，召唤两颗遮天蔽日的陨石从天而降。", "ctx": "Researchubertip,Ubertip", "full": "斑和须佐能乎同时结3个不同的印，召唤两颗遮天蔽日的陨石从天而降。|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r第一颗陨石造成 4000+10*术 的伤害，造成减速|n第二颗陨石造成 17*术 的伤害，造成眩晕"}
+{"id": 91, "cn": "施术者一分为三，从多个方向攻击敌人。而且只要被其中一人击中，就肯定会受到致命伤，是威力非常强大的忍术！", "ctx": "Researchubertip,Ubertip", "full": "施术者一分为三，从多个方向攻击敌人。而且只要被其中一人击中，就肯定会受到致命伤，是威力非常强大的忍术！|n|n|cff00ffff施法类型：|r单体|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r70|n|n|cff00ffff伤害：|r造成 9000+24*技+5*术 的伤害"}
+{"id": 92, "cn": "无需结印便可平分身体和查克拉，分裂后的分身均为实体，但实力会有所下降！", "ctx": "Researchubertip,Ubertip", "full": "无需结印便可平分身体和查克拉，分裂后的分身均为实体，但实力会有所下降！|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r输出伤害减少40%，所受伤害增加40%|n|cff00ffff持续时间：|r70(到达持续时间效果才会消失)|n|cff00ffff冷却时间：|r110"}
+{"id": 93, "cn": "替换为新状态|r", "ctx": "Researchubertip,Ubertip", "full": "说到做到，这就是我的忍道！|n|cffff3333一次性使用，无法逆转|n替换为新状态|r"}
+{"id": 94, "cn": "月牙天冲-月牙变成黑色，增加{0}的施法距离，减少{1}秒技能冷却。", "ctx": "Researchubertip,Ubertip"}
+{"id": 95, "cn": "有太多的羁绊只会让自己迷惘。强烈的想法和珍惜的思念，只会让自己变弱。", "ctx": "Researchubertip,Ubertip"}
+{"id": 96, "cn": "木叶的苍蓝猛兽的时代结束了，成为红色猛兽的时候到了。", "ctx": "Researchubertip,Ubertip", "full": "木叶的苍蓝猛兽的时代结束了，成为红色猛兽的时候到了。|n|cff00ffff类型：|r自身|n|cff00ffff效果：|r抵消99%所受伤害，提升2500体+技，攻击移动速度最大化，每秒消耗2%的生命值，期间停止生命回复。|n|cff00ffff特殊：|r可使用夕象和夜凯|n|cff00ffff冷却：|r180"}
+{"id": 97, "cn": "木叶第一技师COPY忍者卡卡西唯一自创的忍术，将查克拉集中于手掌，以达一击杀敌之效，其攻击力之强足以贯穿人体。伤害为敏捷X技能等级。", "ctx": "Researchubertip"}
+{"id": 98, "cn": "未成熟的咒印，消耗一定代价可以获得强大的力量。", "ctx": "Researchubertip,Ubertip", "full": "未成熟的咒印，消耗一定代价可以获得强大的力量。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff施法类型：|r选择|n|cff00ffff属性：|r术+40/100/200"}
+{"id": 99, "cn": "极快的速度，身形仿佛月亮的影子一样，剑光一闪而过，便将敌人击伤。", "ctx": "Researchubertip,Ubertip", "full": "极快的速度，身形仿佛月亮的影子一样，剑光一闪而过，便将敌人击伤。|n|n|cff00ffff施法类型：|r单体|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r30/29/28|n|n|cff00ffff伤害：|r造成 700*技能等级+14/18/22*技 的伤害"}
+{"id": 100, "cn": "极速突击对手的过程中发出月牙来攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "极速突击对手的过程中发出月牙来攻击敌人。|n|n|cff00ffff施法类型：|r目标范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r650|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r造成 5000+25*体+3术 的伤害"}
+{"id": 101, "cn": "武士的最高领悟。", "ctx": "Researchubertip,Ubertip", "full": "武士的最高领悟。|n|cff80ffff随人物等级提升而提升|r|n|n|cff00ffff被动效果：|r提升12/24/36%几率闪避，物理攻击35/45/55%几率造成2/3/4倍暴击|n|cff00ffff特殊效果：|r生命值低于30%时提升15%的技能伤害"}
+{"id": 102, "cn": "残留火焰持续造成 {0}*技能等级+{1}*术 的伤害", "ctx": "Researchubertip,Ubertip", "full": "把查克拉练成的油含在口中，吐出的同时用火遁术使其燃烧。以炎弹的形状进行攻击的忍术。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 120*技能等级+2*术 的伤害|n残留火焰持续造成 5*技能等级+0.2*术 的伤害"}
+{"id": 103, "cn": "残留火焰持续造成 {0}+{1}*术 的伤害", "ctx": "Researchubertip,Ubertip", "full": "把查克拉练成的油含在口中，吐出的同时用火遁术使其燃烧。以炎弹的形状进行攻击的忍术。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r850|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 1200+2*术 的伤害|n残留火焰持续造成 50+0.2*术 的伤害"}
+{"id": 104, "cn": "每次使用技能都会提升一点战斗力。", "ctx": "Researchubertip,Ubertip", "full": "每次使用技能都会提升一点战斗力。|n|cff00ffff攻击力提升：|r10/15/20%|n|cff00ffff攻击速度提升：|r15/20/25%|n|cff00ffff技能伤害提升：|r3/4/5%|n|cff00ffff叠加上限：|r3/4/5|n|cff00ffff持续时间：|r6"}
+{"id": 105, "cn": "每次造成伤害附带剧毒伤害，持续造成|cffff0000{0}+{1}倍力量|r伤害。", "ctx": "Researchubertip", "full": "每次造成伤害附带剧毒伤害，持续造成|cffff0000100+0.1倍力量|r伤害。"}
+{"id": 106, "cn": "比立方体攻击范围更广，而且可以当作激光炮一样扫射，能产生大范围爆炸。", "ctx": "Researchubertip,Ubertip", "full": "比立方体攻击范围更广，而且可以当作激光炮一样扫射，能产生大范围爆炸。|n|n|cff00ffff施法类型：|r点方向|cffff3333 混乱伤害|r|n|cff00ffff特殊效果：|r被击中单位造成2秒眩晕。|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r80|n|n|cff00ffff伤害：|r造成 4000+26*术+3*技 的伤害"}
+{"id": 107, "cn": "水月特殊能力,使自身进入水的状态以闪避物理攻击", "ctx": "Researchubertip", "full": "\"水月特殊能力,使自身进入水的状态以闪避物理攻击|n|n|cff00ffff类型：|r开关|n|cff00ffff闪避几率：|r70%|n|cff00ffff魔法消耗：|r250-(10*等级)/秒\""}
+{"id": 108, "cn": "水环境中使用的瞬身术，可瞬间出现在水域的各个位置与水面滑行。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "水环境中使用的瞬身术，可瞬间出现在水域的各个位置与水面滑行。|cffff3333|n|r|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 1.6*术 的伤害"}
+{"id": 109, "cn": "永久性地增加智力，敏捷度和力量。", "ctx": "Researchubertip", "full": "永久性地增加智力，敏捷度和力量。 |n|n|cffffcc00等级 1|r - 对所有属性增加3点。|n|cffffcc00等级 2|r - 增加额外的3点。|n|cffffcc00等级 3|r - 增加额外的3点。|n|cffffcc00等级 4|r - 增加额外的3点。"}
+{"id": 110, "cn": "汲取目标单位一定点数的生命值并将其给予黑暗游侠。", "ctx": "Researchubertip", "full": "汲取目标单位一定点数的生命值并将其给予黑暗游侠。|n持续"}
+{"id": 111, "cn": "深渊魔王发出恐怖的嚎叫，使周围敌人在恐惧中战栗，丢失当前的魔法效果，减少他们的伤害力。", "ctx": "Researchubertip", "full": "深渊魔王发出恐怖的嚎叫，使周围敌人在恐惧中战栗，丢失当前的魔法效果，减少他们的伤害力。|n持续"}
+{"id": 112, "cn": "火遁和风属性查克拉组合后所形成血继限界", "ctx": "Researchubertip,Ubertip", "full": "火遁和风属性查克拉组合后所形成血继限界|n点燃目标持续受到0.5*术的伤害(|cffff3333忍术伤害|r)"}
+{"id": 113, "cn": "灵压-抵消自身负面状态，增加{0}秒眩晕，增加{1}*术的生命回复。", "ctx": "Researchubertip,Ubertip"}
+{"id": 114, "cn": "灵魂燃烧在英雄身上持续的时间会减半。", "ctx": "Researchubertip", "full": "让火焰包围敌人，让其在一段时间之内持续受到伤害，并阻止其施放任何魔法和减少其50%的攻击力。 |n|n|cffffcc00等级 1|r - 100 点伤害， 持续14秒。|n|cffffcc00等级 2|r - 225 点伤害， 持续 16秒。|n|cffffcc00等级 3|r - 375 点伤害， 持续18秒。|n|n灵魂燃烧在英雄身上持续的时间会减半。\""}
+{"id": 115, "cn": "点燃目标持续受到{0}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Researchubertip,Ubertip", "full": "火遁和风属性查克拉组合后所形成血继限界|n点燃目标持续受到0.5*术的伤害(|cffff3333忍术伤害|r)"}
+{"id": 116, "cn": "点目标-制造一个持续{0}秒的触发式水牢困住触碰到的单位{1}秒", "ctx": "Researchubertip,Ubertip"}
+{"id": 117, "cn": "熟练地使用斩首大刀进行战斗。", "ctx": "Researchubertip,Ubertip", "full": "熟练地使用斩首大刀进行战斗。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff属性：|r技+15|n|cff00ffff效果：|r物理攻击增加10/20/30/40/50%的伤害，35/40/45/50/55%几率造成50/60/70/80/90%的溅射伤害"}
+{"id": 118, "cn": "爆发尾兽查克拉，在地面制造巨大的火山冲击。", "ctx": "Researchubertip,Ubertip", "full": "爆发尾兽查克拉，在地面制造巨大的火山冲击。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 混乱伤害|r|n|cff00ffff作用范围：|r1000|n|cff00ffff冷却时间：|r110|n|n|cff00ffff伤害：|r造成 5000+24*术 的伤害"}
+{"id": 119, "cn": "爆发尾兽的力量释放大量鳞粉，然后引爆鳞粉，产生大规模爆炸。", "ctx": "Researchubertip,Ubertip", "full": "\"爆发尾兽的力量释放大量鳞粉，然后引爆鳞粉，产生大规模爆炸。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r800|n|cff00ffff冷却时间：|r90|n|n|cff00ffff伤害：|r持续造成 500+4*术 的伤害,随机点爆炸对250范围造成 150+5*术 的伤害\""}
+{"id": 120, "cn": "物理攻击{0}%几率造成{1}/{2}/{3}/{4}/{5}*技的物理伤害", "ctx": "Researchubertip"}
+{"id": 121, "cn": "物理攻击产生剧毒", "ctx": "Researchubertip,Ubertip", "full": "物理攻击产生剧毒|n造成0.8*术的伤害(|cffff3333忍术伤害|r)"}
+{"id": 122, "cn": "物理攻击产生爆炸，对小范围造成{0}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Researchubertip,Ubertip", "full": "土遁和雷属性查克拉组合后所形成血继限界|n物理攻击产生爆炸，对小范围造成0.3*术的伤害(|cffff3333忍术伤害|r)"}
+{"id": 123, "cn": "牺牲左眼让中术者永久得停留在某一个时间段中，并且永久不断地上演该时间段所发生的事情。", "ctx": "Researchubertip,Ubertip"}
+{"id": 124, "cn": "用于压制尾兽，通灵出一定数量的红色鸟居，能够短时间内封印其查克拉。", "ctx": "Researchubertip,Ubertip"}
+{"id": 125, "cn": "用凯鲛发出一条鲨鱼对一直线敌人进行啃咬。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "用凯鲛发出一条鲨鱼对一直线敌人进行啃咬。|cffff3333|n|r|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 120*技能等级+2*术 的伤害"}
+{"id": 126, "cn": "用咒印点力量加强自身。", "ctx": "Researchubertip,Ubertip", "full": "用咒印点力量加强自身。|n|cff00ffff施法类型：|r自身|n|cff00ffff生命增加：|r8000|n|cff00ffff伤害增加：|r混乱+500|n|cff00ffff护甲增加：|r150|n|cff00ffff持续时间：|r50|n|cff00ffff冷却时间：|r70"}
+{"id": 127, "cn": "用尽全力将敌人击飞。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "用尽全力将敌人击飞。|cffff3333|n|r|n|cff00ffff施法类型：|r目标单体 |cffff3333物理伤害|r|n|cff00ffff施法距离：|r200|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 300*技能等级+2*技 的伤害"}
+{"id": 128, "cn": "用巨大的树木缠绕敌人全身后埋葬。", "ctx": "Researchubertip,Ubertip", "full": "用巨大的树木缠绕敌人全身后埋葬。|n|n|cff00ffff施法类型：|r单位范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r500|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r造成 5000+22*术+4*技 的伤害"}
+{"id": 129, "cn": "用巨大的水球包裹敌人。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "用巨大的水球包裹敌人。|cffff3333|n|r|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff特殊效果：|r目标所受伤害提升10%|n|cff00ffff施法距离：|r200|n|cff00ffff持续时间：|r5|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 2*术 的伤害"}
+{"id": 130, "cn": "用庞大的躯体压倒敌人。", "ctx": "Researchubertip,Ubertip", "full": "用庞大的躯体压倒敌人。|n|n|cff00ffff施法类型：|r目标范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r30|n|n|cff00ffff伤害：|r造成 4000+18*术 的伤害"}
+{"id": 131, "cn": "用式纸在背后形成一对翅膀,可提升移动速度。", "ctx": "Researchubertip,Ubertip", "full": "\"用式纸在背后形成一对翅膀,可提升移动速度。|n|n|cff00ffff附带技能：|r式纸时雨|cffccffff|n|r|cff00ffff生命加成：|r300*技能等级|n|cff00ffff攻击加成：|r80+30*技能等级|n|cff00ffff持续时间：|r20+2*技能等级|n|cff00ffff冷却时间：|r120-6*技能等级\""}
+{"id": 132, "cn": "用强力的斜劈斩制造巨大的火焰之刃攻击对手", "ctx": "Researchubertip,Ubertip", "full": "用强力的斜劈斩制造巨大的火焰之刃攻击对手|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r造成 150*技能等级+2*术 的伤害"}
+{"id": 133, "cn": "用忍犬灵敏的嗅觉追踪敌人并加以攻击。", "ctx": "Researchubertip,Ubertip", "full": "用忍犬灵敏的嗅觉追踪敌人并加以攻击。|n|n|cff00ffff施法类型：|r单体|cffff3333 物理伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却：|r10|n|n|cff00ffff伤害：|r造成 1.5*(术+技) 的伤害"}
+{"id": 134, "cn": "用手产生巨大的吸引力，将目标小范围内的敌人拉近对其发动攻击.", "ctx": "Researchubertip,Ubertip", "full": "用手产生巨大的吸引力，将目标小范围内的敌人拉近对其发动攻击.|n|n|cff00ffff施法类型：|r目标范围  敌人/友军 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r750|n|cff00ffff作用范围：|r150|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 术*技能等级 的伤害"}
+{"id": 135, "cn": "用拳头击打地面，发生大规模的爆炸。", "ctx": "Researchubertip,Ubertip", "full": "用拳头击打地面，发生大规模的爆炸。|n|n|cff00ffff施法类型：|r点方向 |cffff3333魔法伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却时间：|r28|n|n|cff00ffff伤害：|r造成 5000+16*术 的伤害"}
+{"id": 136, "cn": "用无数骨刺将目标固定，再以最强的骨枪将其粉碎。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "用无数骨刺将目标固定，再以最强的骨枪将其粉碎。|cffff3333|n|r|n|cff00ffff施法类型：|r单体 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r造成 23*术+4*技 的伤害"}
+{"id": 137, "cn": "用查克拉使犹如大瀑布的水量攻击敌人，杀伤力非常强大。", "ctx": "Researchubertip,Ubertip", "full": "用查克拉使犹如大瀑布的水量攻击敌人，杀伤力非常强大。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r29/30/31|n|n|cff00ffff伤害：|r造成 600*技能等级+11/14/18*术 的伤害"}
+{"id": 138, "cn": "用查克拉创造出一个黑球,并对周围所有的物体大范围的进行强行吸引.", "ctx": "Researchubertip,Ubertip", "full": "\"用查克拉创造出一个黑球,并对周围所有的物体大范围的进行强行吸引.|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r1000|n|cff00ffff持续时间：|r10|n|cff00ffff冷却时间：|r105|n|n|cff00ffff伤害：|r造成 12000+26*术 的伤害\""}
+{"id": 139, "cn": "用残影的姿态连续斩击目标。", "ctx": "Researchubertip,Ubertip", "full": "用残影的姿态连续斩击目标。|n|n|cff00ffff类型：|r单体范围|cffff3333 忍术伤害|r|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r13|n|n|cff00ffff伤害：|r每次斩击造成 2*技 的伤害"}
+{"id": 140, "cn": "用求道玉放射出能量波，具有非常大的威力。", "ctx": "Researchubertip,Ubertip", "full": "用求道玉放射出能量波，具有非常大的威力。|n|n|cff00ffff施法类型：|r点方向|cffff3333 生命移除|r|n|cff00ffff特殊效果：|r对自身使用形成一个大型护罩，能暂时抵挡100%伤害|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 1000+3*术 的伤害"}
+{"id": 141, "cn": "用沙子制造成金字塔形状，使其中的人行动受限，无法脱逃,再通过磁遁的压力把敌人瞬间掐得粉碎。", "ctx": "Researchubertip,Ubertip", "full": "\"用沙子制造成金字塔形状，使其中的人行动受限，无法脱逃,再通过磁遁的压力把敌人瞬间掐得粉碎。|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r850|n|cff00ffff施法距离：|r850|n|cff00ffff冷却时间：|r125|n|n|cff00ffff伤害：|r造成 4000+26*术 的伤害\""}
+{"id": 142, "cn": "用油和水所造的小孩外表的分身，速度快非常灵活且可自爆.", "ctx": "Researchubertip,Ubertip"}
+{"id": 143, "cn": "用空气中的水份凝结成一条龙，朝目标方向冲过去。", "ctx": "Researchubertip,Ubertip", "full": "用空气中的水份凝结成一条龙，朝目标方向冲过去。|n|n|cff00ffff施法类型：|r点方向|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 2000+5*术 的伤害"}
+{"id": 144, "cn": "用空气中的水份凝结成两条龙，朝目标方向冲过去。", "ctx": "Researchubertip,Ubertip", "full": "用空气中的水份凝结成两条龙，朝目标方向冲过去。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 130*技能等级+2*术+技 的伤害"}
+{"id": 145, "cn": "用苦无记录好单位后，可用此技能瞬间移动到目标单位。|cffffff00", "ctx": "Researchubertip,Ubertip", "full": "用苦无记录好单位后，可用此技能瞬间移动到目标单位。|cffffff00|n|r|cff80ffff对自身使用能移动到距离最近标记位置|r|n|cff00ffff施法类型：|r点范围|n|cff00ffff使用效果：|r移动到标记目标位置|n|cff00ffff作用范围：|r250"}
+{"id": 146, "cn": "用起爆粘土制造出的小型飞鸟，以飞快的速度到达目标附近引爆。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "用起爆粘土制造出的小型飞鸟，以飞快的速度到达目标附近引爆。|cffff3333|n|r|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r250|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 术*技能等级 的伤害"}
+{"id": 147, "cn": "用起爆黏土制造出巨型飞龙，对途径投掷起爆黏土，直至目标点发动自爆。", "ctx": "Researchubertip,Ubertip", "full": "用起爆黏土制造出巨型飞龙，对途径投掷起爆黏土，直至目标点发动自爆。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r50|n|n|cff00ffff伤害：|r造成 15*术 的伤害，起爆黏土伤害等于黏土蜘蛛伤害"}
+{"id": 148, "cn": "用起爆黏土制造出的巨大的人偶，人偶一旦爆炸黏土将进入生物体内，由内而外地渐渐破坏整个生物体。", "ctx": "Researchubertip,Ubertip"}
+{"id": 149, "cn": "用酒精浸透目标单位，减慢其移送速度，并使其有一定的概率不能击中其他单位。带有醉酒云雾的单位遭到火焰呼吸攻击的话，那么就会自动引燃身上的酒精从而持续受到火焰的伤害。", "ctx": "Researchubertip"}
+{"id": 150, "cn": "用镰刀向周围划一圈形成斩切效果攻击周围敌人.", "ctx": "Researchubertip,Ubertip", "full": "用镰刀向周围划一圈形成斩切效果攻击周围敌人.|n|n|cff00ffff施法类型：|r立即|cffff3333 物理伤害 |r|n|cff00ffff作用范围：|r300|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成每道斩切 35~50*技能等级+0.4*体 的伤害"}
+{"id": 151, "cn": "用长刀劈向地面，威力强大到可以轻松劈开好几座山.", "ctx": "Researchubertip,Ubertip", "full": "用长刀劈向地面，威力强大到可以轻松劈开好几座山.|n|n|cff00ffff类型：|r点方向 /真实伤害|n|cff00ffff距离：|r1500|n|cff00ffff冷却：|r160|n|n造成4000+27倍智力"}
+{"id": 152, "cn": "用黏土变成{0}只蜘蛛。", "ctx": "Researchubertip,Ubertip", "full": "用黏土变成10只蜘蛛。|n|n|cff00ffff施法类型：|r召唤 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r200|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 20*技能等级+(0.05+0.04*技能等级)*术 的伤害"}
+{"id": 153, "cn": "由身上释放豹形的黑色闪电，先集中攻击单一目标，再向四周扩散攻击，令对手痛苦难当、无法移动。", "ctx": "Researchubertip,Ubertip"}
+{"id": 154, "cn": "目标单体-制造一个水牢困住目标{0}秒", "ctx": "Researchubertip,Ubertip"}
+{"id": 155, "cn": "瞬身到目标后方使用螺旋丸攻击对方。", "ctx": "Researchubertip,Ubertip", "full": "瞬身到目标后方使用螺旋丸攻击对方。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r680|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 80*技能等级+术*技能等级 的伤害"}
+{"id": 156, "cn": "瞬身到目标身后凝结大量冰锥攻击目标。", "ctx": "Researchubertip,Ubertip"}
+{"id": 157, "cn": "瞬间凝结空气水分化作冰柱，将敌人困于冰内再发的攻击。", "ctx": "Researchubertip,Ubertip", "full": "瞬间凝结空气水分化作冰柱，将敌人困于冰内再发的攻击。|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r650|n|cff00ffff冷却时间：|r105|n|n|cff00ffff伤害：|r造成 8000+26*术 的伤害"}
+{"id": 158, "cn": "瞬间到达目标位置，并对敌人造成巨大伤害。", "ctx": "Researchubertip,Ubertip", "full": "瞬间到达目标位置，并对敌人造成巨大伤害。|n|n|cff00ffff施法类型：|r目标范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 2000+3*体 的伤害"}
+{"id": 159, "cn": "瞬间爆发三尾查克拉，以自身为中心向外延伸出冲击力极强的大浪。", "ctx": "Researchubertip,Ubertip", "full": "瞬间爆发三尾查克拉，以自身为中心向外延伸出冲击力极强的大浪。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r800|n|cff00ffff冷却时间：|r105|n|n|cff00ffff伤害：|r造成 3000+25*术 的伤害"}
+{"id": 160, "cn": "瞬间用查克拉制造一只超大的鲨鱼型水弹攻击敌人。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "瞬间用查克拉制造一只超大的鲨鱼型水弹攻击敌人。|cffff3333|n|r|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff特殊效果：|r击中敌人时吸取目标15%的查克拉转化为伤害|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r20|n|n|cff00ffff伤害：|r造成 4000+8*术 的伤害"}
+{"id": 161, "cn": "瞬间用查克拉制造五只鲨鱼型水弹，撕咬范围内敌人。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "瞬间用查克拉制造五只鲨鱼型水弹，撕咬范围内敌人。|cffff3333|n|r|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r500|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r26/28/30|n|n|cff00ffff伤害：|r造成 600*技能等级+10/14/18*术+3*技 的伤害"}
+{"id": 162, "cn": "瞬间移动到目标点，并在途径距离留下式纸。", "ctx": "Researchubertip,Ubertip"}
+{"id": 163, "cn": "碰触到愰金绳的人会吐出自己的言灵。", "ctx": "Researchubertip,Ubertip", "full": "碰触到愰金绳的人会吐出自己的言灵。|n|n|cff00ffff施法类型：|r单体 |cffff3333混乱伤害|n|r|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 2000+4*术 的伤害"}
+{"id": 164, "cn": "神圣之光能治愈友军单位或者对敌军的不死单位造成一定的伤害。", "ctx": "Researchubertip", "full": "神圣之光能治愈友军单位或者对敌军的不死单位造成一定的伤害。|n|n|cffffcc00等级 1|r - 恢复友军单位"}
+{"id": 165, "cn": "空气中充满浓雾，让人什么也看不见，以此达到隐蔽自己的作用。", "ctx": "Researchubertip,Ubertip"}
+{"id": 166, "cn": "第二颗陨石造成 {0}*术 的伤害，造成眩晕", "ctx": "Researchubertip,Ubertip", "full": "斑和须佐能乎同时结3个不同的印，召唤两颗遮天蔽日的陨石从天而降。|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r第一颗陨石造成 4000+10*术 的伤害，造成减速|n第二颗陨石造成 17*术 的伤害，造成眩晕"}
+{"id": 167, "cn": "纲手长年来将查克拉储存在额头上。而这大量的查克拉，能刺激各种蛋白质，急速加快细胞分裂的次数，从而让细胞重建，而且还能让所有的器官组织再生。", "ctx": "Researchubertip,Ubertip", "full": "纲手长年来将查克拉储存在额头上。而这大量的查克拉，能刺激各种蛋白质，急速加快细胞分裂的次数，从而让细胞重建，而且还能让所有的器官组织再生。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r增加100%的生命回复，增加18%的伤害输出|n|cff00ffff持续时间：|r13|n|cff00ffff冷却时间：|r60"}
+{"id": 168, "cn": "结界系忍术，造一个从地面冲天的长圆柱体结界。", "ctx": "Researchubertip,Ubertip"}
+{"id": 169, "cn": "给予一定的概率使得恶魔猎手躲避掉敌人的攻击。", "ctx": "Researchubertip", "full": "给予一定的概率使得恶魔猎手躲避掉敌人的攻击。|n|n|cffffcc00等级 1|r - "}
+{"id": 170, "cn": "给予一定的概率使得攻击力能大大增强。", "ctx": "Researchubertip", "full": "给予一定的概率使得攻击力能大大增强。|n|n|cffffcc00等级 1|r -"}
+{"id": 171, "cn": "给予一定的概率来躲避攻击和{0}%的概率来对敌人造成额外的伤害。", "ctx": "Researchubertip"}
+{"id": 172, "cn": "绝利用白绝侵入敌人的身体吸取生命能量。", "ctx": "Researchubertip,Ubertip"}
+{"id": 173, "cn": "绝利用自然的力量将周围的敌人捆绑住，持续吸取敌人的能量。", "ctx": "Researchubertip,Ubertip"}
+{"id": 174, "cn": "聚集查克拉于口中,然后喷出一个巨大火球!|cffff3333", "ctx": "Researchubertip,Ubertip"}
+{"id": 175, "cn": "聚集查克拉于口中,然后喷出一个超巨大火球!", "ctx": "Researchubertip,Ubertip", "full": "\"聚集查克拉于口中,然后喷出一个超巨大火球!|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r1300|n|cff00ffff冷却时间：|r15/16/17|n|n|cff00ffff伤害：|r造成 500*技能等级+6/8/10*术 的伤害\""}
+{"id": 176, "cn": "聚集超大量的查克拉在尾兽口中直接以能量炮形式发射出去", "ctx": "Researchubertip,Ubertip", "full": "聚集超大量的查克拉在尾兽口中直接以能量炮形式发射出去|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r造成 1500+5*术 的伤害"}
+{"id": 177, "cn": "背负着特殊的使命才让我如此强大。", "ctx": "Researchubertip,Ubertip"}
+{"id": 178, "cn": "能以每秒", "ctx": "Researchubertip"}
+{"id": 179, "cn": "能以每秒{0}%的速度来消耗有效范围内一切单位和建筑物的生命值。也能摧毁树木。", "ctx": "Researchubertip", "full": "能以每秒04%的速度来消耗有效范围内一切单位和建筑物的生命值。也能摧毁树木。|n持续35秒。\""}
+{"id": 180, "cn": "能加快周围友军单位的魔法值恢复速度。", "ctx": "Researchubertip,Ubertip"}
+{"id": 181, "cn": "能发出一道向前的能量波，对一条线上的敌方地面单位造成一定的伤害。", "ctx": "Researchubertip", "full": "能发出一道向前的能量波，对一条线上的敌方地面单位造成一定的伤害。|n|n|cffffcc00等级 1|r - 160000点的伤害。|n|cffffcc00等级 2|r - 220000点的伤害。|n|cffffcc00等级 3|r - 280000点的伤害。\""}
+{"id": 182, "cn": "能召唤出若干次冰片攻击，对目标区域内的单位造成一定的伤害。", "ctx": "Researchubertip", "full": "能召唤出若干次冰片攻击，对目标区域内的单位造成一定的伤害。|n|n|cffffcc00等级 1|r -"}
+{"id": 183, "cn": "能增加周围单位的移动速度和攻击速度。", "ctx": "Researchubertip", "full": "能增加周围单位的移动速度和攻击速度。|n|n|cffffcc00等级 1|r - 提高"}
+{"id": 184, "cn": "能够使用空间忍术瞬间移动到目标身后.", "ctx": "Researchubertip", "full": "\"能够使用空间忍术瞬间移动到目标身后.|n|n|cff00ffff类型：|r单体范围/友军|cff5eaeff魔法攻击 魔法伤害|r|n|cff00ffff被动：|r被攻击时有(10+技能等级)%的几率进入虚化,18%几率造成(0.2*技能等级)倍智力伤害|n|cff00ffff距离：|r700|n|cff00ffff冷却：|r7|n|n造成 80*技能等级+智力*技能等级 的伤害\""}
+{"id": 185, "cn": "能够吸食查克拉的大刀。", "ctx": "Researchubertip,Ubertip", "full": "能够吸食查克拉的大刀。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff被动：|r物理攻击吸收15/25/35/45/55%伤害恢复自身生命值，40%几率吸取100/200/300/400/500点查克拉|n|cff00ffff使用：|r增加10倍生命查克拉恢复速度，持续5秒。|n|cff00ffff冷却：|r15"}
+{"id": 186, "cn": "能对敌人进行一轮冰冻攻击，对其造成一定伤害并使其减速。", "ctx": "Researchubertip", "full": "能对敌人进行一轮冰冻攻击，对其造成一定伤害并使其减速。|n|n|cffffcc00等级 1|r -180000点常规伤害，80000点新星伤害。|n|cffffcc00等级 2|r -260000点常规伤害，120000点新星伤害。|n|cffffcc00等级 3|r -340000点常规伤害，160000点新星伤害。\""}
+{"id": 187, "cn": "能对空间造成扭曲。", "ctx": "Researchubertip,Ubertip", "full": "能对空间造成扭曲。|n|n|cff00ffff施法类型：|r单位范围/友军|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r能将友军带进空间。|n|cff00ffff施法距离：|r700|n|cff00ffff作用范围：|r200|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 技能等级*术 的伤害"}
+{"id": 188, "cn": "能提升白绝的能力。", "ctx": "Researchubertip"}
+{"id": 189, "cn": "能斩断并诅咒对手言灵的武器。", "ctx": "Researchubertip,Ubertip", "full": "能斩断并诅咒对手言灵的武器。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff使用效果：|r被斩断言灵会被记录下来|n|cff00ffff施法距离：|r近程|n|cff00ffff冷却时间：|r1|n|n|cff00ffff伤害：|r造成 800+1*术 的伤害"}
+{"id": 190, "cn": "能残忍地杀害敌人的单位或者猛烈地破坏敌人的建筑物。", "ctx": "Researchubertip"}
+{"id": 191, "cn": "能治疗友军的某个不死单位或者伤害敌人的某个单位。", "ctx": "Researchubertip", "full": "能治疗友军的某个不死单位或者伤害敌人的某个单位。|n|n|cffffcc00等级 1|r - 恢复200000点生命值。|n|cffffcc00等级 2|r - 恢复260000点生命值。|n|cffffcc00等级 3|r - 恢复320000点生命值。\""}
+{"id": 192, "cn": "能瞬间移动。|cffffff00", "ctx": "Researchubertip,Ubertip", "full": "能瞬间移动。|cffffff00|n|r|n|cff00ffff施法类型：|r点目标  |cffff3333忍术伤害|r|n|cff00ffff特殊效果：|r短时间内能够使用3次，每3秒恢复1次|n|cff00ffff施法距离：|r600|n|n|cff00ffff伤害：|r造成 200+1.5术 的伤害"}
+{"id": 193, "cn": "能立刻杀死某个生物或者摧毁某个建筑物。完全地摧毁它。", "ctx": "Researchubertip"}
+{"id": 194, "cn": "能通过钻地进行移动.", "ctx": "Researchubertip,Ubertip", "full": "能通过钻地进行移动.|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r35|n|n|cff00ffff伤害：|r造成 18*术+5*技 的伤害"}
+{"id": 195, "cn": "自来也用油，深作仙人用风遁，志麻仙人用火遁，三种术组合起来大量的释放出去，一瞬间就让战场充满数千度的滚油，能够大范围地将对手燃烧殆尽。", "ctx": "Researchubertip,Ubertip", "full": "自来也用油，深作仙人用风遁，志麻仙人用火遁，三种术组合起来大量的释放出去，一瞬间就让战场充满数千度的滚油，能够大范围地将对手燃烧殆尽。|n|n|cff00ffff施法类型：|r点方向|cffff3333 仙术伤害|r|n|cff00ffff施法距离：|r1200|n|cff00ffff冷却时间：|r65|n|n|cff00ffff伤害：|r造成 5000+22*术 的伤害"}
+{"id": 196, "cn": "自身-对自身{0}范围造成 {1}*技能等级*术+{2}*技 的伤害", "ctx": "Researchubertip,Ubertip", "full": "\"将查克拉集中于手掌，以一击贯穿敌人,还可将千鸟打入地下形成电流袭向敌人。|n|n|cff00ffff施法类型：|r单体/自身|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却：|r8|n|n|cff00ffff伤害：|r目标单体-造成 技能等级*术 的伤害|n自身-对自身350范围造成 0.7*技能等级*术+2*技 的伤害\""}
+{"id": 197, "cn": "获得六道仙人的仙人之躯,拥有超强的恢复能力和阴阳遁.", "ctx": "Researchubertip", "full": "\"获得六道仙人的仙人之躯,拥有超强的恢复能力和阴阳遁.|n|cffccffff|n|r|cff00ffff魔法伤害减少：|r(2*技能等级)% |n|cff00ffff生命回复：|r20*技能等级 |n|cff00ffff特殊效果：|r攻击目标18%几率造成(0.5+0.25*技能等级)倍力量\""}
+{"id": 198, "cn": "蒸气用来战斗，既可以强化刚力，也可以加强速度。", "ctx": "Researchubertip,Ubertip", "full": "蒸气用来战斗，既可以强化刚力，也可以加强速度。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r提升(12*技能等级)点护甲，提升(8*技能等级)%的攻击力，抵消(3+技能等级)%的伤害，增加(10+技能等级)%的技能伤害|n|cff00ffff持续时间：|r15|n|cff00ffff冷却时间：|r25"}
+{"id": 199, "cn": "蝎本体人傀儡状态下，利用火卷轴从掌心管道中喷出具有强大熔化力和温度的火焰。", "ctx": "Researchubertip,Ubertip", "full": "蝎本体人傀儡状态下，利用火卷轴从掌心管道中喷出具有强大熔化力和温度的火焰。|n|cff80ffff持续伤害：|r每秒500+力量/3|n|cff80ffff施法距离：|r650|n|cff80ffff冷却时间：|r13"}
+{"id": 200, "cn": "融入尾兽查克拉后形成的螺旋手里剑，破坏力巨大。", "ctx": "Researchubertip,Ubertip", "full": "融入尾兽查克拉后形成的螺旋手里剑，破坏力巨大。|n|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r500|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r31|n|n|cff00ffff伤害：|r造成 1800+19*术 的伤害"}
+{"id": 201, "cn": "螺旋丸的加强版，球体体积比螺旋丸还要大，威力也要比螺旋丸要强。", "ctx": "Researchubertip,Ubertip", "full": "螺旋丸的加强版，球体体积比螺旋丸还要大，威力也要比螺旋丸要强。|n|n|cff00ffff施法类型：|r单体范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r16|n|n|cff00ffff伤害：|r造成 750+3.6*术 的伤害"}
+{"id": 202, "cn": "螺旋丸的衍生技，用火遁术增强螺旋丸威力再攻击目标，伤害为当前力量值X技能等级+固定伤害。", "ctx": "Researchubertip"}
+{"id": 203, "cn": "角都利用自己身上血管延伸到敌人的身体里面并且把心脏给取出来以延长自己的寿命。", "ctx": "Researchubertip,Ubertip"}
+{"id": 204, "cn": "让恶魔从体内破壳而出.", "ctx": "Researchubertip,Ubertip", "full": "让恶魔从体内破壳而出.|n|cff00ffff施法类型：|r召唤|n|cff00ffff召唤属性：|r免伤+20%|n|cff00ffff持续时间：|r60"}
+{"id": 205, "cn": "让火焰包围敌人，让其在一段时间之内持续受到伤害，并阻止其施放任何魔法和减少其", "ctx": "Researchubertip"}
+{"id": 206, "cn": "让火焰包围敌人，让其在一段时间之内持续受到伤害，并阻止其施放任何魔法和减少其{0}%的攻击力。", "ctx": "Researchubertip", "full": "让火焰包围敌人，让其在一段时间之内持续受到伤害，并阻止其施放任何魔法和减少其50%的攻击力。 |n|n|cffffcc00等级 1|r - 100 点伤害， 持续14秒。|n|cffffcc00等级 2|r - 225 点伤害， 持续 16秒。|n|cffffcc00等级 3|r - 375 点伤害， 持续18秒。|n|n灵魂燃烧在英雄身上持续的时间会减半。\""}
+{"id": 207, "cn": "让目标单位在{0}秒内变成一只随机的小动物, 废除其特殊技能的使用。", "ctx": "Researchubertip", "full": "\"让目标单位在15秒内变成一只随机的小动物, 废除其特殊技能的使用。|n|n|cffffcc00等级 1|r - 持续15秒。|n|cffffcc00等级 2|r - 持续30秒。|n|cffffcc00等级 3|r - 持续45秒。\"\""}
+{"id": 208, "cn": "让自己的细胞变成像是藤壶一样，放出压缩过后的许多查克拉炮弹.", "ctx": "Researchubertip,Ubertip", "full": "让自己的细胞变成像是藤壶一样，放出压缩过后的许多查克拉炮弹.|n|n|cff00ffff施法类型：|r单体 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r110|n|n|cff00ffff伤害：|r造成 9999+30*体 的伤害"}
+{"id": 209, "cn": "让身体长出数十根骨头，并且用骨头贯穿敌人。", "ctx": "Researchubertip,Ubertip", "full": "让身体长出数十根骨头，并且用骨头贯穿敌人。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r25|n|n|cff00ffff伤害：|r造成 3000+12*术  的伤害"}
+{"id": 210, "cn": "让身体长出数十根骨头，近距离肉博时在具有承受冲击力的高防御的同时还能够打击对手。", "ctx": "Researchubertip,Ubertip", "full": "让身体长出数十根骨头，近距离肉博时在具有承受冲击力的高防御的同时还能够打击对手。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff自身效果：|r暂时提升300点护甲|n|cff00ffff作用范围：|r300|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 技能等级*术+技 的伤害"}
+{"id": 211, "cn": "让阴封印中存储的大量的查克拉可以提升体术和怪力的力量。", "ctx": "Researchubertip"}
+{"id": 212, "cn": "说到做到，这就是我的忍道！", "ctx": "Researchubertip,Ubertip", "full": "说到做到，这就是我的忍道！|n|cffff3333一次性使用，无法逆转|n替换为新状态|r"}
+{"id": 213, "cn": "赌上生命守护木叶！", "ctx": "Researchubertip,Ubertip"}
+{"id": 214, "cn": "身体由傀儡构成，能减少一定伤害，通过查克拉流动能修复自身。", "ctx": "Researchubertip,Ubertip", "full": "身体由傀儡构成，能减少一定伤害，通过查克拉流动能修复自身。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff效果：|r减少受到的10/15/20/30/35%的物理伤害，增加15/30/45/60/75点生命回复，生命值低于10/15/20/25/30%时以0.3/0.6/0.9/1.2/1.5%的速度恢复生命值"}
+{"id": 215, "cn": "转换为邪神模式..", "ctx": "Researchubertip,Ubertip"}
+{"id": 216, "cn": "辉夜的轮回写轮眼可以释放“无限月读”，并拥有独特的瞳术——“天之御中”。", "ctx": "Researchubertip,Ubertip", "full": "辉夜的轮回写轮眼可以释放“无限月读”，并拥有独特的瞳术——“天之御中”。|n|n|cff00ffff施法类型：|r点目标|n|cff00ffff特殊效果：|r立即刷新空间裂缝|n|cff00ffff施法距离：|r全图|n|cff00ffff冷却时间：|r12|n"}
+{"id": 217, "cn": "迅速冲刺发动拔刀术的一斩。", "ctx": "Researchubertip,Ubertip", "full": "迅速冲刺发动拔刀术的一斩。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r22/23/24|n|n|cff00ffff伤害：|r造成 600*技能等级+10/13/16*技 的伤害"}
+{"id": 218, "cn": "迅速向突刺，并造成一次伤害!", "ctx": "Researchubertip,Ubertip", "full": "迅速向突刺，并造成一次伤害!|n|n|cff00ffff施法类型：|r点方向|cffff3333 物理伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 120*技能等级+2.5*技 的伤害"}
+{"id": 219, "cn": "迅速在手心聚集大量的仙术查克拉，形成一个比螺旋丸大几十倍的超大玉螺旋丸攻击敌人，威力极其强大。", "ctx": "Researchubertip,Ubertip", "full": "迅速在手心聚集大量的仙术查克拉，形成一个比螺旋丸大几十倍的超大玉螺旋丸攻击敌人，威力极其强大。|n|n|cff00ffff施法类型：|r点范围|cffff3333 仙术伤害|r|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r30|n|n|cff00ffff伤害：|r造成 3000+20*术 的伤害"}
+{"id": 220, "cn": "迅速造成出大量木柱，形成一个巨大木头牢房。", "ctx": "Researchubertip,Ubertip", "full": "迅速造成出大量木柱，形成一个巨大木头牢房。|n|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r750|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r造成 700*技能等级+10/14/18*术+4*技 的伤害"}
+{"id": 221, "cn": "迅速释放致命的毒气.", "ctx": "Researchubertip,Ubertip", "full": "迅速释放致命的毒气.|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|n|r|cff00ffff特殊效果：|r减少敌人80%的移动速度|n|cff00ffff作用范围：|r330|n|cff00ffff持续时间：|r8|n|cff00ffff冷却时间：|r22|n|n|cff00ffff伤害：|r持续造成 300+2*术 的伤害"}
+{"id": 222, "cn": "迅速长出一条巨木柱，能击晕直线上的敌人。", "ctx": "Researchubertip,Ubertip", "full": "迅速长出一条巨木柱，能击晕直线上的敌人。|n|n|cff00ffff施法类型：|r目标方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 技能等级*术+2*技 的伤害"}
+{"id": 223, "cn": "迅速集结大量金沙进行防御，防御结束金沙会散开攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "迅速集结大量金沙进行防御，防御结束金沙会散开攻击敌人。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r在2秒内不会受到伤害|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 100*技能等级+3*术 的伤害"}
+{"id": 224, "cn": "这位伟大的艺术家最后的艺术!", "ctx": "Researchubertip,Ubertip", "full": "这位伟大的艺术家最后的艺术!|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r1200|n|cff00ffff冷却时间：|r150|n|n|cff00ffff伤害：|r造成 13000+30*术 的伤害"}
+{"id": 225, "cn": "这次一定...会保护他们，会保护世界！", "ctx": "Researchubertip,Ubertip"}
+{"id": 226, "cn": "进入尾兽化，并制造出一定范围的岩浆海。", "ctx": "Researchubertip,Ubertip"}
+{"id": 227, "cn": "进入疯狂状态。", "ctx": "Researchubertip,Ubertip", "full": "\"进入疯狂状态。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r增加60%的攻击力,450点生命恢复速度和80%的忍术抗性|n|cff00ffff特殊效果：|r物理攻击额外造成伤害的50%的伤害(|cffff3333混乱伤害|r)|n|cff00ffff持续时间：|r8|n|cff00ffff冷却时间：|r30\""}
+{"id": 228, "cn": "进入防守姿势，在对手不备时发动进攻。", "ctx": "Researchubertip,Ubertip"}
+{"id": 229, "cn": "进行卍解，进一步解开斩魂刀的力量。", "ctx": "Researchubertip,Ubertip"}
+{"id": 230, "cn": "连续使用水铁炮的同时将多余的查克拉积蓄到袖口内,积累一定数量后发出更强的水遁.水铁炮之术", "ctx": "Researchubertip,Ubertip"}
+{"id": 231, "cn": "连续投射多道金沙.", "ctx": "Researchubertip,Ubertip", "full": "连续投射多道金沙.|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r6|n|n|cff00ffff伤害：|r造成 150*技能等级+3*术 的伤害"}
+{"id": 232, "cn": "通灵出三到坚硬的罗生门.", "ctx": "Researchubertip,Ubertip", "full": "通灵出三到坚硬的罗生门.|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff特殊效果：|r罗生门会吸收400范围内友军受到的55%伤害|n|cff00ffff冷却时间：|r35|n|n|cff00ffff伤害：|r每道门造成 500*技能等级+4/5/6*术+技 的伤害"}
+{"id": 233, "cn": "通灵出传说中的食梦兽梦貘，能够张大嘴巴利用风遁将前方物体吹过来并吞噬。", "ctx": "Researchubertip,Ubertip", "full": "通灵出传说中的食梦兽梦貘，能够张大嘴巴利用风遁将前方物体吹过来并吞噬。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff持续时间：|r4|n|cff00ffff冷却时间：|r34/36/38|n|n|cff00ffff伤害：|r持续造成 200*技能等级+3/4/5*术 的伤害"}
+{"id": 234, "cn": "通灵出分裂犬。", "ctx": "Researchubertip,Ubertip", "full": "通灵出分裂犬。|n|n|cff00ffff施法类型：|r立即|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r分裂犬在死亡时分裂。|n|cff00ffff冷却时间：|r24/26/28|n|n|cff00ffff伤害：|r每次攻击造成 300*技能等级+0.5/0.7/0.9*术 的伤害"}
+{"id": 235, "cn": "通灵出外道魔像，发动剧烈的雷电。", "ctx": "Researchubertip,Ubertip", "full": "通灵出外道魔像，发动剧烈的雷电。|n|n|cff00ffff施法类型：|r点范围|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r45|n|n|cff00ffff伤害：|r造成 2000+18*术 的伤害"}
+{"id": 236, "cn": "通灵出山椒鱼，具有剧毒和钻地的能力。", "ctx": "Researchubertip,Ubertip", "full": "通灵出山椒鱼，具有剧毒和钻地的能力。|n|n|cff00ffff施法类型：|r召唤|n|cff00ffff持续时间：|r45|n|cff00ffff冷却时间：|r80"}
+{"id": 237, "cn": "通灵出蛞蝓，具有分裂的能力和医疗能力。", "ctx": "Researchubertip,Ubertip", "full": "通灵出蛞蝓，具有分裂的能力和医疗能力。|n|n|cff00ffff施法类型：|r召唤|n|cff00ffff持续时间：|r45|n|cff00ffff冷却时间：|r80"}
+{"id": 238, "cn": "通灵出蛤蟆，具有强劲的战斗能力。", "ctx": "Researchubertip,Ubertip", "full": "通灵出蛤蟆，具有强劲的战斗能力。|n|n|cff00ffff施法类型：|r召唤|n|cff00ffff持续时间：|r45|n|cff00ffff冷却时间：|r80"}
+{"id": 239, "cn": "通过体内的剧毒山椒鱼毒囊，获得仅靠呼吸就能释放毒气麻痹对方的能力。", "ctx": "Researchubertip,Ubertip"}
+{"id": 240, "cn": "通过极强的雷电之矛将剧烈的雷电打入目标体内，不稳定的电流会发生爆炸，将目标从内到外破环。", "ctx": "Researchubertip,Ubertip"}
+{"id": 241, "cn": "通过注入咒印而获得更加强大的力量。", "ctx": "Researchubertip,Ubertip", "full": "通过注入咒印而获得更加强大的力量。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff属性：|r体+50|n|cff00ffff效果：|r增加8/12/16%的伤害输出"}
+{"id": 242, "cn": "通过触碰敌人把对手全身的水份蒸发。", "ctx": "Researchubertip,Ubertip", "full": "通过触碰敌人把对手全身的水份蒸发。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|n|r|cff00ffff施法距离：|r150|n|cff00ffff冷却时间：|r15|n|n|cff00ffff伤害：|r造成 4000+7*术 的伤害"}
+{"id": 243, "cn": "造成 {0}*技能等级+智力*技能等级 的伤害", "ctx": "Researchubertip", "full": "\"能够使用空间忍术瞬间移动到目标身后.|n|n|cff00ffff类型：|r单体范围/友军|cff5eaeff魔法攻击 魔法伤害|r|n|cff00ffff被动：|r被攻击时有(10+技能等级)%的几率进入虚化,18%几率造成(0.2*技能等级)倍智力伤害|n|cff00ffff距离：|r700|n|cff00ffff冷却：|r7|n|n造成 80*技能等级+智力*技能等级 的伤害\""}
+{"id": 244, "cn": "造成{0}*技能等级+{1}倍智力*技能等级的伤害", "ctx": "Researchubertip", "full": "抽取目标的灵魂，从灵魂处获取目标能量。|n|n|cff00ffff类型：|r单体 /魔法伤害|n|cff00ffff距离：|r400|n|cff00ffff冷却：|r18|n|n造成250*技能等级+1.1倍智力*技能等级的伤害"}
+{"id": 245, "cn": "造成{0}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Researchubertip,Ubertip", "full": "物理攻击产生剧毒|n造成0.8*术的伤害(|cffff3333忍术伤害|r)"}
+{"id": 246, "cn": "造成{0}+{1}倍智力", "ctx": "Researchubertip", "full": "用长刀劈向地面，威力强大到可以轻松劈开好几座山.|n|n|cff00ffff类型：|r点方向 /真实伤害|n|cff00ffff距离：|r1500|n|cff00ffff冷却：|r160|n|n造成4000+27倍智力"}
+{"id": 247, "cn": "邪神赐予的伟大力量...", "ctx": "Researchubertip,Ubertip", "full": "\"邪神赐予的伟大力量...|n|cffff0000[30%致命一击,伤害倍数20.闪避50%]|n[增加80%最大生命值]|n[取血范围大大增加200]|n[使用咒术.死司凭血不会对自己造成伤害并增加30%的伤害]|r\""}
+{"id": 248, "cn": "配合山椒鱼吐出大量毒雾。", "ctx": "Researchubertip,Ubertip", "full": "配合山椒鱼吐出大量毒雾。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 混乱伤害|r|n|cff00ffff作用范围：|r1500|n|cff00ffff冷却时间：|r118|n|n|cff00ffff伤害：|r造成 3000+23*术 的伤害"}
+{"id": 249, "cn": "配合阴遁让蜃制造海市蜃楼.", "ctx": "Researchubertip,Ubertip"}
+{"id": 250, "cn": "配合雷电将黑炎投射出去，黑炎会不断灼烧触碰到的敌人。", "ctx": "Researchubertip,Ubertip", "full": "配合雷电将黑炎投射出去，黑炎会不断灼烧触碰到的敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 1500+2*术 的伤害，持续造成 150+0.1*术 的伤害"}
+{"id": 251, "cn": "配合风遁扔出数枚起爆符！", "ctx": "Researchubertip,Ubertip", "full": "配合风遁扔出数枚起爆符！|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r850|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 130*技能等级+2*术 的伤害"}
+{"id": 252, "cn": "配合飞雷神之术发动的瞬间斩杀!", "ctx": "Researchubertip,Ubertip", "full": "配合飞雷神之术发动的瞬间斩杀!|n|n|cff00ffff施法类型：|r单体|cffff3333 混乱伤害|r|n|cff00ffff特殊效果：|r30%几率造成2倍伤害，15%几率造成4倍伤害|n|cff00ffff施法距离：|r650|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 120*技能等级+1.2*(技+术) 的伤害"}
+{"id": 253, "cn": "释放一道引力，将前方敌人向其吸引，再以求道玉将其破坏。", "ctx": "Researchubertip,Ubertip", "full": "释放一道引力，将前方敌人向其吸引，再以求道玉将其破坏。|n|n|cff00ffff施法类型：|r点方向|cffff3333 生命移除|r|n|cff00ffff特殊效果：|r对自身使用形成一个大型护罩，能暂时抵挡100%伤害|n|cff00ffff施法距离：|r300|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 1000+3*术 的伤害"}
+{"id": 254, "cn": "释放一道强烈的气压炮，对敌人造成极大伤害！", "ctx": "Researchubertip,Ubertip", "full": "释放一道强烈的气压炮，对敌人造成极大伤害！|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 2500+8*体 的伤害"}
+{"id": 255, "cn": "释放一道漆黑的气压刃，对一线上的敌人造成伤害。", "ctx": "Researchubertip,Ubertip", "full": "释放一道漆黑的气压刃，对一线上的敌人造成伤害。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r1100|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 200*技能等级+2*体 的伤害"}
+{"id": 256, "cn": "释放一道漩涡状水刃。", "ctx": "Researchubertip,Ubertip", "full": "释放一道漩涡状水刃。|n|n|cff00ffff施法类型：|r单体范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r650|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 80*技能等级+技能等级*术 的伤害"}
+{"id": 257, "cn": "释放一阵强烈的灵压压制对手，同时使用虚的超快速再生恢复身体。", "ctx": "Researchubertip,Ubertip", "full": "释放一阵强烈的灵压压制对手，同时使用虚的超快速再生恢复身体。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff特殊效果：|r恢复自身2*术的生命值，对300范围造成2秒眩晕|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 100*技能等级+3*体 的伤害"}
+{"id": 258, "cn": "释放二尾的力量，提升自身速度。", "ctx": "Researchubertip,Ubertip", "full": "释放二尾的力量，提升自身速度。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff状态技能：|r错爪瞬袭|n|cff00ffff使用效果：|r提升(5+5*技能等级)%的攻击移动速度|n|cff00ffff持续时间：|r5+技能等级|n|cff00ffff冷却时间：|r25"}
+{"id": 259, "cn": "释放出{0}枚勾玉守护自身，勾引会不断切割周围.", "ctx": "Researchubertip,Ubertip"}
+{"id": 260, "cn": "释放出两道豹形的黑色闪电，再以岚遁加以操纵，迅速移动到目标点发动夹击。", "ctx": "Researchubertip,Ubertip", "full": "释放出两道豹形的黑色闪电，再以岚遁加以操纵，迅速移动到目标点发动夹击。|n|n|cff00ffff施法类型：|r单位范围|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff作用范围：|r550|n|cff00ffff冷却时间：|r95|n|n|cff00ffff伤害：|r造成 8000+24*术+5*技 的伤害"}
+{"id": 261, "cn": "释放出大片金沙填埋敌人，使用磁遁让沙子密度达到极致，被金沙覆盖地区里的所有生物会被掐个粉碎。", "ctx": "Researchubertip,Ubertip", "full": "释放出大片金沙填埋敌人，使用磁遁让沙子密度达到极致，被金沙覆盖地区里的所有生物会被掐个粉碎。|n|n|cff00ffff施法类型：|r点方向|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r650|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r95|n|n|cff00ffff伤害：|r造成 4000+23*术+3*技 的伤害"}
+{"id": 262, "cn": "释放出大量起爆纸张，把敌人淹没在纸张的海洋中。", "ctx": "Researchubertip,Ubertip", "full": "释放出大量起爆纸张，把敌人淹没在纸张的海洋中。|n|n|cff00ffff施法类型：|r点范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r700|n|cff00ffff冷却时间：|r120|n|n|cff00ffff公式：|r造成 5000+25*术+4*技 的伤害"}
+{"id": 263, "cn": "释放出带有鲨鱼的巨大水球!", "ctx": "Researchubertip,Ubertip", "full": "释放出带有鲨鱼的巨大水球!|n|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r350|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 2500+6*术 的伤害"}
+{"id": 264, "cn": "释放大量式纸，用于保护自身和发动突袭。", "ctx": "Researchubertip,Ubertip", "full": "释放大量式纸，用于保护自身和发动突袭。|n|n|cff00ffff施法类型：|r立即 |cffff3333忍术伤害|r|n|cff00ffff使用效果：|r暂时处于无敌状态，纸中穿梭不会进入冷却|n|cff00ffff作用范围：|r500|n|cff00ffff持续时间：|r5|n|cff00ffff冷却时间：|r35|n|n|cff00ffff伤害：|r造成 1200+6*术 的伤害"}
+{"id": 265, "cn": "释放大量水，并从水中长出坚硬珊瑚攻击敌人。", "ctx": "Researchubertip,Ubertip", "full": "释放大量水，并从水中长出坚硬珊瑚攻击敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r造成 160*技能等级+2*术 的伤害"}
+{"id": 266, "cn": "释放木龙破坏四周。", "ctx": "Researchubertip,Ubertip", "full": "释放木龙破坏四周。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333物理伤害|r|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r16|n|n|cff00ffff伤害：|r造成 800+2*(技+术) 的伤害"}
+{"id": 267, "cn": "重击地面，对周围的地面单位造成一定的伤害。", "ctx": "Researchubertip", "full": "重击地面，对周围的地面单位造成一定的伤害。|n|n|cffffcc00等级 1|r - 25点伤害，3秒眩晕效果。|n|cffffcc00等级 2|r - 50点伤害，4秒眩晕效果。|n|cffffcc00等级 3|r - 75点伤害，5秒眩晕效果。\""}
+{"id": 268, "cn": "重击地面，造成大范围伤害.", "ctx": "Researchubertip,Ubertip", "full": "重击地面，造成大范围伤害.|n|n|cff00ffff施法类型：|r自身范围|cffff3333 物理伤害|r|n|cff00ffff特殊效果：|r眩晕200范围内敌人，并造成额外2*体伤害|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 100*技能等级+2*体 的伤害"}
+{"id": 269, "cn": "重踏地面，发出蒸汽冲击敌人。", "ctx": "Researchubertip,Ubertip", "full": "重踏地面，发出蒸汽冲击敌人。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r350|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 120*技能等级+2*体 的伤害"}
+{"id": 270, "cn": "雪之一族特有的血继限界。", "ctx": "Researchubertip,Ubertip", "full": "雪之一族特有的血继限界。|n|cff80ffff随人物等级提升而提升|r|n|cff00ffff属性：|r术+25/50/100/150/200 技能伤害+4/7/10/13/16%|n|cff00ffff效果：|r物理攻击有20%几率攻击3个目标"}
+{"id": 271, "cn": "雷刀的电力劈向天空，然后从天空上会劈出自然产生的雷电。", "ctx": "Researchubertip,Ubertip", "full": "雷刀的电力劈向天空，然后从天空上会劈出自然产生的雷电。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 忍术伤害|r|n|cff00ffff作用范围：|r450|n|cff00ffff冷却时间：|r28/30/32|n|n|cff00ffff伤害：|r造成 700*技能等级+13/16/19*术 的伤害"}

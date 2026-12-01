@@ -1,0 +1,289 @@
+{"id": 0, "en": "Increases the Hero's HP by {0}.", "vi": "Tăng {0} Máu cho anh hùng."}
+{"id": 1, "en": "Versatile warship, good at attacking air units.", "vi": "Chiến hạm đa năng, giỏi tấn công đơn vị bay."}
+{"id": 2, "en": "Versatile attack ship. Good at attacking air units.", "vi": "Tàu tấn công đa năng. Giỏi tấn công đơn vị bay."}
+{"id": 3, "en": "Versatile infantry. Can learn Defend.", "vi": "Bộ binh đa năng. Có thể học Phòng thủ."}
+{"id": 4, "en": "Versatile spellcaster. Can cast Slow, Shockwave and Polymorph.", "vi": "Đơn vị phép đa năng. Có thể dùng Làm chậm, Sóng chấn động và Biến hình."}
+{"id": 5, "en": "Large unit, can learn Pulverize.", "vi": "Đơn vị lớn, có thể học Nghiền nát."}
+{"id": 6, "en": "Large sea vessel, can carry units.", "vi": "Tàu biển lớn, có thể chở đơn vị."}
+{"id": 7, "en": "Large melee unit, good at absorbing enemy attacks. Has Taunt and War Club. Can also learn Hardened Skin and Resistant Skin.", "vi": "Đơn vị cận chiến lớn, giỏi chịu đòn. Có Khiêu khích và Nhổ cây. Có thể học Da cứng và Da kháng phép."}
+{"id": 8, "en": "Ame no Murakumo  [Orochimaru]({0})", "vi": "Ame no Murakumo  [Orochimaru]({0})"}
+{"id": 9, "en": "Ame no Murakumo Sword   [Orochimaru]({0})", "vi": "Kiếm Ame no Murakumo   [Orochimaru]({0})"}
+{"id": 10, "en": "Amahara Mirror [Kuro]({0})", "vi": "Gương Thiên Nguyên [Kuro]({0})"}
+{"id": 11, "en": "Tachi           [Buy Finished Items]({0})", "vi": "Thái Đao           [Mua đồ hoàn chỉnh]({0})"}
+{"id": 12, "en": "Reward: All Stats +{0}~{1}", "vi": "Thưởng: Toàn thuộc tính +{0}~{1}"}
+{"id": 13, "en": "Her poison attack slows enemies and drains their HP over time. She also has Abolish Magic and Spell Immunity.", "vi": "Đòn độc làm chậm kẻ địch và rút dần máu. Còn có Xua phép và Miễn nhiễm phép."}
+{"id": 14, "en": "If you have {0}+ Fire Stones, I can make you a ring for free~ (even if you give me {1} Fire Stones to fuse, it only makes one ring)", "vi": "Nếu có từ {0} Hỏa Thạch trở lên, ta sẽ làm nhẫn cho các ngươi, miễn phí~ (dù đưa {1} Hỏa Thạch để dung hợp cũng chỉ ra một nhẫn)"}
+{"id": 15, "en": "Powerful flying unit: a Dwarven hammer-wielder riding a Gryphon. Can learn Storm Hammers.", "vi": "Đơn vị bay mạnh, chiến binh búa Người lùn cưỡi Sư thứu. Có thể học Chiến Chùy Bão."}
+{"id": 16, "en": "Soul Guard Orb    [Potion Shop]({0})", "vi": "Ngọc Thủ Hồn    [Tiệm thuốc]({0})"}
+{"id": 17, "en": "Use the skill -Six Paths Ten-Tails Coffin Seal- on the Ten-Tails to become the Ten-Tails Jinchuriki", "vi": "Dùng kỹ năng -Lục Đạo Thập Vĩ Cữu Ấn- lên Thập Vĩ để thành Jinchuriki Thập Vĩ"}
+{"id": 18, "en": "Seal (Active): |rTarget cannot use ninjutsu, attack and attack speed reduced by {0}%, damage taken increased by {1}%. Lasts {2}s, cooldown {3}s.", "vi": "Phong ấn (Chủ động): |rMục tiêu không thể dùng nhẫn thuật, giảm {0}% sát thương và tốc độ đánh, nhận thêm {1}% sát thương. Kéo dài {2}s, hồi chiêu {3}s."}
+{"id": 19, "en": "Fires energy bolts, effective against air units. Immune to magic.", "vi": "Bắn tên năng lượng, giỏi chống đơn vị bay. Miễn nhiễm phép."}
+{"id": 20, "en": "Fires deadly energy bolts, dealing massive damage. Immune to magic.", "vi": "Bắn tên năng lượng chết chóc, gây sát thương diện rộng. Miễn nhiễm phép."}
+{"id": 21, "en": "Small flying unit, good at harming enemy casters. Has Phase Shift, Mana Flare and Spell Immunity.", "vi": "Đơn vị bay nhỏ, giỏi hạ đơn vị phép địch. Có Di chuyển biến tướng, Lửa ma lực và Miễn nhiễm phép."}
+{"id": 22, "en": "Once Tailed Beast Capture is complete, the Statue turns into the Ten-Tails", "vi": "Hoàn thành Bắt Vĩ thú, Ma Tượng sẽ hóa thành Thập Vĩ"}
+{"id": 23, "en": "Huge flying unit that must devour magic to sustain its own mana. Excels at harming casters and clustered enemies. Has Spell Immunity, Devour Magic, Absorb Mana and Orb of Annihilation.", "vi": "Đơn vị bay khổng lồ, phải nuốt phép để duy trì ma lực. Rất giỏi hạ đơn vị phép và quân địch tập trung. Có Miễn nhiễm phép, Nuốt phép, Hút ma lực và Cầu hủy diệt."}
+{"id": 24, "en": "Bring me {0}+ Fresh Crab Meat? Don't worry, I'll trade you loot for it, you won't lose out", "vi": "Kiếm giúp ta từ {0} Thịt Cua Tươi trở lên nhé? Yên tâm, ta sẽ đổi bảo vật, không thiệt đâu"}
+{"id": 25, "en": "Find me some Crab Meat, I'll trade you experience!", "vi": "Tìm giúp ta ít Thịt Cua, ta sẽ đổi kinh nghiệm cho!"}
+{"id": 26, "en": "Find me some Crab Meat, I'll trade you gold!", "vi": "Tìm giúp ta ít Thịt Cua, ta sẽ đổi vàng cho!"}
+{"id": 27, "en": "Also includes upgrades for Flare, Fragmentation Shards, Barrage, Flying Machine Bombs and Flak Cannons.", "vi": "Còn gồm nâng cấp Pháo sáng, Đạn mảnh, Tấn công dồn dập, Bom máy bay và Pháo cao xạ."}
+{"id": 28, "en": "Builds a shop that sells items. Items available depend on your Town Hall upgrade (Town Hall, Main City or Castle) and the buildings you own.", "vi": "Xây cửa hàng bán vật phẩm. Mặt hàng tùy cấp Tòa thị chính (Tòa thị chính, Thành chính, Lâu đài) và công trình bạn có."}
+{"id": 29, "en": "Builds a shop that sells items. Items depend on your Tree of Life upgrade (Tree of Life, Tree of Ages, Tree of Eternity) and the buildings you own.", "vi": "Xây cửa hàng bán vật phẩm. Mặt hàng tùy cấp Cây Sự Sống (Cây Sự Sống, Cây Cổ Thụ, Cây Vĩnh Hằng) và công trình bạn có."}
+{"id": 30, "en": "Builds a shop that sells items. Items depend on your Necropolis upgrade (Necropolis, Halls of the Dead, Black Citadel) and the buildings you own.", "vi": "Xây cửa hàng bán vật phẩm. Mặt hàng tùy cấp Nghĩa Địa (Nghĩa Địa, Sảnh Tử Thần, Thành Đen) và công trình bạn có."}
+{"id": 31, "en": "Archers riding Hippogryphs become Hippogryph Riders.", "vi": "Cung thủ cưỡi Ưng mã sẽ thành Kỵ sĩ Ưng mã."}
+{"id": 32, "en": "Powerful ground unit, can learn Animal War Training.", "vi": "Đơn vị mặt đất mạnh, có thể học Huấn luyện thú chiến."}
+{"id": 33, "en": "Powerful siege ship, good at attacking ground buildings and enemy ships.", "vi": "Chiến hạm công thành mạnh, giỏi tấn công công trình và tàu địch."}
+{"id": 34, "en": "Powerful siege ship, good at attacking ground buildings and enemy ships.", "vi": "Chiến hạm công thành mạnh, giỏi tấn công công trình và tàu địch."}
+{"id": 35, "en": "Powerful ship, effective against ground buildings.", "vi": "Chiến hạm mạnh, hiệu quả khi tấn công công trình."}
+{"id": 36, "en": "Ninja Sword.Tech Soul [Equipment Soul Infusion]({0})", "vi": "Kiếm Ninja.Hồn Kỹ [Truyền hồn trang bị]({0})"}
+{"id": 37, "en": "Ninja Sword.Jutsu Soul [Equipment Soul Infusion]({0})", "vi": "Kiếm Ninja.Hồn Thuật [Truyền hồn trang bị]({0})"}
+{"id": 38, "en": "Ninja Garb.Jutsu Soul [Equipment Soul Infusion]({0})", "vi": "Áo Ninja.Hồn Thuật [Truyền hồn trang bị]({0})"}
+{"id": 39, "en": "Fast flying machine, excellent for scouting and countering air units. Can get Flying Machine Bombs and Flak Cannons upgrades.", "vi": "Máy bay nhanh, giỏi trinh sát và chống đơn vị bay. Có nâng cấp Bom máy bay và Pháo cao xạ."}
+{"id": 40, "en": "Total: {0}|r", "vi": "Tổng giá: {0}|r"}
+{"id": 41, "en": "Restores {0}+{1}% HP.", "vi": "Hồi {0}+{1}% Máu."}
+{"id": 42, "en": "Congratulations on reaching the final chapter", "vi": "Chúc mừng đạt chương cuối"}
+{"id": 43, "en": "I have some bounty quests. Finish them for me and I'll share some of the reward", "vi": "Ta có vài nhiệm vụ truy nã, làm giúp ta thì ta sẽ chia chút thù lao"}
+{"id": 44, "en": "Warrior hero, good at intimidating enemies. Can learn Rain of Fire, Howl of Terror, Cleaving Attack and Doom.", "vi": "Anh hùng chiến binh, giỏi uy hiếp kẻ địch. Có thể học Mưa lửa, Tiếng hú kinh hoàng, Chém lan và Ác quỷ ám thân."}
+{"id": 45, "en": "Warrior hero who commands insects. Can learn Impale, Spiked Carapace, Carrion Beetles and Locust Swarm.", "vi": "Anh hùng chiến binh, giỏi điều khiển côn trùng. Có thể học Xuyên thấu, Vỏ gai, Bọ xác thối và Bầy châu chấu."}
+{"id": 46, "en": "Warrior hero, excels at ranged attacks. Can learn Scout, Searing Arrows, Trueshot Aura and Starfall.", "vi": "Anh hùng chiến binh, giỏi tấn công tầm xa. Có thể học Trinh sát, Tên lửa, Hào quang Bắn chuẩn và Mưa sao băng."}
+{"id": 47, "en": "Warrior hero, excels at leading the charge. Can learn Storm Bolt, Thunder Clap, Bash and Deity Descent.", "vi": "Anh hùng chiến binh, giỏi xung phong. Có thể học Búa Bão, Lôi Kích, Đòn nặng và Thiên Thần Giáng Thế."}
+{"id": 48, "en": "Warrior hero, excels at summoning beasts and rallying allies. Can learn Summon Bear, Summon Quilbeast, War Cry and Scare.", "vi": "Anh hùng chiến binh, giỏi triệu hồi thú và tập hợp đồng minh. Có thể học Triệu hồi Gấu, Triệu hồi Nhím, Chiến hống và Hù dọa."}
+{"id": 49, "en": "Warrior hero, excels at absorbing damage and melee. Can learn Shockwave, War Stomp, Endurance Aura and Reincarnation.", "vi": "Anh hùng chiến binh, giỏi chịu sát thương và cận chiến. Có thể học Sóng chấn động, Dậm đất, Hào quang Bền bỉ và Trùng sinh."}
+{"id": 50, "en": "Warrior hero, excels at melee. Can learn Breath of Fire, Drunken Haze, Drunken Brawler and Storm, Earth and Fire.", "vi": "Anh hùng chiến binh, giỏi cận chiến. Có thể học Hơi Thở Lửa, Mây say, Túy quyền và Hỏa Thổ Phong Bạo."}
+{"id": 51, "en": "Warrior hero, excels at melee. Can learn Breath of Fire, Drunken Haze, Drunken Brawler and Storm/Earth/Fire.", "vi": "Anh hùng chiến binh, giỏi cận chiến. Có thể học Hơi Thở Lửa, Mây say, Túy quyền và Phong/Thổ/Hỏa."}
+{"id": 52, "en": "Combat hero with excellent defense and offense. Can learn Healing Spray, Chemical Rage, Acid Bomb and Transmute.", "vi": "Anh hùng chiến đấu, công thủ xuất sắc. Có thể học Khói chữa trị, Cuồng hóa chất, Bom axit và Biến hình."}
+{"id": 53, "en": "Uchigatana           [Buy Finished Items]({0})", "vi": "Đả Đao           [Mua đồ hoàn chỉnh]({0})"}
+{"id": 54, "en": "Uchigatana        [Buy Finished Items]({0})|r", "vi": "Đả Đao        [Mua đồ hoàn chỉnh]({0})|r"}
+{"id": 55, "en": "Uchigatana       [Buy Finished Items]({0})", "vi": "Đả Đao       [Mua đồ hoàn chỉnh]({0})"}
+{"id": 56, "en": "Opens a portal.", "vi": "Mở cổng dịch chuyển."}
+{"id": 57, "en": "Hurls boulders that deal splash damage, good against ground units. Immune to magic.", "vi": "Ném đá tảng gây sát thương lan, giỏi chống đơn vị mặt đất. Miễn nhiễm phép."}
+{"id": 58, "en": "Challenge the Sage Afterimage!", "vi": "Thách đấu Tàn ảnh Tiên nhân!"}
+{"id": 59, "en": "Rumor has it a mysterious treasure is hidden in Konoha's secret place!", "vi": "Nghe nói nơi bí mật ở Konoha cất giấu bảo vật thần bí!"}
+{"id": 60, "en": "Provides food, raising the max number of units. Also restores mana and HP of Night Elf units and regenerates mana at night. Can be upgraded with Moon Well Spring.", "vi": "Cung cấp dân số, tăng giới hạn đơn vị. Còn hồi ma lực và máu cho đơn vị Tinh linh Bóng đêm, tự hồi ma lực ban đêm. Có nâng cấp Suối Giếng Trăng."}
+{"id": 61, "en": "Provides food, raising the max number of units.", "vi": "Cung cấp dân số, tăng giới hạn đơn vị."}
+{"id": 62, "en": "Provides food, raising the max number of units you can build.", "vi": "Cung cấp dân số, tăng giới hạn đơn vị có thể tạo."}
+{"id": 63, "en": "Support caster. Can cast Heal, Dispel Magic and Inner Fire.", "vi": "Đơn vị phép hỗ trợ. Có thể dùng Chữa trị, Xua phép và Nội hỏa."}
+{"id": 64, "en": "Agile hero, excels at fighting and taking hits. Can learn Cluster Rockets, Pocket Factory, Engineering Upgrade and Robo-Goblin.", "vi": "Anh hùng nhanh nhẹn, giỏi chiến đấu và chịu đòn. Có thể học Chùm tên lửa, Nhà máy bỏ túi, Nâng cấp kỹ thuật và Robot Goblin."}
+{"id": 65, "en": "Straw Hat         ({0})", "vi": "Nón Lá         ({0})"}
+{"id": 66, "en": "Straw Hat         [Equipment Shop]({0})", "vi": "Nón Lá         [Tiệm trang bị]({0})"}
+{"id": 67, "en": "Severing Blade: Kubikiribocho [Kabuto Yakushi]({0})", "vi": "Đoạn Đao: Kubikiribocho [Yakushi Kabuto]({0})"}
+{"id": 68, "en": "The evil counterpart of the human Paladin. Can learn Death Coil, Death Pact, Unholy Aura and Animate Dead.", "vi": "Kẻ thù tà ác của Thánh kỵ sĩ loài người. Có thể học Cuộn tử thần, Khế ước tử thần, Hào quang Tà ác và Điều khiển xác chết."}
+{"id": 69, "en": "Akatsuki Ring       [Challenge Quest]", "vi": "Nhẫn Akatsuki       [Nhiệm vụ thách đấu]"}
+{"id": 70, "en": "Akatsuki Greaves     ({0})", "vi": "Giáp chân Akatsuki     ({0})"}
+{"id": 71, "en": "Akatsuki Greaves     [Equipment Shop]({0})", "vi": "Giáp chân Akatsuki     [Tiệm trang bị]({0})"}
+{"id": 72, "en": "Akatsuki Proof     [Challenge Quest]", "vi": "Chứng Nhận Akatsuki     [Nhiệm vụ thách đấu]"}
+{"id": 73, "en": "Akatsuki Proof    [Challenge Quest]", "vi": "Chứng Nhận Akatsuki    [Nhiệm vụ thách đấu]"}
+{"id": 74, "en": "Akatsuki Proof   [Challenge Quest]", "vi": "Chứng Nhận Akatsuki   [Nhiệm vụ thách đấu]"}
+{"id": 75, "en": "Basic Night Elf worker. Gathers gold and lumber, builds and repairs Night Elf structures.", "vi": "Công nhân cơ bản của Tinh linh Bóng đêm. Khai thác vàng và gỗ, xây và sửa công trình."}
+{"id": 76, "en": "Basic Night Elf building. Trains Wisps and entangles gold mines. Upgrading to Tree of Ages and Tree of Eternity unlocks many new buildings and units.", "vi": "Công trình cơ bản của Tinh linh Bóng đêm. Huấn luyện Đom đóm và quấn mỏ vàng. Nâng lên Cây Cổ Thụ và Cây Vĩnh Hằng mở khóa nhiều công trình và đơn vị mới."}
+{"id": 77, "en": "Basic unit-producing building. Trains Footmen, Riflemen and Knights.", "vi": "Công trình sản xuất lính cơ bản. Huấn luyện Bộ binh, Lính súng Người lùn và Kỵ sĩ."}
+{"id": 78, "en": "A lieutenant from the mighty Quel'Thalas Blood Elf army. Expert at disrupting spellcasters.", "vi": "Trung úy của đội quân Tinh linh Máu hùng mạnh xứ Quel'Thalas. Chuyên gia phá đơn vị phép."}
+{"id": 79, "en": "Brilliant Blood Elves who excel at inventing new technology and building powerful towers.", "vi": "Tinh linh Máu cực kỳ thông minh, giỏi phát minh công nghệ và xây tháp phòng thủ mạnh."}
+{"id": 80, "en": "Scout ninja report: the Seven-Tails Jinchuriki has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Jinchuriki Thất Vĩ."}
+{"id": 81, "en": "Scout ninja report: the Three-Tails has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Tam Vĩ."}
+{"id": 82, "en": "Scout ninja report: the Two-Tails Jinchuriki has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Jinchuriki Nhị Vĩ."}
+{"id": 83, "en": "Scout ninja report: the Five-Tails Jinchuriki has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Jinchuriki Ngũ Vĩ."}
+{"id": 84, "en": "Scout ninja report: the Six-Tails Jinchuriki has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Jinchuriki Lục Vĩ."}
+{"id": 85, "en": "Scout ninja report: the Four-Tails Jinchuriki has been spotted.", "vi": "Theo ninja trinh sát, đã phát hiện tung tích Jinchuriki Tứ Vĩ."}
+{"id": 86, "en": "Footman Defend, Rifleman Long Rifles and Animal War Training are also researched here.", "vi": "Phòng thủ của Bộ binh, Súng nòng dài của Lính súng và Huấn luyện thú chiến cũng được nghiên cứu ở đây."}
+{"id": 87, "en": "Footmen can learn Defend.", "vi": "Bộ binh có thể học Phòng thủ."}
+{"id": 88, "en": "Destruction (Passive): |rReduces target armor by {0} and ninjutsu resistance by {1}% for {2}s. Physical attacks have a {3}% chance to crit for {4}x|cff80ffff", "vi": "Hủy diệt (Bị động): |rGiảm {0} giáp và {1}% kháng nhẫn thuật của mục tiêu trong {2}s. Đánh vật lý có {3}% cơ hội chí mạng x{4}|cff80ffff"}
+{"id": 89, "en": "Every {0} levels: +{1} defense, +{2} HP. Max level {3}.", "vi": "Mỗi {0} cấp tăng {1} phòng thủ, {2} máu. Cấp tối đa {3}."}
+{"id": 90, "en": "Cunning hero, good at outmaneuvering enemies. Can learn Silence, Black Arrow, Life Drain and Charm.", "vi": "Anh hùng khéo léo, giỏi vờn đối thủ. Có thể học Câm lặng, Tên đen, Hút sinh lực và Mê hoặc."}
+{"id": 91, "en": "Cunning hero, good at outmaneuvering enemies. Can learn Silence, Black Arrow, Life Drain and Charm.", "vi": "Anh hùng khéo léo, giỏi vờn đối thủ. Có thể học Câm lặng, Tên đen, Hút sinh lực và Mê hoặc."}
+{"id": 92, "en": "Agile hero who moves freely across the battlefield. Can learn Blink, Fan of Knives, Shadow Strike and Vengeance.", "vi": "Anh hùng khéo léo, ra vào chiến trường tự do. Có thể học Chớp nhoáng, Quạt dao, Đột kích bóng tối và Linh hồn báo thù."}
+{"id": 93, "en": "Flexible caster. Starts with Faerie Fire, which lowers a unit's armor and reveals it. Later learns Storm Crow Form, Cyclone and Mark of the Talon.", "vi": "Đơn vị phép linh hoạt. Ban đầu có Lửa tiên, giảm giáp và làm lộ hình đơn vị. Sau có thể học Hóa quạ bão, Lốc xoáy và Dấu vuốt."}
+{"id": 94, "en": "Blast Sword: Shibuki  [Kabuto Yakushi]({0})", "vi": "Bạo Đao: Shibuki  [Yakushi Kabuto]({0})"}
+{"id": 95, "en": "Sacrifice Fresh Crab Meat for rewards!", "vi": "Hiến tế Thịt Cua Tươi để nhận thưởng!"}
+{"id": 96, "en": "Genbu Armor  [Challenge Quest]", "vi": "Giáp Huyền Vũ  [Nhiệm vụ thách đấu]"}
+{"id": 97, "en": "Byakko Claw    [Challenge Byakko]", "vi": "Vuốt Bạch Hổ    [Thách đấu Bạch Hổ]"}
+{"id": 98, "en": "Byakko Claw  [Challenge Quest]", "vi": "Vuốt Bạch Hổ  [Nhiệm vụ thách đấu]"}
+{"id": 99, "en": "Mystic hero, excels at disrupting magic and unleashing massive fire damage. Can learn Incinerate, Soul Burn, Summon Lava Spawn and Volcano.", "vi": "Anh hùng huyền bí, giỏi phá phép và tung đòn lửa cực mạnh. Có thể học Thiêu rụi, Đốt linh hồn, Triệu hồi Dung nham và Núi lửa phun trào."}
+{"id": 100, "en": "Lumbering war beast ridden by an Orc drummer. Can learn War Drums and Devour. War Drums increase nearby units' attack damage and can be upgraded.", "vi": "Chiến thú cồng kềnh, có tay trống Orc cưỡi. Có thể học Trống trận và Nuốt chửng. Trống trận tăng sát thương đánh cho đơn vị xung quanh và có thể nâng cấp."}
+{"id": 101, "en": "Heroic elven warrior trained to destroy mages. Starts with Spell Steal to turn magic effects to your use, also has Spell Immunity and Feedback, and can learn Control Magic.", "vi": "Chiến binh Tinh linh dũng cảm, được huấn luyện để diệt pháp sư. Ban đầu có Trộm phép để dùng hiệu ứng phép cho mình, còn có Miễn nhiễm phép và Phản hồi, có thể học Khống chế phép."}
+{"id": 102, "en": "Gives the Hero {0} experience.", "vi": "Cho anh hùng {0} kinh nghiệm."}
+{"id": 103, "en": "Stores harvested lumber.", "vi": "Chứa gỗ khai thác được."}
+{"id": 104, "en": "Summons the spirit of a Crab to save you.", "vi": "Triệu hồi linh hồn Cua để cứu bạn."}
+{"id": 105, "en": "Summons the spirit of a Crab Hermit to save you.", "vi": "Triệu hồi linh hồn Ẩn sĩ cua để cứu bạn."}
+{"id": 106, "en": "Summons the spirit of a Penguin to save you.", "vi": "Triệu hồi linh hồn Chim cánh cụt để cứu bạn."}
+{"id": 107, "en": "Summons the spirit of an Albatross to save you.", "vi": "Triệu hồi linh hồn Hải âu lớn để cứu bạn."}
+{"id": 108, "en": "Summons new heroes and revives fallen heroes.", "vi": "Triệu hồi anh hùng mới và hồi sinh anh hùng tử trận."}
+{"id": 109, "en": "A ward that lures nearby monsters.", "vi": "Vật canh gác thu hút quái vật gần đó."}
+{"id": 110, "en": "Transport ship that carries units.", "vi": "Tàu vận tải chở đơn vị."}
+{"id": 111, "en": "Upgrades Undead unit attack and armor. Also produces corpses and stores harvested lumber.", "vi": "Nâng cấp công thủ cho đơn vị Xác sống. Còn tạo xác và chứa gỗ khai thác được."}
+{"id": 112, "en": "Upgrades attack and armor of all units, including Ultravision.", "vi": "Nâng cấp công thủ cho mọi đơn vị, gồm cả Nhìn đêm."}
+{"id": 113, "en": "Upgrades armor, weapons and gunpowder.", "vi": "Nâng cấp giáp, vũ khí và thuốc súng."}
+{"id": 114, "en": "Shoots searing flames. Excels at destroying nearby enemies. Immune to magic.", "vi": "Phun lửa thiêu đốt. Giỏi tiêu diệt kẻ địch đến gần. Miễn nhiễm phép."}
+{"id": 115, "en": "Turns Acolytes into Shades. Shades are invisible units that can see enemy invisible units. They cannot attack.", "vi": "Biến Thầy tu thành Bóng ma. Bóng ma là đơn vị tàng hình thấy được đơn vị tàng hình địch. Không thể tấn công."}
+{"id": 116, "en": "Restores {0}+{1}% Chakra.", "vi": "Hồi {0}+{1}% Chakra."}
+{"id": 117, "en": "Restores {0}+{1}% Chakra.", "vi": "Hồi {0}+{1}% Chakra."}
+{"id": 118, "en": "Provides food, raising the max number of units. Can be upgraded into a structure that attacks ground and air units.", "vi": "Cung cấp dân số, tăng giới hạn đơn vị. Có thể nâng cấp thành công trình tấn công được đơn vị mặt đất và bay."}
+{"id": 119, "en": "Provides food, raising the max number of units. Peons can garrison inside to fight back against invaders.", "vi": "Cung cấp dân số, tăng giới hạn đơn vị. Nhân công vào trong có thể phản công kẻ địch."}
+{"id": 120, "en": "Raises the Hero by {0} levels.", "vi": "Tăng {0} cấp cho anh hùng."}
+{"id": 121, "en": "Effective anti-air unit. Can learn Troll Regeneration and Berserk.", "vi": "Đơn vị chống không hiệu quả. Có thể học Tái sinh Troll và Cuồng bạo."}
+{"id": 122, "en": "Effective anti-air spear thrower with Berserk, which raises attack damage but also increases damage taken. Can learn Troll Regeneration.", "vi": "Lính ném giáo chống không hiệu quả, có Cuồng bạo tăng sát thương đánh nhưng chịu thêm sát thương. Có thể học Tái sinh Troll."}
+{"id": 123, "en": "Permanently increases the Hero's All Stats by {0}.", "vi": "Tăng vĩnh viễn {0} Toàn thuộc tính cho anh hùng."}
+{"id": 124, "en": "Permanently increases the Hero's Tech by {0}.", "vi": "Tăng vĩnh viễn {0} Kỹ cho anh hùng."}
+{"id": 125, "en": "Permanently increases the Hero's Jutsu by {0}.", "vi": "Tăng vĩnh viễn {0} Thuật cho anh hùng."}
+{"id": 126, "en": "Permanently increases the Hero's Body by {0}.", "vi": "Tăng vĩnh viễn {0} Thể cho anh hùng."}
+{"id": 127, "en": "Produces Abominations, Meat Wagons and Obsidian Statues. Also researches Disease Cloud and Destroyer Form.", "vi": "Sản xuất Quái ghép, Xe thịt và Tượng Hắc thạch. Còn nghiên cứu Mây dịch bệnh và Dạng Hủy diệt."}
+{"id": 128, "en": "Produces Night Elf ground casters: Druids of the Claw, Mountain Giants and Dryads.", "vi": "Sản xuất đơn vị phép mặt đất Tinh linh Bóng đêm: Tu sĩ Vuốt, Khổng lồ Núi và Tiên Rừng."}
+{"id": 129, "en": "Produces Siege Engines, Mortar Teams and Flying Machines.", "vi": "Sản xuất Xe công thành hơi nước, Đội súng cối và Máy bay."}
+{"id": 130, "en": "Produces Frost Wyrms. Also researches Freezing Breath.", "vi": "Sản xuất Rồng Băng. Còn nghiên cứu Hơi thở đóng băng."}
+{"id": 131, "en": "Produces Archers, Huntresses and Glaive Throwers.", "vi": "Sản xuất Cung thủ, Nữ thợ săn và Xe ném lưỡi."}
+{"id": 132, "en": "Produces Hippogryphs, Druids of the Talon and Faerie Dragons.", "vi": "Sản xuất Ưng mã, Tu sĩ Móng và Rồng Tiên."}
+{"id": 133, "en": "Can see invisible units.", "vi": "Có thể thấy đơn vị tàng hình."}
+{"id": 134, "en": "Self-destructs, damaging nearby summoned units and draining mana from all units in an area.", "vi": "Tự nổ, gây sát thương cho đơn vị triệu hồi gần đó và hút ma lực của mọi đơn vị trong phạm vi."}
+{"id": 135, "en": "Trains Necromancers and Banshees.", "vi": "Huấn luyện Pháp sư Tử linh và Nữ yêu."}
+{"id": 136, "en": "Trains Chimaeras.", "vi": "Huấn luyện Chimaera."}
+{"id": 137, "en": "Trains Priests, Sorceresses and Spell Breakers.", "vi": "Huấn luyện Mục sư, Nữ phù thủy và Phá Phép Sư."}
+{"id": 138, "en": "Trains Gryphon Riders and Dragonhawk Riders.", "vi": "Huấn luyện Kỵ sĩ Sư thứu và Kỵ sĩ Long ưng."}
+{"id": 139, "en": "Trains Naga Myrmidons, Wyverns and Dragon Turtles; also upgrades Ensnare.", "vi": "Huấn luyện Naga Myrmidon, Phi long và Long quy, kèm nâng cấp phép Bẫy lưới."}
+{"id": 140, "en": "Trains Naga Sirens and Couatls; also upgrades Naga Siren spells.", "vi": "Huấn luyện Naga Siren và Phi xà, kèm nâng cấp phép của Naga Siren."}
+{"id": 141, "en": "Mysterious Tauren mage. Has Ethereal Form for immunity to physical attacks, and Soul Chain to spread damage among enemies. Can also learn Disenchant and Ancestral Spirit.", "vi": "Pháp sư Tauren bí ẩn. Có Hình thái hư vô miễn nhiễm đòn vật lý, và Xích linh hồn gây sát thương dây chuyền lên kẻ địch. Có thể học Tiêu phép và Linh hồn tổ tiên."}
+{"id": 142, "en": "Light melee unit.", "vi": "Đơn vị cận chiến hạng nhẹ."}
+{"id": 143, "en": "Light flying unit with keen senses. Excels at destroying enemy buildings. Has Unstable Concoction, letting Troll Batriders explode to damage nearby air units. Can learn Liquid Fire and Troll Regeneration.", "vi": "Đơn vị bay hạng nhẹ, giác quan nhạy bén. Giỏi phá công trình địch. Có Hỗn hợp bất ổn, cho Kỵ sĩ Dơi Troll tự nổ gây sát thương đơn vị bay xung quanh. Có thể học Lửa lỏng và Tái sinh Troll."}
+{"id": 144, "en": "Melee caster. Starts with Roar, increasing attack damage. Later learns HP Regen, Bear Form and Mark of the Claw.", "vi": "Đơn vị phép cận chiến. Ban đầu có Gầm thét, tăng sát thương đánh. Sau có thể học Hồi máu, Hóa gấu và Dấu vuốt gấu."}
+{"id": 145, "en": "Melee flying unit. Can learn Hippogryph Taming.", "vi": "Đơn vị bay cận chiến. Có thể học Thuần hóa Ưng mã."}
+{"id": 146, "en": "Also upgrades Necromancers and Banshees; Skeletal Longevity and Skeletal Mastery are researched here too.", "vi": "Còn nâng cấp Pháp sư Tử linh và Nữ yêu; Xương bền và Tinh thông xương cũng nghiên cứu ở đây."}
+{"id": 147, "en": "Also researches Lumber Harvesting and Masonry.", "vi": "Còn nghiên cứu Hiệu suất đốn gỗ và Kỹ thuật xây đá."}
+{"id": 148, "en": "Also upgrades Druids of the Claw, Abolish Magic, Mark of the Claw, Hardened Skin and Resistant Skin.", "vi": "Còn nâng cấp Tu sĩ Vuốt, Xua phép, Dấu vuốt gấu, Da cứng và Da kháng phép."}
+{"id": 149, "en": "Also includes upgrades for Archers, Huntresses and Glaive Throwers.", "vi": "Còn gồm các nâng cấp cho Cung thủ, Nữ thợ săn và Xe ném lưỡi."}
+{"id": 150, "en": "Also upgrades Priest and Sorceress spells and Control Magic. Magic Sentry, which lets human towers detect invisible units, is also researched here.", "vi": "Còn nâng cấp phép của Mục sư, Nữ phù thủy và Khống chế phép. Lính gác phép, giúp tháp loài người phát hiện tàng hình, cũng nghiên cứu ở đây."}
+{"id": 151, "en": "Also researches Corrosive Spit.", "vi": "Còn nghiên cứu Phun Ăn Mòn."}
+{"id": 152, "en": "Also upgrades Hippogryphs and Druids of the Talon, e.g. Mark of the Talon and Hippogryph Taming.", "vi": "Còn nâng cấp Ưng mã và Tu sĩ Móng, như Dấu vuốt và Thuần hóa Ưng mã."}
+{"id": 153, "en": "Also researches Storm Hammers and Cloud.", "vi": "Còn nghiên cứu Chiến Chùy Bão và Mây đen."}
+{"id": 154, "en": "This is just an ordinary trial!", "vi": "Đây chỉ là một thử thách bình thường!"}
+{"id": 155, "en": "This is the Lich King, it truly is. Don't you believe me?", "vi": "Đây chính là Vua Lich, thật đấy. Lẽ nào ngươi không tin ta?"}
+{"id": 156, "en": "Enter Sage Mindscape", "vi": "Vào Tâm Cảnh Tiên Nhân"}
+{"id": 157, "en": "Enter the Statue Space", "vi": "Vào không gian Ma Tượng"}
+{"id": 158, "en": "Ranged attack unit. Can learn Web and Burrow.", "vi": "Đơn vị tấn công tầm xa. Có thể học Mạng nhện và Độn thổ."}
+{"id": 159, "en": "Long-range siege weapon. Effective against buildings, but slow and expensive. Can learn Burning Oil.", "vi": "Vũ khí công thành tầm xa. Hiệu quả với công trình nhưng chậm và đắt. Có thể học Dầu cháy."}
+{"id": 160, "en": "Long-range siege unit, especially effective against buildings, but slow and vulnerable up close. Can get Flare and Fragmentation Shards.", "vi": "Đơn vị công thành tầm xa, rất hiệu quả với công trình nhưng chậm, dễ bị đánh cận chiến. Có thể nhận Pháo sáng và Đạn mảnh."}
+{"id": 161, "en": "Long-range siege weapon, especially effective against buildings. Can get the Vorpal Blades upgrade to attack trees.", "vi": "Vũ khí công thành tầm xa, rất hiệu quả với công trình. Có nâng cấp Lưỡi xuyên thấu để tấn công cây."}
+{"id": 162, "en": "Shipyard that builds Undead transports, frigates and battleships.", "vi": "Xưởng đóng tàu, chế tạo tàu vận tải, hộ vệ hạm và chiến hạm Xác sống."}
+{"id": 163, "en": "Heavy melee unit. Can learn Disease Cloud and Cannibalize.", "vi": "Đơn vị cận chiến hạng nặng. Có thể học Mây dịch bệnh và Ăn xác."}
+{"id": 164, "en": "Heavily armored vehicle, especially effective against buildings. Can be upgraded with Barrage.", "vi": "Xe bọc thép hạng nặng, rất giỏi phá công trình. Nâng cấp sẽ có Tấn công dồn dập."}
+{"id": 165, "en": "Heavily armored vehicle, especially effective against buildings. Has Barrage to attack enemy air units.", "vi": "Xe bọc thép hạng nặng, rất giỏi phá công trình. Có Tấn công dồn dập để đánh đơn vị bay địch."}
+{"id": 166, "en": "Heavy melee unit. Can learn Disease Cloud.", "vi": "Đơn vị cận chiến hạng nặng. Có thể học Mây dịch bệnh."}
+{"id": 167, "en": "Heavy melee unit with Bash, War Stomp and Reincarnation.", "vi": "Đơn vị cận chiến hạng nặng, có Đòn nặng, Dậm đất và Trùng sinh."}
+{"id": 168, "en": "Adamant Gauntlets    [Kuro]({0})", "vi": "Găng Kim Cương    [Kuro]({0})"}
+{"id": 169, "en": "Blunt Sword: Kabutowari     [Kabuto Yakushi]({0})|r", "vi": "Độn Đao: Kabutowari     [Yakushi Kabuto]({0})|r"}
+{"id": 170, "en": "Longsword: Nuibari [Kabuto Yakushi]({0})|r", "vi": "Trường Đao: Nuibari [Yakushi Kabuto]({0})|r"}
+{"id": 171, "en": "Defensive Ancient. Once rooted, it hurls rocks into the air to strike back at invaders.", "vi": "Cổ thụ phòng thủ. Khi bén rễ sẽ ném đá lên không để phản công kẻ địch."}
+{"id": 172, "en": "Defensive structure.", "vi": "Công trình phòng thủ."}
+{"id": 173, "en": "Kagero       [Orochimaru]({0})", "vi": "Dương Viêm       [Orochimaru]({0})"}
+{"id": 174, "en": "Difficulty: A+", "vi": "Độ khó: A+"}
+{"id": 175, "en": "Difficulty: B", "vi": "Độ khó: B"}
+{"id": 176, "en": "Costs one Gacha Coin", "vi": "Tốn một Xu Gacha"}
+{"id": 177, "en": "Seiryu Scale  [Challenge Quest]", "vi": "Vảy Thanh Long  [Nhiệm vụ thách đấu]"}
+{"id": 178, "en": "Excellent against air units; can get the Long Rifles upgrade.", "vi": "Rất giỏi chống đơn vị bay, có nâng cấp Súng nòng dài."}
+{"id": 179, "en": "Flying unit.", "vi": "Đơn vị bay."}
+{"id": 180, "en": "Caster. Starts with Purge, which slows enemies and removes magic effects. Later learns Lightning Shield and Bloodlust.", "vi": "Đơn vị phép. Ban đầu có Thanh tẩy, làm chậm kẻ địch và xua hiệu ứng phép. Sau có thể học Khiên Sét và Khát máu."}
+{"id": 181, "en": "Upgrade to Improved Masonry(|cffffcc00M|r)", "vi": "Nâng cấp Xây đá cải tiến(|cffffcc00M|r)"}
+{"id": 182, "en": "Upgrade to Reinforced Leather Armor(|cffffcc00A|r)", "vi": "Nâng cấp Giáp da gia cố(|cffffcc00A|r)"}
+{"id": 183, "en": "Upgrade to Imbued Masonry(|cffffcc00M|r)", "vi": "Nâng cấp Xây đá tối thượng(|cffffcc00M|r)"}
+{"id": 184, "en": "Upgrade to Heavy Metal Armor(|cffffcc00P|r)", "vi": "Nâng cấp Giáp Kim Loại Nặng(|cffffcc00P|r)"}
+{"id": 185, "en": "Upgrade to Steel Armor(|cffffcc00P|r)", "vi": "Nâng cấp Giáp Thép(|cffffcc00P|r)"}
+{"id": 186, "en": "Upgrade to Iron Forged Swords(|cffffcc00S|r)", "vi": "Nâng cấp Kiếm sắt(|cffffcc00S|r)"}
+{"id": 187, "en": "Upgrade to Studded Leather Armor(|cffffcc00A|r)", "vi": "Nâng cấp Giáp da đinh tán(|cffffcc00A|r)"}
+{"id": 188, "en": "Upgrade to Advanced Masonry(|cffffcc00M|r)", "vi": "Nâng cấp Xây đá cao cấp(|cffffcc00M|r)"}
+{"id": 189, "en": "Upgrade to Dragonhide Armor(|cffffcc00A|r)", "vi": "Nâng cấp Giáp da rồng(|cffffcc00A|r)"}
+{"id": 190, "en": "Upgrade to Berserker(|cffffcc00E|r)", "vi": "Nâng cấp Chiến binh Cuồng bạo(|cffffcc00E|r)"}
+{"id": 191, "en": "Sorceress Adept Training(|cffffcc00O|r)", "vi": "Huấn luyện Nữ phù thủy Chuyên gia(|cffffcc00O|r)"}
+{"id": 192, "en": "Sorceress Master Training(|cffffcc00O|r)", "vi": "Huấn luyện Nữ phù thủy Bậc thầy(|cffffcc00O|r)"}
+{"id": 193, "en": "Improved Lumber Harvesting(|cffffcc00L|r)", "vi": "Cải tiến đốn gỗ(|cffffcc00L|r)"}
+{"id": 194, "en": "Priest Adept Training(|cffffcc00T|r)", "vi": "Huấn luyện Mục sư Chuyên gia(|cffffcc00T|r)"}
+{"id": 195, "en": "Priest Master Training(|cffffcc00T|r)", "vi": "Huấn luyện Mục sư Bậc thầy(|cffffcc00T|r)"}
+{"id": 196, "en": "Research Animal War Training(|cffffcc00A|r)", "vi": "Nghiên cứu Huấn luyện thú chiến(|cffffcc00A|r)"}
+{"id": 197, "en": "Research Barrage(|cffffcc00G|r)", "vi": "Nghiên cứu Tấn công dồn dập(|cffffcc00G|r)"}
+{"id": 198, "en": "Research Control Magic(|cffffcc00G|r)", "vi": "Nghiên cứu Khống chế phép(|cffffcc00G|r)"}
+{"id": 199, "en": "Research Flare(|cffffcc00R|r)", "vi": "Nghiên cứu Pháo sáng(|cffffcc00R|r)"}
+{"id": 200, "en": "Research Fragmentation Shards(|cffffcc00S|r)", "vi": "Nghiên cứu Mảnh đạn phân mảnh(|cffffcc00S|r)"}
+{"id": 201, "en": "Research Backpack(|cffffcc00B|r)", "vi": "Nghiên cứu Ba lô(|cffffcc00B|r)"}
+{"id": 202, "en": "Research Ensnare(|cffffcc00N|r)", "vi": "Nghiên cứu Bẫy lưới(|cffffcc00N|r)"}
+{"id": 203, "en": "Research Defend(|cffffcc00D|r)", "vi": "Nghiên cứu Phòng thủ(|cffffcc00D|r)"}
+{"id": 204, "en": "Research Storm Hammers(|cffffcc00H|r)", "vi": "Nghiên cứu Chiến Chùy Bão(|cffffcc00H|r)"}
+{"id": 205, "en": "Research Flying Machine Bombs(|cffffcc00B|r)", "vi": "Nghiên cứu Bom máy bay(|cffffcc00B|r)"}
+{"id": 206, "en": "Research Flak Cannons(|cffffcc00C|r)", "vi": "Nghiên cứu Pháo phòng không(|cffffcc00C|r)"}
+{"id": 207, "en": "Research Magic Sentry(|cffffcc00M|r)", "vi": "Nghiên cứu Trạm gác phép(|cffffcc00M|r)"}
+{"id": 208, "en": "Iron Plating(|cffffcc00P|r)", "vi": "Giáp sắt(|cffffcc00P|r)"}
+{"id": 209, "en": "Lets Naga Myrmidons use Ensnare. Pins a target air unit to the ground so it cannot move. Ensnared air units can be attacked as ground units.", "vi": "Cho Naga Myrmidon dùng Bẫy lưới. Ghim một đơn vị bay xuống đất, không thể di chuyển. Đơn vị bay bị bẫy có thể bị tấn công như đơn vị mặt đất."}
+{"id": 210, "en": "Gives Footmen the Defend ability, effective against enemy piercing attacks.", "vi": "Cho Bộ binh kỹ năng Phòng thủ, chống hiệu quả đòn xuyên phá của địch."}
+{"id": 211, "en": "Allows Flying Machines to attack ground units.", "vi": "Cho Máy bay tấn công được đơn vị mặt đất."}
+{"id": 212, "en": "Upgrades Siege Engines with Barrage, allowing them to attack enemy air units.", "vi": "Nâng cấp Xe công thành với Tấn công dồn dập, cho phép tấn công đơn vị bay của địch."}
+{"id": 213, "en": "Upgrades mortar shells, increasing Mortar Team damage against unarmored and medium-armored units.", "vi": "Nâng cấp đạn cối, tăng sát thương của Đội súng cối lên đơn vị không giáp và giáp trung bình."}
+{"id": 214, "en": "Upgrades Flying Machine weapons so they deal area damage to air units.", "vi": "Nâng cấp vũ khí Máy bay, gây sát thương diện rộng lên đơn vị bay."}
+{"id": 215, "en": "Increases the lumber each Peasant can carry by {0}.", "vi": "Tăng {0} gỗ mỗi Nông dân mang được."}
+{"id": 216, "en": "Increases the HP and armor of Human buildings.", "vi": "Tăng Máu và giáp cho công trình Nhân tộc."}
+{"id": 217, "en": "Increases the armor of Militia, Footmen, Spell Breakers, Knights, Flying Machines and Siege Engines.", "vi": "Tăng giáp cho Dân quân, Bộ binh, Phá Phép Sư, Hiệp sĩ, Máy bay và Xe công thành."}
+{"id": 218, "en": "Increases the attack damage of Militia, Footmen, Spell Breakers, Dragonhawk Riders, Gryphon Riders and Knights.", "vi": "Tăng sát thương đánh cho Dân quân, Bộ binh, Phá Phép Sư, Kỵ sĩ Ưng Long, Kỵ sĩ Sư thứu và Hiệp sĩ."}
+{"id": 219, "en": "Increases Priest mana, mana regen, HP and attack damage, and grants Polymorph.", "vi": "Tăng mana, hồi mana, Máu, sát thương đánh của Mục sư và cho kỹ năng Biến hình."}
+{"id": 220, "en": "Increases Priest mana, mana regen, HP and attack damage, and grants Inner Fire.", "vi": "Tăng mana, hồi mana, Máu, sát thương đánh của Mục sư và cho kỹ năng Nội Hỏa."}
+{"id": 221, "en": "Increases Priest mana, mana regen, HP and attack damage, and grants Invisibility.", "vi": "Tăng mana, hồi mana, Máu, sát thương đánh của Mục sư và cho kỹ năng Tàng hình."}
+{"id": 222, "en": "Increases Priest mana, mana regen, HP and attack damage, and grants Dispel Magic.", "vi": "Tăng mana, hồi mana, Máu, sát thương đánh của Mục sư và cho kỹ năng Xua phép."}
+{"id": 223, "en": "Increases the armor of Riflemen, Mortar Teams, Dragonhawk Riders and Gryphon Riders.", "vi": "Tăng giáp cho Lính súng trường, Đội súng cối, Kỵ sĩ Ưng Long và Kỵ sĩ Sư thứu."}
+{"id": 224, "en": "Turns Troll Headhunters into Troll Berserkers, with more HP and the Berserk ability.", "vi": "Biến Thợ săn đầu Troll thành Chiến binh Cuồng bạo Troll, thêm Máu và kỹ năng Cuồng bạo."}
+{"id": 225, "en": "Gives Human ground units the ability to carry items.", "vi": "Cho đơn vị mặt đất Nhân tộc khả năng mang vật phẩm."}
+{"id": 226, "en": "Increases the HP of Knights, Dragonhawk Riders and Gryphon Riders", "vi": "Tăng Máu cho Hiệp sĩ, Kỵ sĩ Ưng Long và Kỵ sĩ Sư thứu"}
+{"id": 227, "en": "Increases the HP of Knights, Dragonhawk Riders and Gryphon Riders by {0}.", "vi": "Tăng {0} Máu cho Hiệp sĩ, Kỵ sĩ Ưng Long và Kỵ sĩ Sư thứu."}
+{"id": 228, "en": "Detects invisible units.", "vi": "Phát hiện đơn vị tàng hình."}
+{"id": 229, "en": "Lets all Human towers detect invisible units.", "vi": "Cho mọi loại tháp Nhân tộc phát hiện đơn vị tàng hình."}
+{"id": 230, "en": "Gives each Mortar Team a Flare, which reveals any area of the map through the fog of war.", "vi": "Cho mỗi Đội súng cối một Pháo sáng, xua tan sương mù chiến tranh ở bất kỳ khu vực nào trên bản đồ."}
+{"id": 231, "en": "Gryphon Rider hammers bounce, damaging multiple enemies.", "vi": "Búa của Kỵ sĩ Sư thứu nảy bật, gây sát thương lên nhiều kẻ địch."}
+{"id": 232, "en": "Lets Spell Breakers take control of units summoned by enemies.", "vi": "Cho Phá Phép Sư chiếm điều khiển đơn vị do địch triệu hồi."}
+{"id": 233, "en": "Further increases the HP and armor of Human buildings.", "vi": "Tăng thêm Máu và giáp cho công trình Nhân tộc."}
+{"id": 234, "en": "Further increases the armor of Militia, Footmen, Spell Breakers, Knights, Flying Machines and Siege Engines.", "vi": "Tăng thêm giáp cho Dân quân, Bộ binh, Phá Phép Sư, Hiệp sĩ, Máy bay và Xe công thành."}
+{"id": 235, "en": "Further increases the armor of Riflemen, Mortar Teams, Dragonhawk Riders and Gryphon Riders.", "vi": "Tăng thêm giáp cho Lính súng trường, Đội súng cối, Kỵ sĩ Ưng Long và Kỵ sĩ Sư thứu."}
+{"id": 236, "en": "+{0} Body & Tech", "vi": "+{0} Thể & Kỹ"}
+{"id": 237, "en": "+{0} Body & Jutsu", "vi": "+{0} Thể & Thuật"}
+{"id": 238, "en": "+{0} Body|cffffff80", "vi": "+{0} Thể|cffffff80"}
+{"id": 239, "en": "+{0} attack damage|cffffff80", "vi": "+{0} sát thương đánh|cffffff80"}
+{"id": 240, "en": "+{0} Chakra", "vi": "+{0} Chakra"}
+{"id": 241, "en": "+{0} HP regen", "vi": "+{0} hồi máu"}
+{"id": 242, "en": "+{0} Level", "vi": "+{0} Cấp"}
+{"id": 243, "en": "+{0} Gold", "vi": "+{0} Vàng"}
+{"id": 244, "en": "+{0}% All Stats", "vi": "+{0}% Toàn thuộc tính"}
+{"id": 245, "en": "+{0}% attack damage", "vi": "+{0}% sát thương đánh"}
+{"id": 246, "en": "+{0}% Chakra regen", "vi": "+{0}% tốc độ hồi Chakra"}
+{"id": 247, "en": "+{0}% Chakra regen", "vi": "+{0}% hồi Chakra"}
+{"id": 248, "en": "+{0}% Chakra regen|cffffff80", "vi": "+{0}% hồi Chakra|cffffff80"}
+{"id": 249, "en": "+{0}% Physical Resistance", "vi": "+{0}% Kháng vật lý"}
+{"id": 250, "en": "+{0}% Evasion", "vi": "+{0}% Né tránh"}
+{"id": 251, "en": "{0}% chance to reset skill cooldowns", "vi": "{0}% cơ hội làm mới hồi chiêu kỹ năng"}
+{"id": 252, "en": "|c00FF8040Masa|r|c00AAAA80shi|r|c0055D5BF Kishi|r|c0000FFFFmoto|r", "vi": "|c00FF8040Kishi|r|c00AAAA80moto|r|c0055D5BF Masa|r|c0000FFFFshi|r"}
+{"id": 253, "en": "|cff00ffffHas an enormous amount of Chakra|r", "vi": "|cff00ffffSở hữu lượng Chakra khổng lồ|r"}
+{"id": 254, "en": "|cff00ffffCritical Strike (Passive):|r Physical attacks have a {0}% chance to deal {1}% damage|cffffff80", "vi": "|cff00ffffChí mạng (Bị động):|r Đòn vật lý có {0}% cơ hội gây {1}% sát thương|cffffff80"}
+{"id": 255, "en": "|cff00ffffFrost (Passive):|r Physical attacks have a {0}% chance to freeze the target for {1}s", "vi": "|cff00ffffBăng giá (Bị động):|r Đòn vật lý có {0}% cơ hội đóng băng mục tiêu {1} giây"}
+{"id": 256, "en": "|cff5eaeffPhysical damage|r|cffffff80", "vi": "|cff5eaeffSát thương vật lý|r|cffffff80"}
+{"id": 257, "en": "|cff80ff00Healing Wave: Restores {1} HP to {0} units|r", "vi": "|cff80ff00Sóng hồi máu: Hồi {1} Máu cho {0} đơn vị|r"}
+{"id": 258, "en": "|cff80ff00Heal: Restores {0} HP to the target|r", "vi": "|cff80ff00Chữa trị: Hồi {0} Máu cho mục tiêu|r"}
+{"id": 259, "en": "|cff80ff80Difficulty bonus (Solo)|r", "vi": "|cff80ff80Quà độ khó (Đơn)|r"}
+{"id": 260, "en": "|cff80ff80Difficulty bonus (Nightmare)|r", "vi": "|cff80ff80Quà độ khó (Ác mộng)|r"}
+{"id": 261, "en": "|cff80ff80Difficulty bonus (Hard)|r", "vi": "|cff80ff80Quà độ khó (Khó)|r"}
+{"id": 262, "en": "|cff80ff80Difficulty bonus (Elite Team)|r", "vi": "|cff80ff80Quà độ khó (Đội Tinh Anh)|r"}
+{"id": 263, "en": "|cff80ff80Difficulty bonus (Normal)|r", "vi": "|cff80ff80Quà độ khó (Thường)|r"}
+{"id": 264, "en": "|cff80ffffSenjutsu Resistance (Passive):|r All resistances +{0}%", "vi": "|cff80ffffKháng Tiên thuật (Bị động):|r Tăng {0}% mọi kháng"}
+{"id": 265, "en": "|cff80ffffSenjutsu Shield (Active):|r Gain a shield that breaks after absorbing {0} damage. Lasts {1}s, cooldown {2}s.", "vi": "|cff80ffffKhiên Tiên thuật (Chủ động):|r Nhận khiên, vỡ khi đã hấp thụ {0} sát thương. Kéo dài {1} giây, hồi chiêu {2} giây."}
+{"id": 266, "en": "|cff80ffffDamage Amplify (Passive):|r Repeated attacks on the same target deal {0}% more damage, does not stack", "vi": "|cff80ffffTăng Sát Thương (Bị động):|r Đánh liên tục cùng mục tiêu tăng {0}% sát thương, không cộng dồn"}
+{"id": 267, "en": "|cff80ffffRegeneration (Passive):|r +{0} HP regen and +{1}% Chakra regen, revive time -{2}s. On taking lethal damage, restores {4}% HP at {3}% per second, cooldown {5}s.", "vi": "|cff80ffffTái sinh (Bị động):|r +{0} hồi máu và +{1}% hồi Chakra, giảm {2} giây thời gian hồi sinh. Khi nhận sát thương chí tử, hồi {4}% Máu với tốc độ {3}% mỗi giây, hồi chiêu {5} giây."}
+{"id": 268, "en": "|cff80ffffArmor Shred Aura (Aura):|r Reduces armor of enemies within {0} range by {1}", "vi": "|cff80ffffHào quang giảm giáp (Hào quang):|r Giảm {1} giáp của kẻ địch trong phạm vi {0}"}
+{"id": 269, "en": "|cff80ffffHaste (Active):|r Temporarily increases move speed by {0}%. Lasts {1}s. Cooldown {2}s.", "vi": "|cff80ffffTăng tốc (Chủ động):|r Tạm thời tăng {0}% tốc độ di chuyển. Kéo dài {1} giây. Hồi chiêu {2} giây."}
+{"id": 270, "en": "|cff80ffffReflect (Passive):|r {0}% chance to reflect {1}% of melee physical damage taken", "vi": "|cff80ffffPhản đòn (Bị động):|r {0}% cơ hội phản lại {1}% sát thương vật lý cận chiến nhận vào"}
+{"id": 271, "en": "|cff80ffffTough Defense (Passive):|r Negates {0}+{1}% of damage taken, and another {3}% when HP is below {2}%.", "vi": "|cff80ffffPhòng Thủ Kiên Cường (Bị động):|r Triệt tiêu {0}+{1}% sát thương nhận vào, thêm {3}% khi Máu dưới {2}%."}
+{"id": 272, "en": "|cff80ffffMulti-Element Attack (Passive):|r Increases damage dealt by {0}%.", "vi": "|cff80ffffTấn Công Đa Thuộc Tính (Bị động):|r Tăng {0}% sát thương gây ra."}
+{"id": 273, "en": "|cff80ffffComplete Staff (Passive):|r When an allied hero within 3000 range holds |cffff3e3eSix Paths Staff|r|cff8c1aff[Yin]|r, both share the Yin-Yang Release attack and defense effects.", "vi": "|cff80ffffTiên Trượng Hoàn Chỉnh (Bị động):|r Khi anh hùng đồng minh trong phạm vi 3000 giữ |cffff3e3eTiên Trượng Lục Đạo|r|cff8c1aff[Âm]|r, cùng chia sẻ hiệu ứng tấn công và phòng thủ Âm Dương Độn."}
+{"id": 274, "en": "|cff80ffffComplete Staff (Passive):|r When an allied hero within 3000 range holds |cffff3e3eSix Paths Staff|r|cffff8040[Yang]|r, both share the Yin-Yang Release attack and defense effects.", "vi": "|cff80ffffTiên Trượng Hoàn Chỉnh (Bị động):|r Khi anh hùng đồng minh trong phạm vi 3000 giữ |cffff3e3eTiên Trượng Lục Đạo|r|cffff8040[Dương]|r, cùng chia sẻ hiệu ứng tấn công và phòng thủ Âm Dương Độn."}
+{"id": 275, "en": "|cff80ffffPerfect Freeze (Active):|r Restores {0}% of own HP and damage shield, invulnerable for {1}s, deals {3}*Jutsu damage within {2} range and slows by {4}% for {5}s. Cooldown {6}s (|cffe10000chaos damage|r)", "vi": "|cff80ffffĐóng Băng Hoàn Hảo (Chủ động):|r Hồi {0}% Máu và khiên chặn sát thương, bất tử {1} giây, gây {3}*Thuật sát thương trong phạm vi {2} và làm chậm {4}% trong {5} giây. Hồi chiêu {6} giây (|cffe10000sát thương hỗn loạn|r)"}
+{"id": 276, "en": "|cff80ffffGrowth (Passive):|r Each Growth point gives +{0} All Stats (buying Forbidden Scrolls converts into Growth).", "vi": "|cff80ffffTrưởng thành (Bị động):|r Mỗi điểm Trưởng thành +{0} Toàn thuộc tính (mua Quyển Cấm Kỵ sẽ chuyển thành điểm Trưởng thành)."}
+{"id": 277, "en": "|cff80ffffResistance (Passive):|r Reduces ninjutsu damage taken by {0}%", "vi": "|cff80ffffKháng (Bị động):|r Giảm {0}% sát thương nhẫn thuật nhận vào"}
+{"id": 278, "en": "|cff80ffffWard (Passive):|r Reduces ninjutsu damage by {0}%, and physical attacks taken are reduced by {1} damage", "vi": "|cff80ffffChống đỡ (Bị động):|r Giảm {0}% sát thương nhẫn thuật, đòn vật lý nhận vào giảm {1} sát thương"}
+{"id": 279, "en": "|cff80ffffBind (Active):|r Deals ({0}*Body) damage (|cffff3333chaos damage|r) and disables all of the target's attacks for {1}s, cooldown {2}s.", "vi": "|cff80ffffTrói buộc (Chủ động):|r Gây ({0}*Thể) sát thương (|cffff3333sát thương hỗn loạn|r), mục tiêu mất toàn bộ khả năng tấn công trong {1} giây, hồi chiêu {2} giây."}
+{"id": 280, "en": "|cff80ffffAttack Aura (Aura):|r Increases attack damage of allies within {0} range by {1}%", "vi": "|cff80ffffHào quang Tấn công (Hào quang):|r Tăng {1}% sát thương đánh cho đồng minh trong phạm vi {0}"}
+{"id": 281, "en": "|cff80ffffClear Mirror (Passive):|r Negates {0}% of damage taken, +{1}% move speed", "vi": "|cff80ffffMinh Kính (Bị động):|r Triệt tiêu {0}% sát thương nhận vào, tăng {1}% tốc độ di chuyển"}
+{"id": 282, "en": "|cff80ffffClear Mirror (Passive):|r Negates {0}% of damage taken, +{1}% move speed|cffffff80", "vi": "|cff80ffffMinh Kính (Bị động):|r Triệt tiêu {0}% sát thương nhận vào, tăng {1}% tốc độ di chuyển|cffffff80"}
+{"id": 283, "en": "|cff80ffffBlock (Passive):|r Physical attacks taken have a {0}% chance to block {1} damage", "vi": "|cff80ffffĐỡ Đòn (Bị động):|r Đòn vật lý nhận vào có {0}% cơ hội chặn {1} sát thương"}
+{"id": 284, "en": "|cff80ffffBlock (Passive):|r Blocks {0} physical attack damage|cffffff80", "vi": "|cff80ffffĐỡ Đòn (Bị động):|r Chặn {0} sát thương đòn vật lý|cffffff80"}
+{"id": 285, "en": "|cff80ffffAnnihilate (Passive):|r Reduces target armor by {0} and ninjutsu resistance by {1}% for {2}s. Physical attacks also have a {3}% chance to deal {4}% damage. +{5}% move speed", "vi": "|cff80ffffHủy Diệt (Bị động):|r Giảm {0} giáp và {1}% kháng nhẫn thuật của mục tiêu trong {2} giây. Đòn vật lý còn có {3}% cơ hội gây {4}% sát thương. Tăng {5}% tốc độ di chuyển"}
+{"id": 286, "en": "|cff80ffffInvigorate Aura (Aura):|r Increases HP regen of allies within {0} range by {1}|cffffff80", "vi": "|cff80ffffHào quang Hoạt Huyết (Hào quang):|r Tăng {1} hồi máu cho đồng minh trong phạm vi {0}|cffffff80"}
+{"id": 287, "en": "|cff80ffffBleed (Passive):|r Physical attacks have a {0}% chance to deal {1} extra damage, slow by {2}% and deal {3} damage over time for {4}s.|cffffff80", "vi": "|cff80ffffChảy máu (Bị động):|r Đòn vật lý có {0}% cơ hội gây thêm {1} sát thương, làm chậm {2}% và gây {3} sát thương liên tục trong {4} giây.|cffffff80"}
+{"id": 288, "en": "|cff80ffffFire Tornado (Active):|r Unleashes a multi-element attack dealing {0}*Jutsu damage (|cffff3333chaos damage|r), cooldown {1}s.", "vi": "|cff80ffffLốc Lửa (Chủ động):|r Tung đòn đa thuộc tính gây {0}*Thuật sát thương (|cffff3333sát thương hỗn loạn|r), hồi chiêu {1} giây."}

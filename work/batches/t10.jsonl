@@ -1,0 +1,414 @@
+{"id": 0, "cn": "|cff80ffff特殊效果|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+120 全属性|n+25% 闪避|n|cff80ffff特殊效果|r|n杀敌有一定几率永久增加全属性1~3点(中立生物几率减半)|n并恢复3%生命值|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0象征晓组织的宝石，蕴含着神秘的力量|r"}
+{"id": 1, "cn": "|cff80ffff献祭灵魂(主动)：|r永久增加{0}%的所受伤害，永久提升{1}%的伤害输出，冷却{2}秒。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500% 查克拉回复速度|n|cff80ffff献祭灵魂(主动)：|r永久增加100%的所受伤害，永久提升30%的伤害输出，冷却100秒。|n|cffff0000唯一|r|cffffff80|n|n|r|cffc0c0c0吞噬持有者灵魂，给予其最强力量|r"}
+{"id": 2, "cn": "|cff80ffff穿刺(被动)：|r物理攻击{0}%几率额外造成{1}点伤害|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 攻击力|n+60 技|n+25% 攻击速度|n|cff80ffff穿刺(被动)：|r物理攻击20%几率额外造成200点伤害|cffffff80|n|n|r|cffc0c0c0注魂的忍者刀。|r"}
+{"id": 3, "cn": "|cff80ffff精准(被动)：|r物理攻击{0}%几率对普通单位额外造成{1}%的伤害|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+600 攻击力|n+15% 攻击速度|n|cff80ffff精准(被动)：|r物理攻击75%几率对普通单位额外造成50%的伤害|cffffff80|n|n|r|cffc0c0c0普遍使用的一种武士刀。|r"}
+{"id": 4, "cn": "|cff80ffff精准(被动)：|r物理攻击额外造成{0}%的伤害|cffffff80", "ctx": "Description,Ubertip"}
+{"id": 5, "cn": "|cff80ffff言灵吸取(主动)：|r对{0}范围造成{1}*术的伤害(|cffff3333生命移除|r)，造成{2}秒眩晕，并消耗其{3}%的查克拉，冷却{4}秒。目标受到七星剑的抽取言灵伤害增加{5}%。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+300 术|n|cff80ffff言灵吸取(主动)：|r对320范围造成8*术的伤害(|cffff3333生命移除|r)，造成3秒眩晕，并消耗其50%的查克拉，冷却45秒。目标受到七星剑的抽取言灵伤害增加70%。|n|cffff0000唯一|r"}
+{"id": 6, "cn": "|cff80ffff言灵封印(主动)：|r暂时封印目标{0}%的生命值，持续{1}秒，冷却{2}秒。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 体|n+400 护甲|n|cff80ffff言灵封印(主动)：|r暂时封印目标20%的生命值，持续12秒，冷却120秒。|n|cffff0000唯一|r|cffffff80|n|r"}
+{"id": 7, "cn": "|cff80ffff言灵抽取(被动)：|r物理攻击造成({0}+{1}*全属性)点伤害(|cffff3333忍术伤害|r)，并额外获得{2}点技，脱离战斗{3}秒后扣除所有获得属性", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+650 攻击力|n+250 技|n|cff80ffff言灵抽取(被动)：|r物理攻击造成(1500+0.4*全属性)点伤害(|cffff3333忍术伤害|r)，并额外获得4点技，脱离战斗10秒后扣除所有获得属性|n|cffff0000唯一|r|cffffff80|n|r"}
+{"id": 8, "cn": "|cff80ffff赤之护盾(主动)：|r获得一个能抵消伤害的护盾，累计伤害达到{0}点时消失，持续{1}秒，冷却{2}秒。(该伤害抵消优先计算)", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 全属性|n+1300 攻击力|n+200 生命恢复|n|cff80ffff赤之护盾(主动)：|r获得一个能抵消伤害的护盾，累计伤害达到10000点时消失，持续20秒，冷却100秒。(该伤害抵消优先计算)|n|cffff0000只能携带一件|r|n|n|cffc0c0c0获得全新力量的勾玉|r"}
+{"id": 9, "cn": "|cff80ffff防御摧毁(被动)：|r削弱目标{0}点护甲和{1}%的忍术抗性，持续{2}秒", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+1600 攻击力|n+250 体|n+20 护甲|cffffff80|n|r|cff80ffff暴击(被动)：|r物理攻击30%几率造成700%的伤害|n|cff80ffff防御摧毁(被动)：|r削弱目标100点护甲和15%的忍术抗性，持续5秒|n|n|cffc0c0c0从可怕的大蛇\"八歧大蛇\"体内出现的神剑。|r"}
+{"id": 10, "cn": "|cff80ffff防御摧毁(被动)：|r削弱目标{0}点护甲和{1}%的忍术抗性，持续{2}秒|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+6 护甲|n+60 体|n|cff80ffff暴击(被动)：|r物理攻击25%几率造成250%的伤害|n|cff80ffff防御摧毁(被动)：|r削弱目标50点护甲和15%的忍术抗性，持续5秒|cffffff80|n|r|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0能够击溃防御的刀刃。|r"}
+{"id": 11, "cn": "|cff80ffff阴阳遁攻击(被动)：|r增加{0}%的输出伤害", "ctx": "Description,Ubertip"}
+{"id": 12, "cn": "|cff80ffff阴阳遁攻击(被动)：|r增加{0}%的输出伤害，攻击造成{1}~{2}倍全属性伤害", "ctx": "Description,Ubertip"}
+{"id": 13, "cn": "|cff80ffff阴阳遁攻击(被动)：|r额外造成所造成伤害的{0}%的伤害(|cffff3333生命移除|r)", "ctx": "Description,Ubertip"}
+{"id": 14, "cn": "|cff80ffff阴阳遁防御(被动)：|r抵消{0}%的所受伤害", "ctx": "Description,Ubertip"}
+{"id": 15, "cn": "|cff80ffff阴阳遁防御(被动)：|r抵消{0}%的所受伤害，免疫不良状态，提升{1}%的生命回复。", "ctx": "Description,Ubertip"}
+{"id": 16, "cn": "|cff80ffff雷电冲击(主动)：|r对指定目标造成({0}*全属性)的混乱伤害，冷却{1}秒。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+3000 攻击力|n+160 体|n+360 技|n|cff80ffff闪电攻击(被动)：|r物理攻击35%几率释放一道连环闪电，在12个目标之间跳跃，闪电将造成(0.9*全属性)点忍术伤害。|n|cff80ffff雷电冲击(主动)：|r对指定目标造成(6*全属性)的混乱伤害，冷却30秒。|n|n|cffc0c0c0拥有剧烈雷属性查克拉的顶级兵器。|r"}
+{"id": 17, "cn": "|cff80ffff鼓舞(主动)：|r治愈{0}范围内英雄友军{1}%的生命值和{2}%伤害抵消，并使其攻击移动速度达到最快，持续{3}秒，冷却{4}秒。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+1300 攻击力|n+180 全属性|n|cff80ffff鼓舞(主动)：|r治愈600范围内英雄友军40%的生命值和25%伤害抵消，并使其攻击移动速度达到最快，持续8秒，冷却65秒。|n|cffff0000只能携带一件|r|cffc0c0c0|n|r|cffffff80|n|r|cffc0c0c0刀铭为和泉守藤原兼定，据说可以起鼓舞士气的作用。|r"}
+{"id": 18, "cn": "|cffc0c0c0一颗仿制的查克拉果实。|r", "ctx": "Description,Ubertip"}
+{"id": 19, "cn": "|cffc0c0c0三大神器融合而成的终极神器。|r", "ctx": "Description,Ubertip"}
+{"id": 20, "cn": "|cffc0c0c0上古天原国的镜子|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+200 术|n|cff80ffff抗性(被动)：|r减少受到的16%忍术伤害|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0上古天原国的镜子|r"}
+{"id": 21, "cn": "|cffc0c0c0从可怕的大蛇八歧大蛇体内出现的神剑。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+1600 攻击力|n+250 体|n+20 护甲|cffffff80|n|r|cff80ffff暴击(被动)：|r物理攻击30%几率造成700%的伤害|n|cff80ffff防御摧毁(被动)：|r削弱目标100点护甲和15%的忍术抗性，持续5秒|n|n|cffc0c0c0从可怕的大蛇\"八歧大蛇\"体内出现的神剑。|r"}
+{"id": 22, "cn": "|cffc0c0c0仙人之力|r", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|n+50000 生命值|n+1300 全属性|n+666 生命恢复|n|cff80ffff仙术抗性(被动)：|r全抗性增加20%|n|cff80ffff仙术护盾(主动)：|r获得一个护盾，累计抵消伤害达到50000点时消失,持续30秒,冷却80秒。|n|cffff0000只能携带一件|r|n|n|cffc0c0c0仙人之力|r\""}
+{"id": 23, "cn": "|cffc0c0c0传承六道仙仗阳之力|r", "ctx": "Description,Ubertip"}
+{"id": 24, "cn": "|cffc0c0c0传承六道仙仗阴之力|r", "ctx": "Description,Ubertip"}
+{"id": 25, "cn": "|cffc0c0c0作为护身符守护着持有者|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+100 全属性|n+250 攻击力|n+30 生命恢复|n|cff80ffff融合(主动)：|r消耗该物品，永久增加该装备属性。|n|cffff0000每位英雄只能使用一个|r|n|n|cffc0c0c0作为护身符守护着持有者|r"}
+{"id": 26, "cn": "|cffc0c0c0剑身有十拳长而得名，具有封印能力。|r", "ctx": "Description,Ubertip"}
+{"id": 27, "cn": "|cffc0c0c0宇智波一族的火团扇|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+50 全属性|n+20 护甲|n|cff80ffff格挡(被动)：|r受到物理攻击60%几率抵挡200点伤害|n|cff80ffff反弹(被动)：|r受到近战物理攻击40%几率反弹11%伤害|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0宇智波一族的火团扇|r"}
+{"id": 28, "cn": "|cffc0c0c0拥有剧烈雷属性查克拉的兵器。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+1600 攻击力|n+80 体|n+180 技|n|cff80ffff闪电攻击(被动)：|r物理攻击25%几率释放一道连环闪电，在12个目标之间跳跃，闪电将造成(0.3*全属性)点忍术伤害。|n|cff80ffff雷电冲击(主动)：|r对指定目标造成(3*全属性)的忍术伤害，冷却30秒。|n|n|cffc0c0c0拥有剧烈雷属性查克拉的兵器。|r"}
+{"id": 29, "cn": "|cffc0c0c0拥有剧烈雷属性查克拉的顶级兵器。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+3000 攻击力|n+160 体|n+360 技|n|cff80ffff闪电攻击(被动)：|r物理攻击35%几率释放一道连环闪电，在12个目标之间跳跃，闪电将造成(0.9*全属性)点忍术伤害。|n|cff80ffff雷电冲击(主动)：|r对指定目标造成(6*全属性)的混乱伤害，冷却30秒。|n|n|cffc0c0c0拥有剧烈雷属性查克拉的顶级兵器。|r"}
+{"id": 30, "cn": "|cffc0c0c0晓组织的成员头上戴着的帽子|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+100 全属性|n+12 护甲|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0晓组织的成员头上戴着的帽子|r"}
+{"id": 31, "cn": "|cffc0c0c0武士道中,人刀合一,人也要象名刀黑泽一样流传下去！|r", "ctx": "Description,Ubertip"}
+{"id": 32, "cn": "|cffc0c0c0注魂的忍者服装。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+40 体|n+20 技&术|n+60 护甲|n|n|cffc0c0c0注魂的忍者服装。|r"}
+{"id": 33, "cn": "|cffc0c0c0背叛忍村的忍者|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+12 护甲|n|cff80ffff削甲光环(光环)：|r削弱700范围内敌人10点护甲|n|n|cffc0c0c0背叛忍村的忍者|r"}
+{"id": 34, "cn": "|cffc0c0c0获得全新力量的勾玉|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 全属性|n+1300 攻击力|n+200 生命恢复|n|cff80ffff赤之护盾(主动)：|r获得一个能抵消伤害的护盾，累计伤害达到10000点时消失，持续20秒，冷却100秒。(该伤害抵消优先计算)|n|cffff0000只能携带一件|r|n|n|cffc0c0c0获得全新力量的勾玉|r"}
+{"id": 35, "cn": "|cffc0c0c0记录忍者能力|r", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|n+6% 全属性|n|cff80ffff成长(被动)：|r每点成长值额外+1全属性(购买禁忌之卷会转化为成长值)。|n|cffff5757(多本书效果不叠加,附加属性失效时请扔掉再捡)|r|n|cffffff80四击右键使成长值变为永久属性|r|n|cffc0c0c0记录忍者能力|r\""}
+{"id": 36, "cn": "|cffc0c0c0象征晓组织的宝石，蕴含着神秘的力量|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+120 全属性|n+25% 闪避|n|cff80ffff特殊效果|r|n杀敌有一定几率永久增加全属性1~3点(中立生物几率减半)|n并恢复3%生命值|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0象征晓组织的宝石，蕴含着神秘的力量|r"}
+{"id": 37, "cn": "|cffc0c0c0赐予持有者仙人的能力。|r", "ctx": "Description,Ubertip"}
+{"id": 38, "cn": "|cffc0c0c0轻巧的护腿|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+60 全属性|n+80 移动速度|n|cff80ffff加速(主动)：|r暂时提升25%移动速度。持续6秒。冷却20秒。|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0轻巧的护腿|r"}
+{"id": 39, "cn": "|cffff0000只能携带一件|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+100 全属性|n+12 护甲|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0晓组织的成员头上戴着的帽子|r"}
+{"id": 40, "cn": "|cffff0000只能携带一件|r|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+200 术|n+140 体和技|n|cff80ffff吸食(被动)：|r获得15%的吸血和100点查克拉吸收。|n|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0吸收敌人的查克拉能量。|r"}
+{"id": 41, "cn": "|cffff0000只能携带一件，不能与八咫镜同时携带|r|cffffff80", "ctx": "Description,Ubertip"}
+{"id": 42, "cn": "|cffff0000只能携带一件，不能与赤之勾玉同时携带|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 全属性|n+1300 攻击力|n+500 生命恢复|n|cff80ffff赤之护盾(主动)：|r获得一个能抵消伤害的护盾，累计伤害达到30000点时消失，持续20秒，冷却100秒。(该伤害抵消优先计算)|n|cffff0000只能携带一件，不能与赤之勾玉同时携带|r|n|n|cffc0c0c0获得全新力量的勾玉|r"}
+{"id": 43, "cn": "|cffff0000唯一|r|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 体|n+400 护甲|n|cff80ffff言灵封印(主动)：|r暂时封印目标20%的生命值，持续12秒，冷却120秒。|n|cffff0000唯一|r|cffffff80|n|r"}
+{"id": 44, "cn": "|cffff0000某天刹那ぜ夕在街上闲逛的时候,看见-P.汐拿着YD之刃,Y穿着YD之衣,穿着YD之鞋被一群人群O,然而那一群人打到手软-P.汐也一点事也没,刹那ぜ夕看到这样大叫:好YD啊~|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕在街上闲逛的时候,看见-P.汐拿着YD之刃,Y穿着YD之衣,穿着YD之鞋被一群人群O,然而那一群人打到手软-P.汐也一点事也没,刹那ぜ夕看到这样大叫:好YD啊~|r|n|n|cffffff00全属性+200 忍术抗性+13% |r|n|n|cffffcc00技能:YD连爆.急速上限.闪避|n|n技能说明:拥有三件YD装备的功能,YD啊~|r\""}
+{"id": 45, "cn": "|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,-P.汐送给刹那ぜ夕一双鞋子刹那ぜ夕看到鞋子上写着YD2字,然后以飞快的速度跑回家并叫到:好YD啊~|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,-P.汐送给刹那ぜ夕一双鞋子刹那ぜ夕看到鞋子上写着YD2字,然后以飞快的速度跑回家并叫到:好YD啊~|r|n|n|cffffff00物理抗性+23% 忍术抗性+13%|r|n|n|cffffcc00技能:急速上限|n|n技能说明:让你拥有很快的移动速度|r\""}
+{"id": 46, "cn": "|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,他给了刹那ぜ夕一把YD之刃,刹那ぜ夕看着这把YD之刃,大叫:好YD啊~|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,他给了刹那ぜ夕一把YD之刃,刹那ぜ夕看着这把YD之刃,大叫:好YD啊~|r|n|n|cffffff00攻击力+200 攻击速度+50%|r|n|n|cffffcc00技能:YD爆破|n|n技能说明:用此武器攻击有几率爆发出YD的招式|r\""}
+{"id": 47, "cn": "|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,刹那ぜ夕看到他身上穿着写着{0}个大字母YD的衣服,大叫:好YD啊~|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,刹那ぜ夕看到他身上穿着写着2个大字母YD的衣服,大叫:好YD啊~|r|n|n|cffffff00护甲+200|r|n|n|cffffcc00技能:闪避|n|n技能说明:穿上这件衣服让你有十分之六的闪避几率|r\""}
+{"id": 48, "cn": "|cffff0000每位英雄只能使用一个|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+100 全属性|n+250 攻击力|n+30 生命恢复|n|cff80ffff融合(主动)：|r消耗该物品，永久增加该装备属性。|n|cffff0000每位英雄只能使用一个|r|n|n|cffc0c0c0作为护身符守护着持有者|r"}
+{"id": 49, "cn": "|cffff0000法球效果|r|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 攻击力|n+60 术|n|cff00ffff霜冻(被动)：|r物理攻击16%几率使目标被冻住1秒|n|cffff0000法球效果|r|cffffff80|n|n|r|cffc0c0c0注魂的忍者刀。|r"}
+{"id": 50, "cn": "|cffff0000钥匙消失后只有{0}秒|r", "ctx": "Description,Ubertip", "full": "听说能此钥匙能开启某个YD商店?|n|n|cffff0000钥匙消失后只有30秒|r"}
+{"id": 51, "cn": "|cffff5757(多本书效果不叠加,附加属性失效时请扔掉再捡)|r", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|n+6% 全属性|n|cff80ffff成长(被动)：|r每点成长值额外+1全属性(购买禁忌之卷会转化为成长值)。|n|cffff5757(多本书效果不叠加,附加属性失效时请扔掉再捡)|r|n|cffffff80四击右键使成长值变为永久属性|r|n|cffc0c0c0记录忍者能力|r\""}
+{"id": 52, "cn": "|cffffcc00技能:YD爆破", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,他给了刹那ぜ夕一把YD之刃,刹那ぜ夕看着这把YD之刃,大叫:好YD啊~|r|n|n|cffffff00攻击力+200 攻击速度+50%|r|n|n|cffffcc00技能:YD爆破|n|n技能说明:用此武器攻击有几率爆发出YD的招式|r\""}
+{"id": 53, "cn": "|cffffcc00技能:YD连爆.急速上限.闪避", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕在街上闲逛的时候,看见-P.汐拿着YD之刃,Y穿着YD之衣,穿着YD之鞋被一群人群O,然而那一群人打到手软-P.汐也一点事也没,刹那ぜ夕看到这样大叫:好YD啊~|r|n|n|cffffff00全属性+200 忍术抗性+13% |r|n|n|cffffcc00技能:YD连爆.急速上限.闪避|n|n技能说明:拥有三件YD装备的功能,YD啊~|r\""}
+{"id": 54, "cn": "|cffffcc00技能:急速上限", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,-P.汐送给刹那ぜ夕一双鞋子刹那ぜ夕看到鞋子上写着YD2字,然后以飞快的速度跑回家并叫到:好YD啊~|r|n|n|cffffff00物理抗性+23% 忍术抗性+13%|r|n|n|cffffcc00技能:急速上限|n|n技能说明:让你拥有很快的移动速度|r\""}
+{"id": 55, "cn": "|cffffcc00技能:闪避", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,刹那ぜ夕看到他身上穿着写着2个大字母YD的衣服,大叫:好YD啊~|r|n|n|cffffff00护甲+200|r|n|n|cffffcc00技能:闪避|n|n技能说明:穿上这件衣服让你有十分之六的闪避几率|r\""}
+{"id": 56, "cn": "|cffffff00全属性+{0} 忍术抗性+{1}% |r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕在街上闲逛的时候,看见-P.汐拿着YD之刃,Y穿着YD之衣,穿着YD之鞋被一群人群O,然而那一群人打到手软-P.汐也一点事也没,刹那ぜ夕看到这样大叫:好YD啊~|r|n|n|cffffff00全属性+200 忍术抗性+13% |r|n|n|cffffcc00技能:YD连爆.急速上限.闪避|n|n技能说明:拥有三件YD装备的功能,YD啊~|r\""}
+{"id": 57, "cn": "|cffffff00大|r|cfffbed00概|r|cfff6db00是|r|cfff2c800什|r|cffedb600么|r|cffe9a400装|r|cffe49200饰|r|cffe07f00品|r|cffdb6d00吧|r", "ctx": "Description,Ubertip", "full": "|cffffff00大|r|cfffbed00概|r|cfff6db00是|r|cfff2c800什|r|cffedb600么|r|cffe9a400装|r|cffe49200饰|r|cffe07f00品|r|cffdb6d00吧|r|n幸运+2？"}
+{"id": 58, "cn": "|cffffff00护甲+{0}|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,刹那ぜ夕看到他身上穿着写着2个大字母YD的衣服,大叫:好YD啊~|r|n|n|cffffff00护甲+200|r|n|n|cffffcc00技能:闪避|n|n技能说明:穿上这件衣服让你有十分之六的闪避几率|r\""}
+{"id": 59, "cn": "|cffffff00攻击力+{0} 攻击速度+{1}%|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,他给了刹那ぜ夕一把YD之刃,刹那ぜ夕看着这把YD之刃,大叫:好YD啊~|r|n|n|cffffff00攻击力+200 攻击速度+50%|r|n|n|cffffcc00技能:YD爆破|n|n技能说明:用此武器攻击有几率爆发出YD的招式|r\""}
+{"id": 60, "cn": "|cffffff00物理抗性+{0}% 忍术抗性+{1}%|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,-P.汐送给刹那ぜ夕一双鞋子刹那ぜ夕看到鞋子上写着YD2字,然后以飞快的速度跑回家并叫到:好YD啊~|r|n|n|cffffff00物理抗性+23% 忍术抗性+13%|r|n|n|cffffcc00技能:急速上限|n|n技能说明:让你拥有很快的移动速度|r\""}
+{"id": 61, "cn": "|cffffff80四击右键使成长值变为永久属性|r", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|n+6% 全属性|n|cff80ffff成长(被动)：|r每点成长值额外+1全属性(购买禁忌之卷会转化为成长值)。|n|cffff5757(多本书效果不叠加,附加属性失效时请扔掉再捡)|r|n|cffffff80四击右键使成长值变为永久属性|r|n|cffc0c0c0记录忍者能力|r\""}
+{"id": 62, "cn": "|r+{0} 生命值", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|cffffff80|n|r+1400 生命值|n+24 护甲|cffffff80|n|r|cff80ffff吸血(主动)：|r暂时提升150点攻击力,获得28%吸血，持续17秒，冷却50秒。|n|cffc0c0c0|n用于祭典的面具|r\""}
+{"id": 63, "cn": "|r+{0}% 攻击速度|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|cffffff80|n|r+30% 攻击速度|cffffff80|n|r|cff80ffff攻击光环(光环)：|r提升周围800范围友军20%的攻击力|cffffff80|n|n|r|cffc0c0c0晓之戒|r"}
+{"id": 64, "cn": "|r|cff80ffff吸血(主动)：|r暂时提升{0}点攻击力,获得{1}%吸血，持续{2}秒，冷却{3}秒。", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|cffffff80|n|r+1400 生命值|n+24 护甲|cffffff80|n|r|cff80ffff吸血(主动)：|r暂时提升150点攻击力,获得28%吸血，持续17秒，冷却50秒。|n|cffc0c0c0|n用于祭典的面具|r\""}
+{"id": 65, "cn": "|r|cff80ffff吸血(主动)：|r暂时提升{0}点攻击力，物理攻击有{1}%伤害恢复自身生命值，持续{2}秒，冷却{3}秒。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 攻击力|n+28% 吸血|n|cff80ffff暴击(被动)：|r物理攻击20%几率造成160%的伤害|cffffff80|n|r|cff80ffff吸血(主动)：|r暂时提升150点攻击力，物理攻击有50%伤害恢复自身生命值，持续17秒，冷却50秒。"}
+{"id": 66, "cn": "|r|cff80ffff投射(主动)：|r向目标方向投射一枚苦无，造成{0}点伤害。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+75 攻击力|cffffff80|n|r|cff80ffff投射(主动)：|r向目标方向投射一枚苦无，造成200点伤害。|n|cff5eaeff物理伤害|r|cffffff80|n|n|r|cffc0c0c0忍者的基础武器。|r"}
+{"id": 67, "cn": "|r|cff80ffff投射(主动)：|r对一条线上的敌人造成固定{0}伤害。", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+80 攻击力|cffffff80|n|r|cff80ffff投射(主动)：|r对一条线上的敌人造成固定2000伤害。|n|cff5eaeff物理伤害|r|cffffff80|n|r"}
+{"id": 68, "cn": "|r|cff80ffff抗性(被动)：|r抵消{0}%的忍术伤害,抵消{1}%所受到的伤害", "ctx": "Description,Ubertip"}
+{"id": 69, "cn": "|r|cff80ffff抗性(被动)：|r抵消{0}%的忍术伤害，{1}%几率抵消一次伤害", "ctx": "Description,Ubertip"}
+{"id": 70, "cn": "|r|cff80ffff攻击光环(光环)：|r提升周围{0}范围友军{1}%的攻击力|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|cffffff80|n|r+30% 攻击速度|cffffff80|n|r|cff80ffff攻击光环(光环)：|r提升周围800范围友军20%的攻击力|cffffff80|n|n|r|cffc0c0c0晓之戒|r"}
+{"id": 71, "cn": "|r|cff80ffff格挡(被动)：|r受到物理攻击抵消{0}点伤害|cff80ffff", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+60 全属性|n+110 护甲|cffffff80|n|r|cff80ffff抗性(被动)：|r减少受到的10%物理伤害|cffffff80|n|r|cff80ffff格挡(被动)：|r受到物理攻击抵消200点伤害|cff80ffff|n|r|cffff0000只能携带一件|r|cffffff80|n|r|cffc0c0c0基础的晓服饰。|r"}
+{"id": 72, "cn": "|r|cff80ffff紧急恢复(主动)：|r持续恢复生命值和查克拉值(受到伤害时打断)|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+600 生命值|n+300 查克拉值|n+500% 查克拉恢复|cffffff80|n|r|cff80ffff紧急恢复(主动)：|r持续恢复生命值和查克拉值(受到伤害时打断)|cffffff80|n|r|cffc0c0c0|n一颗充满查克拉的石头|r"}
+{"id": 73, "cn": "|r|cff80ffff防御光环(光环)：|r增加{0}范围友军{1}点护甲|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+800 攻击力|n+200 护甲|n+300 全属性|n+5000 生命值|n|cff80ffff暴击(被动)：|r物理攻击30%几率造成400%的伤害|cffffff80|n|r|cff80ffff防御光环(光环)：|r增加800范围友军45点护甲|cffffff80|n|n|r|cffc0c0c0强大的忍者作战专用套装。|r"}
+{"id": 74, "cn": "|r|cffc0c0c0上古三神器之一，拥有超强防御能力。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+15000 生命值|n+300 护甲|n+300 全属性|n+200 生命恢复|cffffff80|n|r|cff80ffff抗性(被动)：|r抵消20%的忍术伤害|n|cff80ffff明镜(被动)：|r抵消8%所受到的伤害，提升25%的移动速度|cffffff80|n|n|r|cffc0c0c0上古三神器之一，拥有超强防御能力。|r"}
+{"id": 75, "cn": "|r|cffc0c0c0与爆炸完美结合的刀刃。|r", "ctx": "Description,Ubertip"}
+{"id": 76, "cn": "|r|cffc0c0c0从圣兽死后遗落的心脏!|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+80 全属性|n+1400 生命值|n|cffffff80|n|r|cffc0c0c0从圣兽死后遗落的心脏!|r"}
+{"id": 77, "cn": "|r|cffc0c0c0从朱雀身上掉下来的羽毛!|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+100 移动速度|n+50 生命回复速率|n|cffffff80|n|r|cffc0c0c0从朱雀身上掉下来的羽毛!|r"}
+{"id": 78, "cn": "|r|cffc0c0c0从玄武之甲所炼制的铠甲!|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+80 护甲|n|cffffff80|n|r|cffc0c0c0从玄武之甲所炼制的铠甲!|r"}
+{"id": 79, "cn": "|r|cffc0c0c0从青龙身上凋落的鳞片!|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+20 全属性|n抵消8%的忍术伤害|n|cffffff80|n|r|cffc0c0c0从青龙身上凋落的鳞片!|r"}
+{"id": 80, "cn": "|r|cffc0c0c0会自动修复的大刀。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+150 体|cffffff80|n|r|cff80ffff暴击(被动)：|r物理攻击25%几率造成300%的伤害|n|cff80ffff伤害加深(被动)：|r重复攻击同一目标会造成伤害提升30%，效果不叠加|n|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0会自动修复的大刀。|r"}
+{"id": 81, "cn": "|r|cffc0c0c0八歧大蛇身上的鳞片。|r", "ctx": "Description,Ubertip"}
+{"id": 82, "cn": "|r|cffc0c0c0六道仙人从十尾分离的尾兽之力。|r", "ctx": "Description,Ubertip"}
+{"id": 83, "cn": "|r|cffc0c0c0刀身稍弯，方便抽刀斩杀所用。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n|cff80ffff流血(被动)：|r物理攻击45%几率额外造成500点伤害，减速30%，并持续受到60点伤害，持续4秒。|cffffff80|n|n|r|cffc0c0c0刀身稍弯，方便抽刀斩杀所用。|r"}
+{"id": 84, "cn": "|r|cffc0c0c0刀铭为和泉守藤原兼定，据说可以起鼓舞士气的作用。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+1300 攻击力|n+180 全属性|n|cff80ffff鼓舞(主动)：|r治愈600范围内英雄友军40%的生命值和25%伤害抵消，并使其攻击移动速度达到最快，持续8秒，冷却65秒。|n|cffff0000只能携带一件|r|cffc0c0c0|n|r|cffffff80|n|r|cffc0c0c0刀铭为和泉守藤原兼定，据说可以起鼓舞士气的作用。|r"}
+{"id": 85, "cn": "|r|cffc0c0c0刺穿一切并将其缝合的刀刃。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+60 技&术|n+30% 攻击速度|n|cff80ffff穿刺(被动)：|r物理攻击30%几率额外造成800点伤害|n|cff80ffff缠绕(被动)：|r物理攻击使目标1秒内无法移动|cffffff80|n|r|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0刺穿一切并将其缝合的刀刃。|r"}
+{"id": 86, "cn": "|r|cffc0c0c0发射出气态的能量光球，并且还可使刀身变大。|r", "ctx": "Description,Ubertip"}
+{"id": 87, "cn": "|r|cffc0c0c0吞噬持有者灵魂，给予其最强力量|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500% 查克拉回复速度|n|cff80ffff献祭灵魂(主动)：|r永久增加100%的所受伤害，永久提升30%的伤害输出，冷却100秒。|n|cffff0000唯一|r|cffffff80|n|n|r|cffc0c0c0吞噬持有者灵魂，给予其最强力量|r"}
+{"id": 88, "cn": "|r|cffc0c0c0吸收敌人的查克拉能量。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+200 术|n+140 体和技|n|cff80ffff吸食(被动)：|r获得15%的吸血和100点查克拉吸收。|n|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0吸收敌人的查克拉能量。|r"}
+{"id": 89, "cn": "|r|cffc0c0c0基础的忍者刀。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 攻击力|cffffff80|n|n|r|cffc0c0c0基础的忍者刀。|r"}
+{"id": 90, "cn": "|r|cffc0c0c0基础的忍者服装。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+60 护甲|cffffff80|n|n|r|cffc0c0c0基础的忍者服装。|r"}
+{"id": 91, "cn": "|r|cffc0c0c0基础的晓服饰。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+60 全属性|n+110 护甲|cffffff80|n|r|cff80ffff抗性(被动)：|r减少受到的10%物理伤害|cffffff80|n|r|cff80ffff格挡(被动)：|r受到物理攻击抵消200点伤害|cff80ffff|n|r|cffff0000只能携带一件|r|cffffff80|n|r|cffc0c0c0基础的晓服饰。|r"}
+{"id": 92, "cn": "|r|cffc0c0c0带着雷电最快的刀刃。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+100 技|n+50% 攻击速度|n|cff80ffff连环闪电(被动)：|r物理攻击17%几率释放一道连环闪电，在4个目标之间跳跃，闪电将造成400点忍术伤害。|cffffff80|n|r|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0带着雷电最快的刀刃。|r"}
+{"id": 93, "cn": "|r|cffc0c0c0强大的忍者作战专用套装。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+800 攻击力|n+200 护甲|n+300 全属性|n+5000 生命值|n|cff80ffff暴击(被动)：|r物理攻击30%几率造成400%的伤害|cffffff80|n|r|cff80ffff防御光环(光环)：|r增加800范围友军45点护甲|cffffff80|n|n|r|cffc0c0c0强大的忍者作战专用套装。|r"}
+{"id": 94, "cn": "|r|cffc0c0c0强大的忍者作战专用战铠。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+180 护甲|n+140 全属性|n+5000 生命值|n|cff80ffff格挡(被动)：|r抵挡200点物理攻击伤害|cffffff80|n|n|r|cffc0c0c0强大的忍者作战专用战铠。|r"}
+{"id": 95, "cn": "|r|cffc0c0c0忍者的基础武器。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+75 攻击力|cffffff80|n|r|cff80ffff投射(主动)：|r向目标方向投射一枚苦无，造成200点伤害。|n|cff5eaeff物理伤害|r|cffffff80|n|n|r|cffc0c0c0忍者的基础武器。|r"}
+{"id": 96, "cn": "|r|cffc0c0c0晓之戒|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|cffffff80|n|r+30% 攻击速度|cffffff80|n|r|cff80ffff攻击光环(光环)：|r提升周围800范围友军20%的攻击力|cffffff80|n|n|r|cffc0c0c0晓之戒|r"}
+{"id": 97, "cn": "|r|cffc0c0c0普遍使用的一种武士刀。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+600 攻击力|n+15% 攻击速度|n|cff80ffff精准(被动)：|r物理攻击75%几率对普通单位额外造成50%的伤害|cffffff80|n|n|r|cffc0c0c0普遍使用的一种武士刀。|r"}
+{"id": 98, "cn": "|r|cffc0c0c0最强言灵武器，六道仙人神器之一|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 体|n+400 护甲|n|cff80ffff言灵封印(主动)：|r暂时封印目标20%的生命值，持续12秒，冷却120秒。|n|cffff0000唯一|r|cffffff80|n|n|r|cffc0c0c0最强言灵武器，六道仙人神器之一|r"}
+{"id": 99, "cn": "|r|cffc0c0c0注魂的忍者刀。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+250 攻击力|n+60 体|n|cff00ffff暴击(被动)：|r物理攻击20%几率造成160%的伤害|cffffff80|n|n|r|cffc0c0c0注魂的忍者刀。|r"}
+{"id": 100, "cn": "|r|cffc0c0c0由强大查克拉凝聚的斩刀。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+700 攻击力|n+140 全属性|cffffff80|n|r|cff80ffff暴击(被动)：|r物理攻击30%几率造成400%的伤害|n|cff80ffff穿刺(被动)：|r物理攻击20%几率额外造成550点伤害|cffffff80|n|n|r|cffc0c0c0由强大查克拉凝聚的斩刀。|r"}
+{"id": 101, "cn": "|r|cffc0c0c0白虎手上犀利的爪|r!", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+175 攻击力|n+30% 攻击速度|n|cffffff80|n|r|cffc0c0c0白虎手上犀利的爪|r!"}
+{"id": 102, "cn": "|r|cffc0c0c0聚齐四大神兽的一部分所融合的套装|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|cffffff80|n|r+175 攻击力|n+80 护甲|n+80 全属性|n+30% 攻击速度|n+100 移动速度|n|cff80ffff活血光环(光环)：|r提升周围750范围友军40点的生命恢复速度|cffffff80|n|n|r|cffc0c0c0聚齐四大神兽的一部分所融合的套装|r"}
+{"id": 103, "cn": "|r|cffc0c0c0能够击溃防御的刀刃。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+6 护甲|n+60 体|n|cff80ffff暴击(被动)：|r物理攻击25%几率造成250%的伤害|n|cff80ffff防御摧毁(被动)：|r削弱目标50点护甲和15%的忍术抗性，持续5秒|cffffff80|n|r|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0能够击溃防御的刀刃。|r"}
+{"id": 104, "cn": "|r|cffc0c0c0能将对手言灵封印的武器，六道仙人神器之一|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+300 术|n|cff80ffff言灵吸取(主动)：|r对320范围造成8*术的伤害(|cffff3333生命移除|r)，造成3秒眩晕，并消耗其50%的查克拉，冷却45秒。目标受到七星剑的抽取言灵伤害增加70%。|n|cffff0000唯一|r|cffffff80|n|n|r|cffc0c0c0能将对手言灵封印的武器，六道仙人神器之一|r"}
+{"id": 105, "cn": "|r|cffc0c0c0能捆住并将言灵引出的武器，六道仙人神器之一|r", "ctx": "Description,Ubertip"}
+{"id": 106, "cn": "|r|cffc0c0c0能斩断并诅咒言灵对手的武器，六道仙人神器之一|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+650 攻击力|n+250 技|n|cff80ffff言灵抽取(被动)：|r物理攻击造成(1500+0.4*全属性)点伤害(|cffff3333忍术伤害|r)，并额外获得4点技，脱离战斗10秒后扣除所有获得属性|n|cffff0000唯一|r|cffffff80|n|n|r|cffc0c0c0能斩断并诅咒言灵对手的武器，六道仙人神器之一|r"}
+{"id": 107, "cn": "|r|cffc0c0c0能释放火水雷风土的性质攻击，六道仙人神器之一|r", "ctx": "Description,Ubertip"}
+{"id": 108, "cn": "|r|cffc0c0c0被强化的八咫镜。|r", "ctx": "Description,Ubertip"}
+{"id": 109, "cn": "|r|cffc0c0c0金光闪闪的诱惑。|r", "ctx": "Description,Ubertip"}
+{"id": 110, "cn": "|r|cffff0000只能携带一件|r|cffffff80", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n+100 技|n+50% 攻击速度|n|cff80ffff连环闪电(被动)：|r物理攻击17%几率释放一道连环闪电，在4个目标之间跳跃，闪电将造成400点忍术伤害。|cffffff80|n|r|cffff0000只能携带一件|r|cffffff80|n|n|r|cffc0c0c0带着雷电最快的刀刃。|r"}
+{"id": 111, "cn": "|r|cffff8040专属人物-三船|r|cffffff80", "ctx": "Description,Ubertip"}
+{"id": 112, "cn": "|r技能强化-武士の信念 增加{0}点技，免疫生命移除等伤害", "ctx": "Description,Ubertip"}
+{"id": 113, "cn": "一串钥匙。", "ctx": "Description"}
+{"id": 114, "cn": "一件强大的不死族宝物。", "ctx": "Description"}
+{"id": 115, "cn": "一封来自萨尔的信。", "ctx": "Description"}
+{"id": 116, "cn": "一把具有医疗能力的权杖。", "ctx": "Description"}
+{"id": 117, "cn": "一把发光的钥匙。", "ctx": "Description"}
+{"id": 118, "cn": "一把魔鬼钥匙。", "ctx": "Description"}
+{"id": 119, "cn": "一把鲜血钥匙。", "ctx": "Description"}
+{"id": 120, "cn": "一把黯淡无光的钥匙。", "ctx": "Description"}
+{"id": 121, "cn": "一条腿。", "ctx": "Description"}
+{"id": 122, "cn": "一种荧光植物。", "ctx": "Description"}
+{"id": 123, "cn": "一颗充满查克拉的石头|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+600 生命值|n+300 查克拉值|n+500% 查克拉恢复|cffffff80|n|r|cff80ffff紧急恢复(主动)：|r持续恢复生命值和查克拉值(受到伤害时打断)|cffffff80|n|r|cffc0c0c0|n一颗充满查克拉的石头|r"}
+{"id": 124, "cn": "交给大蛇丸能获得报酬。", "ctx": "Description,Ubertip"}
+{"id": 125, "cn": "使攻击带有减慢效果。", "ctx": "Description"}
+{"id": 126, "cn": "具有能量的石头。", "ctx": "Description,Ubertip"}
+{"id": 127, "cn": "内含大量不详查克拉的戒指。|r", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+2000 攻击力|n+200 全属性|n+85% 吸血|n|cff80ffff鲜血祭献(主动)：|r对500范围敌人造成2*全属性的伤害，造成伤害恢复自身生命值，并削弱其50%的物理忍术抗性。持续8秒。冷却75秒(|cffe10000忍术伤害|r)。|n|cffff0000只能携带一件|r|n|cffc0c0c0|n内含大量不详查克拉的戒指。|r"}
+{"id": 128, "cn": "单人难度给予玩家的礼物", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(单人)|r|n单人难度给予玩家的礼物|n 全属性+80|n 生命最大值+800"}
+{"id": 129, "cn": "受到致命伤害时能避免一次死亡，并恢复{0}+{1}%点生命。", "ctx": "Description,Ubertip", "full": "受到致命伤害时能避免一次死亡，并恢复2000+5%点生命。"}
+{"id": 130, "cn": "叛忍的证明.", "ctx": "Description,Ubertip"}
+{"id": 131, "cn": "另一条腿。", "ctx": "Description"}
+{"id": 132, "cn": "召唤地狱火恶魔。", "ctx": "Description"}
+{"id": 133, "cn": "可用于扭蛋", "ctx": "Description"}
+{"id": 134, "cn": "吉安娜-普罗德摩尔的便条。", "ctx": "Description"}
+{"id": 135, "cn": "听说能此钥匙能开启某个YD商店?", "ctx": "Description,Ubertip", "full": "听说能此钥匙能开启某个YD商店?|n|n|cffff0000钥匙消失后只有30秒|r"}
+{"id": 136, "cn": "噩梦难度给予玩家的礼物", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(噩梦)|r|n噩梦难度给予玩家的礼物|n 全属性+60|n 生命最大值+600|n|cff80ff00医疗波：回复4个单位1000点生命值|r"}
+{"id": 137, "cn": "困难难度给予玩家的礼物", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(困难)|r|n困难难度给予玩家的礼物|n 全属性+40|n 生命最大值+400|n|cff80ff00医疗：回复目标1000点生命值|r"}
+{"id": 138, "cn": "在{0}秒内使得英雄无敌。", "ctx": "Description,Ubertip", "full": "在0.5秒内使得英雄无敌。|n恢复全部生命值和魔法值。|n1%几率刷新技能冷却"}
+{"id": 139, "cn": "埃苏尼之心。", "ctx": "Description"}
+{"id": 140, "cn": "天团难度给予玩家的礼物", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(天团)|r|n天团难度给予玩家的礼物|n 全属性+80|n 生命最大值+800|n|cff80ff00医疗波：回复10个单位1500点生命值|r"}
+{"id": 141, "cn": "寄宿着恶灵火車的妖刀|r", "ctx": "Description,Ubertip"}
+{"id": 142, "cn": "将目标单位传送回城。", "ctx": "Description"}
+{"id": 143, "cn": "帐本。", "ctx": "Description"}
+{"id": 144, "cn": "并恢复{0}%生命值", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+120 全属性|n+25% 闪避|n|cff80ffff特殊效果|r|n杀敌有一定几率永久增加全属性1~3点(中立生物几率减半)|n并恢复3%生命值|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0象征晓组织的宝石，蕴含着神秘的力量|r"}
+{"id": 145, "cn": "幸运+{0}？", "ctx": "Description,Ubertip", "full": "|cffffff00大|r|cfffbed00概|r|cfff6db00是|r|cfff2c800什|r|cffedb600么|r|cffe9a400装|r|cffe49200饰|r|cffe07f00品|r|cffdb6d00吧|r|n幸运+2？"}
+{"id": 146, "cn": "影子之球的碎片", "ctx": "Description"}
+{"id": 147, "cn": "恢复{0}+{1}%的生命值.查克拉补满", "ctx": "Description,Ubertip", "full": "恢复3500+10%的生命值.查克拉补满"}
+{"id": 148, "cn": "恢复全部生命值和魔法值。", "ctx": "Description,Ubertip", "full": "在0.5秒内使得英雄无敌。|n恢复全部生命值和魔法值。|n1%几率刷新技能冷却"}
+{"id": 149, "cn": "技能强化-居合斩.一闪 增加{0}%的伤害", "ctx": "Description,Ubertip"}
+{"id": 150, "cn": "技能说明:拥有三件YD装备的功能,YD啊~|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕在街上闲逛的时候,看见-P.汐拿着YD之刃,Y穿着YD之衣,穿着YD之鞋被一群人群O,然而那一群人打到手软-P.汐也一点事也没,刹那ぜ夕看到这样大叫:好YD啊~|r|n|n|cffffff00全属性+200 忍术抗性+13% |r|n|n|cffffcc00技能:YD连爆.急速上限.闪避|n|n技能说明:拥有三件YD装备的功能,YD啊~|r\""}
+{"id": 151, "cn": "技能说明:用此武器攻击有几率爆发出YD的招式|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,他给了刹那ぜ夕一把YD之刃,刹那ぜ夕看着这把YD之刃,大叫:好YD啊~|r|n|n|cffffff00攻击力+200 攻击速度+50%|r|n|n|cffffcc00技能:YD爆破|n|n技能说明:用此武器攻击有几率爆发出YD的招式|r\""}
+{"id": 152, "cn": "技能说明:穿上这件衣服让你有十分之六的闪避几率|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,刹那ぜ夕看到他身上穿着写着2个大字母YD的衣服,大叫:好YD啊~|r|n|n|cffffff00护甲+200|r|n|n|cffffcc00技能:闪避|n|n技能说明:穿上这件衣服让你有十分之六的闪避几率|r\""}
+{"id": 153, "cn": "技能说明:让你拥有很快的移动速度|r", "ctx": "Description,Ubertip", "full": "\"|cffff0000某天刹那ぜ夕遇到了一个YD作者 -P.汐,-P.汐送给刹那ぜ夕一双鞋子刹那ぜ夕看到鞋子上写着YD2字,然后以飞快的速度跑回家并叫到:好YD啊~|r|n|n|cffffff00物理抗性+23% 忍术抗性+13%|r|n|n|cffffcc00技能:急速上限|n|n技能说明:让你拥有很快的移动速度|r\""}
+{"id": 154, "cn": "抵消{0}%的忍术伤害", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+20 全属性|n抵消8%的忍术伤害|n|cffffff80|n|r|cffc0c0c0从青龙身上凋落的鳞片!|r"}
+{"id": 155, "cn": "持续恢复{0}的生命值和查克拉.持续{1}秒", "ctx": "Description,Ubertip", "full": "持续恢复500的生命值和查克拉.持续4秒"}
+{"id": 156, "cn": "据说刀内寄宿着火焰恶魔。|r", "ctx": "Description,Ubertip"}
+{"id": 157, "cn": "提高护甲。", "ctx": "Description"}
+{"id": 158, "cn": "新鲜的螃蟹肉~", "ctx": "Description,Ubertip"}
+{"id": 159, "cn": "显示地图上的某块区域。", "ctx": "Description,Ubertip"}
+{"id": 160, "cn": "晓组织成员的证明!", "ctx": "Description,Ubertip"}
+{"id": 161, "cn": "普通难度给予玩家的礼物", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(普通)|r|n普通难度给予玩家的礼物|n 全属性+20|n 生命最大值+200"}
+{"id": 162, "cn": "杀敌有一定几率永久增加全属性{0}~{1}点(中立生物几率减半)", "ctx": "Description,Ubertip", "full": "|cff00ffff装备属性|r|n+120 全属性|n+25% 闪避|n|cff80ffff特殊效果|r|n杀敌有一定几率永久增加全属性1~3点(中立生物几率减半)|n并恢复3%生命值|n|n|cffff0000只能携带一件|r|n|n|cffc0c0c0象征晓组织的宝石，蕴含着神秘的力量|r"}
+{"id": 163, "cn": "灵魂宴席-吞噬者", "ctx": "Description"}
+{"id": 164, "cn": "生命最大值+{0}", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(普通)|r|n普通难度给予玩家的礼物|n 全属性+20|n 生命最大值+200"}
+{"id": 165, "cn": "用于祭典的面具|r", "ctx": "Description,Ubertip", "full": "\"|cff00ffff装备属性|r|cffffff80|n|r+1400 生命值|n+24 护甲|cffffff80|n|r|cff80ffff吸血(主动)：|r暂时提升150点攻击力,获得28%吸血，持续17秒，冷却50秒。|n|cffc0c0c0|n用于祭典的面具|r\""}
+{"id": 166, "cn": "能在某些特殊的场景内获得。", "ctx": "Description"}
+{"id": 167, "cn": "螃蟹的肉.可以去找NPC贩卖.", "ctx": "Description,Ubertip"}
+{"id": 168, "cn": "赛瑞诺克斯之心。", "ctx": "Description"}
+{"id": 169, "cn": "这个瓶子内盛满了泉水。", "ctx": "Description"}
+{"id": 170, "cn": "这是一个空瓶。", "ctx": "Description"}
+{"id": 171, "cn": "这是一块魔法宝石。", "ctx": "Description"}
+{"id": 172, "cn": "这是赛纳留斯的号角。", "ctx": "Description"}
+{"id": 173, "cn": "里面盛放着泰瑞纳斯国王的骨灰。", "ctx": "Description"}
+{"id": 174, "cn": "合成|cffff0000查克拉果实[伪]|r(|cffffcc00Z|r)", "ctx": "Tip"}
+{"id": 175, "cn": "合成|cffff3737仙人之力|r(|cffffcc00V|r)", "ctx": "Tip"}
+{"id": 176, "cn": "合成|cffff5959赤之勾玉|r", "ctx": "Tip"}
+{"id": 177, "cn": "合成|cffffff00传说-八咫镜|r", "ctx": "Tip"}
+{"id": 178, "cn": "朱雀之羽(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 179, "cn": "特价 夜叉面具(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 180, "cn": "特价 火团扇(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 181, "cn": "特价 金钢手甲(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 182, "cn": "玄武之凯(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 183, "cn": "白虎之爪(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 184, "cn": "秘宝转换(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 185, "cn": "获取|cff99cc00八尺琼勾玉|r", "ctx": "Tip"}
+{"id": 186, "cn": "获取|cffff3737仙人之衣|r(|cffffcc00X|r)", "ctx": "Tip"}
+{"id": 187, "cn": "获取|cffff8000勾玉项链|r(|cffffcc00Z|r)", "ctx": "Tip"}
+{"id": 188, "cn": "获取|cffff8000极乐宝箱|r", "ctx": "Tip"}
+{"id": 189, "cn": "获取|cffffff00尾兽仙玉|r(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 190, "cn": "获取七星剑(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 191, "cn": "获取幌金绳(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 192, "cn": "获取琥珀净瓶(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 193, "cn": "获取红葫芦(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 194, "cn": "获取芭蕉扇(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 195, "cn": "购买|cff00ffff十拳剑|r(|cffffcc00Z|r)", "ctx": "Tip"}
+{"id": 196, "cn": "购买人族旗帜", "ctx": "Tip"}
+{"id": 197, "cn": "购买体之魂(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 198, "cn": "购买保存权杖(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 199, "cn": "购买信号枪(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 200, "cn": "购买兽族旗帜", "ctx": "Tip"}
+{"id": 201, "cn": "购买冰霜巨龙头骨护盾(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 202, "cn": "购买减速之球(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 203, "cn": "购买剑刃护甲(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 204, "cn": "购买医疗权杖(|cffffcc00H|r)", "ctx": "Tip"}
+{"id": 205, "cn": "购买吉拉德的帐本", "ctx": "Tip"}
+{"id": 206, "cn": "购买埃苏尼之心", "ctx": "Tip"}
+{"id": 207, "cn": "购买太刀(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 208, "cn": "购买太阳钥匙", "ctx": "Tip"}
+{"id": 209, "cn": "购买守魂之玉(|cffffcc00Z|r)", "ctx": "Tip"}
+{"id": 210, "cn": "购买影子之球碎片(|cffffcc00O|r)", "ctx": "Tip"}
+{"id": 211, "cn": "购买忍之衣(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 212, "cn": "购买忍之衣.体魂(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 213, "cn": "购买忍之衣.技魂(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 214, "cn": "购买忍之衣.术魂(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 215, "cn": "购买忍者刀(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 216, "cn": "购买忍者刀.体魂(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 217, "cn": "购买忍者刀.技魂(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 218, "cn": "购买忍者刀.术魂(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 219, "cn": "购买忍行丸(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 220, "cn": "购买怀特之腿(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 221, "cn": "购买怀特的另一条腿(|cffffcc00O|r)", "ctx": "Tip"}
+{"id": 222, "cn": "购买恶魔岩石", "ctx": "Tip"}
+{"id": 223, "cn": "购买手里剑(|cffffcc00Z|r)", "ctx": "Tip"}
+{"id": 224, "cn": "购买打刀(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 225, "cn": "购买技之魂(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 226, "cn": "购买斗笠(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 227, "cn": "购买无敌药水(|cffffcc00X|r)", "ctx": "Tip"}
+{"id": 228, "cn": "购买晓之护足(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 229, "cn": "购买晓之证明(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 230, "cn": "购买普通便当(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 231, "cn": "购买替身木(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 232, "cn": "购买月之钥匙", "ctx": "Tip"}
+{"id": 233, "cn": "购买术之魂(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 234, "cn": "购买泰瑞纳斯国王的骨灰瓮", "ctx": "Tip"}
+{"id": 235, "cn": "购买特级便当(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 236, "cn": "购买盛满泉水的瓶子", "ctx": "Tip"}
+{"id": 237, "cn": "购买空瓶", "ctx": "Tip"}
+{"id": 238, "cn": "购买给吉安娜-普罗德摩尔的便条(|cffffcc00J|r)", "ctx": "Tip"}
+{"id": 239, "cn": "购买荧光草(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 240, "cn": "购买莫哥林的报告(|cffffcc00M|r)", "ctx": "Tip"}
+{"id": 241, "cn": "购买赛瑞诺克斯之心", "ctx": "Tip"}
+{"id": 242, "cn": "购买赛纳留斯的号角", "ctx": "Tip"}
+{"id": 243, "cn": "购买骸骨宝物", "ctx": "Tip"}
+{"id": 244, "cn": "购买高级便当(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 245, "cn": "购买魔法宝石", "ctx": "Tip"}
+{"id": 246, "cn": "购买魔法钥匙串(|cffffcc00K|r)", "ctx": "Tip"}
+{"id": 247, "cn": "购买魔鬼钥匙", "ctx": "Tip"}
+{"id": 248, "cn": "购买鲜血钥匙", "ctx": "Tip"}
+{"id": 249, "cn": "进入刷钱室", "ctx": "Tip"}
+{"id": 250, "cn": "青龙之鳞(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 251, "cn": "领取|c00FFFF00三|r|c00F3CE00色|r|c00E79E00团|r|c00DB6D00子|r", "ctx": "Tip"}
+{"id": 252, "cn": "领取|cff80ffff福利|r(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 253, "cn": "领取|cff80ffff高级福利|r(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 254, "cn": "领取|cffff8000NARUTO|r", "ctx": "Tip"}
+{"id": 255, "cn": "高价出售 |cff99cc00天原伏镜|r(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 256, "cn": "高价出售 |cff99cc00晓の玉|r(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 257, "cn": "({0}秒后可再领一次)", "ctx": "Ubertip", "full": "|cffffff80金钱|r+等级*60|n|cff80ff80经验|r+等级*35|n(80秒后可再领一次)"}
+{"id": 258, "cn": "-进入个人修炼间-", "ctx": "Ubertip"}
+{"id": 259, "cn": "|cff80ff00消耗{0}个秘宝获取一个|r", "ctx": "Ubertip", "full": "|cff80ff00消耗7个秘宝获取一个|r|n|cff00ffff装备属性|r|n+100 全属性|n+250 攻击力|n+30 生命恢复|n|cff80ffff融合(主动)：|r消耗该物品，永久增加该装备属性。|n|cffff0000每位英雄只能使用一个|r|n|n|cffc0c0c0作为护身符守护着持有者|r"}
+{"id": 260, "cn": "|cff80ff00消耗{0}金钱获取一个|r", "ctx": "Ubertip", "full": "|cff80ff00消耗35000金钱获取一个|r|n|cff00ffff装备属性|r|n+100 全属性|n+250 攻击力|n+30 生命恢复|n|cff80ffff融合(主动)：|r消耗该物品，永久增加该装备属性。|n|cffff0000每位英雄只能使用一个|r|n|n|cffc0c0c0作为护身符守护着持有者|r"}
+{"id": 261, "cn": "|cff80ff80经验|r+等级*{0}", "ctx": "Ubertip", "full": "|cffffff80金钱|r+等级*60|n|cff80ff80经验|r+等级*35|n(80秒后可再领一次)"}
+{"id": 262, "cn": "|cff80ffff伤害加深(被动)：|r重复攻击同一目标会造成伤害提升{0}%，效果不叠加|cffffff80", "ctx": "Ubertip"}
+{"id": 263, "cn": "|cff80ffff再生(被动)：|r增加{0}点生命恢复和{1}%的查克拉恢复，复活时间减{2}秒。受到致命伤害时以每秒{3}%的速度恢复{4}%的生命值，冷却{5}秒。|cffffff80", "ctx": "Ubertip"}
+{"id": 264, "cn": "|cff80ffff掉落物品：{0}%几率掉落朱雀之羽 {1}%几率掉落圣兽之心|r", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的朱雀,有几率爆得朱雀之羽!|n|cff80ffff掉落物品：75%几率掉落朱雀之羽 35%几率掉落圣兽之心|r\""}
+{"id": 265, "cn": "|cff80ffff掉落物品：{0}%几率掉落玄武之铠 {1}%几率掉落圣兽之心|r", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的玄武,有几率爆得玄武之铠!|n|cff80ffff掉落物品：75%几率掉落玄武之铠 35%几率掉落圣兽之心|r\""}
+{"id": 266, "cn": "|cff80ffff掉落物品：{0}%几率掉落白虎之爪 {1}%几率掉落圣兽之心|r", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的白虎,有几率爆得白虎之爪!|n|cff80ffff掉落物品：75%几率掉落白虎之爪 35%几率掉落圣兽之心|r\""}
+{"id": 267, "cn": "|cff80ffff掉落物品：{0}%几率掉落青龙之鳞 {1}%几率掉落圣兽之心|r", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的青龙,有几率爆得青龙之鳞!|n|cff80ffff掉落物品：75%几率掉落青龙之鳞 35%几率掉落圣兽之心|r\""}
+{"id": 268, "cn": "|cff80ffff掉落物品：叛忍证明|r |cff80ffff{0}%几率掉落叛忍护额|r", "ctx": "Ubertip", "full": "成为叛忍..成功后可得叛忍证明!|n|cff80ffff掉落物品：叛忍证明|r |cff80ffff65%几率掉落叛忍护额|r"}
+{"id": 269, "cn": "|cff80ffff掉落物品：晓之证明 {0}%几率掉落晓之戒|r", "ctx": "Ubertip", "full": "\"想要进晓,就先通过内部检测!|n|cff80ffff掉落物品：晓之证明 65%几率掉落晓之戒|r\""}
+{"id": 270, "cn": "|cff80ffff最大的敌人就是自己！|r", "ctx": "Ubertip", "full": "|cff80ffff最大的敌人就是自己！|r|n|cffc0c0c0目标：|r当前属性4倍|cff80ffff|n|r|cff00ffff奖励：|r70*等级的金钱"}
+{"id": 271, "cn": "|cffc0c0c0传说-八咫镜   [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 272, "cn": "|cffc0c0c0八尺琼勾玉*{0} [装备合成]({1})", "ctx": "Ubertip"}
+{"id": 273, "cn": "|cffc0c0c0八歧鳞甲   [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 274, "cn": "|cffc0c0c0忍者刀.体魂*{0} [装备注魂]({1})", "ctx": "Ubertip"}
+{"id": 275, "cn": "|cffc0c0c0目标：|r当前属性{0}倍|cff80ffff", "ctx": "Ubertip", "full": "|cff80ffff最大的敌人就是自己！|r|n|cffc0c0c0目标：|r当前属性4倍|cff80ffff|n|r|cff00ffff奖励：|r70*等级的金钱"}
+{"id": 276, "cn": "|cffc0c0c0赤之勾玉   [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 277, "cn": "|cffff0000唯一|r", "ctx": "Ubertip", "full": "|cff00ffff装备属性|r|n+300 术|n|cff80ffff言灵吸取(主动)：|r对320范围造成8*术的伤害(|cffff3333生命移除|r)，造成3秒眩晕，并消耗其50%的查克拉，冷却45秒。目标受到七星剑的抽取言灵伤害增加70%。|n|cffff0000唯一|r"}
+{"id": 278, "cn": "|cffffff80卖掉能赚好多钱|r", "ctx": "Ubertip", "full": "从米之国引进的新型药丸。|n|cffffff80卖掉能赚好多钱|r"}
+{"id": 279, "cn": "|cffffff80金钱|r+等级*{0}", "ctx": "Ubertip", "full": "|cffffff80金钱|r+等级*60|n|cff80ff80经验|r+等级*35|n(80秒后可再领一次)"}
+{"id": 280, "cn": "|cffffff80金钱|r+等级*{0}({1}秒后可再领一次)", "ctx": "Ubertip", "full": "|cffffff80金钱|r+等级*50(100秒后可再领一次)"}
+{"id": 281, "cn": "|r|cff00ffff奖励：|r150*等级的金钱", "ctx": "Ubertip", "full": "|cff80ffff最大的敌人就是自己！|r|n|cffc0c0c0目标：|r当前属性6倍|cff80ffff|n|r|cff00ffff奖励：|r150*等级的金钱"}
+{"id": 282, "cn": "|r|cff00ffff奖励：|r300*等级的金钱", "ctx": "Ubertip", "full": "|cff80ffff最大的敌人就是自己！|r|n|cffc0c0c0目标：|r当前属性15倍|cff80ffff|n|r|cff00ffff奖励：|r300*等级的金钱"}
+{"id": 283, "cn": "|r|cff00ffff奖励：|r70*等级的金钱", "ctx": "Ubertip", "full": "|cff80ffff最大的敌人就是自己！|r|n|cffc0c0c0目标：|r当前属性4倍|cff80ffff|n|r|cff00ffff奖励：|r70*等级的金钱"}
+{"id": 284, "cn": "|r|cff80ffff(可合成)|r|cffffff80", "ctx": "Ubertip", "full": "|cff00ffff装备属性|r|n+500 攻击力|n|cff80ffff流血(被动)：|r物理攻击45%几率额外造成500点伤害，减速30%，并持续受到60点伤害，持续4秒。|cffffff80|n|r|cff80ffff(可合成)|r|cffffff80|n|n|r|cffc0c0c0刀身稍弯，方便抽刀斩杀所用。|r"}
+{"id": 285, "cn": "一件宝物的碎片", "ctx": "Ubertip"}
+{"id": 286, "cn": "不祥的查克拉石  [？？？]", "ctx": "Ubertip"}
+{"id": 287, "cn": "也许过分热心的冒险者在他的旅途结束之前窥视到了这个，以为它能给予他在屠杀中的最后机会。但他并不知道这能将他领向何处。", "ctx": "Ubertip"}
+{"id": 288, "cn": "从米之国引进的新型药丸。", "ctx": "Ubertip", "full": "从米之国引进的新型药丸。|n|cffffff80卖掉能赚好多钱|r"}
+{"id": 289, "cn": "令人惊奇的植物，据说能够奇迹般地增强智力。", "ctx": "Ubertip"}
+{"id": 290, "cn": "传说-八咫镜     [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 291, "cn": "传说被囚禁的埃苏尼灵魂一直在寻找着她的这颗心。", "ctx": "Ubertip"}
+{"id": 292, "cn": "你咋不上天 和太阳肩并肩 世界等着你去改变", "ctx": "Ubertip"}
+{"id": 293, "cn": "八咫镜*{0}       [装备合成]({1})", "ctx": "Ubertip"}
+{"id": 294, "cn": "勾玉项链        [仙人心景]({0})", "ctx": "Ubertip"}
+{"id": 295, "cn": "召唤一个地狱火从天而降，造成{0}点的伤害，并让敌方地面单位在{1}秒内处于昏晕状态。地狱火持续{2}秒。", "ctx": "Ubertip", "full": "召唤一个地狱火从天而降，造成50点的伤害，并让敌方地面单位在4秒内处于昏晕状态。地狱火持续180秒。\""}
+{"id": 296, "cn": "可使用{0}次。", "ctx": "Ubertip", "full": "显示地图上的某块区域。|n可使用0次。\""}
+{"id": 297, "cn": "可用于扭蛋，扭蛋机在螃蟹旁边。", "ctx": "Ubertip"}
+{"id": 298, "cn": "呵呵...", "ctx": "Ubertip"}
+{"id": 299, "cn": "增加英雄{0}点的攻击力。英雄的攻击在攻击空中单位的时候也变为远程攻击并能在{1}秒内减慢敌方单位 {2}%的攻击速度和{3}%的移动速度。", "ctx": "Ubertip", "full": "增加英雄6点的攻击力。英雄的攻击在攻击空中单位的时候也变为远程攻击并能在60秒内减慢敌方单位 60%的攻击速度和25%的移动速度。\""}
+{"id": 300, "cn": "守魂之玉     [药店]({0})", "ctx": "Ubertip"}
+{"id": 301, "cn": "将一个目标单位传送到最高等级的主基地。", "ctx": "Ubertip"}
+{"id": 302, "cn": "想要进晓,就先通过内部检测!", "ctx": "Ubertip", "full": "\"想要进晓,就先通过内部检测!|n|cff80ffff掉落物品：晓之证明 65%几率掉落晓之戒|r\""}
+{"id": 303, "cn": "成为叛忍..成功后可得叛忍证明!", "ctx": "Ubertip", "full": "成为叛忍..成功后可得叛忍证明!|n|cff80ffff掉落物品：叛忍证明|r |cff80ffff65%几率掉落叛忍护额|r"}
+{"id": 304, "cn": "挑战四大神兽之一的朱雀,有几率爆得朱雀之羽!", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的朱雀,有几率爆得朱雀之羽!|n|cff80ffff掉落物品：75%几率掉落朱雀之羽 35%几率掉落圣兽之心|r\""}
+{"id": 305, "cn": "挑战四大神兽之一的玄武,有几率爆得玄武之铠!", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的玄武,有几率爆得玄武之铠!|n|cff80ffff掉落物品：75%几率掉落玄武之铠 35%几率掉落圣兽之心|r\""}
+{"id": 306, "cn": "挑战四大神兽之一的白虎,有几率爆得白虎之爪!", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的白虎,有几率爆得白虎之爪!|n|cff80ffff掉落物品：75%几率掉落白虎之爪 35%几率掉落圣兽之心|r\""}
+{"id": 307, "cn": "挑战四大神兽之一的青龙,有几率爆得青龙之鳞!", "ctx": "Ubertip", "full": "\"挑战四大神兽之一的青龙,有几率爆得青龙之鳞!|n|cff80ffff掉落物品：75%几率掉落青龙之鳞 35%几率掉落圣兽之心|r\""}
+{"id": 308, "cn": "提高周围单位{0}点的防御。增加英雄{1}点的护甲。", "ctx": "Ubertip", "full": "提高周围单位45点的防御。增加英雄7点的护甲。\""}
+{"id": 309, "cn": "是否这个打开的空间门释放我们在暗黑破坏神世界的亲爱的朋友们？如果是这样, 那是个玩家,还是个恶魔？燃烧军团到底征服了多少个世界？是否燃烧军团的恶魔们和那些避难所中的是同一类呢？思维已经混乱。", "ctx": "Ubertip", "full": "\"是否这个打开的空间门释放我们在暗黑破坏神世界的亲爱的朋友们？如果是这样, 那是个玩家,还是个恶魔？燃烧军团到底征服了多少个世界？是否燃烧军团的恶魔们和那些避难所中的是同一类呢？思维已经混乱。\"\""}
+{"id": 310, "cn": "晓之衣.终  [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 311, "cn": "最终神器      [装备合成]({0})", "ctx": "Ubertip"}
+{"id": 312, "cn": "特殊的物品，常被用来当作某些场景内获胜的条件。", "ctx": "Ubertip"}
+{"id": 313, "cn": "祝你好运！", "ctx": "Ubertip"}
+{"id": 314, "cn": "能治愈一个友军单位。同时也能加快英雄和周围单位{0}%的生命值恢复速度。", "ctx": "Ubertip", "full": "能治愈一个友军单位。同时也能加快英雄和周围单位03%的生命值恢复速度。\""}
+{"id": 315, "cn": "能盛放生命之泉泉水的一个魔法容器。", "ctx": "Ubertip"}
+{"id": 316, "cn": "萨尔给吉安娜-普罗德摩尔的便条。", "ctx": "Ubertip"}
+{"id": 317, "cn": "赛瑞诺克斯之心能赋予圆球龙的力量。", "ctx": "Ubertip"}
+{"id": 318, "cn": "这个冰霜巨龙的头骨已经被改装成了一块坚固的护盾。能增加英雄{0}点的护甲并减少{1}%英雄所受到的魔法攻击。", "ctx": "Ubertip", "full": "这个冰霜巨龙的头骨已经被改装成了一块坚固的护盾。能增加英雄2点的护甲并减少33%英雄所受到的魔法攻击。\""}
+{"id": 319, "cn": "这个暗夜精灵族的神器据说能召唤来所有暗夜精灵的灵魂，它能赋予英雄{0}点生命值和每秒{1}点的生命值恢复速度。", "ctx": "Ubertip", "full": "这个暗夜精灵族的神器据说能召唤来所有暗夜精灵的灵魂，它能赋予英雄200点生命值和每秒50点的生命值恢复速度。\""}
+{"id": 320, "cn": "这串钥匙能打开所有的大门。", "ctx": "Ubertip"}
+{"id": 321, "cn": "这件古老的人工制品能够诱陷那些死于暴力的不死族，迫使他们为了永恒的生命重新体验生命的最后瞬间。", "ctx": "Ubertip"}
+{"id": 322, "cn": "这件宝物据说有着凯尔爱尼的神秘力量，能给建筑物增加完美的防御。", "ctx": "Ubertip"}
+{"id": 323, "cn": "这信被魔法力量给封住了。信的前面潦草地写着萨尔这两个字。", "ctx": "Ubertip"}
+{"id": 324, "cn": "这钥匙带着一股神秘的色彩。", "ctx": "Ubertip"}
+{"id": 325, "cn": "这钥匙散发着一种昏暗的色彩。", "ctx": "Ubertip"}
+{"id": 326, "cn": "这钥匙散发着炫耀的光芒。", "ctx": "Ubertip"}
+{"id": 327, "cn": "这钥匙沾满了鲜血。", "ctx": "Ubertip"}
+{"id": 328, "cn": "里面似乎充满着无聊的数字和事实记载。", "ctx": "Ubertip"}
+{"id": 329, "cn": "里面每只怪{0}金钱哦!", "ctx": "Ubertip", "full": "里面每只怪100金钱哦!"}
+{"id": 330, "cn": "里面盛放着泰瑞纳斯国王的骨灰，现在它却被恶魔提克迪奥斯挑选来存放克尔苏加德的残骸。", "ctx": "Ubertip"}
+{"id": 331, "cn": "+{0}% 伤害抵消", "ctx": "Buffubertip", "full": "+60% 攻击移动速度|n+40% 伤害抵消"}
+{"id": 332, "cn": "+{0}% 技能伤害", "ctx": "Buffubertip", "full": "+15% 技能伤害"}
+{"id": 333, "cn": "+{0}% 攻击移动速度", "ctx": "Buffubertip", "full": "+60% 攻击移动速度|n+40% 伤害抵消"}
+{"id": 334, "cn": "-{0}% 所受伤害", "ctx": "Buffubertip", "full": "-40% 所受伤害"}
+{"id": 335, "cn": "-{0}% 攻击移动速度", "ctx": "Buffubertip", "full": "-45% 攻击移动速度|n-22%忍术抗性"}
+{"id": 336, "cn": "-{0}%几率造成(全属性*{1})的伤害|r", "ctx": "Buffubertip", "full": "|cff80ffff鼬和佐助兄弟间的羁绊。|r|n|cffc0c0c0-提升15%的攻击速度|n-21%几率造成(全属性*0.8)的伤害|r"}
+{"id": 337, "cn": "-{0}%忍术抗性", "ctx": "Buffubertip", "full": "-45% 攻击移动速度|n-22%忍术抗性"}
+{"id": 338, "cn": "-当生命值低于{0}%时获得须佐护甲效果|r", "ctx": "Buffubertip", "full": "|cff80ffff鼬和止水的组合。|r|n|cffc0c0c0-提升20%的攻击移动速度|n-额外增加50点全属性|n-当生命值低于30%时获得须佐护甲效果|r"}
+{"id": 339, "cn": "一个剑圣的幻象。", "ctx": "Buffubertip", "full": "\"一个剑圣的幻象。\""}
+{"id": 340, "cn": "其移动速度和攻击速度都会减慢。", "ctx": "Buffubertip"}
+{"id": 341, "cn": "其移动速度和攻击速度都减慢了，攻击力也被削弱了许多。", "ctx": "Buffubertip"}
+{"id": 342, "cn": "其雷遁伤害提升", "ctx": "Buffubertip", "full": "其雷遁伤害提升,并且攻击会发出雷电"}
+{"id": 343, "cn": "加快生命值恢复速度。", "ctx": "Buffubertip", "full": "\"加快生命值恢复速度。\""}
+{"id": 344, "cn": "单位处于轮回天生的状态下", "ctx": "Buffubertip", "full": "单位处于轮回天生的状态下,生命力会不断恢复,即使死亡也会立即重生。"}
+{"id": 345, "cn": "单位攻击移动速度大幅度下降", "ctx": "Buffubertip", "full": "单位攻击移动速度大幅度下降,并持续造成干扰。"}
+{"id": 346, "cn": "单位的护甲被虚弱了。", "ctx": "Buffubertip"}
+{"id": 347, "cn": "即使死亡也会立即重生。", "ctx": "Buffubertip", "full": "单位处于轮回天生的状态下,生命力会不断恢复,即使死亡也会立即重生。"}
+{"id": 348, "cn": "受到伤害+{0}%", "ctx": "Buffubertip", "full": "受到伤害+8%|n攻击丢失+45%"}
+{"id": 349, "cn": "受到加重岩影响，战斗力得到提升。", "ctx": "Buffubertip"}
+{"id": 350, "cn": "受到天照的灼烧，生命值正在不断丢失。", "ctx": "Buffubertip"}
+{"id": 351, "cn": "受到水幕帐攻击，移动速度下降了。", "ctx": "Buffubertip"}
+{"id": 352, "cn": "受到水遁保护，护甲得到了加强。", "ctx": "Buffubertip"}
+{"id": 353, "cn": "受到轻重岩影响，战斗力得到提升。", "ctx": "Buffubertip"}
+{"id": 354, "cn": "受到鳞粉的作用。", "ctx": "Buffubertip"}
+{"id": 355, "cn": "召唤出来的单位会受到驱逐魔法的伤害。", "ctx": "Buffubertip", "full": "\"召唤出来的单位会受到驱逐魔法的伤害。\""}
+{"id": 356, "cn": "周围的中立单位都将受到诱惑而为你服务。", "ctx": "Buffubertip", "full": "\"周围的中立单位都将受到诱惑而为你服务。\""}
+{"id": 357, "cn": "因此其无法攻击和移动。", "ctx": "Buffubertip", "full": "该单位处在水牢的作用之下, 因此其无法攻击和移动。"}
+{"id": 358, "cn": "因此暂时是无敌的。", "ctx": "Buffubertip", "full": "该单位处在沙铁防御的作用之下, 因此暂时是无敌的。"}
+{"id": 359, "cn": "在一定时间内能抵消所受伤害", "ctx": "Buffubertip"}
+{"id": 360, "cn": "增加{0}%的伤害输出", "ctx": "Buffubertip", "full": "增加18%的伤害输出"}
+{"id": 361, "cn": "增加攻击移动速度", "ctx": "Buffubertip"}
+{"id": 362, "cn": "如明镜止水，物至则照，物去则空，事物之来，一切循乎自然，顺其理而应之，以辅万物之自然，虽有为犹无为，故曰无为而无不为也。", "ctx": "Buffubertip"}
+{"id": 363, "cn": "尘土之影能显示出敌人的隐形单位。", "ctx": "Buffubertip", "full": "\"该单位被探测到了，这就意味着敌人可以看见你的单位。\",\"尘土之影能显示出敌人的隐形单位。\""}
+{"id": 364, "cn": "尾兽的力量！", "ctx": "Buffubertip"}
+{"id": 365, "cn": "并且攻击会发出雷电", "ctx": "Buffubertip", "full": "其雷遁伤害提升,并且攻击会发出雷电"}
+{"id": 366, "cn": "并持续造成干扰。", "ctx": "Buffubertip", "full": "单位攻击移动速度大幅度下降,并持续造成干扰。"}
+{"id": 367, "cn": "所受伤害会被吸收", "ctx": "Buffubertip"}
+{"id": 368, "cn": "护甲+{0}", "ctx": "Buffubertip", "full": "攻击+200%|n护甲+2000"}
+{"id": 369, "cn": "护甲+{0} 伤害抵消+{1}%", "ctx": "Buffubertip", "full": "护甲+300 伤害抵消+8%"}
+{"id": 370, "cn": "护甲得到了加强。", "ctx": "Buffubertip"}
+{"id": 371, "cn": "提升{0}%技能伤害，减少敌人{1}%的攻击移动速度", "ctx": "Buffubertip", "full": "提升30%技能伤害，减少敌人80%的攻击移动速度"}
+{"id": 372, "cn": "攻击+{0}%", "ctx": "Buffubertip", "full": "攻击+200%|n护甲+2000"}
+{"id": 373, "cn": "攻击丢失+{0}%", "ctx": "Buffubertip", "full": "受到伤害+8%|n攻击丢失+45%"}
+{"id": 374, "cn": "攻击力得到提升。", "ctx": "Buffubertip"}
+{"id": 375, "cn": "攻击得到加强", "ctx": "Buffubertip"}
+{"id": 376, "cn": "攻击是会召唤六道佩恩。", "ctx": "Buffubertip"}
+{"id": 377, "cn": "攻击移动速度得到提升", "ctx": "Buffubertip"}
+{"id": 378, "cn": "暂时抵消{0}%的伤害", "ctx": "Buffubertip", "full": "暂时抵消10%的伤害"}
+{"id": 379, "cn": "暂时提升自身{0}点护甲，并且能抵消{1}%的伤害。", "ctx": "Buffubertip", "full": "暂时提升自身100点护甲，并且能抵消10%的伤害。"}
+{"id": 380, "cn": "暂时无法使用忍术，且受到伤害增加{0}%", "ctx": "Buffubertip", "full": "暂时无法使用忍术，且受到伤害增加10%"}
+{"id": 381, "cn": "正受到罗生门的保护，大幅度减少所受伤害。", "ctx": "Buffubertip"}
+{"id": 382, "cn": "正在加速恢复生命值。", "ctx": "Buffubertip"}
+{"id": 383, "cn": "正在吸收鲛肌内查克拉进行恢复。", "ctx": "Buffubertip"}
+{"id": 384, "cn": "此单位处于大爆水冲波中，因此移动速度和攻击速度减少了", "ctx": "Buffubertip"}
+{"id": 385, "cn": "此单位处于海洋中，因此移动速度减慢", "ctx": "Buffubertip"}
+{"id": 386, "cn": "此单位无法反应", "ctx": "Buffubertip"}
+{"id": 387, "cn": "火凤凰的力量显现了。", "ctx": "Buffubertip", "full": "\"火凤凰的力量显现了。\""}
+{"id": 388, "cn": "生命力会不断恢复", "ctx": "Buffubertip", "full": "单位处于轮回天生的状态下,生命力会不断恢复,即使死亡也会立即重生。"}
+{"id": 389, "cn": "移动速度被暂时降低了", "ctx": "Buffubertip"}
+{"id": 390, "cn": "能抵消一定物理伤害", "ctx": "Buffubertip"}
+{"id": 391, "cn": "该单位不能移动。", "ctx": "Buffubertip", "full": "\"该单位不能移动。\""}
+{"id": 392, "cn": "该单位使用了净化药水，因此其魔法值会持续地恢复。", "ctx": "Buffubertip", "full": "\"该单位使用了净化药水，因此其魔法值会持续地恢复。\""}
+{"id": 393, "cn": "该单位具有咆哮技能，因此其攻击力得到了加强。", "ctx": "Buffubertip", "full": "\"该单位具有咆哮技能，因此其攻击力得到了加强。\""}
+{"id": 394, "cn": "该单位具有嗜血术，因此其攻击速度和移动速度都加快了。", "ctx": "Buffubertip", "full": "\"该单位具有嗜血术，因此其攻击速度和移动速度都加快了。\""}
+{"id": 395, "cn": "该单位具有战争咆哮技能，因此它的攻击力增加了。", "ctx": "Buffubertip", "full": "\"该单位具有战争咆哮技能，因此它的攻击力增加了。\""}
+{"id": 396, "cn": "该单位具有树皮技能，因此其护甲得到了加强。", "ctx": "Buffubertip", "full": "\"该单位具有树皮技能，因此其护甲得到了加强。\""}
+{"id": 397, "cn": "该单位具有生命恢复技能，因此其能持续地恢复自己的生命值。", "ctx": "Buffubertip", "full": "\"该单位具有生命恢复技能，因此其能持续地恢复自己的生命值。\""}
+{"id": 398, "cn": "该单位受到了妖术的作用，因此其变成了一只小动物。", "ctx": "Buffubertip", "full": "\"该单位受到了妖术的作用，因此其变成了一只小动物。\""}
+{"id": 399, "cn": "该单位受到了孢子的入侵，它的生命值持续减少。", "ctx": "Buffubertip"}
+{"id": 400, "cn": "该单位受到了慢性毒药的攻击;因此其移动速度和攻击速度都减慢了，而且会在一定时间内持续地受到伤害。", "ctx": "Buffubertip", "full": "\"该单位受到了慢性毒药的攻击;因此其移动速度和攻击速度都减慢了，而且会在一定时间内持续地受到伤害。\""}
+{"id": 401, "cn": "该单位受到了慢性毒药的攻击，因此其移动速度和攻击速度都减慢了，而且会在一定时间内持续地受到伤害。", "ctx": "Buffubertip", "full": "\"该单位受到了慢性毒药的攻击，因此其移动速度和攻击速度都减慢了，而且会在一定时间内持续地受到伤害。\""}
+{"id": 402, "cn": "该单位受到了战鼓的作用，因此攻击力得到了加强。", "ctx": "Buffubertip", "full": "\"该单位受到了战鼓的作用，因此攻击力得到了加强。\""}
+{"id": 403, "cn": "该单位受到了死亡凋零的作用，因此会持续地受到伤害。", "ctx": "Buffubertip", "full": "\"该单位受到了死亡凋零的作用，因此会持续地受到伤害。\""}
+{"id": 404, "cn": "该单位受到了毒雾的袭击，它的攻击移动速度被暂时降低了。", "ctx": "Buffubertip"}
+{"id": 405, "cn": "该单位受到了毒雾的袭击，它的移动速度被暂时降低了。", "ctx": "Buffubertip"}
+{"id": 406, "cn": "该单位受到了沉默的攻击，因此其不能施放任何魔法，也不能发动攻击。", "ctx": "Buffubertip"}
+{"id": 407, "cn": "该单位受到了火焰呼吸的攻击，因此它会持续地受到火焰的伤害。", "ctx": "Buffubertip", "full": "\"该单位受到了火焰呼吸的攻击，因此它会持续地受到火焰的伤害。\""}
+{"id": 408, "cn": "该单位受到了纠缠根须的攻击，因此其不能移动并在一定时间内会持续受到伤害。", "ctx": "Buffubertip"}
+{"id": 409, "cn": "该单位受到了诅咒的作用，因此在攻击的时候会有一定的概率击空。", "ctx": "Buffubertip", "full": "\"该单位受到了诅咒的作用，因此在攻击的时候会有一定的概率击空。\""}
+{"id": 410, "cn": "该单位受到了雷霆一击的攻击，因此其移动速度和攻击速度都减慢了。", "ctx": "Buffubertip", "full": "\"该单位受到了雷霆一击的攻击，因此其移动速度和攻击速度都减慢了。\""}
+{"id": 411, "cn": "该单位受到了麻痹的作用; 因此其攻击移动速度被减慢了。", "ctx": "Buffubertip"}
+{"id": 412, "cn": "该单位受到火焰雨的攻击，它将不断受到伤害。", "ctx": "Buffubertip", "full": "\"该单位受到火焰雨的攻击，它将不断受到伤害。\""}
+{"id": 413, "cn": "该单位受到雷遁击破攻击，攻击移动速度下降了，所受到伤害会增加。", "ctx": "Buffubertip"}

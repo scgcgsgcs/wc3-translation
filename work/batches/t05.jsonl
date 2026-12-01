@@ -1,0 +1,670 @@
+{"id": 0, "cn": "雷切拉成链子，由两个分身拉着，切断对手。", "ctx": "Researchubertip,Ubertip", "full": "雷切拉成链子，由两个分身拉着，切断对手。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r32/34/36|n|n|cff00ffff伤害：|r造成 600*技能等级+10/14/18*术+2*技 的伤害"}
+{"id": 1, "cn": "雷切的双手版，用双手的雷切攻击敌人。|cffff3333", "ctx": "Researchubertip,Ubertip", "full": "雷切的双手版，用双手的雷切攻击敌人。|cffff3333|n|r|n|cff00ffff施法类型：|r目标单体 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r70|n|n|cff00ffff伤害：|r造成 3500+22*术+4*技 的伤害"}
+{"id": 2, "cn": "雷和水合成，从合十的双手使出由水气化为多道强力的激光贯穿对手。", "ctx": "Researchubertip,Ubertip", "full": "雷和水合成，从合十的双手使出由水气化为多道强力的激光贯穿对手。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r28/30/32|n|n|cff00ffff伤害：|r造成 900*技能等级+13/16/19*术+3*技 的伤害"}
+{"id": 3, "cn": "震击地面，击晕周围的地面单位。", "ctx": "Researchubertip", "full": "震击地面，击晕周围的地面单位。|n|n|cffffcc00等级 1|r - "}
+{"id": 4, "cn": "须佐能乎和加具土命的完美结合，超强破坏了的一招！", "ctx": "Researchubertip,Ubertip", "full": "须佐能乎和加具土命的完美结合，超强破坏了的一招！|n|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r500|n|cff00ffff冷却时间：|r40|n|n|cff00ffff伤害：|r造成 3000+20*术 的伤害"}
+{"id": 5, "cn": "须佐能乎的强力箭击.", "ctx": "Researchubertip,Ubertip", "full": "须佐能乎的强力箭击.|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 1500+6*术 的伤害"}
+{"id": 6, "cn": "高速转动巨转，发出强烈风遁切割敌人。", "ctx": "Researchubertip,Ubertip", "full": "高速转动巨转，发出强烈风遁切割敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r900|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 2500+6*术+技 的伤害"}
+{"id": 7, "cn": "黑色的灵压包裹住斩魄刀，再斩到物体的一瞬间释放最大的破坏力。", "ctx": "Researchubertip,Ubertip", "full": "黑色的灵压包裹住斩魄刀，再斩到物体的一瞬间释放最大的破坏力。|n|n|cff00ffff施法类型：|r目标范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r造成 600*技能等级+12/15/18*体+2*技 的伤害"}
+{"id": 8, "cn": "鼬以手指发动的究级幻术,使目标迷惑于幻术中的时候给予致命一击。|cffff3333", "ctx": "Researchubertip,Ubertip"}
+{"id": 9, "cn": "(|cffffcc00B|r)灵魂燃烧 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "(|cffffcc00B|r)灵魂燃烧 - [|cffffcc00等级 1|r]"}
+{"id": 10, "cn": "(|cffffcc00R|r)火箭群 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "(|cffffcc00R|r)火箭群 - [|cffffcc00等级 1|r]"}
+{"id": 11, "cn": "----十全剑buff", "ctx": "Tip,Ubertip"}
+{"id": 12, "cn": "-尾兽通用技能", "ctx": "Tip,Ubertip"}
+{"id": 13, "cn": "C4-迦楼罗(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 14, "cn": "YD散件 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "YD散件 |cffffff80概率3%|r"}
+{"id": 15, "cn": "{0}+{1}力量", "ctx": "Tip", "full": "3000+5力量"}
+{"id": 16, "cn": "|cff0080ff岚遁.黑斑缠遇|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 17, "cn": "|cff1effff地狱突刺.一本贯手|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 18, "cn": "|cff57abff鲛肌合体|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 19, "cn": "|cff8080ff八尺琼勾玉|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 20, "cn": "|cff8080ff炎遁.须佐能乎加具土命|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 21, "cn": "|cff80ffff三日月之舞|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 22, "cn": "|cff80ffff零距炮|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 23, "cn": "|cff80ffff魔幻.海市蜃楼|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 24, "cn": "|cffccffff钢索切割|r(|cffffcc00G|r)", "ctx": "Tip"}
+{"id": 25, "cn": "|cfff96206熔遁.灼河大喷火|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 26, "cn": "|cffff0000八歧大蛇之毁灭|r(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 27, "cn": "|cffff0000赤秘技.百机操演|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 28, "cn": "|cffff4848神树本体|r", "ctx": "Tip"}
+{"id": 29, "cn": "|cffff8000CO-自爆|r(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 30, "cn": "|cffff8040天碍震星.穿|r(|cffffcc00D|r)", "ctx": "Tip", "full": "|cffff8040天碍震星|r(|cffffcc00D|r),|cffff8040天碍震星.穿|r(|cffffcc00D|r)"}
+{"id": 31, "cn": "|cffff8c55八尺琼勾玉|r(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 32, "cn": "|cffff9e3e十拳剑.封|r(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 33, "cn": "|cffffad5bC2-巨龙|r(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 34, "cn": "|cffffff73磁遁.砂金大葬|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 35, "cn": "|cffffff80六道之力|r", "ctx": "Tip"}
+{"id": 36, "cn": "|cffffff80完全体九尾化|r(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 37, "cn": "七尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "七尾人柱力 - [|cffffcc00等级 1|r],七尾人柱力 - [|cffffcc00等级 2|r],七尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 38, "cn": "万象天引(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 39, "cn": "万象天引(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 40, "cn": "三尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "三尾人柱力 - [|cffffcc00等级 1|r],三尾人柱力 - [|cffffcc00等级 2|r],三尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 41, "cn": "三重罗生门(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "三重罗生门(|cffffcc00R|r) - [|cffffcc00等级 1|r],三重罗生门(|cffffcc00R|r) - [|cffffcc00等级 2|r],三重罗生门(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 42, "cn": "不死之身 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "不死之身 - [|cffffcc00等级 1|r],不死之身 - [|cffffcc00等级 2|r],不死之身 - [|cffffcc00等级 3|r]"}
+{"id": 43, "cn": "专注光环 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "专注光环 - [|cffffcc00等级 1|r]"}
+{"id": 44, "cn": "义手千本(|cffffcc00T|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "义手千本(|cffffcc00T|r) - [|cffffcc00等级 1|r],义手千本(|cffffcc00T|r) - [|cffffcc00等级 2|r]"}
+{"id": 45, "cn": "乌鸦形态(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 46, "cn": "九尾之力", "ctx": "Tip"}
+{"id": 47, "cn": "九尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "九尾人柱力 - [|cffffcc00等级 1|r],九尾人柱力 - [|cffffcc00等级 2|r],九尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 48, "cn": "习柳之舞(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 49, "cn": "乱身冲(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 50, "cn": "二尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "二尾人柱力 - [|cffffcc00等级 1|r],二尾人柱力 - [|cffffcc00等级 2|r],二尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 51, "cn": "云流剑术 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "云流剑术 - [|cffffcc00等级 1|r],云流剑术 - [|cffffcc00等级 2|r],云流剑术 - [|cffffcc00等级 3|r],云流剑术 - [|cffffcc00等级 4|r],云流剑术 - [|cffffcc00等级 5|r]"}
+{"id": 52, "cn": "互乘起爆符(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 53, "cn": "五尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "五尾人柱力 - [|cffffcc00等级 1|r],五尾人柱力 - [|cffffcc00等级 2|r],五尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 54, "cn": "人刀合一 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "人刀合一 - [|cffffcc00等级 1|r],人刀合一 - [|cffffcc00等级 2|r],人刀合一 - [|cffffcc00等级 3|r]"}
+{"id": 55, "cn": "人间道[|cff00ffffQ|r]", "ctx": "Tip"}
+{"id": 56, "cn": "仙人体 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "仙人体 - [|cffffcc00等级 1|r],仙人体 - [|cffffcc00等级 2|r],仙人体 - [|cffffcc00等级 3|r],仙人体 - [|cffffcc00等级 4|r],仙人体 - [|cffffcc00等级 5|r]"}
+{"id": 57, "cn": "仙人分身", "ctx": "Tip,Ubertip"}
+{"id": 58, "cn": "仙法.无机转生(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 59, "cn": "仙法.白激之术(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 60, "cn": "仪式.诅咒", "ctx": "Tip,Ubertip"}
+{"id": 61, "cn": "传送(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 62, "cn": "传送(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 63, "cn": "传送物品(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 64, "cn": "体术.二重闪光(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 65, "cn": "修理(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 66, "cn": "修罗之攻(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 67, "cn": "修罗道[|cff00ffffD|r]", "ctx": "Tip"}
+{"id": 68, "cn": "修罗道[|cff00ffffE|r]", "ctx": "Tip"}
+{"id": 69, "cn": "停止(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 70, "cn": "傀儡.父与母(Q)", "ctx": "Tip"}
+{"id": 71, "cn": "傀儡分身", "ctx": "Tip,Ubertip"}
+{"id": 72, "cn": "傀儡操演(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "傀儡操演(|cffffcc00R|r) - [|cffffcc00等级 1|r],傀儡操演(|cffffcc00R|r) - [|cffffcc00等级 2|r],傀儡操演(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 73, "cn": "傀儡身躯 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "傀儡身躯 - [|cffffcc00等级 1|r],傀儡身躯 - [|cffffcc00等级 2|r],傀儡身躯 - [|cffffcc00等级 3|r]"}
+{"id": 74, "cn": "傀儡身躯(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 75, "cn": "入侵(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 76, "cn": "八尺琼勾玉(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 77, "cn": "八岐之鳞", "ctx": "Tip"}
+{"id": 78, "cn": "八歧蛇毒", "ctx": "Tip"}
+{"id": 79, "cn": "八门遁甲 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "八门遁甲 - [|cffffcc00等级 5|r]"}
+{"id": 80, "cn": "六道.超大玉螺旋手里剑(|cffffcc00R|r)", "ctx": "Tip", "full": "尾兽玉螺旋手里剑(|cffffcc00R|r),六道.超大玉螺旋手里剑(|cffffcc00R|r)"}
+{"id": 81, "cn": "六道十尾柩印(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 82, "cn": "六道援助(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 83, "cn": "共杀骨灰(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 84, "cn": "写轮眼 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "写轮眼 - [|cffffcc00等级 1|r],写轮眼 - [|cffffcc00等级 2|r],写轮眼 - [|cffffcc00等级 3|r]"}
+{"id": 85, "cn": "写轮眼(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "写轮眼(|cffffcc00C|r) - [|cffffcc00等级 1|r],写轮眼(|cffffcc00C|r) - [|cffffcc00等级 2|r],写轮眼(|cffffcc00C|r) - [|cffffcc00等级 3|r],写轮眼(|cffffcc00C|r) - [|cffffcc00等级 4|r],写轮眼(|cffffcc00C|r) - [|cffffcc00等级 5|r]"}
+{"id": 86, "cn": "冰遁 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "冰遁 - [|cffffcc00等级 1|r],冰遁 - [|cffffcc00等级 2|r],冰遁 - [|cffffcc00等级 3|r],冰遁 - [|cffffcc00等级 4|r],冰遁 - [|cffffcc00等级 5|r]"}
+{"id": 87, "cn": "冰镜瞬身(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 88, "cn": "冲击波(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 89, "cn": "冷血追命(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 90, "cn": "净化(|cffffcc00G|r)", "ctx": "Tip"}
+{"id": 91, "cn": "减速(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 92, "cn": "出售单位", "ctx": "Tip"}
+{"id": 93, "cn": "出售物品", "ctx": "Tip"}
+{"id": 94, "cn": "击灭乱蛇(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 95, "cn": "分裂(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 96, "cn": "分裂犬(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "分裂犬(|cffffcc00E|r) - [|cffffcc00等级 1|r],分裂犬(|cffffcc00E|r) - [|cffffcc00等级 2|r],分裂犬(|cffffcc00E|r) - [|cffffcc00等级 3|r]"}
+{"id": 97, "cn": "分解(Q)", "ctx": "Tip"}
+{"id": 98, "cn": "切换物品(|cffffcc00B|r)", "ctx": "Tip"}
+{"id": 99, "cn": "刹那(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 100, "cn": "剧毒身躯 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "剧毒身躯 - [|cffffcc00等级 1|r],剧毒身躯 - [|cffffcc00等级 2|r],剧毒身躯 - [|cffffcc00等级 3|r]"}
+{"id": 101, "cn": "动力前奏曲(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 102, "cn": "医疗波(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 103, "cn": "十拳剑.封印(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 104, "cn": "千杀水翔(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 105, "cn": "千鸟(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 106, "cn": "千鸟(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 107, "cn": "卍解(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "卍解(|cffffcc00R|r) - [|cffffcc00等级 1|r],卍解(|cffffcc00R|r) - [|cffffcc00等级 2|r],卍解(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 108, "cn": "单位物品栏", "ctx": "Tip"}
+{"id": 109, "cn": "卷轴.剧蚀流砫(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 110, "cn": "原界剥离之术.圆柱体(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 111, "cn": "原界剥离之术.立方体(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 112, "cn": "叉状闪电(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 113, "cn": "双雷震(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 114, "cn": "发动轮回眼(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 115, "cn": "发动轮回眼(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 116, "cn": "发动雷刀.牙(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 117, "cn": "取消[|cff00ffffF|r]", "ctx": "Tip"}
+{"id": 118, "cn": "变相移动(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 119, "cn": "吸收十尾(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 120, "cn": "咆哮(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 121, "cn": "咒印之力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "咒印之力 - [|cffffcc00等级 1|r],咒印之力 - [|cffffcc00等级 2|r],咒印之力 - [|cffffcc00等级 3|r]"}
+{"id": 122, "cn": "咒印状态二(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "咒印状态二(|cffffcc00R|r) - [|cffffcc00等级 1|r],咒印状态二(|cffffcc00R|r) - [|cffffcc00等级 2|r],咒印状态二(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 123, "cn": "咒印诅咒(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 124, "cn": "咒术.死司凭血(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 125, "cn": "唐松之舞(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 126, "cn": "喷射脚(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "喷射脚(|cffffcc00R|r) - [|cffffcc00等级 1|r],喷射脚(|cffffcc00R|r) - [|cffffcc00等级 2|r],喷射脚(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 127, "cn": "喷钢冲击(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 128, "cn": "嗜血术(|cffffcc00B|r)", "ctx": "Tip"}
+{"id": 129, "cn": "嗜血术(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 130, "cn": "嘲讽(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 131, "cn": "四尾人柱力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "四尾人柱力 - [|cffffcc00等级 1|r],四尾人柱力 - [|cffffcc00等级 2|r],四尾人柱力 - [|cffffcc00等级 3|r]"}
+{"id": 132, "cn": "回收水遁恶魔(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 133, "cn": "回收火遁恶魔(|cffffcc00A|r)", "ctx": "Tip"}
+{"id": 134, "cn": "回收物品(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 135, "cn": "回收雷遁恶魔(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 136, "cn": "回收风遁恶魔(|cffffcc00S|r)", "ctx": "Tip"}
+{"id": 137, "cn": "因陀罗之矢(|cffffcc00R|r)", "ctx": "Tip", "full": "天之麻迦古箭(|cffffcc00R|r),因陀罗之矢(|cffffcc00R|r)"}
+{"id": 138, "cn": "土遁.土流壁(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 139, "cn": "土遁.土流壁(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 140, "cn": "土遁.土流大河(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "土遁.土流大河(|cffffcc00R|r) - [|cffffcc00等级 1|r],土遁.土流大河(|cffffcc00R|r) - [|cffffcc00等级 2|r],土遁.土流大河(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 141, "cn": "土遁.土流枪(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 142, "cn": "土遁.土陆翻转(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 143, "cn": "土遁.地动核(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 144, "cn": "土遁.坚硬重拳(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 145, "cn": "土遁.岩石魔像守护(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "土遁.岩石魔像守护(|cffffcc00R|r) - [|cffffcc00等级 1|r],土遁.岩石魔像守护(|cffffcc00R|r) - [|cffffcc00等级 2|r],土遁.岩石魔像守护(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 146, "cn": "土遁.岩石魔像攻击(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "土遁.岩石魔像攻击(|cffffcc00R|r) - [|cffffcc00等级 1|r],土遁.岩石魔像攻击(|cffffcc00R|r) - [|cffffcc00等级 2|r],土遁.岩石魔像攻击(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 147, "cn": "圣兽散件 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "圣兽散件 |cffffff80概率35%|r"}
+{"id": 148, "cn": "地之咒印 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "地之咒印 - [|cffffcc00等级 1|r],地之咒印 - [|cffffcc00等级 2|r],地之咒印 - [|cffffcc00等级 3|r]"}
+{"id": 149, "cn": "地爆天星(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 150, "cn": "地狱道[|cff00ffffC|r]", "ctx": "Tip"}
+{"id": 151, "cn": "地狱道[|cff00ffffW|r]", "ctx": "Tip"}
+{"id": 152, "cn": "地走(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "地走(|cffffcc00R|r) - [|cffffcc00等级 1|r],地走(|cffffcc00R|r) - [|cffffcc00等级 2|r],地走(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 153, "cn": "坚硬木质", "ctx": "Tip"}
+{"id": 154, "cn": "复活死尸(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 155, "cn": "夕象(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 156, "cn": "夕象(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 157, "cn": "夕象(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 158, "cn": "夕象(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 159, "cn": "外道.轮回天生(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 160, "cn": "夜凯(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 161, "cn": "大玉螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "大玉螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 1|r],大玉螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 2|r],大玉螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 162, "cn": "大蛇毒雾(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 163, "cn": "天の咒印(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "天の咒印(|cffffcc00C|r) - [|cffffcc00等级 1|r],天の咒印(|cffffcc00C|r) - [|cffffcc00等级 2|r],天の咒印(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 164, "cn": "天之麻迦古箭(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 165, "cn": "天手力(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 166, "cn": "天神道[|cff00ffffA|r]", "ctx": "Tip"}
+{"id": 167, "cn": "奇面.炼狱(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 168, "cn": "奇面心脏(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "奇面心脏(|cffffcc00C|r) - [|cffffcc00等级 1|r],奇面心脏(|cffffcc00C|r) - [|cffffcc00等级 2|r],奇面心脏(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 169, "cn": "妖术(|cffffcc00X|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "妖术(|cffffcc00X|r) - [|cffffcc00等级 1|r]"}
+{"id": 170, "cn": "孢子之术(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 171, "cn": "学习火遁.豪火灭失(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 172, "cn": "宁静(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 173, "cn": "宇智波流.剑跃炎(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 174, "cn": "宇智波流.日晕舞(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "宇智波流.日晕舞(|cffffcc00R|r) - [|cffffcc00等级 1|r],宇智波流.日晕舞(|cffffcc00R|r) - [|cffffcc00等级 2|r],宇智波流.日晕舞(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 175, "cn": "宇智波流.狂风剑(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 176, "cn": "守鹤风暴(E)", "ctx": "Tip"}
+{"id": 177, "cn": "完全体.须佐斩(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 178, "cn": "完全虚化(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 179, "cn": "封印术.尸鬼封尽(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 180, "cn": "封术吸印(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 181, "cn": "封术吸印(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 182, "cn": "尸骨脉.早蕨之舞(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 183, "cn": "尾兽之力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "尾兽之力 - [|cffffcc00等级 1|r],尾兽之力 - [|cffffcc00等级 2|r],尾兽之力 - [|cffffcc00等级 3|r]"}
+{"id": 184, "cn": "尾兽形态(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "尾兽形态(|cffffcc00R|r) - [|cffffcc00等级 1|r],尾兽形态(|cffffcc00R|r) - [|cffffcc00等级 2|r],尾兽形态(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 185, "cn": "尾兽炮(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 186, "cn": "尾兽玉(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 187, "cn": "尾兽能量(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 188, "cn": "尾兽践踏(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 189, "cn": "居合斩.一闪(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 190, "cn": "属性奖励 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "属性奖励 |cffffff80概率10%|r"}
+{"id": 191, "cn": "属性附加 -{0}", "ctx": "Tip", "full": "属性附加 -1,属性附加 -2,属性附加 -3"}
+{"id": 192, "cn": "岚遁.励挫锁苛素(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "岚遁.励挫锁苛素(|cffffcc00R|r) - [|cffffcc00等级 1|r],岚遁.励挫锁苛素(|cffffcc00R|r) - [|cffffcc00等级 2|r],岚遁.励挫锁苛素(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 193, "cn": "岚遁雷派(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 194, "cn": "巫毒(|cffffcc00V|r)", "ctx": "Tip"}
+{"id": 195, "cn": "干扰(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 196, "cn": "幻影斩(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 197, "cn": "幻影斩(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 198, "cn": "幻术.泡沫(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 199, "cn": "幻龙九封印(|cffffcc00需要亲自用手来点击使用|r)", "ctx": "Tip", "full": "幻龙九封印(|cffffcc00需要亲自用手来点击使用|r) "}
+{"id": 200, "cn": "开启九尾模式(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 201, "cn": "开启八门遁甲(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 202, "cn": "开启须佐能乎(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 203, "cn": "式纸之术(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 204, "cn": "式纸之术-罚(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "式纸之术-罚(|cffffcc00R|r) - [|cffffcc00等级 1|r],式纸之术-罚(|cffffcc00R|r) - [|cffffcc00等级 2|r],式纸之术-罚(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 205, "cn": "式纸之术-飞行(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 206, "cn": "式纸之舞(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 207, "cn": "式纸守护 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "式纸守护 - [|cffffcc00等级 1|r],式纸守护 - [|cffffcc00等级 2|r],式纸守护 - [|cffffcc00等级 3|r],式纸守护 - [|cffffcc00等级 4|r],式纸守护 - [|cffffcc00等级 5|r]"}
+{"id": 208, "cn": "引力切换[|cff80ffffF|r]", "ctx": "Tip"}
+{"id": 209, "cn": "影分身之术(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 210, "cn": "心灵之火(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 211, "cn": "心脏恶魔(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 212, "cn": "忍之衣.任意魂 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "忍之衣.任意魂 |cffffff80概率27%|r"}
+{"id": 213, "cn": "忍法.爆圆阵(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 214, "cn": "忍法.空闪(Q)", "ctx": "Tip"}
+{"id": 215, "cn": "忍法.起爆符(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 216, "cn": "忍法.镰雾术(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "忍法.镰雾术(|cffffcc00R|r) - [|cffffcc00等级 1|r],忍法.镰雾术(|cffffcc00R|r) - [|cffffcc00等级 2|r],忍法.镰雾术(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 217, "cn": "忍者刀.任意魂 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "忍者刀.任意魂 |cffffff80概率23%|r"}
+{"id": 218, "cn": "怪力 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "怪力 - [|cffffcc00等级 1|r],怪力 - [|cffffcc00等级 2|r],怪力 - [|cffffcc00等级 3|r]"}
+{"id": 219, "cn": "怪力拳(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 220, "cn": "怪弹火矢(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "怪弹火矢(|cffffcc00W|r) - [|cffffcc00等级 1|r],怪弹火矢(|cffffcc00W|r) - [|cffffcc00等级 2|r],怪弹火矢(|cffffcc00W|r) - [|cffffcc00等级 3|r]"}
+{"id": 221, "cn": "怪腕炮弹(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 222, "cn": "恶魔融合(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 223, "cn": "情报提交", "ctx": "Tip", "full": "情报收集,情报提交"}
+{"id": 224, "cn": "战争践踏", "ctx": "Tip", "full": "战争践踏,战争践踏,战争践踏,战争践踏"}
+{"id": 225, "cn": "战争践踏(|cffffcc00T|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "战争践踏(|cffffcc00T|r) - [|cffffcc00等级 1|r]"}
+{"id": 226, "cn": "手里剑影分身之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 227, "cn": "手里剑影分身之术(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 228, "cn": "扦插之术(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 229, "cn": "投射勾玉(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 230, "cn": "招架(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 231, "cn": "掌仙术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 232, "cn": "提升{0}%的技能伤害[|cff00ffffE|r]", "ctx": "Tip", "full": "提升30%的技能伤害[|cff00ffffE|r]"}
+{"id": 233, "cn": "提升{0}%的技能伤害[|cff00ffffQ|r]", "ctx": "Tip", "full": "提升10%的技能伤害[|cff00ffffQ|r]"}
+{"id": 234, "cn": "提升{0}%的技能伤害[|cff00ffffR|r]", "ctx": "Tip", "full": "提升60%的技能伤害[|cff00ffffR|r]"}
+{"id": 235, "cn": "提升{0}%的技能伤害[|cff00ffffW|r]", "ctx": "Tip", "full": "提升15%的技能伤害[|cff00ffffW|r]"}
+{"id": 236, "cn": "搞个大爆炸(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 237, "cn": "操纵死尸(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 238, "cn": "斩首大刀 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "斩首大刀 - [|cffffcc00等级 1|r],斩首大刀 - [|cffffcc00等级 2|r],斩首大刀 - [|cffffcc00等级 3|r],斩首大刀 - [|cffffcc00等级 4|r],斩首大刀 - [|cffffcc00等级 5|r]"}
+{"id": 239, "cn": "旋转舞刃(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 240, "cn": "无音杀人术(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 241, "cn": "昼虎(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 242, "cn": "暗影突袭(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 243, "cn": "暗影突袭(|cffffcc00D|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "暗影突袭(|cffffcc00D|r) - [|cffffcc00等级 1|r],暗影突袭(|cffffcc00D|r) - [|cffffcc00等级 2|r],暗影突袭(|cffffcc00D|r) - [|cffffcc00等级 3|r]"}
+{"id": 244, "cn": "暴雷贯穿(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "暴雷贯穿(|cffffcc00R|r) - [|cffffcc00等级 1|r],暴雷贯穿(|cffffcc00R|r) - [|cffffcc00等级 2|r],暴雷贯穿(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 245, "cn": "暴风雪(|cffffcc00B|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "暴风雪(|cffffcc00B|r) - [|cffffcc00等级 1|r],暴风雪(|cffffcc00B|r) - [|cffffcc00等级 2|r],暴风雪(|cffffcc00B|r) - [|cffffcc00等级 3|r]"}
+{"id": 246, "cn": "月牙天冲(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 247, "cn": "月牙狂舞(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 248, "cn": "朝孔雀(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "朝孔雀(|cffffcc00R|r) - [|cffffcc00等级 1|r],朝孔雀(|cffffcc00R|r) - [|cffffcc00等级 2|r],朝孔雀(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 249, "cn": "木分身之术(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 250, "cn": "木叶刚力旋风(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 251, "cn": "木叶大旋风(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 252, "cn": "木叶流剑术 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木叶流剑术 - [|cffffcc00等级 1|r],木叶流剑术 - [|cffffcc00等级 2|r],木叶流剑术 - [|cffffcc00等级 3|r],木叶流剑术 - [|cffffcc00等级 4|r],木叶流剑术 - [|cffffcc00等级 5|r]"}
+{"id": 253, "cn": "木遁.四柱牢(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木遁.四柱牢(|cffffcc00R|r) - [|cffffcc00等级 1|r],木遁.四柱牢(|cffffcc00R|r) - [|cffffcc00等级 2|r],木遁.四柱牢(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 254, "cn": "木遁.木分身(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木遁.木分身(|cffffcc00C|r) - [|cffffcc00等级 1|r],木遁.木分身(|cffffcc00C|r) - [|cffffcc00等级 2|r],木遁.木分身(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 255, "cn": "木遁.木分身之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 256, "cn": "木遁.木槌(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 257, "cn": "木遁.木锭壁(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 258, "cn": "木遁.树界降临(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 259, "cn": "木遁.树缚永葬(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 260, "cn": "木遁.梁木(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 261, "cn": "木遁.森罗万象(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 262, "cn": "木遁.皆布袋之术(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木遁.皆布袋之术(|cffffcc00R|r) - [|cffffcc00等级 1|r],木遁.皆布袋之术(|cffffcc00R|r) - [|cffffcc00等级 2|r],木遁.皆布袋之术(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 263, "cn": "木遁.花树界降临(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木遁.花树界降临(|cffffcc00R|r) - [|cffffcc00等级 1|r],木遁.花树界降诞(|cffffcc00R|r) - [|cffffcc00等级 2|r],木遁.花树界降诞(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 264, "cn": "木遁.花树界降诞(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "木遁.花树界降临(|cffffcc00R|r) - [|cffffcc00等级 1|r],木遁.花树界降诞(|cffffcc00R|r) - [|cffffcc00等级 2|r],木遁.花树界降诞(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 265, "cn": "本体状态(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 266, "cn": "机关毒雾(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 267, "cn": "机械眼 - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 268, "cn": "极乐净土(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 269, "cn": "查克拉刀(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 270, "cn": "查克拉干扰(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 271, "cn": "查克拉干扰(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 272, "cn": "查克拉模式(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 273, "cn": "树根困牢(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "树根困牢(|cffffcc00R|r) - [|cffffcc00等级 1|r],树根困牢(|cffffcc00R|r) - [|cffffcc00等级 2|r],树根困牢(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 274, "cn": "树根捆绑(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 275, "cn": "椿之舞(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 276, "cn": "死亡缠绕", "ctx": "Tip", "full": "死亡缠绕,死亡缠绕,死亡缠绕,死亡缠绕"}
+{"id": 277, "cn": "死魂之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 278, "cn": "残废(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 279, "cn": "毒雾突袭(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 280, "cn": "水分身之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 281, "cn": "水化(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "水化(|cffffcc00C|r) - [|cffffcc00等级 1|r],水化(|cffffcc00C|r) - [|cffffcc00等级 2|r],水化(|cffffcc00C|r) - [|cffffcc00等级 3|r],水化(|cffffcc00C|r) - [|cffffcc00等级 4|r],水化(|cffffcc00C|r) - [|cffffcc00等级 5|r]"}
+{"id": 282, "cn": "水化(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 283, "cn": "水斩连击 - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 284, "cn": "水气球之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 285, "cn": "水炮空练弹(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 286, "cn": "水牢海洋", "ctx": "Tip"}
+{"id": 287, "cn": "水遁.五食鲛(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "水遁.五食鲛(|cffffcc00R|r) - [|cffffcc00等级 1|r],水遁.五食鲛(|cffffcc00R|r) - [|cffffcc00等级 2|r],水遁.五食鲛(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 288, "cn": "水遁.冰凌斩(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "水遁.冰凌斩(|cffffcc00R|r) - [|cffffcc00等级 1|r],水遁.冰凌斩(|cffffcc00R|r) - [|cffffcc00等级 2|r],水遁.冰凌斩(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 289, "cn": "水遁.大瀑布术(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "水遁.大瀑布术(|cffffcc00R|r) - [|cffffcc00等级 1|r],水遁.大瀑布术(|cffffcc00R|r) - [|cffffcc00等级 2|r],水遁.大瀑布术(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 290, "cn": "水遁.无限鲛(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 291, "cn": "水遁.水分身之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 292, "cn": "水遁.水巨人(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 293, "cn": "水遁.水幕帐(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 294, "cn": "水遁.水清波(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "水遁.水清波(|cffffcc00R|r) - [|cffffcc00等级 1|r],水遁.水清波(|cffffcc00R|r) - [|cffffcc00等级 2|r],水遁.水清波(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 295, "cn": "水遁.水阵壁(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 296, "cn": "水遁.水阵壁(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 297, "cn": "水遁.水鲛弹之术(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 298, "cn": "水遁.水龙咬爆(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 299, "cn": "水遁.水龙弹之术(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 300, "cn": "水遁.水龙弹之术(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 301, "cn": "水遁.水龙弹之术(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 302, "cn": "水遁.涟弹(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 303, "cn": "水遁.瞬水(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 304, "cn": "水遁.矶怃大瀑布(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 305, "cn": "水遁恶魔[|cff17ffffR|r]", "ctx": "Tip"}
+{"id": 306, "cn": "水铁炮", "ctx": "Tip,Ubertip"}
+{"id": 307, "cn": "水铁炮(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 308, "cn": "永久的献祭", "ctx": "Tip"}
+{"id": 309, "cn": "沉默魔法(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 310, "cn": "沙暴枪葬(Q)", "ctx": "Tip"}
+{"id": 311, "cn": "沙爆袭击(W)", "ctx": "Tip"}
+{"id": 312, "cn": "沙铁防御(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 313, "cn": "油化外体 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "油化外体 - [|cffffcc00等级 1|r],油化外体 - [|cffffcc00等级 2|r],油化外体 - [|cffffcc00等级 3|r]"}
+{"id": 314, "cn": "治疗", "ctx": "Tip"}
+{"id": 315, "cn": "治疗守卫(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 316, "cn": "活塞拳.一式(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 317, "cn": "活塞拳.地震(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 318, "cn": "活塞拳.重击(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 319, "cn": "活塞拳.零式(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 320, "cn": "消灭八重(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 321, "cn": "漩涡水刃(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 322, "cn": "潜影蛇手(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 323, "cn": "潜流大蛇(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "潜流大蛇(|cffffcc00R|r) - [|cffffcc00等级 1|r],潜流大蛇(|cffffcc00R|r) - [|cffffcc00等级 2|r],潜流大蛇(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 324, "cn": "潜蛇捆绑(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 325, "cn": "潜隐(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 326, "cn": "激活神圣护甲(|cffffcc00D|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "激活神圣护甲(|cffffcc00D|r) - [|cffffcc00等级 1|r]"}
+{"id": 327, "cn": "激流.水化术(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 328, "cn": "火焰雨(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 329, "cn": "火遁.头刻苦(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 330, "cn": "火遁.火龙炎弹(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 331, "cn": "火遁.炎弹(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 332, "cn": "火遁.豪火灭却(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 333, "cn": "火遁.豪火球(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "火遁.豪火球(|cffffcc00Q|r) - [|cffffcc00等级 1|r],火遁.豪火球(|cffffcc00Q|r) - [|cffffcc00等级 2|r],火遁.豪火球(|cffffcc00Q|r) - [|cffffcc00等级 3|r]"}
+{"id": 334, "cn": "火遁.豪火球(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "火遁.豪火球(|cffffcc00W|r) - [|cffffcc00等级 1|r],火遁.豪火球(|cffffcc00W|r) - [|cffffcc00等级 2|r],火遁.豪火球(|cffffcc00W|r) - [|cffffcc00等级 3|r]"}
+{"id": 335, "cn": "火遁.豪火球之术(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 336, "cn": "火遁.龙火之术(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 337, "cn": "火遁恶魔[|cffff3333Q|r]", "ctx": "Tip"}
+{"id": 338, "cn": "火鼠球(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 339, "cn": "灰烬烧(Q)", "ctx": "Tip"}
+{"id": 340, "cn": "灵压(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 341, "cn": "灵魂吞噬(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 342, "cn": "灵魂抽取(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 343, "cn": "灵魂锁链(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 344, "cn": "炎遁.加具土命(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 345, "cn": "炎遁.加具土命(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 346, "cn": "炎遁.加具土命斩(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 347, "cn": "炎遁.飞炎(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 348, "cn": "烈焰风暴(|cffffcc00F|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "烈焰风暴(|cffffcc00F|r) - [|cffffcc00等级 1|r],烈焰风暴(|cffffcc00F|r) - [|cffffcc00等级 2|r]"}
+{"id": 349, "cn": "照明弹(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 350, "cn": "熔体盔甲(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 351, "cn": "熔遁.岩浆玉(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 352, "cn": "熔遁.灼河流岩之术(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "熔遁.灼河流岩之术(|cffffcc00R|r) - [|cffffcc00等级 1|r],熔遁.灼河流岩之术(|cffffcc00R|r) - [|cffffcc00等级 2|r],熔遁.灼河流岩之术(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 353, "cn": "熔遁.花岗岩(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 354, "cn": "熔遁.花果山(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 355, "cn": "爆炸(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 356, "cn": "特殊抗性", "ctx": "Tip"}
+{"id": 357, "cn": "狼牙突击(W)", "ctx": "Tip"}
+{"id": 358, "cn": "猛蛇蹂躏(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "猛蛇蹂躏(|cffffcc00R|r) - [|cffffcc00等级 1|r],猛蛇蹂躏(|cffffcc00R|r) - [|cffffcc00等级 2|r],猛蛇蹂躏(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 359, "cn": "珊瑚涟升(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 360, "cn": "生命恢复(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 361, "cn": "生命汲取(|cffffcc00D|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "生命汲取(|cffffcc00D|r) - [|cffffcc00等级 1|r]"}
+{"id": 362, "cn": "畜生道[|cff00ffffS|r]", "ctx": "Tip"}
+{"id": 363, "cn": "畜生道[|cff00ffffX|r]", "ctx": "Tip"}
+{"id": 364, "cn": "疾风斩(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 365, "cn": "痛天脚(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "痛天脚(|cffffcc00R|r) - [|cffffcc00等级 1|r],痛天脚(|cffffcc00R|r) - [|cffffcc00等级 2|r],痛天脚(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 366, "cn": "白秘技.近松十人众(W)", "ctx": "Tip"}
+{"id": 367, "cn": "白绝召唤(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 368, "cn": "真实视域", "ctx": "Tip"}
+{"id": 369, "cn": "瞬步(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 370, "cn": "瞬步斩(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 371, "cn": "瞬身(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 372, "cn": "瞬身螺旋丸(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 373, "cn": "瞳术.天照(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "瞳术.天照(|cffffcc00R|r) - [|cffffcc00等级 1|r],瞳术.天照(|cffffcc00R|r) - [|cffffcc00等级 2|r],瞳术.天照(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 374, "cn": "瞳术.黑炎(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 375, "cn": "矶怃.尾兽玉(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 376, "cn": "砂铁尖刺(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "砂铁尖刺(|cffffcc00Q|r) - [|cffffcc00等级 1|r],砂铁尖刺(|cffffcc00Q|r) - [|cffffcc00等级 2|r],砂铁尖刺(|cffffcc00Q|r) - [|cffffcc00等级 3|r]"}
+{"id": 377, "cn": "砂铁界法(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "砂铁界法(|cffffcc00E|r) - [|cffffcc00等级 1|r],砂铁界法(|cffffcc00E|r) - [|cffffcc00等级 2|r],砂铁界法(|cffffcc00E|r) - [|cffffcc00等级 3|r]"}
+{"id": 378, "cn": "磁石尖刺(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 379, "cn": "磁遁.琉璃碎(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "磁遁.琉璃碎(|cffffcc00R|r) - [|cffffcc00等级 1|r],磁遁.琉璃碎(|cffffcc00R|r) - [|cffffcc00等级 2|r],磁遁.琉璃碎(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 380, "cn": "磁遁.金沙投射(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 381, "cn": "磁遁.金沙束绑(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 382, "cn": "磁遁.金沙结集(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 383, "cn": "神.树界降临甲(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 384, "cn": "神乐心眼", "ctx": "Tip"}
+{"id": 385, "cn": "神圣之光(|cffffcc00T|r)  - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "神圣之光(|cffffcc00T|r)  - [|cffffcc00等级 1|r], 神圣之光(|cffffcc00T|r) - [|cffffcc00等级 2|r], 神圣之光(|cffffcc00T|r) - [|cffffcc00等级 3|r]"}
+{"id": 386, "cn": "神圣之光(|cffffcc00T|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "神圣之光(|cffffcc00T|r)  - [|cffffcc00等级 1|r], 神圣之光(|cffffcc00T|r) - [|cffffcc00等级 2|r], 神圣之光(|cffffcc00T|r) - [|cffffcc00等级 3|r]"}
+{"id": 387, "cn": "神威(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 388, "cn": "神威手里剑(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 389, "cn": "神罗天征(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 390, "cn": "神罗天怔(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 391, "cn": "离开(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 392, "cn": "秘剑.月影(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "秘剑.月影(|cffffcc00R|r) - [|cffffcc00等级 1|r],秘剑.月影(|cffffcc00R|r) - [|cffffcc00等级 2|r],秘剑.月影(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 393, "cn": "秘宝 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "秘宝 |cffffff80概率5%|r"}
+{"id": 394, "cn": "秘术.心脏夺取(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "秘术.心脏夺取(|cffffcc00R|r) - [|cffffcc00等级 1|r],秘术.心脏夺取(|cffffcc00R|r) - [|cffffcc00等级 2|r],秘术.心脏夺取(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 395, "cn": "秘术.灭杀水翔(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "秘术.灭杀水翔(|cffffcc00R|r) - [|cffffcc00等级 1|r],秘术.灭杀水翔(|cffffcc00R|r) - [|cffffcc00等级 2|r],秘术.灭杀水翔(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 396, "cn": "秘术.血管捆绑(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 397, "cn": "空间变化(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 398, "cn": "空间攻击(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 399, "cn": "精灵之火(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 400, "cn": "纠缠根须(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 401, "cn": "纸中穿梭(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 402, "cn": "细胞加强 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "细胞加强 - [|cffffcc00等级 1|r],细胞加强 - [|cffffcc00等级 2|r],细胞加强 - [|cffffcc00等级 3|r],细胞加强 - [|cffffcc00等级 4|r],细胞加强 - [|cffffcc00等级 5|r],细胞加强 - [|cffffcc00等级 6|r]"}
+{"id": 403, "cn": "绑定物品(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 404, "cn": "羽翅滑行(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 405, "cn": "羽翼 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "羽翼 - [|cffffcc00等级 1|r],羽翼 - [|cffffcc00等级 2|r]"}
+{"id": 406, "cn": "翅刃(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 407, "cn": "耐久光环 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "耐久光环 - [|cffffcc00等级 1|r]"}
+{"id": 408, "cn": "膨胀求道玉(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 409, "cn": "致命一击 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "致命一击 - [|cffffcc00等级 1|r]"}
+{"id": 410, "cn": "致命剧毒(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 411, "cn": "致命武器", "ctx": "Tip"}
+{"id": 412, "cn": "蒸危暴威(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 413, "cn": "蒸汽强化(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 414, "cn": "蛤蟆叫", "ctx": "Tip"}
+{"id": 415, "cn": "蛤蟆油弹(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 416, "cn": "蜉蝣之术(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 417, "cn": "蜘蛛巢开(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 418, "cn": "蝎尾连击(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 419, "cn": "螺旋丸(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 420, "cn": "装备散件 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "装备散件 |cffffff80概率40%|r"}
+{"id": 421, "cn": "装载(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 422, "cn": "解绑物品(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 423, "cn": "认真状态(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "认真状态(|cffffcc00R|r) - [|cffffcc00等级 1|r],认真状态(|cffffcc00R|r) - [|cffffcc00等级 2|r],认真状态(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 424, "cn": "诅咒(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 425, "cn": "诅咒.仪式(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 426, "cn": "诱捕(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 427, "cn": "豪炎螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "豪炎螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 1|r],豪炎螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 2|r],豪炎螺旋丸(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 428, "cn": "起爆弹(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 429, "cn": "超.神罗天征(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "超.神罗天征(|cffffcc00R|r) - [|cffffcc00等级 1|r],超.神罗天征(|cffffcc00R|r) - [|cffffcc00等级 2|r],超.神罗天征(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 430, "cn": "超加重岩之术(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "超加重岩之术(|cffffcc00C|r) - [|cffffcc00等级 1|r],超加重岩之术(|cffffcc00C|r) - [|cffffcc00等级 2|r],超加重岩之术(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 431, "cn": "超尾兽玉", "ctx": "Tip"}
+{"id": 432, "cn": "超强体质 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "超强体质 - [|cffffcc00等级 1|r],超强体质 - [|cffffcc00等级 2|r],超强体质 - [|cffffcc00等级 3|r],超强体质 - [|cffffcc00等级 4|r],超强体质 - [|cffffcc00等级 5|r]"}
+{"id": 433, "cn": "超轻重岩之术(|cffffcc00F|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "超轻重岩之术(|cffffcc00F|r) - [|cffffcc00等级 1|r],超轻重岩之术(|cffffcc00F|r) - [|cffffcc00等级 2|r],超轻重岩之术(|cffffcc00F|r) - [|cffffcc00等级 3|r]"}
+{"id": 434, "cn": "踏付攻击(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 435, "cn": "轮回复生(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 436, "cn": "轮回审判(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "轮回审判(|cffffcc00Q|r) - [|cffffcc00等级 1|r],轮回审判(|cffffcc00Q|r) - [|cffffcc00等级 2|r],轮回审判(|cffffcc00Q|r) - [|cffffcc00等级 3|r]"}
+{"id": 437, "cn": "轮回眼 - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 438, "cn": "轮回眼(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "轮回眼(|cffffcc00C|r) - [|cffffcc00等级 1|r],轮回眼(|cffffcc00C|r) - [|cffffcc00等级 2|r],轮回眼(|cffffcc00C|r) - [|cffffcc00等级 3|r],轮回眼(|cffffcc00C|r) - [|cffffcc00等级 4|r],轮回眼(|cffffcc00C|r) - [|cffffcc00等级 5|r]"}
+{"id": 439, "cn": "轮回眼(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 440, "cn": "轮回眼(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 441, "cn": "轮墓.地狱(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 442, "cn": "轮墓.天狱(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 443, "cn": "轮魔笛.梦幻音锁(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 444, "cn": "软体改造", "ctx": "Tip"}
+{"id": 445, "cn": "软体改造(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 446, "cn": "辉煌光环 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "辉煌光环 - [|cffffcc00等级 1|r]"}
+{"id": 447, "cn": "选择使用者(|cffffcc00U|r)", "ctx": "Tip"}
+{"id": 448, "cn": "选择单位(|cffffcc00U|r)", "ctx": "Tip"}
+{"id": 449, "cn": "选择发动R技能(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "选择发动R技能(|cffffcc00R|r) - [|cffffcc00等级 1|r],选择发动R技能(|cffffcc00R|r) - [|cffffcc00等级 2|r],选择发动R技能(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 450, "cn": "选择英雄(|cffffcc00H|r)", "ctx": "Tip"}
+{"id": 451, "cn": "通灵.外道魔像(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 452, "cn": "通灵之术.山椒鱼(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 453, "cn": "通灵之术.蛞蝓(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 454, "cn": "通灵之术.蛤蟆(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 455, "cn": "通灵术.梦貘(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "通灵术.梦貘(|cffffcc00R|r) - [|cffffcc00等级 1|r],通灵术.梦貘(|cffffcc00R|r) - [|cffffcc00等级 2|r],通灵术.梦貘(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 456, "cn": "通灵术.蜃(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "通灵术.蜃(|cffffcc00R|r) - [|cffffcc00等级 1|r],通灵术.蜃(|cffffcc00R|r) - [|cffffcc00等级 2|r],通灵术.蜃(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 457, "cn": "通灵轮回眼(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 458, "cn": "通灵轮回眼(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 459, "cn": "通魔(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 460, "cn": "邪恶光环 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "邪恶光环 - [|cffffcc00等级 1|r]"}
+{"id": 461, "cn": "邪恶狂热(|cffffcc00U|r)", "ctx": "Tip"}
+{"id": 462, "cn": "邪神模式(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "邪神模式(|cffffcc00R|r) - [|cffffcc00等级 1|r],邪神模式(|cffffcc00R|r) - [|cffffcc00等级 2|r],邪神模式(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 463, "cn": "邪蛇腕爆(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 464, "cn": "醉拳 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "醉拳 - [|cffffcc00等级 1|r],醉拳 - [|cffffcc00等级 2|r],醉拳 - [|cffffcc00等级 3|r]"}
+{"id": 465, "cn": "醉酒云雾(|cffffcc00D|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "醉酒云雾(|cffffcc00D|r) - [|cffffcc00等级 1|r]"}
+{"id": 466, "cn": "里莲华(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 467, "cn": "重明.尾兽玉(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 468, "cn": "金克拉 |cffffff80概率{0}%|r", "ctx": "Tip", "full": "金克拉 |cffffff80概率13%|r"}
+{"id": 469, "cn": "金刚如意棒(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "金刚如意棒(|cffffcc00C|r) - [|cffffcc00等级 1|r],金刚如意棒(|cffffcc00C|r) - [|cffffcc00等级 2|r],金刚如意棒(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 470, "cn": "金沙护壁(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "金沙护壁(|cffffcc00C|r) - [|cffffcc00等级 1|r],金沙护壁(|cffffcc00C|r) - [|cffffcc00等级 2|r],金沙护壁(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 471, "cn": "针八波(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 472, "cn": "针地藏(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "针地藏(|cffffcc00C|r) - [|cffffcc00等级 1|r],针地藏(|cffffcc00C|r) - [|cffffcc00等级 2|r],针地藏(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 473, "cn": "铁拳制裁(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 474, "cn": "铁砂界法(|cffffcc00R|r)", "ctx": "Tip"}
+{"id": 475, "cn": "镜像(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "镜像(|cffffcc00R|r) - [|cffffcc00等级 1|r]"}
+{"id": 476, "cn": "镜面之术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 477, "cn": "闪电护盾(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 478, "cn": "闪电链(|cffffcc00C|r)", "ctx": "Tip"}
+{"id": 479, "cn": "闪电链(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "闪电链(|cffffcc00C|r) - [|cffffcc00等级 1|r]"}
+{"id": 480, "cn": "闪避 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": ",闪避 - [|cffffcc00等级 2|r],闪避 - [|cffffcc00等级 3|r]"}
+{"id": 481, "cn": "阴封印.解(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "阴封印.解(|cffffcc00C|r) - [|cffffcc00等级 1|r],阴封印.解(|cffffcc00C|r) - [|cffffcc00等级 2|r],阴封印.解(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 482, "cn": "阴遁.虚丸(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 483, "cn": "阴遁.雾镜面(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 484, "cn": "隐形术(|cffffcc00I|r)", "ctx": "Tip"}
+{"id": 485, "cn": "雷传(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "雷传(|cffffcc00R|r) - [|cffffcc00等级 1|r],雷传(|cffffcc00R|r) - [|cffffcc00等级 2|r],雷传(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 486, "cn": "雷击", "ctx": "Tip"}
+{"id": 487, "cn": "雷刀术.暴雷(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "雷刀术.暴雷(|cffffcc00R|r) - [|cffffcc00等级 1|r],雷刀术.暴雷(|cffffcc00R|r) - [|cffffcc00等级 2|r],雷刀术.暴雷(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 488, "cn": "雷刀术.落雷(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 489, "cn": "雷刀术.雷门(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 490, "cn": "雷刀术.雷鞭 (|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 491, "cn": "雷切(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 492, "cn": "雷电之矛(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 493, "cn": "雷虎通杀(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 494, "cn": "雷遁.伪暗(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 495, "cn": "雷遁.感激波(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 496, "cn": "雷遁.裂天雷蛇(|cffffcc00D|r)", "ctx": "Tip"}
+{"id": 497, "cn": "雷遁.逆杨(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 498, "cn": "雷遁.雷牙(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 499, "cn": "雷遁.麒麟(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "雷遁.麒麟(|cffffcc00R|r) - [|cffffcc00等级 1|r],雷遁.麒麟(|cffffcc00R|r) - [|cffffcc00等级 2|r],雷遁.麒麟(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 500, "cn": "雷遁.黑斑差(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 501, "cn": "雷遁乱流(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 502, "cn": "雷遁恶魔[|cffffff80E|r]", "ctx": "Tip"}
+{"id": 503, "cn": "雷霆一击(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "雷霆一击(|cffffcc00C|r) - [|cffffcc00等级 1|r]"}
+{"id": 504, "cn": "雷霆一击(|cffffcc00L|r)", "ctx": "Tip"}
+{"id": 505, "cn": "雾隐之术(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 506, "cn": "震荡波(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 507, "cn": "震荡波(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "震荡波(|cffffcc00W|r) - [|cffffcc00等级 1|r]"}
+{"id": 508, "cn": "霜冻护甲(|cffffcc00F|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "霜冻护甲(|cffffcc00F|r) - [|cffffcc00等级 1|r]"}
+{"id": 509, "cn": "霜冻新星(|cffffcc00N|r)", "ctx": "Tip"}
+{"id": 510, "cn": "韬光(|cffffcc00E|r)", "ctx": "Tip"}
+{"id": 511, "cn": "须佐之甲", "ctx": "Tip"}
+{"id": 512, "cn": "须佐斩(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 513, "cn": "须佐斩(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 514, "cn": "须佐斩(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 515, "cn": "须佐旋风斩(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "须佐旋风斩(|cffffcc00R|r) - [|cffffcc00等级 1|r],须佐旋风斩(|cffffcc00R|r) - [|cffffcc00等级 2|r],须佐旋风斩(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 516, "cn": "须佐神威雷切(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 517, "cn": "须佐能乎(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 518, "cn": "须佐能乎剑(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 519, "cn": "额外忍术(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 520, "cn": "风刃(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 521, "cn": "风斩(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 522, "cn": "风暴之锤(|cffffcc00T|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "风暴之锤(|cffffcc00T|r) - [|cffffcc00等级 1|r], 风暴之锤(|cffffcc00T|r) - [|cffffcc00等级 2|r], 风暴之锤(|cffffcc00T|r) - [|cffffcc00等级 3|r]"}
+{"id": 523, "cn": "风潜杀(R)", "ctx": "Tip"}
+{"id": 524, "cn": "风遁.压害(|cffffcc00Q|r)", "ctx": "Tip"}
+{"id": 525, "cn": "风遁.压害(|cffffcc00W|r)", "ctx": "Tip"}
+{"id": 526, "cn": "风遁.大突破(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 527, "cn": "风遁.手里剑(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 528, "cn": "风遁.真空波(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 529, "cn": "风遁.超大玉螺旋手里剑(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 530, "cn": "风遁恶魔[|cffb3ffffW|r]", "ctx": "Tip"}
+{"id": 531, "cn": "飞镰快斩(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 532, "cn": "飞雷神(|cffffcc00C|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "飞雷神(|cffffcc00C|r) - [|cffffcc00等级 1|r],飞雷神(|cffffcc00C|r) - [|cffffcc00等级 2|r],飞雷神(|cffffcc00C|r) - [|cffffcc00等级 3|r]"}
+{"id": 533, "cn": "飞雷神之术(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 534, "cn": "飞雷神二段(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "飞雷神二段(|cffffcc00R|r) - [|cffffcc00等级 1|r],飞雷神二段(|cffffcc00R|r) - [|cffffcc00等级 2|r],飞雷神二段(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 535, "cn": "飞雷神斩杀术(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 536, "cn": "飞雷神苦无(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 537, "cn": "飞鸟乘骑(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "飞鸟乘骑(|cffffcc00R|r) - [|cffffcc00等级 1|r],飞鸟乘骑(|cffffcc00R|r) - [|cffffcc00等级 2|r],飞鸟乘骑(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 538, "cn": "饿鬼道[|cff00ffffZ|r]", "ctx": "Tip"}
+{"id": 539, "cn": "骨之舞 - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "骨之舞 - [|cffffcc00等级 1|r],骨之舞 - [|cffffcc00等级 2|r],骨之舞 - [|cffffcc00等级 3|r]"}
+{"id": 540, "cn": "鬼来(|cffffcc00F|r)", "ctx": "Tip"}
+{"id": 541, "cn": "魔法回应", "ctx": "Tip"}
+{"id": 542, "cn": "魔法岗哨", "ctx": "Tip"}
+{"id": 543, "cn": "魔镜冰壁(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 544, "cn": "鳞粉冲击(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "鳞粉冲击(|cffffcc00R|r) - [|cffffcc00等级 1|r],鳞粉冲击(|cffffcc00R|r) - [|cffffcc00等级 2|r],鳞粉冲击(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 545, "cn": "鳞粉攻击 - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 546, "cn": "鳞粉爆碎(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 547, "cn": "黏土-小飞鸟(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 548, "cn": "黏土-自爆分身(|cffffcc00W|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 549, "cn": "黏土-蜘蛛(|cffffcc00E|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 550, "cn": "黏土.分解(|cffffcc00T|r)", "ctx": "Tip"}
+{"id": 551, "cn": "黑牙冲突(|cffffcc00R|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip", "full": "黑牙冲突(|cffffcc00R|r) - [|cffffcc00等级 1|r],黑牙冲突(|cffffcc00R|r) - [|cffffcc00等级 2|r],黑牙冲突(|cffffcc00R|r) - [|cffffcc00等级 3|r]"}
+{"id": 552, "cn": "鼠球玉(|cffffcc00Q|r) - [|cffffcc00等级 {0}|r]", "ctx": "Tip"}
+{"id": 553, "cn": "-{0}%几率增加{1}%的造成伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff三船与半藏的组合。|r|n|cffc0c0c0-20%几率减少65%的所受伤害|n-20%几率增加35%的造成伤害|r"}
+{"id": 554, "cn": "-佩恩受到物理攻击{0}%几率抵消当次伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩与小南的守护组合。|r|n|cffc0c0c0-抵消6%的受伤伤害|n-抵消13%的忍术伤害|n-增加18%的闪避|n-佩恩受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 555, "cn": "-受到攻击{0}%几率闪避", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff以佐助为首的队伍。|r|n|cffc0c0c0-提升15%的攻击移动速度|n-受到攻击10%几率闪避|n-增加120%的查克拉回复速度|r"}
+{"id": 556, "cn": "-受到物理攻击{0}%几率抵消当次伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩、小南与长门的组合。|r|n|cffc0c0c0-抵消12%的受伤伤害|n-抵消20%的忍术伤害|n-增加20%的闪避|n-受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 557, "cn": "-增加{0}%的伤害输出", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff这就是忍者的宿命，再不斩与白|r|cffc0c0c0|n-增加15%的伤害输出|n-生命值低于30%时给予2秒免疫所有伤害|r"}
+{"id": 558, "cn": "-增加{0}%的伤害输出|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸、红豆与兜的组合。|r|cffc0c0c0|n-增加3点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|n-增加10%的伤害输出|r"}
+{"id": 559, "cn": "-增加{0}%的查克拉回复速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff以佐助为首的队伍。|r|n|cffc0c0c0-提升25%的攻击移动速度|n-受到攻击20%几率闪避|n-增加120%的查克拉回复速度|n-提升10%的伤害输出|r"}
+{"id": 560, "cn": "-增加{0}%的查克拉回复速度|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff以佐助为首的队伍。|r|n|cffc0c0c0-提升15%的攻击移动速度|n-受到攻击10%几率闪避|n-增加120%的查克拉回复速度|r"}
+{"id": 561, "cn": "-增加{0}%的查克拉恢复速度|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff日斩与团藏的组合。|r|n|cffc0c0c0-提升15%的伤害输出|n-增加80%的查克拉恢复速度|r"}
+{"id": 562, "cn": "-增加{0}%的生命恢复|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佐助与大蛇丸的组合。|r|n|cffc0c0c0-物理攻击永不丢失|n-增加1%的生命恢复|r"}
+{"id": 563, "cn": "-增加{0}%的闪避", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩与小南的守护组合。|r|n|cffc0c0c0-抵消6%的受伤伤害|n-抵消13%的忍术伤害|n-增加18%的闪避|n-佩恩受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 564, "cn": "-增加{0}点全属性成长", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff雾忍村的黑暗时期。|r|cffc0c0c0|n-增加2点全属性成长|n-提升12%的技能伤害|n-增加200%的查克拉恢复速度|r"}
+{"id": 565, "cn": "-增加{0}点全属性成长|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff迪达拉与蝎的艺术理念。|r|n|cffc0c0c0-提升12%的伤害输出|n-提升80%的查克拉回复速度|n-增加1点全属性成长|r"}
+{"id": 566, "cn": "-增加{0}点术成长", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸与兜的组合。|r|cffc0c0c0|n-增加2点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|r"}
+{"id": 567, "cn": "-增加{0}点术的成长|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff带土和卡卡西之间的羁绊。|r|n|cffc0c0c0-提升18%的攻击移动速度|n-额外50点全属性|n-增加2点术的成长|r"}
+{"id": 568, "cn": "-当生命值低于{0}%时获得须佐之甲效果|r", "ctx": "Ubertip", "full": "|cff80ffff鼬和止水的组合。|r|n|cffc0c0c0-提升20%的攻击移动速度|n-额外增加50点全属性|n-当生命值低于30%时获得须佐之甲效果|r"}
+{"id": 569, "cn": "-抵消{0}%的忍术伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩与小南的守护组合。|r|n|cffc0c0c0-抵消6%的受伤伤害|n-抵消13%的忍术伤害|n-增加18%的闪避|n-佩恩受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 570, "cn": "-抵消{0}%的忍术伤害和物理伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff晓的力量。|r|n|cffc0c0c0-额外提升25点全属性(每10级增加一次)|n-抵消20%的忍术伤害和物理伤害|n-提升30%的攻击速度和20%的移动速度|r"}
+{"id": 571, "cn": "-抵消{0}%的所受伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff是敌也是友，柱间与斑的力量|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-抵消10%的所受伤害|n-额外增加50点全属性|r"}
+{"id": 572, "cn": "-抵消{0}%的所受伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff卡卡西与凯的组合。|r|n|cffc0c0c0-提升13%的伤害输出|n-抵消8%的所受伤害|r"}
+{"id": 573, "cn": "-抵消{0}%的物理伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬与鬼鲛组成的强大组合。|r|n|cffc0c0c0-提升26%的攻击力|n-抵消23%的物理伤害|n-造成伤害25%几率提升伤害20%|r"}
+{"id": 574, "cn": "-提升{0}%的伤害输出", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff被秽土转生到战争的队伍。|r|n|cffc0c0c0-提升每秒200点的生命回复速度|n-抵消15%的所受伤害|n-额外附加15点全属性(每10级增加一次)|n-提升8%的伤害输出|n-增加2%的生命恢复|r"}
+{"id": 575, "cn": "-提升{0}%的伤害输出|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff影的力量。|r|n|cffc0c0c0-提升每秒100点的生命回复速度和120%的查克拉回复速度|n-提升16%的伤害输出|r"}
+{"id": 576, "cn": "-提升{0}%的技能伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff雾忍村的黑暗时期。|r|cffc0c0c0|n-增加2点全属性成长|n-提升12%的技能伤害|n-增加200%的查克拉恢复速度|r"}
+{"id": 577, "cn": "-提升{0}%的攻击速度和{1}%的移动速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff飞段与角都组合的不死二人。|r|n|cffc0c0c0-抵消8%的所受伤害|n-提升25%的攻击速度和12%的移动速度|n-提升2%的生命回复|r"}
+{"id": 578, "cn": "-提升{0}%的攻击速度和{1}%的移动速度|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff晓的力量。|r|n|cffc0c0c0-额外提升25点全属性(每10级增加一次)|n-抵消20%的忍术伤害和物理伤害|n-提升30%的攻击速度和20%的移动速度|r"}
+{"id": 579, "cn": "-提升{0}%的查克拉回复速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff迪达拉与蝎的艺术理念。|r|n|cffc0c0c0-提升12%的伤害输出|n-提升80%的查克拉回复速度|n-增加1点全属性成长|r"}
+{"id": 580, "cn": "-提升{0}%的生命回复|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff飞段与角都组合的不死二人。|r|n|cffc0c0c0-抵消8%的所受伤害|n-提升25%的攻击速度和12%的移动速度|n-提升2%的生命回复|r"}
+{"id": 581, "cn": "-提升{0}%的移动速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff木叶三忍|r|n|cffc0c0c0-提升每秒80点的生命回复速度|n-提升25%的移动速度|n-额外增加50点全属性|r|n|cffc0c0c0-提升8%的技能伤害|r"}
+{"id": 582, "cn": "-提升每秒{0}点的生命回复速度和{1}%的查克拉回复速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水门与鸣人的组合。|r|cffc0c0c0|n-提升每秒50点的生命回复速度和120%的查克拉回复速度|n-物理攻击时45%几率附带造成伤害的物理伤害|r"}
+{"id": 583, "cn": "-攻击有{0}%几率造成范围伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鸣人和佐助之间的羁绊。|r|n|cffc0c0c0-提升30%的攻击速度|n-额外50点全属性|n-攻击有25%几率造成范围伤害|r"}
+{"id": 584, "cn": "-每提升{0}级增加{1}点攻击力", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水月与再不斩。|r|n|cffc0c0c0-增加50点技|n-每提升10级增加80点攻击力|n-物理攻击30%几率无视目标护甲造成伤害|r"}
+{"id": 585, "cn": "-物理攻击{0}%几率无视目标护甲造成伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水月与再不斩。|r|n|cffc0c0c0-增加50点技|n-每提升10级增加80点攻击力|n-物理攻击30%几率无视目标护甲造成伤害|r"}
+{"id": 586, "cn": "-物理攻击{0}%几率造成(全属性*{1})的忍术伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff柱间和扉间兄弟间的羁绊。|r|n|cffc0c0c0-提升17%的攻击移动速度|n-物理攻击18%几率造成(全属性*0.6)的忍术伤害|r"}
+{"id": 587, "cn": "-物理攻击{0}%几率造成(全属性*{1})的物理伤害|r", "ctx": "Ubertip", "full": "|cff80ffff鼬和佐助兄弟间的羁绊。|r|n|cffc0c0c0-提升16%的攻击移动速度|n-物理攻击21%几率造成(全属性*0.8)的物理伤害|r"}
+{"id": 588, "cn": "-物理攻击{0}%几率造成{1}倍伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff凯与鬼鲛的组合。|r|n|cffc0c0c0-额外增加50点全属性|n-物理攻击增加20%吸血|n-物理攻击3%几率造成10倍伤害|r"}
+{"id": 589, "cn": "-物理攻击{0}%几率造成{1}倍暴击|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff斑和带土的组合。|r|n|cffc0c0c0-抵消15%的忍术伤害和物理伤害|n-提升35%的攻击速度和10%的移动速度|n-物理攻击8%几率造成5倍暴击|r"}
+{"id": 590, "cn": "-物理攻击减少目标{0}%的攻击力和攻击移动速度并造成当前术的忍术伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸、红豆与兜的组合。|r|cffc0c0c0|n-增加3点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|n-增加10%的伤害输出|r"}
+{"id": 591, "cn": "-物理攻击减少目标{0}%的攻击力和攻击移动速度并造成当前术的忍术伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸与兜的组合。|r|cffc0c0c0|n-增加2点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|r"}
+{"id": 592, "cn": "-物理攻击增加{0}%吸血", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff凯与鬼鲛的组合。|r|n|cffc0c0c0-额外增加50点全属性|n-物理攻击增加20%吸血|n-物理攻击3%几率造成10倍伤害|r"}
+{"id": 593, "cn": "-物理攻击时{0}%几率附带造成伤害的物理伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水门与鸣人的组合。|r|cffc0c0c0|n-提升每秒50点的生命回复速度和120%的查克拉回复速度|n-物理攻击时45%几率附带造成伤害的物理伤害|r"}
+{"id": 594, "cn": "-生命值低于{0}%时给予{1}秒免疫所有伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff这就是忍者的宿命，再不斩与白|r|cffc0c0c0|n-增加15%的伤害输出|n-生命值低于30%时给予2秒免疫所有伤害|r"}
+{"id": 595, "cn": "-自身金钱收入+{0}%|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff能为同伴加快金钱收入。|r|n|cffc0c0c0-队友金钱收入+3%|n-自身金钱收入+6%|r"}
+{"id": 596, "cn": "-造成伤害{0}%几率增加{1}%的伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff君麻吕和重吾的组合。|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-额外50点全属性|n-造成伤害25%几率增加13%的伤害|r"}
+{"id": 597, "cn": "-造成伤害{0}%几率提升伤害{1}%|r", "ctx": "Buffubertip,Ubertip", "full": "|n|cffc0c0c0-提升16%的攻击移动速度|n-额外50点全属性|n-造成伤害20%几率提升伤害18%|r"}
+{"id": 598, "cn": "-额外{0}点全属性", "ctx": "Buffubertip,Ubertip", "full": "|n|cffc0c0c0-提升16%的攻击移动速度|n-额外50点全属性|n-造成伤害20%几率提升伤害18%|r"}
+{"id": 599, "cn": "-额外增加{0}点全属性", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬和止水的组合。|r|n|cffc0c0c0-提升20%的攻击移动速度|n-额外增加50点全属性|n-当生命值低于30%时获得须佐之甲效果|r"}
+{"id": 600, "cn": "-额外增加{0}点全属性|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff是敌也是友，柱间与斑的力量|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-抵消10%的所受伤害|n-额外增加50点全属性|r"}
+{"id": 601, "cn": "-额外附加{0}点全属性(每{1}级增加一次)", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff被秽土转生到战争的队伍。|r|n|cffc0c0c0-提升每秒110点的生命回复速度|n-抵消12%的所受伤害|n-额外附加15点全属性(每10级增加一次)|n-提升8%的伤害输出|r"}
+{"id": 602, "cn": "-额外附加{0}点全属性(每{1}级增加一次)|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff被秽土转生到战争的队伍。|r|n|cffc0c0c0-提升每秒50点的生命回复速度|n-抵消6%的所受伤害|n-额外附加15点全属性(每10级增加一次)|r"}
+{"id": 603, "cn": "YD之爪*{0}", "ctx": "Ubertip", "full": "任意一件-|nYD之爪*1|nYD之甲*1|nYD之鞋*1"}
+{"id": 604, "cn": "YD之甲*{0}", "ctx": "Ubertip", "full": "任意一件-|nYD之爪*1|nYD之甲*1|nYD之鞋*1"}
+{"id": 605, "cn": "YD之鞋*{0}", "ctx": "Ubertip", "full": "任意一件-|nYD之爪*1|nYD之甲*1|nYD之鞋*1"}
+{"id": 606, "cn": "{0}+{1}*力量", "ctx": "Ubertip", "full": "目标|n9999+7*力量"}
+{"id": 607, "cn": "{0}+{1}/{2}*力量", "ctx": "Ubertip", "full": "直线范围|n15000+6/13*力量"}
+{"id": 608, "cn": "{0}+力量*{1}", "ctx": "Ubertip", "full": "范围|n3000+力量*3"}
+{"id": 609, "cn": "{0}范围内友军减少{1}%的伤害，生命回复+{2}", "ctx": "Ubertip", "full": "减少30%的忍术伤害|n900范围内友军减少10%的伤害，生命回复+400"}
+{"id": 610, "cn": "|cff00ff40治疗：|r持续恢复 {0}*技能等级+术 的生命值", "ctx": "Ubertip", "full": "灵魂吞噬(|cffffcc00E|r) -|n召唤出阎王将吞噬的灵魂作为恢复能力。|n|n|cff00ffff施法类型：|r立即|n|cff00ffff作用范围：|r400|n|cff00ffff持续时间：|r3|n|cff00ffff冷却时间：|r15|n|n|cff00ff40治疗：|r持续恢复 50*技能等级+术 的生命值"}
+{"id": 611, "cn": "|cff00ffff{0}%几率打出{1}智力的伤害", "ctx": "Ubertip"}
+{"id": 612, "cn": "|cff00ffff伤害： |r持续造成 {0}*技能等级+{1}*术+{2}*技 的伤害", "ctx": "Ubertip"}
+{"id": 613, "cn": "|cff00ffff伤害：|r300*技能等级+{0}*术+技", "ctx": "Ubertip"}
+{"id": 614, "cn": "|cff00ffff伤害：|r500+{0}*全属性 |cffff4444忍术伤害|r", "ctx": "Ubertip", "full": "持续对周围的敌人伤害，并逐渐削弱其抗性和攻击移动速度。|n|cff00ffff伤害：|r500+0.3*全属性 |cffff4444忍术伤害|r|n|cff00ffff物抗：|r-8%(64%)|n|cff00ffff忍抗：|r-6%(48%)|n|cff00ffff速度：|r-20%(160%)|n|cffff4444括号内为最大数值|r"}
+{"id": 615, "cn": "|cff00ffff伤害：|r傀儡次攻击{0}+术/{1}", "ctx": "Ubertip", "full": "蝎曾经利用此技以一人之力攻破一个国家!|n|n|cff00ffff施法类型：|r自身范围 |cffff3333混乱伤害|r|n|cff00ffff持续时间：|r30|n|cff00ffff冷却时间：|r85|n|n|cff00ffff伤害：|r傀儡次攻击300+术/3"}
+{"id": 616, "cn": "|cff00ffff伤害：|r对途径造成 {0}+{1}*术 的伤害", "ctx": "Ubertip", "full": "向目标方向投射勾玉. |n|n|cff00ffff施法类型：|r点方向|cffff3333 混乱伤害|r|n|cff00ffff施法距离：|r1000|n|n|cff00ffff伤害：|r对途径造成 2000+5*术 的伤害"}
+{"id": 617, "cn": "|cff00ffff伤害：|r持续 {0}+{1}*术 的伤害", "ctx": "Ubertip", "full": "蝎本体人傀儡状态下，利用火卷轴从掌心管道中喷出具有强大熔化力和温度的火焰。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|n|r|cff00ffff施法距离：|r900|n|cff00ffff持续时间：|r3|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r持续 600+4*术 的伤害"}
+{"id": 618, "cn": "|cff00ffff伤害：|r每个圆筒造成 {0}+{1}*技 的伤害", "ctx": "Ubertip"}
+{"id": 619, "cn": "|cff00ffff伤害：|r每个造成 {0}*技能等级+{1}*术 的伤害", "ctx": "Ubertip", "full": "怪腕炮弹(|cffffcc00W|r) -|n发射多道炮弹攻击敌人。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff作用范围：|r350|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r每个造成 60*技能等级+1.2*术 的伤害"}
+{"id": 620, "cn": "|cff00ffff伤害：|r每把剑造成 {0}+{1}*术 的伤害,持续造成 {2}+{3}*术 的伤害", "ctx": "Ubertip", "full": "\"投射多把由须佐能乎化成的巨剑！|n|n|cff00ffff施法类型：|r点范围 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r每把剑造成 2000+2*术 的伤害,持续造成 200+0.4*术 的伤害\""}
+{"id": 621, "cn": "|cff00ffff伤害：|r每次攻击造成 {0}*体 的伤害", "ctx": "Ubertip", "full": "召唤出10个强力的傀儡。|n|n|cff00ffff施法类型：|r召唤 |cffff3333忍术伤害|r|n|cff00ffff持续时间：|r25|n|cff00ffff冷却时间：|r80|n|n|cff00ffff伤害：|r每次攻击造成 0.3*体 的伤害"}
+{"id": 622, "cn": "|cff00ffff伤害：|r每次攻击造成 {0}*技能等级+{1}*技 的伤害", "ctx": "Ubertip", "full": "通灵轮回眼(|cffffcc00W|r) -|n通灵出螃蟹。|n|n|cff00ffff施法类型：|r立即|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r螃蟹吐出泡沫使敌人命中下降60%，同时去除友军部分负面状态|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r每次攻击造成 100*技能等级+0.3*技 的伤害"}
+{"id": 623, "cn": "|cff00ffff伤害：|r每次攻击造成 {0}*技能等级+{1}*术 的伤害", "ctx": "Ubertip"}
+{"id": 624, "cn": "|cff00ffff伤害：|r每次攻击造成 {0}+{1}*体 的伤害", "ctx": "Ubertip", "full": "释放10道风暴。|n|n|cff00ffff施法类型：|r召唤 |cffff3333忍术伤害|r|n|cff00ffff持续时间：|r25|n|cff00ffff冷却时间：|r100|n|n|cff00ffff伤害：|r每次攻击造成 55+0.3*体 的伤害"}
+{"id": 625, "cn": "|cff00ffff伤害：|r每次斩击造成 {0}*技 的伤害", "ctx": "Ubertip", "full": "用残影的姿态连续斩击目标。|n|n|cff00ffff类型：|r单体范围|cffff3333 忍术伤害|r|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r13|n|n|cff00ffff伤害：|r每次斩击造成 2*技 的伤害"}
+{"id": 626, "cn": "|cff00ffff伤害：|r每次造成 {0}+{1}*(术+技) 的伤害", "ctx": "Ubertip"}
+{"id": 627, "cn": "|cff00ffff伤害：|r每次造成 {0}+{1}*术+技 的伤害", "ctx": "Ubertip", "full": "用铁砂凝聚成的针击向目标范围内的敌人。|n|n|cff00ffff施法类型：|r点范围 |cffff0000忍术伤害|r|n|cff00ffff作用范围：|r600|n|cff00ffff落下次数：|r30|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r每次造成 300+2*术+技 的伤害"}
+{"id": 628, "cn": "|cff00ffff伤害：|r每道造成 {0}+{1}*体 的伤害", "ctx": "Ubertip", "full": "投出大量沙子。|n|n|cff00ffff施法类型：|r目标方向 |cffff3333忍术伤害|r|n|cff00ffff距离时间：|r700|n|cff00ffff冷却时间：|r20|n|n|cff00ffff伤害：|r每道造成 200+0.3*体 的伤害"}
+{"id": 629, "cn": "|cff00ffff伤害：|r每道门造成 {0}*技能等级+{1}*术+技 的伤害", "ctx": "Ubertip"}
+{"id": 630, "cn": "|cff00ffff伤害：|r被入侵者的生命值少于 {0}*术 时直接杀死，否则造成 {1}+{2}*术 的伤害", "ctx": "Ubertip", "full": "激活入侵到敌人体内的黏土.|n|n|cff00ffff施法类型：|r立即|n|n|cff00ffff伤害：|r被入侵者的生命值少于 30*术 时直接杀死，否则造成 2500+25*术 的伤害"}
+{"id": 631, "cn": "|cff00ffff伤害：|r造成 {0} 的伤害", "ctx": "Ubertip", "full": "向四周发出强烈雷击.|n|n|cff00ffff施法类型：|r自身范围|cffff3333 混乱伤害|r|n|cff00ffff作用范围：|r800|n|cff00ffff冷却时间：|r20|n|n|cff00ffff伤害：|r造成 20000 的伤害"}
+{"id": 632, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级 的伤害", "ctx": "Ubertip", "full": "通灵轮回眼(|cffffcc00E|r) -|n通灵出熊猫。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r吸引周围敌人攻击熊猫|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 130*技能等级 的伤害"}
+{"id": 633, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}*体+{2}*术 的伤害", "ctx": "Ubertip"}
+{"id": 634, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}*技+{2}术 的伤害", "ctx": "Ubertip"}
+{"id": 635, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}*术+{2}*体+技 的伤害", "ctx": "Ubertip"}
+{"id": 636, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}*术+{2}*技 的伤害", "ctx": "Ubertip"}
+{"id": 637, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}技 的伤害", "ctx": "Ubertip"}
+{"id": 638, "cn": "|cff00ffff伤害：|r造成 {0}*技能等级+{1}术*技能等级 的伤害", "ctx": "Ubertip"}
+{"id": 639, "cn": "|cff00ffff伤害：|r造成 {0}*术*技能等级 的伤害", "ctx": "Ubertip"}
+{"id": 640, "cn": "|cff00ffff伤害：|r造成 {0}+(技+术) 的伤害", "ctx": "Ubertip", "full": "向目标投射一道黑棒，干扰目标行动。|n|n|cff00ffff施法类型：|r单体 |cffff3333物理伤害|r|n|cff00ffff使用效果：|r禁魔2秒(同类禁魔互相覆盖)|n|cff00ffff施法距离：|r400|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 500+(技+术) 的伤害"}
+{"id": 641, "cn": "|cff00ffff伤害：|r造成 {0}+{1}*(体+技) 的伤害", "ctx": "Ubertip", "full": "通过击打空气产生强力的空气炮。|cffff3333|n|r|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff特殊效果：|r造成击退，连击伤害递增5%|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r4|n|n|cff00ffff伤害：|r造成 1300+4*(体+技) 的伤害"}
+{"id": 642, "cn": "|cff00ffff伤害：|r造成 {0}+{1}*(体+技+术) 的伤害", "ctx": "Ubertip"}
+{"id": 643, "cn": "|cff00ffff伤害：|r造成 {0}+{1}*体+技 的伤害", "ctx": "Ubertip", "full": "吐出一阵灰雾，再用火星瞬间引爆。|n|n|cff00ffff施法类型：|r目标方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r造成 3000+3*体+技 的伤害"}
+{"id": 644, "cn": "|cff00ffff伤害：|r造成 {0}+{1}*术 的伤害(实际伤害与距离相关)", "ctx": "Ubertip", "full": "从地上陆续长出尖锐化的骨头袭击对手。|n|n|cff00ffff施法类型：|r自身范围|cffff3333 混乱伤害|r|n|cff00ffff作用范围：|r900|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r造成 2500+18*术 的伤害(实际伤害与距离相关)"}
+{"id": 645, "cn": "|cff00ffff伤害：|r造成 {0}+{1}术+技 的伤害", "ctx": "Ubertip", "full": "向目标方向投射多枚勾玉，有十分强大的破坏力。|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|r|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 2500+3术+技 的伤害"}
+{"id": 646, "cn": "|cff00ffff作用范围：|r1100", "ctx": "Ubertip", "full": "以自身重量进行一次践踏。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r1100|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 1500+3*技 的伤害"}
+{"id": 647, "cn": "|cff00ffff作用范围：|r175", "ctx": "Ubertip"}
+{"id": 648, "cn": "|cff00ffff作用范围：|r200 |cffff3333忍术伤害|r", "ctx": "Ubertip", "full": "|cff00ffff作用范围：|r200 |cffff3333忍术伤害|r|n|cff00ffff伤害：|r造成 20*技能等级+(0.05+0.04*技能等级)*术 的伤害"}
+{"id": 649, "cn": "|cff00ffff作用范围：|r225", "ctx": "Ubertip"}
+{"id": 650, "cn": "|cff00ffff作用范围：|r275", "ctx": "Ubertip"}
+{"id": 651, "cn": "|cff00ffff作用范围：|r325", "ctx": "Ubertip"}
+{"id": 652, "cn": "|cff00ffff作用范围：|r375", "ctx": "Ubertip"}
+{"id": 653, "cn": "|cff00ffff作用范围：|r420", "ctx": "Ubertip", "full": "可以赋予没有生命的无机物以生命，并加以控制的转生忍术。|n|n|cff00ffff施法类型：|r点范围|cffff3333 仙术伤害|r|n|cff00ffff施法距离：|r700|n|cff00ffff作用范围：|r420|n|cff00ffff冷却时间：|r65|n|n|cff00ffff伤害：|r造成 5000+22*术 的伤害"}
+{"id": 654, "cn": "|cff00ffff使用效果：|r使目标进入幻术状态", "ctx": "Ubertip"}
+{"id": 655, "cn": "|cff00ffff使用效果：|r可切换到任意能力，在{0}秒内切换{1}个以上技能将进入{2}秒冷却", "ctx": "Ubertip"}
+{"id": 656, "cn": "|cff00ffff使用效果：|r向目标使用幻术", "ctx": "Ubertip"}
+{"id": 657, "cn": "|cff00ffff使用效果：|r向目标释放天照，减少目标{0}%的攻击移动速度和{1}%的攻击力", "ctx": "Ubertip"}
+{"id": 658, "cn": "|cff00ffff使用效果：|r吸收{0}%的伤害恢复生命值，增加{1}%的伤害，持续对自身{2}范围造成{3}+{4}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 659, "cn": "|cff00ffff使用效果：|r在{0}秒后刷新QWE技能冷却", "ctx": "Ubertip"}
+{"id": 660, "cn": "|cff00ffff使用效果：|r增加{0}%生命值回复速度，持续{1}秒。", "ctx": "Ubertip"}
+{"id": 661, "cn": "|cff00ffff使用效果：|r增加{0}+{1}%生命值回复速度，增加{2}%的攻击力和{3},物理攻击{4}%几率造成怪力攻击，并造成{5}*(体+技)的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 662, "cn": "|cff00ffff使用效果：|r增加{0}点护甲，提升{1}%的攻击移动速度", "ctx": "Ubertip"}
+{"id": 663, "cn": "|cff00ffff使用效果：|r增加{0}的攻击力，物理攻击额外造成{1}%的伤害", "ctx": "Ubertip"}
+{"id": 664, "cn": "|cff00ffff使用效果：|r增加生命查克拉恢复速度，持续{0}秒。", "ctx": "Ubertip"}
+{"id": 665, "cn": "|cff00ffff使用效果：|r抵消{0}%的魔法和物理伤害，伤害抵消{1}%，增加{2}%的伤害输出", "ctx": "Ubertip"}
+{"id": 666, "cn": "|cff00ffff使用效果：|r提升{0}%技能伤害和{1}%的攻击力。", "ctx": "Ubertip"}
+{"id": 667, "cn": "|cff00ffff使用效果：|r提升{0}%技能距离范围和自身{1}%的攻击移动速度。", "ctx": "Ubertip"}
+{"id": 668, "cn": "|cff00ffff使用效果：|r提升{0}%攻击移动速度，抵消部分物理伤害。", "ctx": "Ubertip,Unubertip"}
+{"id": 669, "cn": "|cff00ffff使用效果：|r提升{0}%的伤害抵消和{1}%的输出伤害，持续{2}秒。", "ctx": "Ubertip"}

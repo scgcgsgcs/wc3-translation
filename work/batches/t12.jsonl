@@ -1,0 +1,501 @@
+{"id": 0, "cn": "修炼→双蛇相杀", "ctx": "str"}
+{"id": 1, "cn": "修炼→外道.轮回天生+通灵.魔像雷电", "ctx": "str"}
+{"id": 2, "cn": "修炼→天碍震星→完全体须佐能乎  特殊-[转化]十尾人柱力", "ctx": "str"}
+{"id": 3, "cn": "修炼→尾兽玉→六道の力", "ctx": "str"}
+{"id": 4, "cn": "修炼→山椒鱼.毒雾喷射", "ctx": "str"}
+{"id": 5, "cn": "修炼→幻龙九封尽", "ctx": "str"}
+{"id": 6, "cn": "修炼→恶魔融合", "ctx": "str"}
+{"id": 7, "cn": "修炼→月之计划→十尾.尾兽炮  特殊-[转化]十尾人柱力", "ctx": "str"}
+{"id": 8, "cn": "修炼→木遁.木人之术→仙人模式", "ctx": "str"}
+{"id": 9, "cn": "修炼→武士の信念  特殊-[装备]黑泽", "ctx": "str"}
+{"id": 10, "cn": "修炼→水遁.水巨人", "ctx": "str"}
+{"id": 11, "cn": "修炼→水遁.涡硬水刃+水遁.雨阵", "ctx": "str"}
+{"id": 12, "cn": "修炼→炎遁.须佐能乎加具土命→完全体须佐能乎  特殊-[转化]究极体须佐能乎", "ctx": "str"}
+{"id": 13, "cn": "修炼→熔遁.灼河大喷火", "ctx": "str"}
+{"id": 14, "cn": "修炼→矶怃.尾兽玉+矶怃.重甲碾压", "ctx": "str"}
+{"id": 15, "cn": "修炼→磁遁.砂金层大葬", "ctx": "str"}
+{"id": 16, "cn": "修炼→神之纸者之术", "ctx": "str"}
+{"id": 17, "cn": "修炼→神兵.雷神之剑", "ctx": "str"}
+{"id": 18, "cn": "修炼→神威→完全体须佐能乎", "ctx": "str"}
+{"id": 19, "cn": "修炼→禁术.创造再生+极乐净土", "ctx": "str"}
+{"id": 20, "cn": "修炼→秘术.魔镜冰杀", "ctx": "str"}
+{"id": 21, "cn": "修炼→蒸危暴威", "ctx": "str"}
+{"id": 22, "cn": "修炼→藤蔓与繁花", "ctx": "str"}
+{"id": 23, "cn": "修炼→赤砂之蝎", "ctx": "str"}
+{"id": 24, "cn": "修炼→邪神力量", "ctx": "str"}
+{"id": 25, "cn": "修炼→里.四象封印", "ctx": "str"}
+{"id": 26, "cn": "修炼→重明.尾兽玉", "ctx": "str"}
+{"id": 27, "cn": "修炼→金色闪光→裂空天光斩空闪零式", "ctx": "str"}
+{"id": 28, "cn": "修炼→零距炮", "ctx": "str"}
+{"id": 29, "cn": "修炼→雷遁.裂天雷蛇", "ctx": "str"}
+{"id": 30, "cn": "修炼→雷遁查克拉最大化", "ctx": "str"}
+{"id": 31, "cn": "修炼→鬼人", "ctx": "str"}
+{"id": 32, "cn": "修炼→鲛肌合体", "ctx": "str"}
+{"id": 33, "cn": "修炼→黑绝分裂  特殊-[转化]辉夜复活", "ctx": "str"}
+{"id": 34, "cn": "修罗之戒-", "ctx": "str"}
+{"id": 35, "cn": "修罗之攻", "ctx": "str"}
+{"id": 36, "cn": "傀儡操演", "ctx": "str"}
+{"id": 37, "cn": "八十神空击", "ctx": "str"}
+{"id": 38, "cn": "八尺琼勾玉", "ctx": "str"}
+{"id": 39, "cn": "六赤阳阵", "ctx": "str"}
+{"id": 40, "cn": "六道.超大玉螺旋手里剑", "ctx": "str"}
+{"id": 41, "cn": "冰镜瞬身", "ctx": "str"}
+{"id": 42, "cn": "击灭乱蛇", "ctx": "str"}
+{"id": 43, "cn": "击败五影", "ctx": "str"}
+{"id": 44, "cn": "划水", "ctx": "str"}
+{"id": 45, "cn": "别天神.光芒", "ctx": "str"}
+{"id": 46, "cn": "刹那", "ctx": "str"}
+{"id": 47, "cn": "剑跃炎", "ctx": "str"}
+{"id": 48, "cn": "剩余捕捉", "ctx": "str"}
+{"id": 49, "cn": "剩余时间", "ctx": "str"}
+{"id": 50, "cn": "动力前奏曲", "ctx": "str"}
+{"id": 51, "cn": "十拳剑.封", "ctx": "str"}
+{"id": 52, "cn": "十拳剑.封印", "ctx": "str"}
+{"id": 53, "cn": "千杀水翔", "ctx": "str"}
+{"id": 54, "cn": "千鸟", "ctx": "str"}
+{"id": 55, "cn": "原界剥离之术", "ctx": "str"}
+{"id": 56, "cn": "原界剥离之术.圆柱体", "ctx": "str"}
+{"id": 57, "cn": "双蛇相杀", "ctx": "str"}
+{"id": 58, "cn": "双雷震", "ctx": "str"}
+{"id": 59, "cn": "发动了隐藏！", "ctx": "str"}
+{"id": 60, "cn": "取走了 |cffff8000极乐宝箱|r ！", "ctx": "str"}
+{"id": 61, "cn": "取走了 七星剑 ！", "ctx": "str"}
+{"id": 62, "cn": "取走了 幌金绳 ！", "ctx": "str"}
+{"id": 63, "cn": "取走了 琥珀净瓶 ！", "ctx": "str"}
+{"id": 64, "cn": "取走了 红葫芦 ！", "ctx": "str"}
+{"id": 65, "cn": "取走了 芭蕉扇 ！", "ctx": "str"}
+{"id": 66, "cn": "叛徒", "ctx": "str"}
+{"id": 67, "cn": "召唤单位继承英雄抗性和伤害增幅", "ctx": "str"}
+{"id": 68, "cn": "否", "ctx": "str"}
+{"id": 69, "cn": "吸收了十尾！", "ctx": "str"}
+{"id": 70, "cn": "吼！！！", "ctx": "str"}
+{"id": 71, "cn": "呀啦啦~", "ctx": "str"}
+{"id": 72, "cn": "咒印诅咒", "ctx": "str"}
+{"id": 73, "cn": "哟西~", "ctx": "str"}
+{"id": 74, "cn": "哼~", "ctx": "str"}
+{"id": 75, "cn": "喷射脚", "ctx": "str"}
+{"id": 76, "cn": "喷钢冲击", "ctx": "str"}
+{"id": 77, "cn": "回城:HG（仅限守城）HC(传送到Kuro位置)", "ctx": "str", "full": "回城:HG（仅限守城）HC(传送到Kuro位置)\\n自杀:ZS\\n特殊:TS\\n伤害查看:SH/SS\\n游戏视角:+（上升）-（下降）\\n无法操作:-f"}
+{"id": 78, "cn": "土遁.土流壁", "ctx": "str"}
+{"id": 79, "cn": "土遁.土流大河", "ctx": "str"}
+{"id": 80, "cn": "土遁.土流枪", "ctx": "str"}
+{"id": 81, "cn": "土遁.土陆翻转", "ctx": "str"}
+{"id": 82, "cn": "土遁.地动核", "ctx": "str"}
+{"id": 83, "cn": "土遁.坚硬重拳", "ctx": "str"}
+{"id": 84, "cn": "土遁.岩石魔像守护", "ctx": "str"}
+{"id": 85, "cn": "土遁.轻重岩之术", "ctx": "str"}
+{"id": 86, "cn": "在限定时间内摧毁木叶，否则就失败！", "ctx": "str"}
+{"id": 87, "cn": "地爆天星", "ctx": "str"}
+{"id": 88, "cn": "地震炎", "ctx": "str"}
+{"id": 89, "cn": "夜凯", "ctx": "str"}
+{"id": 90, "cn": "大玉螺旋丸", "ctx": "str"}
+{"id": 91, "cn": "大蛇毒雾", "ctx": "str"}
+{"id": 92, "cn": "天之麻迦古箭", "ctx": "str"}
+{"id": 93, "cn": "天碍震星", "ctx": "str"}
+{"id": 94, "cn": "天碍震星.穿", "ctx": "str"}
+{"id": 95, "cn": "失败!", "ctx": "str"}
+{"id": 96, "cn": "奇面.炼狱", "ctx": "str"}
+{"id": 97, "cn": "孢子之术", "ctx": "str"}
+{"id": 98, "cn": "宇智波火炎阵", "ctx": "str"}
+{"id": 99, "cn": "守护魔像", "ctx": "str"}
+{"id": 100, "cn": "实际受到伤害：", "ctx": "str", "full": "  实际受到伤害："}
+{"id": 101, "cn": "实际造成伤害：", "ctx": "str", "full": "  实际造成伤害："}
+{"id": 102, "cn": "对本图有疑问，建议的请提出。", "ctx": "str", "full": "遇到崩溃或突然掉线的：选项-图像-纹理质量-高\\n\\n对本图有疑问，建议的请提出。\\n\\n论坛地址：jffxbbs.uuu9.com\\n交流群：141059009\\n\\n"}
+{"id": 103, "cn": "对英雄总造成伤害：", "ctx": "str"}
+{"id": 104, "cn": "封印术.尸鬼封尽", "ctx": "str"}
+{"id": 105, "cn": "封印术.幻龙九封尽", "ctx": "str"}
+{"id": 106, "cn": "尘遁", "ctx": "str"}
+{"id": 107, "cn": "尸骨脉.早蕨之舞", "ctx": "str"}
+{"id": 108, "cn": "尾兽玉", "ctx": "str"}
+{"id": 109, "cn": "尾兽玉螺旋手里剑", "ctx": "str"}
+{"id": 110, "cn": "尾兽闪光", "ctx": "str"}
+{"id": 111, "cn": "局数", "ctx": "str"}
+{"id": 112, "cn": "已绑定物品", "ctx": "str", "full": "已绑定物品 "}
+{"id": 113, "cn": "已被魔像吸收！", "ctx": "str"}
+{"id": 114, "cn": "已解绑所有物品！", "ctx": "str"}
+{"id": 115, "cn": "幻术.泡沫", "ctx": "str"}
+{"id": 116, "cn": "开始了表演！", "ctx": "str"}
+{"id": 117, "cn": "开放装备-", "ctx": "str"}
+{"id": 118, "cn": "式纸之舞", "ctx": "str"}
+{"id": 119, "cn": "式纸之舞.罚", "ctx": "str"}
+{"id": 120, "cn": "式纸散落", "ctx": "str"}
+{"id": 121, "cn": "式纸时雨", "ctx": "str"}
+{"id": 122, "cn": "当前玩家数为", "ctx": "str"}
+{"id": 123, "cn": "影分身之术", "ctx": "str"}
+{"id": 124, "cn": "影分身术", "ctx": "str"}
+{"id": 125, "cn": "影级", "ctx": "str"}
+{"id": 126, "cn": "忍术抗性", "ctx": "str"}
+{"id": 127, "cn": "忍法.爆圆阵", "ctx": "str"}
+{"id": 128, "cn": "忍法.起爆符", "ctx": "str"}
+{"id": 129, "cn": "忍法.镰雾术", "ctx": "str"}
+{"id": 130, "cn": "忍界之战", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 131, "cn": "怎...怎么会这样！？", "ctx": "str"}
+{"id": 132, "cn": "怪弹火矢", "ctx": "str"}
+{"id": 133, "cn": "怪腕炮弹", "ctx": "str"}
+{"id": 134, "cn": "总评", "ctx": "str"}
+{"id": 135, "cn": "想休息一下！", "ctx": "str"}
+{"id": 136, "cn": "意外的获得了", "ctx": "str"}
+{"id": 137, "cn": "成功击杀沙漠强盗，所有玩家获得{0}金钱！", "ctx": "str", "full": "成功击杀沙漠强盗，所有玩家获得1600金钱！"}
+{"id": 138, "cn": "成功吸收{0}点术！", "ctx": "str", "full": "成功吸收70点术！"}
+{"id": 139, "cn": "成功完成十尾人柱力！", "ctx": "str"}
+{"id": 140, "cn": "手里剑影分身", "ctx": "str"}
+{"id": 141, "cn": "扦插之术", "ctx": "str"}
+{"id": 142, "cn": "技能加强", "ctx": "str"}
+{"id": 143, "cn": "据内部消息，大批忍者正在靠近！", "ctx": "str"}
+{"id": 144, "cn": "接受邪神大人的制裁吧", "ctx": "str"}
+{"id": 145, "cn": "摧毁木叶", "ctx": "str"}
+{"id": 146, "cn": "支援 ★", "ctx": "str"}
+{"id": 147, "cn": "支援 ★★", "ctx": "str"}
+{"id": 148, "cn": "支援 ★★★☆", "ctx": "str"}
+{"id": 149, "cn": "支援 ★★☆", "ctx": "str"}
+{"id": 150, "cn": "支援 ★★☆☆", "ctx": "str"}
+{"id": 151, "cn": "支援 ★☆", "ctx": "str"}
+{"id": 152, "cn": "支援 ★☆☆", "ctx": "str"}
+{"id": 153, "cn": "支援 ★☆☆☆", "ctx": "str"}
+{"id": 154, "cn": "效果改为对{0}范围敌人造成{1}*全属性的伤害，造成伤害恢复自身生命值，并削弱其{2}%的物理忍术抗性。持续{3}秒。冷却{4}秒(忍术伤害)。", "ctx": "str"}
+{"id": 155, "cn": "新增可选人物", "ctx": "str"}
+{"id": 156, "cn": "新增组合状态", "ctx": "str"}
+{"id": 157, "cn": "旋转舞刃", "ctx": "str"}
+{"id": 158, "cn": "无法操作:-f", "ctx": "str", "full": "回城:HG（仅限守城）HC(传送到Kuro位置)\\n自杀:ZS\\n特殊:TS\\n伤害查看:SH/SS\\n游戏视角:+（上升）-（下降）\\n无法操作:-f"}
+{"id": 159, "cn": "日晕舞", "ctx": "str"}
+{"id": 160, "cn": "早蕨之舞", "ctx": "str"}
+{"id": 161, "cn": "是", "ctx": "str"}
+{"id": 162, "cn": "是否前往三尾捕捉", "ctx": "str", "full": "是否前往三尾捕捉\\n(人数大于一半时立即传送)"}
+{"id": 163, "cn": "昼虎", "ctx": "str"}
+{"id": 164, "cn": "暴雷贯穿", "ctx": "str"}
+{"id": 165, "cn": "朝孔雀", "ctx": "str"}
+{"id": 166, "cn": "木分身术", "ctx": "str"}
+{"id": 167, "cn": "木叶三忍-纲手+自来也+大蛇丸", "ctx": "str"}
+{"id": 168, "cn": "木叶刚力旋风", "ctx": "str"}
+{"id": 169, "cn": "木遁.木人之术", "ctx": "str"}
+{"id": 170, "cn": "木遁.木龙之术", "ctx": "str"}
+{"id": 171, "cn": "木遁.树界降临", "ctx": "str"}
+{"id": 172, "cn": "木遁.树界降诞", "ctx": "str"}
+{"id": 173, "cn": "木遁.森罗万象", "ctx": "str"}
+{"id": 174, "cn": "木遁.榜排之术", "ctx": "str"}
+{"id": 175, "cn": "木遁.皆布袋之术", "ctx": "str"}
+{"id": 176, "cn": "木遁.花树界降临", "ctx": "str"}
+{"id": 177, "cn": "木遁.花树界降诞", "ctx": "str"}
+{"id": 178, "cn": "本地图自制模型使用请注明出处,请勿用于商业行为", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 179, "cn": "杀敌", "ctx": "str"}
+{"id": 180, "cn": "来吃我一发~", "ctx": "str"}
+{"id": 181, "cn": "枚心脏！", "ctx": "str"}
+{"id": 182, "cn": "查克拉", "ctx": "str"}
+{"id": 183, "cn": "柳之舞", "ctx": "str"}
+{"id": 184, "cn": "树根困牢", "ctx": "str"}
+{"id": 185, "cn": "椿之舞", "ctx": "str"}
+{"id": 186, "cn": "模型来源：", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 187, "cn": "正赶往下个片场！", "ctx": "str"}
+{"id": 188, "cn": "武者の信念-三船+半藏", "ctx": "str"}
+{"id": 189, "cn": "死魂之术", "ctx": "str"}
+{"id": 190, "cn": "水分身之术", "ctx": "str"}
+{"id": 191, "cn": "水化术", "ctx": "str"}
+{"id": 192, "cn": "水气球之术", "ctx": "str"}
+{"id": 193, "cn": "水炮空练弹", "ctx": "str"}
+{"id": 194, "cn": "水牢之术", "ctx": "str"}
+{"id": 195, "cn": "水牢笼", "ctx": "str"}
+{"id": 196, "cn": "水遁.五食鲛", "ctx": "str"}
+{"id": 197, "cn": "水遁.冰凌斩", "ctx": "str"}
+{"id": 198, "cn": "水遁.大瀑布术", "ctx": "str"}
+{"id": 199, "cn": "水遁.大鲛弹之术", "ctx": "str"}
+{"id": 200, "cn": "水遁.无限鲛", "ctx": "str"}
+{"id": 201, "cn": "水遁.水清波", "ctx": "str"}
+{"id": 202, "cn": "水遁.水鲛弹之术", "ctx": "str"}
+{"id": 203, "cn": "水遁.水龙咬爆", "ctx": "str"}
+{"id": 204, "cn": "水遁.水龙弹之术", "ctx": "str"}
+{"id": 205, "cn": "水遁.涟弹", "ctx": "str"}
+{"id": 206, "cn": "水遁.涡硬水刃", "ctx": "str"}
+{"id": 207, "cn": "水遁.瞬水", "ctx": "str"}
+{"id": 208, "cn": "水遁.雨阵", "ctx": "str"}
+{"id": 209, "cn": "水遁.鲛牢", "ctx": "str"}
+{"id": 210, "cn": "水铁炮之术", "ctx": "str"}
+{"id": 211, "cn": "沸遁.巧雾之术", "ctx": "str"}
+{"id": 212, "cn": "波", "ctx": "str"}
+{"id": 213, "cn": "波进攻！|r", "ctx": "str"}
+{"id": 214, "cn": "消灭八重", "ctx": "str"}
+{"id": 215, "cn": "游戏性", "ctx": "str"}
+{"id": 216, "cn": "游戏流程到此结束，很遗憾，你们没能阻止辉夜...", "ctx": "str", "full": "你们的结局：被毁灭的世界\\n\\n游戏流程到此结束，很遗憾，你们没能阻止辉夜...\\n\\n"}
+{"id": 217, "cn": "游戏流程到此结束，恭喜各位通关最终章！", "ctx": "str", "full": "你们的结局：真实的世界\\n\\n游戏流程到此结束，恭喜各位通关最终章！\\n\\n"}
+{"id": 218, "cn": "游戏视角:+（上升）-（下降）", "ctx": "str", "full": "回城:HG（仅限守城）HC(传送到Kuro位置)\\n自杀:ZS\\n特殊:TS\\n伤害查看:SH/SS\\n游戏视角:+（上升）-（下降）\\n无法操作:-f"}
+{"id": 219, "cn": "游戏需求：选项-图像-纹理质量-高", "ctx": "str", "full": "游戏需求：选项-图像-纹理质量-高\\n\\nQ群：141059009\\n专区：jffxbbs.uuu9.com\\n作者：Kuro"}
+{"id": 220, "cn": "漩涡水刃", "ctx": "str"}
+{"id": 221, "cn": "潜影蛇手", "ctx": "str"}
+{"id": 222, "cn": "潜蛇捆绑", "ctx": "str"}
+{"id": 223, "cn": "激流.水化术", "ctx": "str"}
+{"id": 224, "cn": "火影忍者羁绊", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 225, "cn": "火遁.大炎弹", "ctx": "str"}
+{"id": 226, "cn": "火遁.头刻苦", "ctx": "str"}
+{"id": 227, "cn": "火遁.火龙炎弹", "ctx": "str"}
+{"id": 228, "cn": "火遁.炎弹", "ctx": "str"}
+{"id": 229, "cn": "火遁.豪火灭却", "ctx": "str"}
+{"id": 230, "cn": "火遁.豪火球之术", "ctx": "str"}
+{"id": 231, "cn": "火遁.龙火之术", "ctx": "str"}
+{"id": 232, "cn": "灰烬烧", "ctx": "str"}
+{"id": 233, "cn": "灵魂吞噬", "ctx": "str"}
+{"id": 234, "cn": "灵魂抽取", "ctx": "str"}
+{"id": 235, "cn": "炎遁.加具土命", "ctx": "str"}
+{"id": 236, "cn": "炎遁.须佐斩", "ctx": "str"}
+{"id": 237, "cn": "炎遁.须佐能乎加具土命", "ctx": "str"}
+{"id": 238, "cn": "熔遁.岩浆玉", "ctx": "str"}
+{"id": 239, "cn": "熔遁.灼河大喷火", "ctx": "str"}
+{"id": 240, "cn": "熔遁.灼河流岩之术", "ctx": "str"}
+{"id": 241, "cn": "熔遁.花岗岩", "ctx": "str"}
+{"id": 242, "cn": "燃烧吧！青春！", "ctx": "str"}
+{"id": 243, "cn": "爆碎击", "ctx": "str"}
+{"id": 244, "cn": "爆风烈焰", "ctx": "str"}
+{"id": 245, "cn": "物品", "ctx": "str"}
+{"id": 246, "cn": "物品上限！", "ctx": "str"}
+{"id": 247, "cn": "物理抗性", "ctx": "str"}
+{"id": 248, "cn": "特殊:TS", "ctx": "str", "full": "回城:HG（仅限守城）HC(传送到Kuro位置)\\n自杀:ZS\\n特殊:TS\\n伤害查看:SH/SS\\n游戏视角:+（上升）-（下降）\\n无法操作:-f"}
+{"id": 249, "cn": "特殊免疫", "ctx": "str"}
+{"id": 250, "cn": "状态/复活", "ctx": "str"}
+{"id": 251, "cn": "狂风剑", "ctx": "str"}
+{"id": 252, "cn": "猛蛇蹂躏", "ctx": "str"}
+{"id": 253, "cn": "玩家", "ctx": "str"}
+{"id": 254, "cn": "玩家-", "ctx": "str"}
+{"id": 255, "cn": "玩家|c000042ff", "ctx": "str"}
+{"id": 256, "cn": "现在共有", "ctx": "str"}
+{"id": 257, "cn": "现在剩余", "ctx": "str"}
+{"id": 258, "cn": "珊瑚涟升", "ctx": "str"}
+{"id": 259, "cn": "生命值", "ctx": "str"}
+{"id": 260, "cn": "生存 ★★", "ctx": "str"}
+{"id": 261, "cn": "生存 ★★★", "ctx": "str"}
+{"id": 262, "cn": "生存 ★★★★", "ctx": "str"}
+{"id": 263, "cn": "生存 ★★★★☆", "ctx": "str"}
+{"id": 264, "cn": "生存 ★★★☆", "ctx": "str"}
+{"id": 265, "cn": "生存 ★★★☆☆", "ctx": "str"}
+{"id": 266, "cn": "生存 ★★☆", "ctx": "str"}
+{"id": 267, "cn": "生存 ★★☆☆", "ctx": "str"}
+{"id": 268, "cn": "生存 ★★☆☆☆", "ctx": "str"}
+{"id": 269, "cn": "用去{0}枚心脏！", "ctx": "str", "full": "用去1枚心脏！"}
+{"id": 270, "cn": "痛天脚", "ctx": "str"}
+{"id": 271, "cn": "白 枸橘矢仓 半藏 芙 自来也", "ctx": "str"}
+{"id": 272, "cn": "的金钱。", "ctx": "str"}
+{"id": 273, "cn": "瞳术.天照", "ctx": "str"}
+{"id": 274, "cn": "瞳术.黑炎", "ctx": "str"}
+{"id": 275, "cn": "砂铁尖刺", "ctx": "str"}
+{"id": 276, "cn": "砂铁界法", "ctx": "str"}
+{"id": 277, "cn": "砂铁防御", "ctx": "str"}
+{"id": 278, "cn": "磁石尖刺", "ctx": "str"}
+{"id": 279, "cn": "磁遁.琉璃碎", "ctx": "str"}
+{"id": 280, "cn": "磁遁.砂金大葬", "ctx": "str"}
+{"id": 281, "cn": "磁遁.砂金层大葬", "ctx": "str"}
+{"id": 282, "cn": "磁遁.金沙投射", "ctx": "str"}
+{"id": 283, "cn": "磁遁.金沙束绑", "ctx": "str"}
+{"id": 284, "cn": "磁遁.金沙结集", "ctx": "str"}
+{"id": 285, "cn": "神之纸者之术", "ctx": "str"}
+{"id": 286, "cn": "神威", "ctx": "str"}
+{"id": 287, "cn": "神罗天征", "ctx": "str"}
+{"id": 288, "cn": "离开了忍界！", "ctx": "str"}
+{"id": 289, "cn": "秘剑.月影", "ctx": "str"}
+{"id": 290, "cn": "秘术.灭杀水翔", "ctx": "str"}
+{"id": 291, "cn": "秘术.血管捆绑", "ctx": "str"}
+{"id": 292, "cn": "秘术.魔镜冰晶", "ctx": "str"}
+{"id": 293, "cn": "秘术.魔镜冰杀", "ctx": "str"}
+{"id": 294, "cn": "移动速度", "ctx": "str"}
+{"id": 295, "cn": "章节", "ctx": "str"}
+{"id": 296, "cn": "第", "ctx": "str"}
+{"id": 297, "cn": "第七惊门 开", "ctx": "str"}
+{"id": 298, "cn": "等级", "ctx": "str"}
+{"id": 299, "cn": "经验+", "ctx": "str"}
+{"id": 300, "cn": "羽翅滑行", "ctx": "str"}
+{"id": 301, "cn": "翅刃", "ctx": "str"}
+{"id": 302, "cn": "聚", "ctx": "str"}
+{"id": 303, "cn": "自杀:ZS", "ctx": "str", "full": "回城:HG（仅限守城）HC(传送到Kuro位置)\\n自杀:ZS\\n特殊:TS\\n伤害查看:SH/SS\\n游戏视角:+（上升）-（下降）\\n无法操作:-f"}
+{"id": 304, "cn": "艺术就是爆炸！", "ctx": "str"}
+{"id": 305, "cn": "获得{0}秘宝！", "ctx": "str", "full": "获得1秘宝！"}
+{"id": 306, "cn": "获得{0}金钱和{1}秘宝。", "ctx": "str", "full": "获得15000金钱和3秘宝。"}
+{"id": 307, "cn": "获得{0}金钱！", "ctx": "str", "full": "获得8888金钱！"}
+{"id": 308, "cn": "获得了神秘力量，等级上升{0}，全属性增加{1}", "ctx": "str", "full": "获得了神秘力量，等级上升3，全属性增加10"}
+{"id": 309, "cn": "获得技能 - 恶魔融合", "ctx": "str"}
+{"id": 310, "cn": "蒸汽蓦进", "ctx": "str"}
+{"id": 311, "cn": "蛤蟆油弹", "ctx": "str"}
+{"id": 312, "cn": "蜉蝣之术", "ctx": "str"}
+{"id": 313, "cn": "蜘蛛巢开", "ctx": "str"}
+{"id": 314, "cn": "血雾之里-鬼鲛+再不斩+白+雨由利+矢仓", "ctx": "str"}
+{"id": 315, "cn": "表示很绝望！", "ctx": "str"}
+{"id": 316, "cn": "被说服了！", "ctx": "str"}
+{"id": 317, "cn": "觉得这样有失公平！", "ctx": "str"}
+{"id": 318, "cn": "论坛地址：jffxbbs.uuu9.com", "ctx": "str", "full": "遇到崩溃或突然掉线的：选项-图像-纹理质量-高\\n\\n对本图有疑问，建议的请提出。\\n\\n论坛地址：jffxbbs.uuu9.com\\n交流群：141059009\\n\\n"}
+{"id": 319, "cn": "诅咒.仪式", "ctx": "str"}
+{"id": 320, "cn": "试图摆脱操纵！", "ctx": "str"}
+{"id": 321, "cn": "该努力我就会努力的啦", "ctx": "str"}
+{"id": 322, "cn": "详细更新查看论坛更新内容", "ctx": "str"}
+{"id": 323, "cn": "豪炎螺旋丸", "ctx": "str"}
+{"id": 324, "cn": "赤秘技.百机操演", "ctx": "str"}
+{"id": 325, "cn": "足", "ctx": "str", "full": " 足"}
+{"id": 326, "cn": "跟不上操作，给绊倒了！", "ctx": "str"}
+{"id": 327, "cn": "踏付攻击", "ctx": "str"}
+{"id": 328, "cn": "转化为大筒木辉夜！", "ctx": "str"}
+{"id": 329, "cn": "轮回复生", "ctx": "str"}
+{"id": 330, "cn": "轮回审判", "ctx": "str"}
+{"id": 331, "cn": "轮墓.边狱", "ctx": "str"}
+{"id": 332, "cn": "输出 ★★★", "ctx": "str"}
+{"id": 333, "cn": "输出 ★★★☆", "ctx": "str"}
+{"id": 334, "cn": "输出 ★★★☆☆", "ctx": "str"}
+{"id": 335, "cn": "输出 ★★☆", "ctx": "str"}
+{"id": 336, "cn": "输出 ★★☆☆", "ctx": "str"}
+{"id": 337, "cn": "这颗心脏我就收下了", "ctx": "str"}
+{"id": 338, "cn": "选人时间：", "ctx": "str", "full": "              选人时间：  "}
+{"id": 339, "cn": "选人时间：  {0}", "ctx": "str", "full": "              选人时间：  180"}
+{"id": 340, "cn": "选人结束，游戏正式开始！", "ctx": "str"}
+{"id": 341, "cn": "选择了|c0000ff00常规模式|r。", "ctx": "str"}
+{"id": 342, "cn": "选择了|c00cccccc单人模式|r。", "ctx": "str"}
+{"id": 343, "cn": "选择了|cffff0000", "ctx": "str"}
+{"id": 344, "cn": "选择模式", "ctx": "str"}
+{"id": 345, "cn": "选择模式中...", "ctx": "str"}
+{"id": 346, "cn": "选择模式超时，默认默认|c0000ff00常规模式|r-|c0080FF80普通难度|r。", "ctx": "str"}
+{"id": 347, "cn": "选择难度", "ctx": "str"}
+{"id": 348, "cn": "选择难度中...", "ctx": "str"}
+{"id": 349, "cn": "通关", "ctx": "str"}
+{"id": 350, "cn": "通灵之术", "ctx": "str"}
+{"id": 351, "cn": "通灵术.外道魔像", "ctx": "str"}
+{"id": 352, "cn": "通灵术.梦貘", "ctx": "str"}
+{"id": 353, "cn": "通灵术.蜃", "ctx": "str"}
+{"id": 354, "cn": "通过扭蛋的获得了", "ctx": "str", "full": "通过扭蛋的获得了 "}
+{"id": 355, "cn": "通过扭蛋的获得了 |cffffff80等级+{0} 全属性+{1}|r", "ctx": "str", "full": "通过扭蛋的获得了 |cffffff80等级+3 全属性+10|r"}
+{"id": 356, "cn": "遇到崩溃或突然掉线的：选项-图像-纹理质量-高", "ctx": "str", "full": "遇到崩溃或突然掉线的：选项-图像-纹理质量-高\\n\\n对本图有疑问，建议的请提出。\\n\\n论坛地址：jffxbbs.uuu9.com\\n交流群：141059009\\n\\n"}
+{"id": 357, "cn": "邪蛇腕爆", "ctx": "str"}
+{"id": 358, "cn": "里莲华", "ctx": "str"}
+{"id": 359, "cn": "重击拳", "ctx": "str"}
+{"id": 360, "cn": "金刚牢壁", "ctx": "str"}
+{"id": 361, "cn": "金钱+", "ctx": "str"}
+{"id": 362, "cn": "金钱/秘宝", "ctx": "str"}
+{"id": 363, "cn": "针八波", "ctx": "str"}
+{"id": 364, "cn": "铁线花之舞", "ctx": "str"}
+{"id": 365, "cn": "闪避几率", "ctx": "str"}
+{"id": 366, "cn": "阳炎 绯天 时雨", "ctx": "str"}
+{"id": 367, "cn": "降低第一章一尾捕捉的难度", "ctx": "str"}
+{"id": 368, "cn": "难度 ★", "ctx": "str"}
+{"id": 369, "cn": "难度 ★★", "ctx": "str"}
+{"id": 370, "cn": "难度 ★★★", "ctx": "str"}
+{"id": 371, "cn": "难度 ★★☆", "ctx": "str"}
+{"id": 372, "cn": "难度 ★★☆☆", "ctx": "str"}
+{"id": 373, "cn": "难度 ★☆", "ctx": "str"}
+{"id": 374, "cn": "雷传", "ctx": "str"}
+{"id": 375, "cn": "雷刀术.雷鞭", "ctx": "str"}
+{"id": 376, "cn": "雷切", "ctx": "str"}
+{"id": 377, "cn": "雷虎通杀", "ctx": "str"}
+{"id": 378, "cn": "雷遁.伪暗", "ctx": "str"}
+{"id": 379, "cn": "雷遁.暴雷", "ctx": "str"}
+{"id": 380, "cn": "雷遁.落雷", "ctx": "str"}
+{"id": 381, "cn": "雷遁.裂天雷蛇", "ctx": "str"}
+{"id": 382, "cn": "雷遁.雷牙", "ctx": "str"}
+{"id": 383, "cn": "雷遁.雷门", "ctx": "str"}
+{"id": 384, "cn": "雷遁.麒麟", "ctx": "str"}
+{"id": 385, "cn": "雷遁之矛", "ctx": "str"}
+{"id": 386, "cn": "雷遁乱流", "ctx": "str"}
+{"id": 387, "cn": "雾隐之术", "ctx": "str"}
+{"id": 388, "cn": "音乐来源：", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 389, "cn": "须佐能乎.九十九", "ctx": "str"}
+{"id": 390, "cn": "须佐能乎、九尾化、木人等待范围被动伤害改为混乱伤害", "ctx": "str"}
+{"id": 391, "cn": "风遁.压害", "ctx": "str"}
+{"id": 392, "cn": "风遁.手里剑", "ctx": "str"}
+{"id": 393, "cn": "风遁.真空波", "ctx": "str"}
+{"id": 394, "cn": "风遁.超大玉螺旋手里剑", "ctx": "str"}
+{"id": 395, "cn": "飞镰快斩", "ctx": "str"}
+{"id": 396, "cn": "飞雷神.时空疾风闪光连段.零式", "ctx": "str"}
+{"id": 397, "cn": "飞雷神.裂空天光斩空闪.零式", "ctx": "str"}
+{"id": 398, "cn": "飞雷神二段", "ctx": "str"}
+{"id": 399, "cn": "飞雷神斩杀术", "ctx": "str"}
+{"id": 400, "cn": "高梨康治 - GAMA", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 401, "cn": "高梨康治 - Lost Memories", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 402, "cn": "高梨康治 - RARUTO and BORUTO", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 403, "cn": "高梨康治 - 大筒木カグヤ", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 404, "cn": "高梨康治 - 角都", "ctx": "str", "full": "模型来源：\\n 忍界之战\\n 火影忍者羁绊\\n Forheart\\n 本地图自制模型使用请注明出处,请勿用于商业行为\\n\\n音乐来源：\\n高梨康治 - GAMA\\n高梨康治 - Lost Memories\\n高梨康治 - RARUTO and BORUTO\\n高梨康治 - 角都\\n高梨康治 - 大筒木カグヤ"}
+{"id": 405, "cn": "鬼与雪-再不斩+白", "ctx": "str"}
+{"id": 406, "cn": "魔幻.海市蜃楼", "ctx": "str"}
+{"id": 407, "cn": "魔笛.梦幻音锁", "ctx": "str"}
+{"id": 408, "cn": "魔镜冰壁", "ctx": "str"}
+{"id": 409, "cn": "鳞粉冲击", "ctx": "str"}
+{"id": 410, "cn": "鳞粉爆碎", "ctx": "str"}
+{"id": 411, "cn": "黏土-小飞鸟", "ctx": "str"}
+{"id": 412, "cn": "黏土-自爆分身", "ctx": "str"}
+{"id": 413, "cn": "黏土-蜘蛛", "ctx": "str"}
+{"id": 414, "cn": "，经验获得率为", "ctx": "str"}
+{"id": 415, "cn": "：苟！", "ctx": "str"}
+{"id": 416, "cn": "FX五印", "ctx": "str"}
+{"id": 417, "cn": "fx光云 红", "ctx": "str"}
+{"id": 418, "cn": "fx光圈", "ctx": "str"}
+{"id": 419, "cn": "fx模像", "ctx": "str"}
+{"id": 420, "cn": "fx沉沦的遗迹树木(不可摧毁的)", "ctx": "str"}
+{"id": 421, "cn": "fx河草", "ctx": "str"}
+{"id": 422, "cn": "fx球", "ctx": "str"}
+{"id": 423, "cn": "fx短墙尽头", "ctx": "str"}
+{"id": 424, "cn": "fx短墙尽头 黑", "ctx": "str"}
+{"id": 425, "cn": "fx空", "ctx": "str"}
+{"id": 426, "cn": "fx空树桩", "ctx": "str"}
+{"id": 427, "cn": "fx遗迹火盆", "ctx": "str"}
+{"id": 428, "cn": "fx长篱笆", "ctx": "str"}
+{"id": 429, "cn": "fx雾", "ctx": "str"}
+{"id": 430, "cn": "传送门", "ctx": "str"}
+{"id": 431, "cn": "木叶围墙", "ctx": "str"}
+{"id": 432, "cn": "木叶大楼", "ctx": "str"}
+{"id": 433, "cn": "木叶大门", "ctx": "str"}
+{"id": 434, "cn": "木叶建筑{0}", "ctx": "str", "full": "木叶建筑3"}
+{"id": 435, "cn": "木叶电线杆", "ctx": "str"}
+{"id": 436, "cn": "砂忍建筑", "ctx": "str"}
+{"id": 437, "cn": "砂忍建筑{0}", "ctx": "str", "full": "砂忍建筑2"}
+{"id": 438, "cn": "雨忍建筑", "ctx": "str"}
+{"id": 439, "cn": "As丶制作组", "ctx": "str"}
+{"id": 440, "cn": "成员 {0}", "ctx": "str", "full": "成员 1"}
+{"id": 441, "cn": "晓组织", "ctx": "str"}
+{"id": 442, "cn": "所受 |cffccccff仙术攻击|r {0}%", "ctx": "ARMORTIP_FORT,ARMORTIP_HERO,ARMORTIP_NORMAL", "full": "所受 |cffccccff物理攻击|r 65%|n所受 |cffccccff忍术攻击|r 80%|n所受 |cffccccff混乱攻击|r 100%|n所受 |cffccccff仙术攻击|r 120%"}
+{"id": 443, "cn": "所受 |cffccccff忍术攻击|r {0}%", "ctx": "ARMORTIP_FORT,ARMORTIP_HERO,ARMORTIP_NORMAL", "full": "所受 |cffccccff物理攻击|r 65%|n所受 |cffccccff忍术攻击|r 80%|n所受 |cffccccff混乱攻击|r 100%|n所受 |cffccccff仙术攻击|r 120%"}
+{"id": 444, "cn": "所受 |cffccccff混乱攻击|r {0}%", "ctx": "ARMORTIP_FORT,ARMORTIP_HERO,ARMORTIP_NORMAL", "full": "所受 |cffccccff物理攻击|r 65%|n所受 |cffccccff忍术攻击|r 80%|n所受 |cffccccff混乱攻击|r 100%|n所受 |cffccccff仙术攻击|r 120%"}
+{"id": 445, "cn": "所受 |cffccccff物理攻击|r {0}%", "ctx": "ARMORTIP_FORT,ARMORTIP_HERO,ARMORTIP_NORMAL", "full": "所受 |cffccccff物理攻击|r 65%|n所受 |cffccccff忍术攻击|r 80%|n所受 |cffccccff混乱攻击|r 100%|n所受 |cffccccff仙术攻击|r 120%"}
+{"id": 446, "cn": "种类： |Cffffcc00尾兽|R", "ctx": "ARMOR_FORT"}
+{"id": 447, "cn": "种类： |Cffffcc00英雄|R", "ctx": "ARMOR_HERO"}
+{"id": 448, "cn": "种类： |Cffffcc00普通|R", "ctx": "ARMOR_NORMAL"}
+{"id": 449, "cn": "- 每点使物理伤害的技能提升{0}点伤害", "ctx": "BONUS_ATTACK_SPEED", "full": " - 每点增加1%攻击速度|n - 每点使物理伤害的技能提升2点伤害"}
+{"id": 450, "cn": "- 每点增加{0}%攻击速度", "ctx": "BONUS_ATTACK_SPEED", "full": " - 每点增加1%攻击速度|n - 每点使物理伤害的技能提升2点伤害"}
+{"id": 451, "cn": "- 每点增加{0}的生命值", "ctx": "BONUS_DAMAGE", "full": " - 每点增加25的生命值"}
+{"id": 452, "cn": "- 每%d点增加%d的护甲", "ctx": "BONUS_DEFENSE", "full": " - 每%d点增加%d的护甲"}
+{"id": 453, "cn": "- 每%d点增加{0}点的护甲", "ctx": "BONUS_DEFENSE_FIXED", "full": " - 每%d点增加1点的护甲"}
+{"id": 454, "cn": "- 每点增加{0}生命恢复速度", "ctx": "BONUS_HITPOINTS", "full": " - 每点增加0.05生命恢复速度"}
+{"id": 455, "cn": "- 每{0}点增加{1}%的伤害输出", "ctx": "BONUS_HPREGEN", "full": " - 每300点增加1%的伤害输出"}
+{"id": 456, "cn": "- 每点增加%d的查克拉值", "ctx": "BONUS_MANA", "full": " - 每点增加%d的查克拉值"}
+{"id": 457, "cn": "- 每点增加{0}查克拉恢复速度", "ctx": "BONUS_MANAREGEN", "full": " - 每点增加0.03查克拉恢复速度"}
+{"id": 458, "cn": "技：", "ctx": "COLON_AGILITY"}
+{"id": 459, "cn": "减伤：|cffffff00", "ctx": "COLON_DAMAGE_REDUCTION"}
+{"id": 460, "cn": "金钱：", "ctx": "COLON_GOLD"}
+{"id": 461, "cn": "|cffffcc00- 人物属性 -|r", "ctx": "COLON_HERO_ATTRIBUTES", "full": "       |cffffcc00- 人物属性 -|r"}
+{"id": 462, "cn": "术：", "ctx": "COLON_INTELLECT"}
+{"id": 463, "cn": "秘宝：", "ctx": "COLON_LUMBER"}
+{"id": 464, "cn": "|r移速：|cffffff00", "ctx": "COLON_MOVE_SPEED"}
+{"id": 465, "cn": "范围：|cffffff00", "ctx": "COLON_RANGE"}
+{"id": 466, "cn": "|r攻速：|cffffff00", "ctx": "COLON_SPEED"}
+{"id": 467, "cn": "体：", "ctx": "COLON_STRENGTH"}
+{"id": 468, "cn": "术尚未恢复。", "ctx": "Cooldown"}
+{"id": 469, "cn": "对 |cffccccff尾兽护甲|r {0}%", "ctx": "DAMAGETIP_CHAOS,DAMAGETIP_HERO,DAMAGETIP_MAGIC", "full": "对 |cffccccff普通护甲|r 100%|n对 |cffccccff英雄护甲|r 85%|n对 |cffccccff尾兽护甲|r 65%"}
+{"id": 470, "cn": "对 |cffccccff普通护甲|r {0}%", "ctx": "DAMAGETIP_CHAOS,DAMAGETIP_HERO,DAMAGETIP_MAGIC", "full": "对 |cffccccff普通护甲|r 100%|n对 |cffccccff英雄护甲|r 85%|n对 |cffccccff尾兽护甲|r 65%"}
+{"id": 471, "cn": "对 |cffccccff英雄护甲|r {0}%", "ctx": "DAMAGETIP_CHAOS,DAMAGETIP_HERO,DAMAGETIP_MAGIC", "full": "对 |cffccccff普通护甲|r 100%|n对 |cffccccff英雄护甲|r 85%|n对 |cffccccff尾兽护甲|r 65%"}
+{"id": 472, "cn": "种类： |Cffffcc00混乱|r", "ctx": "DAMAGE_CHAOS"}
+{"id": 473, "cn": "种类： |Cffffcc00仙术|R", "ctx": "DAMAGE_HERO"}
+{"id": 474, "cn": "种类： |Cffffcc00忍术|R", "ctx": "DAMAGE_MAGIC"}
+{"id": 475, "cn": "种类： |Cffffcc00物理|R", "ctx": "DAMAGE_PIERCE"}
+{"id": 476, "cn": "|r|cffffff00快|r", "ctx": "FAST,MOVESPEEDFAST"}
+{"id": 477, "cn": "|r|cffffff00非常快|r", "ctx": "FASTEST,MOVESPEEDVERYFAST"}
+{"id": 478, "cn": "生命值和查克拉值都已满。", "ctx": "HPmanamaxed"}
+{"id": 479, "cn": "你已经修炼到了最高境界了!", "ctx": "Heromaxed"}
+{"id": 480, "cn": "闲置的宠物 (|Cfffed312F8|R)", "ctx": "IDLE_PEON"}
+{"id": 481, "cn": "闲置单位。", "ctx": "IDLE_PEON_DESC"}
+{"id": 482, "cn": "分身不能拿物品哦!", "ctx": "Illusionscantpickup"}
+{"id": 483, "cn": "该术对目标无效。", "ctx": "Immunetomagic,Notancient"}
+{"id": 484, "cn": "游戏说明 (|Cfffed312F9|R)", "ctx": "KEY_QUESTS,UPPER_BUTTON_QUEST_TIP"}
+{"id": 485, "cn": "|r|cffffff00慢|r", "ctx": "MOVESPEEDSLOW,SLOW"}
+{"id": 486, "cn": "|r|cffffff00非常慢|r", "ctx": "MOVESPEEDVERYSLOW"}
+{"id": 487, "cn": "查克拉值已满。", "ctx": "Manamaxed,UnitManaMaxed"}
+{"id": 488, "cn": "一个有效单位。", "ctx": "Neednearbypatron"}
+{"id": 489, "cn": "秘宝不足。", "ctx": "Nolumber"}
+{"id": 490, "cn": "查克拉值不够。", "ctx": "Nomana"}
+{"id": 491, "cn": "当前不是有效单位。", "ctx": "Notpowerup"}
+{"id": 492, "cn": "每点增加{0}点的攻击力", "ctx": "PRIMARY_ATTRIBUTE", "full": "每点增加1.5点的攻击力"}
+{"id": 493, "cn": "用于交易物质。", "ctx": "RESOURCE_UBERTIP_GOLD"}
+{"id": 494, "cn": "通过一些特殊途径获得！", "ctx": "RESOURCE_UBERTIP_LUMBER"}
+{"id": 495, "cn": "BUG反馈群：{0}", "ctx": "RESOURCE_UBERTIP_UPKEEP,TIME_OF_DAY_UBERTIP", "full": "作者：Kuro|nBUG反馈群：141059009|n|cff00cc00U9专区jffxbbs.uuu9.com|r|n|n适度游戏益脑，沉迷游戏伤身。"}
+{"id": 496, "cn": "|cff00cc00U9专区jffxbbs.uuu9.com|r", "ctx": "RESOURCE_UBERTIP_UPKEEP,TIME_OF_DAY_UBERTIP", "full": "作者：Kuro|nBUG反馈群：141059009|n|cff00cc00U9专区jffxbbs.uuu9.com|r|n|n适度游戏益脑，沉迷游戏伤身。"}
+{"id": 497, "cn": "适度游戏益脑，沉迷游戏伤身。", "ctx": "RESOURCE_UBERTIP_UPKEEP,TIME_OF_DAY_UBERTIP", "full": "作者：Kuro|nBUG反馈群：141059009|n|cff00cc00U9专区jffxbbs.uuu9.com|r|n|n适度游戏益脑，沉迷游戏伤身。"}
+{"id": 498, "cn": "等待复活中", "ctx": "REVIVE_AT_ALTAR"}
+{"id": 499, "cn": "|Cffff0000疾风拂晓|C00000000%s|R", "ctx": "TIME_OF_DAY_TOOLTIP"}
+{"id": 500, "cn": "|Cffff0000疾风拂晓", "ctx": "UPKEEP_HIGH,UPKEEP_LOW,UPKEEP_NONE"}

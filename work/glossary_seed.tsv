@@ -1,0 +1,234 @@
+CN	EN	VI	note
+疾风拂晓	Akatsuki Defense	Akatsuki Defense	map title (also 疾风拂晓 in colour codes)
+体	Body	Thể	hero attribute (Strength slot); in formulas like 体+技
+技	Tech	Kỹ	hero attribute (Agility slot); NOT the same as 技能 (skill)
+术	Jutsu	Thuật	hero attribute (Intelligence slot) when standalone/in formulas
+全属性	All Stats	Toàn thuộc tính
+属性	stats	thuộc tính
+技能	skill	kỹ năng
+技能等级	skill level	cấp kỹ năng
+等级	Level	Cấp
+查克拉	Chakra	Chakra
+生命值	HP	Máu
+生命恢复	HP regen	hồi máu
+护甲	armor	giáp
+攻击力	attack damage	sát thương đánh
+攻击速度	attack speed	tốc độ đánh
+移动速度	move speed	tốc độ di chuyển
+冷却时间	cooldown	thời gian hồi chiêu
+施法距离	cast range	tầm thi triển
+作用范围	area of effect	phạm vi tác dụng
+眩晕	stun	choáng
+被动	Passive	Bị động
+主动	Active	Chủ động
+物理伤害	physical damage	sát thương vật lý
+忍术伤害	ninjutsu damage	sát thương nhẫn thuật
+混乱伤害	chaos damage	sát thương hỗn loạn
+仙术	Senjutsu	Tiên thuật	damage type (Hero attack type)
+物理	Physical	Vật lý	damage type
+忍术	Ninjutsu	Nhẫn thuật	also the damage type
+混乱	Chaos	Hỗn loạn	damage type
+普通	Normal	Thường	armor type
+英雄	Hero	Anh hùng	armor type / unit class
+尾兽	Tailed Beast	Vĩ thú	also armor type
+人柱力	Jinchuriki	Jinchuriki
+尾兽玉	Tailed Beast Bomb	Vĩ Thú Ngọc
+金钱	Gold	Vàng
+秘宝	Treasure	Bí bảo	lumber resource
+合成	combine	ghép	item crafting
+装备	equipment	trang bị
+套装	set	bộ	equipment set
+分身	clone	phân thân
+影分身之术	Shadow Clone Jutsu	Ảnh Phân Thân Chi Thuật
+之术	Jutsu	Chi Thuật	suffix e.g. X之术 = X Jutsu
+通灵之术	Summoning Jutsu	Thông Linh Chi Thuật
+通灵	Summoning	Thông linh
+幻术	Genjutsu	Ảo thuật
+体术	Taijutsu	Thể thuật
+仙人模式	Sage Mode	Tiên Nhân Mode
+仙人	Sage	Tiên nhân
+秘术	Secret Technique	Bí thuật
+禁术	Forbidden Jutsu	Cấm thuật
+血继限界	Kekkei Genkai	Huyết kế giới hạn
+咒印	Curse Mark	Ấn chú
+火遁	Fire Release	Hỏa Độn
+水遁	Water Release	Thủy Độn
+风遁	Wind Release	Phong Độn
+雷遁	Lightning Release	Lôi Độn
+土遁	Earth Release	Thổ Độn
+木遁	Wood Release	Mộc Độn
+磁遁	Magnet Release	Từ Độn
+熔遁	Lava Release	Dung Độn
+冰遁	Ice Release	Băng Độn
+沸遁	Boil Release	Phí Độn
+尘遁	Dust Release	Trần Độn
+晶遁	Crystal Release	Tinh Độn
+阴遁	Yin Release	Âm Độn
+阳遁	Yang Release	Dương Độn
+螺旋丸	Rasengan	Rasengan
+大玉螺旋丸	Big Ball Rasengan	Đại Ngọc Rasengan
+螺旋手里剑	Rasenshuriken	Rasenshuriken
+风遁·螺旋手里剑	Wind Release: Rasenshuriken	Phong Độn: Rasenshuriken
+千鸟	Chidori	Chidori
+雷切	Lightning Blade	Raikiri
+麒麟	Kirin	Kirin
+天照	Amaterasu	Amaterasu
+月读	Tsukuyomi	Tsukuyomi
+须佐能乎	Susanoo	Susanoo
+完全体须佐能乎	Perfect Susanoo	Susanoo Hoàn Chỉnh
+究极体须佐能乎	Ultimate Susanoo	Susanoo Tối Thượng
+神威	Kamui	Kamui
+写轮眼	Sharingan	Sharingan
+万花筒写轮眼	Mangekyo Sharingan	Mangekyo Sharingan
+轮回眼	Rinnegan	Rinnegan
+白眼	Byakugan	Byakugan
+勾玉	tomoe	tomoe
+八尺琼勾玉	Yasaka Magatama	Yasaka Magatama
+求道玉	Truth-Seeking Ball	Cầu Đạo Ngọc
+六道	Six Paths	Lục Đạo
+六道仙人	Sage of Six Paths	Lục Đạo Tiên Nhân
+飞雷神之术	Flying Thunder God Jutsu	Phi Lôi Thần Chi Thuật
+飞雷神	Flying Thunder God	Phi Lôi Thần
+八门遁甲	Eight Gates	Bát Môn Độn Giáp
+起爆符	explosive tag	bùa nổ
+手里剑	shuriken	shuriken
+苦无	kunai	kunai
+忍者刀	ninja sword	kiếm ninja
+傀儡	puppet	con rối
+傀儡师	Puppet Master	Nghệ nhân con rối
+暗部	ANBU	ANBU
+上忍	Jonin	Jonin
+特别上忍	Special Jonin	Jonin Đặc Biệt
+中忍	Chunin	Chunin
+下忍	Genin	Genin
+忍者	ninja	ninja
+火影	Hokage	Hokage
+风影	Kazekage	Kazekage
+水影	Mizukage	Mizukage
+雷影	Raikage	Raikage
+土影	Tsuchikage	Tsuchikage
+初代火影	First Hokage	Đệ Nhất Hokage
+二代火影	Second Hokage	Đệ Nhị Hokage
+三代火影	Third Hokage	Đệ Tam Hokage
+四代火影	Fourth Hokage	Đệ Tứ Hokage
+五代火影	Fifth Hokage	Đệ Ngũ Hokage
+木叶	Konoha	Konoha
+木叶村	Konoha	Làng Lá
+砂忍	Sand ninja	Ninja Làng Cát
+雾忍	Mist ninja	Ninja Làng Sương Mù
+云隐	Kumogakure	Làng Mây
+雨忍村	Amegakure	Làng Mưa
+晓	Akatsuki	Akatsuki
+晓组织	Akatsuki	Tổ chức Akatsuki
+根	Root	Root	ANBU Root
+宇智波	Uchiha	Uchiha
+千手	Senju	Senju
+漩涡	Uzumaki	Uzumaki
+日向	Hyuga	Hyuga
+辉夜一族	Kaguya Clan	Tộc Kaguya
+雪一族	Yuki Clan	Tộc Yuki
+鸣人	Naruto	Naruto
+漩涡鸣人	Naruto Uzumaki	Uzumaki Naruto
+佐助	Sasuke	Sasuke
+宇智波佐助	Sasuke Uchiha	Uchiha Sasuke
+小樱	Sakura	Sakura
+卡卡西	Kakashi	Kakashi
+写轮眼卡卡西	Kakashi of the Sharingan	Kakashi Sharingan
+自来也	Jiraiya	Jiraiya
+纲手	Tsunade	Tsunade
+大蛇丸	Orochimaru	Orochimaru
+宇智波斑	Madara Uchiha	Uchiha Madara
+斑	Madara	Madara
+带土	Obito	Obito
+宇智波鼬	Itachi Uchiha	Uchiha Itachi
+鼬	Itachi	Itachi
+止水	Shisui	Shisui
+瞬身止水	Shisui of the Body Flicker	Shisui Thuấn Thân
+柱间	Hashirama	Hashirama
+扉间	Tobirama	Tobirama
+猿飞日斩	Hiruzen Sarutobi	Sarutobi Hiruzen
+日斩	Hiruzen	Hiruzen
+水门	Minato	Minato
+波风水门	Minato Namikaze	Namikaze Minato
+金色闪光	Yellow Flash	Tia Chớp Vàng Konoha
+团藏	Danzo	Danzo
+佩恩	Pain	Pain
+长门	Nagato	Nagato
+小南	Konan	Konan
+迪达拉	Deidara	Deidara
+蝎	Sasori	Sasori
+飞段	Hidan	Hidan
+角都	Kakuzu	Kakuzu
+鬼鲛	Kisame	Kisame
+干柿鬼鲛	Kisame Hoshigaki	Hoshigaki Kisame
+鲛肌	Samehada	Samehada
+白绝	White Zetsu	Zetsu Trắng
+黑绝	Black Zetsu	Zetsu Đen
+绝	Zetsu	Zetsu
+面具男	Masked Man	Người đeo mặt nạ
+阿飞	Tobi	Tobi
+我爱罗	Gaara	Gaara
+勘九郎	Kankuro	Kankuro
+手鞠	Temari	Temari
+君麻吕	Kimimaro	Kimimaro
+兜	Kabuto	Kabuto
+药师兜	Kabuto Yakushi	Yakushi Kabuto
+再不斩	Zabuza	Zabuza
+桃地再不斩	Zabuza Momochi	Momochi Zabuza
+白	Haku	Haku	only when used as the character name
+半藏	Hanzo	Hanzo
+雷刀	Lightning Blade sword	Lôi Đao	Kiba blades of the Seven Swordsmen; context
+宁次	Neji	Neji
+李洛克	Rock Lee	Rock Lee
+小李	Lee	Lee
+迈特凯	Might Guy	Might Guy
+凯	Guy	Guy
+辉夜	Kaguya	Kaguya
+大筒木辉夜	Kaguya Otsutsuki	Otsutsuki Kaguya
+金角	Kinkaku	Kinkaku
+银角	Ginkaku	Ginkaku
+三船	Mifune	Mifune
+矢仓	Yagura	Yagura
+蛤蟆文太	Gamabunta	Gamabunta
+蛤蟆健	Gamaken	Gamaken
+蛤蟆广	Gamahiro	Gamahiro
+蛤蟆仙人	Toad Sage	Tiên Nhân Cóc
+蛤蟆	toad	cóc
+蛞蝓	slug	sên
+山椒鱼	salamander	kỳ nhông
+九尾	Nine-Tails	Cửu Vĩ
+九喇嘛	Kurama	Kurama
+十尾	Ten-Tails	Thập Vĩ
+一尾	One-Tail	Nhất Vĩ
+二尾	Two-Tails	Nhị Vĩ
+三尾	Three-Tails	Tam Vĩ
+四尾	Four-Tails	Tứ Vĩ
+五尾	Five-Tails	Ngũ Vĩ
+六尾	Six-Tails	Lục Vĩ
+七尾	Seven-Tails	Thất Vĩ
+八尾	Eight-Tails	Bát Vĩ
+守鹤	Shukaku	Shukaku
+又旅	Matatabi	Matatabi
+矶怃	Isobu	Isobu
+孙	Son Goku	Son Goku	Four-Tails name
+穆王	Kokuo	Kokuo
+犀犬	Saiken	Saiken
+重明	Chomei	Chomei
+牛鬼	Gyuki	Gyuki
+外道魔像	Gedo Statue	Ngoại Đạo Ma Tượng
+魔像	Statue	Ma Tượng
+八岐大蛇	Yamata no Orochi	Bát Kỳ Đại Xà
+死神代理	Substitute Soul Reaper	Thần chết thay thế	Bleach crossover
+虚	Hollow	Hollow	Bleach crossover when it refers to Hollow
+虚化	Hollowfication	Hư hóa
+虚闪	Cero	Cero
+晓の朱雀	Akatsuki's Suzaku	Chu Tước của Akatsuki	ring titles: 朱雀 Suzaku/Chu Tước, 玄武 Genbu/Huyền Vũ, 白虎 Byakko/Bạch Hổ, 青龙 Seiryu/Thanh Long, 玉女 Gyokunyo/Ngọc Nữ, 空陈 Kuchin/Không Trần, 北斗 Hokuto/Bắc Đẩu, 南斗 Nanto/Nam Đẩu, 三台 Santai/Tam Đài, 零 Rei/Linh
+晓の首领	Leader of Akatsuki	Thủ lĩnh Akatsuki
+の	's / of	của	Japanese possessive used in titles
+系统	System	Hệ thống	as in [系统] chat prefix
+任务	quest	nhiệm vụ
+难度	difficulty	độ khó
+复活	revive	hồi sinh
+玩家	player	người chơi
+宠物	pet	thú cưng
+游戏说明	Game Guide	Hướng dẫn

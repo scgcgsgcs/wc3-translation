@@ -1,0 +1,470 @@
+{"id": 0, "cn": "|cff00ffff使用效果：|r提升{0}%的攻击移动速度", "ctx": "Ubertip"}
+{"id": 1, "cn": "|cff00ffff使用效果：|r提升{0}点护甲，提升{1}%点攻击力，抵消{2}%的伤害，增加{3}%的技能伤害", "ctx": "Ubertip"}
+{"id": 2, "cn": "|cff00ffff使用效果：|r提升{0}的生命恢复速度，减少{1}%的忍术伤害", "ctx": "Ubertip", "full": "轮回眼能赐予拥有者强大的力量.|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r提升300的生命恢复速度，减少20%的忍术伤害|n|cff00ffff特殊效果：|r发动后点击轮回眼可使用新忍术|n|cff00ffff持续时间：|r20|n|cff00ffff冷却时间：|r25"}
+{"id": 3, "cn": "|cff00ffff使用效果：|r改变万象天引和神罗天征的效果", "ctx": "Ubertip", "full": "改变引力和斥力.|n|n|cff00ffff施法类型：|r切换|n|cff00ffff使用效果：|r改变万象天引和神罗天征的效果|n|cff00ffff冷却时间：|r0.1"}
+{"id": 4, "cn": "|cff00ffff使用效果：|r暂时抵消受到伤害，吸收部分忍术伤害", "ctx": "Ubertip", "full": "被称为掌控生死之眼的最崇高瞳力。|n|n|cff00ffff施法类型：|r立即/状态|n|cff00ffff使用效果：|r暂时抵消受到伤害，吸收部分忍术伤害|n|cff00ffff持续时间：|r1.6|n|cff00ffff冷却时间：|r12"}
+{"id": 5, "cn": "|cff00ffff使用效果：|r有{0}%几率召唤六道进行战斗", "ctx": "Ubertip"}
+{"id": 6, "cn": "|cff00ffff使用效果：|r消耗{0}个心脏，永久获得{1}点体和{2}w点生命值，并提升{3}%的技能伤害(上限为{4})", "ctx": "Ubertip"}
+{"id": 7, "cn": "|cff00ffff使用效果：|r消耗{0}个心脏，永久获得{1}点体和{2}w点生命值，并提升{3}%的技能伤害(已达到上限)", "ctx": "Ubertip"}
+{"id": 8, "cn": "|cff00ffff使用效果：|r消耗{0}个心脏，额外增加{1}点体和{2}w点生命值，并提升{3}%的技能伤害(上限为{4})", "ctx": "Ubertip"}
+{"id": 9, "cn": "|cff00ffff使用效果：|r目标进入被取血状态，开启仪式.在仪式作用下受到伤害被取到血的人也会受到{0}%的伤害.仪式持续{1}秒.", "ctx": "Ubertip"}
+{"id": 10, "cn": "|cff00ffff使用效果：|r能穿梭到任意地方，穿梭时长与距离相关，穿梭中不受任何控制技能影响，死亡时中断。可手动停止.", "ctx": "Ubertip", "full": "绝能潜伏于大地中，从中自由穿梭。|n|n|cff00ffff施法类型：|r点范围|n|cff00ffff使用效果：|r能穿梭到任意地方，穿梭时长与距离相关，穿梭中不受任何控制技能影响，死亡时中断。可手动停止.|n|cff00ffff冷却时间：|r15"}
+{"id": 11, "cn": "|cff00ffff使用效果：|r蜃持续释放迷雾使范围内敌人，使{0}范围内友军受到伤害减少{1}%，并造成伤害。在蜃范围内自身免疫{2}%的伤害。蜃持续存在{3}秒。", "ctx": "Ubertip"}
+{"id": 12, "cn": "|cff00ffff使用效果：|r让{0}范围友军进入无敌状态，持续{1}秒.", "ctx": "Ubertip", "full": "使用沙铁迅速包裹自身，形成绝对防御!|cffff3333|n|r|n|cff00ffff施法类型：|r立即 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff使用效果：|r让400范围友军进入无敌状态，持续4秒.|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r造成 2000 的伤害"}
+{"id": 13, "cn": "|cff00ffff冷却施法：|r23", "ctx": "Ubertip"}
+{"id": 14, "cn": "|cff00ffff冷却施法：|r26", "ctx": "Ubertip"}
+{"id": 15, "cn": "|cff00ffff冷却施法：|r29", "ctx": "Ubertip"}
+{"id": 16, "cn": "|cff00ffff冷却时间：|r0.1", "ctx": "Ubertip", "full": "改变引力和斥力.|n|n|cff00ffff施法类型：|r切换|n|cff00ffff使用效果：|r改变万象天引和神罗天征的效果|n|cff00ffff冷却时间：|r0.1"}
+{"id": 17, "cn": "|cff00ffff冷却时间：|r102", "ctx": "Ubertip"}
+{"id": 18, "cn": "|cff00ffff冷却时间：|r108", "ctx": "Ubertip"}
+{"id": 19, "cn": "|cff00ffff冷却时间：|r114", "ctx": "Ubertip"}
+{"id": 20, "cn": "|cff00ffff冷却时间：|r17", "ctx": "Ubertip"}
+{"id": 21, "cn": "|cff00ffff冷却时间：|r200", "ctx": "Ubertip"}
+{"id": 22, "cn": "|cff00ffff冷却时间：|r21", "ctx": "Ubertip", "full": "封术吸印(|cffffcc00E|r) -|n能迅速吸收伤害。|n|n|cff00ffff施法类型：|r立即|n|cff00ffff作用范围：|r500|n|cff00ffff持续时间：|r1+(0.2*技能等级)|n|cff00ffff冷却时间：|r21"}
+{"id": 23, "cn": "|cff00ffff冷却时间：|r27", "ctx": "Ubertip"}
+{"id": 24, "cn": "|cff00ffff冷却时间：|r36", "ctx": "Ubertip"}
+{"id": 25, "cn": "|cff00ffff冷却时间：|r37", "ctx": "Ubertip"}
+{"id": 26, "cn": "|cff00ffff冷却时间：|r38", "ctx": "Ubertip"}
+{"id": 27, "cn": "|cff00ffff冷却时间：|r39", "ctx": "Ubertip"}
+{"id": 28, "cn": "|cff00ffff冷却时间：|r66", "ctx": "Ubertip"}
+{"id": 29, "cn": "|cff00ffff冷却时间：|r72", "ctx": "Ubertip"}
+{"id": 30, "cn": "|cff00ffff冷却时间：|r78", "ctx": "Ubertip"}
+{"id": 31, "cn": "|cff00ffff冷却时间：|r8(标记不进入冷却)", "ctx": "Ubertip"}
+{"id": 32, "cn": "|cff00ffff冷却时间：|r84", "ctx": "Ubertip"}
+{"id": 33, "cn": "|cff00ffff冷却时间：|r96", "ctx": "Ubertip"}
+{"id": 34, "cn": "|cff00ffff冷却：|r0.5", "ctx": "Ubertip", "full": "干扰目标动作|n|n|cff00ffff类型：|r立即|n|cff00ffff效果：|r眩晕目标0.2秒，虚弱其90%攻击力和150点护甲|n|cff00ffff冷却：|r0.5"}
+{"id": 35, "cn": "|cff00ffff冷却：|r13", "ctx": "Ubertip", "full": "用残影的姿态连续斩击目标。|n|n|cff00ffff类型：|r单体范围|cffff3333 忍术伤害|r|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r13|n|n|cff00ffff伤害：|r每次斩击造成 2*技 的伤害"}
+{"id": 36, "cn": "|cff00ffff冷却：|r4", "ctx": "Ubertip", "full": "快速到达目标单位位置|n|n|cff00ffff类型：|r目标单体|n|cff00ffff距离：|r全图|n|cff00ffff冷却：|r4"}
+{"id": 37, "cn": "|cff00ffff冷却：|r40", "ctx": "Ubertip"}
+{"id": 38, "cn": "|cff00ffff冷却：|r42", "ctx": "Ubertip"}
+{"id": 39, "cn": "|cff00ffff冷却：|r44", "ctx": "Ubertip"}
+{"id": 40, "cn": "|cff00ffff冷却：|r5", "ctx": "Ubertip", "full": "入侵到目标体内|n|n|cff00ffff类型：|r目标单体|n|cff00ffff特殊：|r能回到绝本体内|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r5"}
+{"id": 41, "cn": "|cff00ffff冷却：|r6", "ctx": "Ubertip", "full": "用幻术让正在近身攻击自己的对手视觉模糊，同时将自己与蒸危暴威分身替换。|n|n|cff00ffff类型：|r立即|n|cff00ffff效果：|r替换过程有0.6秒无敌.|n|cff00ffff冷却：|r6"}
+{"id": 42, "cn": "|cff00ffff几率：|r16%", "ctx": "Ubertip"}
+{"id": 43, "cn": "|cff00ffff几率：|r17%", "ctx": "Ubertip"}
+{"id": 44, "cn": "|cff00ffff几率：|r18%", "ctx": "Ubertip"}
+{"id": 45, "cn": "|cff00ffff几率：|r19%", "ctx": "Ubertip"}
+{"id": 46, "cn": "|cff00ffff几率：|r20%", "ctx": "Ubertip"}
+{"id": 47, "cn": "|cff00ffff几率：|r21%", "ctx": "Ubertip"}
+{"id": 48, "cn": "|cff00ffff几率：|r22%", "ctx": "Ubertip"}
+{"id": 49, "cn": "|cff00ffff几率：|r23%", "ctx": "Ubertip"}
+{"id": 50, "cn": "|cff00ffff几率：|r24%", "ctx": "Ubertip"}
+{"id": 51, "cn": "|cff00ffff几率：|r25%", "ctx": "Ubertip"}
+{"id": 52, "cn": "|cff00ffff分身几率：|r10%", "ctx": "Ubertip"}
+{"id": 53, "cn": "|cff00ffff分身几率：|r13%", "ctx": "Ubertip"}
+{"id": 54, "cn": "|cff00ffff分身几率：|r16%", "ctx": "Ubertip"}
+{"id": 55, "cn": "|cff00ffff分身几率：|r19%", "ctx": "Ubertip"}
+{"id": 56, "cn": "|cff00ffff分身几率：|r7%", "ctx": "Ubertip"}
+{"id": 57, "cn": "|cff00ffff分身属性：|r施加伤害{0}% 受到伤害{1}倍", "ctx": "Ubertip"}
+{"id": 58, "cn": "|cff00ffff分身持续：|r5", "ctx": "Ubertip"}
+{"id": 59, "cn": "|cff00ffff分身数量：|r10", "ctx": "Ubertip"}
+{"id": 60, "cn": "|cff00ffff分身数量：|r11", "ctx": "Ubertip"}
+{"id": 61, "cn": "|cff00ffff分身数量：|r12", "ctx": "Ubertip"}
+{"id": 62, "cn": "|cff00ffff分身数量：|r3", "ctx": "Ubertip"}
+{"id": 63, "cn": "|cff00ffff分身数量：|r4", "ctx": "Ubertip"}
+{"id": 64, "cn": "|cff00ffff分身数量：|r5", "ctx": "Ubertip"}
+{"id": 65, "cn": "|cff00ffff分身数量：|r6", "ctx": "Ubertip"}
+{"id": 66, "cn": "|cff00ffff分身数量：|r7", "ctx": "Ubertip"}
+{"id": 67, "cn": "|cff00ffff分身数量：|r8", "ctx": "Ubertip"}
+{"id": 68, "cn": "|cff00ffff分身数量：|r9", "ctx": "Ubertip"}
+{"id": 69, "cn": "|cff00ffff发动效果：|r增加{0}%的技能伤害,{1}%几率发动闪电造成{2}+{3}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip,Unubertip"}
+{"id": 70, "cn": "|cff00ffff发射{0}道雷电造成{1}倍全属性伤害。|r", "ctx": "Ubertip", "full": "重击地面，对周围的地面单位造成眩晕状态。|n|cff00ffff发射6道雷电造成15倍全属性伤害。|r"}
+{"id": 71, "cn": "|cff00ffff叠加上限：|r3", "ctx": "Ubertip"}
+{"id": 72, "cn": "|cff00ffff叠加上限：|r4", "ctx": "Ubertip"}
+{"id": 73, "cn": "|cff00ffff叠加上限：|r5", "ctx": "Ubertip"}
+{"id": 74, "cn": "|cff00ffff召唤数量：|r1|cffccffff", "ctx": "Ubertip"}
+{"id": 75, "cn": "|cff00ffff召唤数量：|r2|cffccffff", "ctx": "Ubertip"}
+{"id": 76, "cn": "|cff00ffff召唤数量：|r3|cffccffff", "ctx": "Ubertip"}
+{"id": 77, "cn": "|cff00ffff召唤数量：|r4|cffccffff", "ctx": "Ubertip"}
+{"id": 78, "cn": "|cff00ffff寒冷-攻击速度减少，移动速度增加，有{0}%几率被冰冻。", "ctx": "Ubertip", "full": "改变地形气候。|n|cff00ffff寒冷-攻击速度减少，移动速度增加，有10%几率被冰冻。|n酷热-生命值持续下降，移动速度下降，10%几率爆炎。|n重力-攻击移动速度为0，10%几率爆体。|n狂风-攻击移动速度下降，30%几率打断动作，被狂风攻击造成伤害。|n雷暴-击中50%生命值。|r"}
+{"id": 79, "cn": "|cff00ffff属性：|r回血+{0}", "ctx": "Ubertip"}
+{"id": 80, "cn": "|cff00ffff属性：|r技+{0} 术+{1}", "ctx": "Ubertip"}
+{"id": 81, "cn": "|cff00ffff属性：|r术+{0}", "ctx": "Ubertip"}
+{"id": 82, "cn": "|cff00ffff属性：|r术+{0} 技能伤害+{1}%", "ctx": "Ubertip"}
+{"id": 83, "cn": "|cff00ffff开启效果：|r抵消{0}%所受伤害，提升{1}全属性，提升{2}%攻击移动速度，每秒消耗{3}%的生命值和查克拉值，生命值或查克拉值不足自动关闭。", "ctx": "Ubertip,Unubertip"}
+{"id": 84, "cn": "|cff00ffff忍抗：|r-{0}%({1}%)", "ctx": "Ubertip", "full": "持续对周围的敌人伤害，并逐渐削弱其抗性和攻击移动速度。|n|cff00ffff伤害：|r500+0.3*全属性 |cffff4444忍术伤害|r|n|cff00ffff物抗：|r-8%(64%)|n|cff00ffff忍抗：|r-6%(48%)|n|cff00ffff速度：|r-20%(160%)|n|cffff4444括号内为最大数值|r"}
+{"id": 85, "cn": "|cff00ffff技能伤害提升：|r3%", "ctx": "Ubertip"}
+{"id": 86, "cn": "|cff00ffff技能伤害提升：|r4%", "ctx": "Ubertip"}
+{"id": 87, "cn": "|cff00ffff技能伤害提升：|r5%", "ctx": "Ubertip"}
+{"id": 88, "cn": "|cff00ffff技能伤害：|r+{0}%", "ctx": "Ubertip", "full": "获取咒印的力量。|n|cff00ffff技能伤害：|r+10%|n|cff00ffff技能额外消耗：|r2%的生命值"}
+{"id": 89, "cn": "|cff00ffff技能额外消耗：|r1500+{0}%的生命值", "ctx": "Ubertip", "full": "获取咒印的力量。|n|cff00ffff技能伤害：|r+30%|n|cff00ffff技能额外消耗：|r1500+10%的生命值"}
+{"id": 90, "cn": "|cff00ffff技能额外消耗：|r2%的生命值", "ctx": "Ubertip", "full": "获取咒印的力量。|n|cff00ffff技能伤害：|r+10%|n|cff00ffff技能额外消耗：|r2%的生命值"}
+{"id": 91, "cn": "|cff00ffff技能额外消耗：|r3000+{0}%的生命值", "ctx": "Ubertip", "full": "获取咒印的力量。|n|cff00ffff技能伤害：|r+60%|n|cff00ffff技能额外消耗：|r3000+22%的生命值"}
+{"id": 92, "cn": "|cff00ffff技能额外消耗：|r500+{0}%的生命值", "ctx": "Ubertip", "full": "获取咒印的力量。|n|cff00ffff技能伤害：|r+15%|n|cff00ffff技能额外消耗：|r500+5%的生命值"}
+{"id": 93, "cn": "|cff00ffff护甲：|r10", "ctx": "Ubertip"}
+{"id": 94, "cn": "|cff00ffff护甲：|r100", "ctx": "Ubertip"}
+{"id": 95, "cn": "|cff00ffff护甲：|r150", "ctx": "Ubertip"}
+{"id": 96, "cn": "|cff00ffff护甲：|r30", "ctx": "Ubertip"}
+{"id": 97, "cn": "|cff00ffff护甲：|r300", "ctx": "Ubertip"}
+{"id": 98, "cn": "|cff00ffff护甲：|r60", "ctx": "Ubertip"}
+{"id": 99, "cn": "|cff00ffff抵消比率：|r100%", "ctx": "Ubertip,Unubertip"}
+{"id": 100, "cn": "|cff00ffff抵消比率：|r60%", "ctx": "Ubertip,Unubertip"}
+{"id": 101, "cn": "|cff00ffff抵消比率：|r70%", "ctx": "Ubertip,Unubertip"}
+{"id": 102, "cn": "|cff00ffff抵消比率：|r80%", "ctx": "Ubertip,Unubertip"}
+{"id": 103, "cn": "|cff00ffff抵消比率：|r90%", "ctx": "Ubertip,Unubertip"}
+{"id": 104, "cn": "|cff00ffff持续时间：|r1+({0}*技能等级)", "ctx": "Ubertip", "full": "封术吸印(|cffffcc00E|r) -|n能迅速吸收伤害。|n|n|cff00ffff施法类型：|r立即|n|cff00ffff作用范围：|r500|n|cff00ffff持续时间：|r1+(0.2*技能等级)|n|cff00ffff冷却时间：|r21"}
+{"id": 105, "cn": "|cff00ffff持续时间：|r1.2", "ctx": "Ubertip", "full": "能瞬间吸收伤害。|n|n|cff00ffff施法类型：|r自身|n|cff00ffff持续时间：|r1.2|n|cff00ffff冷却时间：|r18"}
+{"id": 106, "cn": "|cff00ffff持续时间：|r1.4", "ctx": "Ubertip"}
+{"id": 107, "cn": "|cff00ffff持续时间：|r1.6", "ctx": "Ubertip", "full": "被称为掌控生死之眼的最崇高瞳力。|n|n|cff00ffff施法类型：|r立即/状态|n|cff00ffff使用效果：|r暂时抵消受到伤害，吸收部分忍术伤害|n|cff00ffff持续时间：|r1.6|n|cff00ffff冷却时间：|r12"}
+{"id": 108, "cn": "|cff00ffff持续时间：|r1.8", "ctx": "Ubertip"}
+{"id": 109, "cn": "|cff00ffff持续时间：|r11", "ctx": "Ubertip"}
+{"id": 110, "cn": "|cff00ffff持续时间：|r14", "ctx": "Ubertip"}
+{"id": 111, "cn": "|cff00ffff持续时间：|r2.2", "ctx": "Ubertip"}
+{"id": 112, "cn": "|cff00ffff持续时间：|r2.4", "ctx": "Ubertip"}
+{"id": 113, "cn": "|cff00ffff持续时间：|r2.6", "ctx": "Ubertip"}
+{"id": 114, "cn": "|cff00ffff持续时间：|r2.8", "ctx": "Ubertip"}
+{"id": 115, "cn": "|cff00ffff持续时间：|r22", "ctx": "Ubertip"}
+{"id": 116, "cn": "|cff00ffff持续时间：|r24", "ctx": "Ubertip"}
+{"id": 117, "cn": "|cff00ffff持续时间：|r26", "ctx": "Ubertip"}
+{"id": 118, "cn": "|cff00ffff持续时间：|r28", "ctx": "Ubertip"}
+{"id": 119, "cn": "|cff00ffff持续时间：|r32", "ctx": "Ubertip"}
+{"id": 120, "cn": "|cff00ffff持续时间：|r34", "ctx": "Ubertip"}
+{"id": 121, "cn": "|cff00ffff持续时间：|r36", "ctx": "Ubertip"}
+{"id": 122, "cn": "|cff00ffff持续时间：|r38", "ctx": "Ubertip"}
+{"id": 123, "cn": "|cff00ffff持续时间：|r7", "ctx": "Ubertip"}
+{"id": 124, "cn": "|cff00ffff持续时间：|r80", "ctx": "Ubertip"}
+{"id": 125, "cn": "|cff00ffff持续时间：|r9", "ctx": "Ubertip"}
+{"id": 126, "cn": "|cff00ffff持续：|r24", "ctx": "Ubertip"}
+{"id": 127, "cn": "|cff00ffff持续：|r28", "ctx": "Ubertip"}
+{"id": 128, "cn": "|cff00ffff提供护甲(自身/友军)：|r200({0})", "ctx": "Ubertip"}
+{"id": 129, "cn": "|cff00ffff提供护甲(自身/友军)：|r500({0})", "ctx": "Ubertip"}
+{"id": 130, "cn": "|cff00ffff提供护甲(自身/友军)：|r800({0})", "ctx": "Ubertip"}
+{"id": 131, "cn": "|cff00ffff提升{0}%的生命回复。范围持续{1}%生命值伤害。减速{2}%|r", "ctx": "Ubertip", "full": "召唤出神树，提升自身999999的护甲。|n|cff00ffff提升2%的生命回复。范围持续3%生命值伤害。减速30%|r"}
+{"id": 132, "cn": "|cff00ffff攻击/移动速度：|r+{0}%", "ctx": "Ubertip"}
+{"id": 133, "cn": "|cff00ffff攻击力提升：|r10%", "ctx": "Ubertip"}
+{"id": 134, "cn": "|cff00ffff攻击力提升：|r15%", "ctx": "Ubertip"}
+{"id": 135, "cn": "|cff00ffff攻击力提升：|r20%", "ctx": "Ubertip"}
+{"id": 136, "cn": "|cff00ffff攻击力：|r+{0}|cffccffff", "ctx": "Ubertip"}
+{"id": 137, "cn": "|cff00ffff攻击加成：|r80", "ctx": "Ubertip"}
+{"id": 138, "cn": "|cff00ffff攻击增加：|r1500", "ctx": "Ubertip", "full": "真正的艺术，应该是永恒的东西|n|n|cff00ffff施法类型：|r自身|n|cff00ffff攻击增加：|r1500|n|cff00ffff持续：|r35|n|cff00ffff冷却：|r60"}
+{"id": 139, "cn": "|cff00ffff攻击速度提升：|r15%", "ctx": "Ubertip"}
+{"id": 140, "cn": "|cff00ffff攻击速度提升：|r20%", "ctx": "Ubertip"}
+{"id": 141, "cn": "|cff00ffff攻击速度提升：|r25%", "ctx": "Ubertip"}
+{"id": 142, "cn": "|cff00ffff效果一：|r受到伤害有一定几率释放纸分身,并抵消{0}%伤害。", "ctx": "Ubertip"}
+{"id": 143, "cn": "|cff00ffff效果一：|r受到致死伤害时恢复{0}%生命值,在{1}秒内不会受到伤害,冷却{2}秒.", "ctx": "Ubertip"}
+{"id": 144, "cn": "|cff00ffff效果一：|r增加{0}%攻击力，{1}%几率造成{2}倍暴击", "ctx": "Ubertip"}
+{"id": 145, "cn": "|cff00ffff效果一：|r增加{0}%的攻击移动速度，有{1}%几率闪避物理攻击", "ctx": "Ubertip"}
+{"id": 146, "cn": "|cff00ffff效果一：|r增加{0}攻击力，{1}%几率造成{2}倍暴击", "ctx": "Ubertip"}
+{"id": 147, "cn": "|cff00ffff效果一：|r对敌人造成的伤害会附带剧毒，持续{0}秒造成{1}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip", "full": "使得输出伤害都会有几率提升.|n|n|cff00ffff效果一：|r对敌人造成的伤害会附带剧毒，持续2秒造成0.5*术的伤害(|cffff3333忍术伤害|r)|n|cff00ffff效果二：|r30%几率提升40%伤害值"}
+{"id": 148, "cn": "|cff00ffff效果一：|r提升{0}%闪避几率，增加{1}点全属性|cffccffff", "ctx": "Ubertip"}
+{"id": 149, "cn": "|cff00ffff效果一：|r提升{0}的生命恢复，减少{1}%的物理伤害", "ctx": "Ubertip"}
+{"id": 150, "cn": "|cff00ffff效果一：|r提升{0}的生命恢复，减少{1}%的物理忍术伤害", "ctx": "Ubertip"}
+{"id": 151, "cn": "|cff00ffff效果一：|r提升{0}的生命恢复，抵消{1}%的物理伤害，{2}%的魔法伤害，伤害抵消{3}%，增加{4}%的伤害输出", "ctx": "Ubertip", "full": "拥有尾兽的力量，肉体能力得到提升。|cff80ffff|n|r|n|cff00ffff效果一：|r提升300的生命恢复，抵消35%的物理伤害，15%的魔法伤害，伤害抵消8%，增加10%的伤害输出|n|cff00ffff效果二：|r攻击30%几率额外造成1.8*技的伤害(|cffff3333忍术伤害|r)"}
+{"id": 152, "cn": "|cff00ffff效果一：|r每减少{0}%的生命值增加{1}%的输出伤害.", "ctx": "Ubertip"}
+{"id": 153, "cn": "|cff00ffff效果一：|r物理攻击增加{0}%的伤害，攻击时有{1}%几率额外造成{2}*体的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 154, "cn": "|cff00ffff效果一：|r特殊{0}的生命恢复，减少{1}%的物理伤害", "ctx": "Ubertip"}
+{"id": 155, "cn": "|cff00ffff效果三：|r13%几率增加{0}%的造成伤害", "ctx": "Ubertip"}
+{"id": 156, "cn": "|cff00ffff效果三：|r18%几率增加{0}%的造成伤害", "ctx": "Ubertip"}
+{"id": 157, "cn": "|cff00ffff效果三：|r8%几率增加{0}%的造成伤害", "ctx": "Ubertip"}
+{"id": 158, "cn": "|cff00ffff效果三：|r技能伤害+{0}%", "ctx": "Ubertip"}
+{"id": 159, "cn": "|cff00ffff效果三：|r攻击{0}%几率造成{1}倍伤害，{2}%几率闪避", "ctx": "Ubertip"}
+{"id": 160, "cn": "|cff00ffff效果三：|r施法技能有({0}*使用技能的等级)%的几率刷新使用技能的冷却", "ctx": "Ubertip"}
+{"id": 161, "cn": "|cff00ffff效果三：|r生命值低于{0}%自动变成尾兽化状态二", "ctx": "Ubertip"}
+{"id": 162, "cn": "|cff00ffff效果三：|r造成伤害时有{0}%几率在目标脚下升起珊瑚，伤害为珊瑚涟升的{1}%", "ctx": "Ubertip"}
+{"id": 163, "cn": "|cff00ffff效果二：|r30%几率提升{0}%伤害值", "ctx": "Ubertip", "full": "使得输出伤害都会有几率提升.|n|n|cff00ffff效果一：|r对敌人造成的伤害会附带剧毒，持续2秒造成0.5*术的伤害(|cffff3333忍术伤害|r)|n|cff00ffff效果二：|r30%几率提升40%伤害值"}
+{"id": 164, "cn": "|cff00ffff效果二：|r所受伤害会消耗一定查克拉抵消部分伤害。|cff00ffff", "ctx": "Ubertip"}
+{"id": 165, "cn": "|cff00ffff效果二：|r持续处于战斗状态,每{0}秒增加{1}%的伤害输出(上限{2}%),死亡或脱离战斗结束。", "ctx": "Ubertip"}
+{"id": 166, "cn": "|cff00ffff效果二：|r提升怪力拳和痛天脚{0}%的伤害", "ctx": "Ubertip"}
+{"id": 167, "cn": "|cff00ffff效果二：|r提升翅刃{0}%的伤害，并有{1}%几率连续发动", "ctx": "Ubertip"}
+{"id": 168, "cn": "|cff00ffff效果二：|r攻击{0}%几率额外造成{1}*技的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip", "full": "拥有尾兽的力量，肉体能力得到提升。|cff80ffff|n|r|n|cff00ffff效果一：|r提升300的生命恢复，抵消35%的物理伤害，15%的魔法伤害，伤害抵消8%，增加10%的伤害输出|n|cff00ffff效果二：|r攻击30%几率额外造成1.8*技的伤害(|cffff3333忍术伤害|r)"}
+{"id": 169, "cn": "|cff00ffff效果二：|r攻击{0}%几率额外造成{1}*技的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 170, "cn": "|cff00ffff效果二：|r物理攻击{0}%几率击晕目标，造成{1}*体的伤害，对普通单位额外造成目标{2}%生命值的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 171, "cn": "|cff00ffff效果二：|r生命值低于{0}%时抵消{1}%受到伤害.", "ctx": "Ubertip"}
+{"id": 172, "cn": "|cff00ffff效果二：|r生命值低于{0}%自动变成尾兽化状态二。", "ctx": "Ubertip"}
+{"id": 173, "cn": "|cff00ffff效果：|r击中时眩晕{0}秒，持续{1}秒{2}%几率攻击丢失.", "ctx": "Ubertip", "full": "吐出雾气迷惑敌人|n|n|cff00ffff类型：|r单体|n|cff00ffff效果：|r击中时眩晕1秒，持续9秒60%几率攻击丢失.|n|cff00ffff距离：|r1000|n|cff00ffff冷却：|r10"}
+{"id": 174, "cn": "|cff00ffff效果：|r增加{0}%的伤害输出", "ctx": "Ubertip"}
+{"id": 175, "cn": "|cff00ffff效果：|r增加{0}%的最大生命值，减少受到的{1}+{2}%的伤害，最少受到{3}点伤害。", "ctx": "Ubertip"}
+{"id": 176, "cn": "|cff00ffff效果：|r增加{0}%的输出伤害和伤害抵消，立即刷新月牙天冲并增幅技能效果。", "ctx": "Ubertip"}
+{"id": 177, "cn": "|cff00ffff效果：|r抵消{0}%的忍术伤害，增加{1}点生命恢复，{2}%几率造成{3}*技伤害", "ctx": "Ubertip"}
+{"id": 178, "cn": "|cff00ffff效果：|r提升{0}%水遁技能伤害，削弱敌人{1}%的攻击移动速度", "ctx": "Ubertip", "full": "水牢会以施术者为中心，与施术者共同移动。|n|n|cff00ffff效果：|r提升30%水遁技能伤害，削弱敌人80%的攻击移动速度"}
+{"id": 179, "cn": "|cff00ffff效果：|r替换过程有{0}秒无敌.", "ctx": "Ubertip", "full": "用幻术让正在近身攻击自己的对手视觉模糊，同时将自己与蒸危暴威分身替换。|n|n|cff00ffff类型：|r立即|n|cff00ffff效果：|r替换过程有0.6秒无敌.|n|cff00ffff冷却：|r6"}
+{"id": 180, "cn": "|cff00ffff效果：|r物理攻击增加{0}%的伤害，{1}%几率造成{2}%的溅射伤害", "ctx": "Ubertip"}
+{"id": 181, "cn": "|cff00ffff效果：|r物理攻击增加{0}%的伤害，攻击时有{1}%几率额外造成{2}*体的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 182, "cn": "|cff00ffff效果：|r眩晕目标{0}秒，虚弱其{1}%攻击力和{2}点护甲", "ctx": "Ubertip", "full": "干扰目标动作|n|n|cff00ffff类型：|r立即|n|cff00ffff效果：|r眩晕目标0.2秒，虚弱其90%攻击力和150点护甲|n|cff00ffff冷却：|r0.5"}
+{"id": 183, "cn": "|cff00ffff施法特殊：|r每次使用 水遁.水铁炮之术 增加{0}%伤害,最大增加{1}%", "ctx": "Ubertip"}
+{"id": 184, "cn": "|cff00ffff施法目标：|r十尾(必须玩家创造的十尾)", "ctx": "Ubertip", "full": "能吸收一定尾兽的能量来强化自身。|n|n|cff00ffff施法目标：|r十尾(必须玩家创造的十尾)|n|cff00ffff冷却时间：|r50"}
+{"id": 185, "cn": "|cff00ffff施法类型：|r无目标/追加连击 |cffff3333物理伤害|r", "ctx": "Ubertip"}
+{"id": 186, "cn": "|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害", "ctx": "Ubertip", "full": "蝎本体人傀儡状态下利用水卷轴从掌心管道中喷出具有强大冲击力、腐蚀性和剧毒的水柱|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|n|r|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 3000+6*术 的伤害"}
+{"id": 187, "cn": "|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害", "ctx": "Ubertip", "full": "蝎本体人傀儡状态下，利用火卷轴从掌心管道中喷出具有强大熔化力和温度的火焰。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|n|r|cff00ffff施法距离：|r900|n|cff00ffff持续时间：|r3|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r持续 600+4*术 的伤害"}
+{"id": 188, "cn": "|cff00ffff施法类型：|r点范围 |cffff0000忍术伤害|r", "ctx": "Ubertip", "full": "用铁砂凝聚成的针击向目标范围内的敌人。|n|n|cff00ffff施法类型：|r点范围 |cffff0000忍术伤害|r|n|cff00ffff作用范围：|r600|n|cff00ffff落下次数：|r30|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r每次造成 300+2*术+技 的伤害"}
+{"id": 189, "cn": "|cff00ffff施法类型：|r状态 |cffff3333忍术伤害|r", "ctx": "Ubertip"}
+{"id": 190, "cn": "|cff00ffff施法类型：|r目标范围", "ctx": "Ubertip"}
+{"id": 191, "cn": "|cff00ffff施法类型：|r立即/强化", "ctx": "Ubertip,Unubertip"}
+{"id": 192, "cn": "|cff00ffff施法类型：|r立即/状态", "ctx": "Ubertip", "full": "被称为掌控生死之眼的最崇高瞳力。|n|n|cff00ffff施法类型：|r立即/状态|n|cff00ffff使用效果：|r暂时抵消受到伤害，吸收部分忍术伤害|n|cff00ffff持续时间：|r1.6|n|cff00ffff冷却时间：|r12"}
+{"id": 193, "cn": "|cff00ffff施法类型：|r立即/状态 |cffff3333忍术伤害|r", "ctx": "Ubertip"}
+{"id": 194, "cn": "|cff00ffff施法类型：|r被动", "ctx": "Ubertip", "full": "强制打开体内八门限制，借此引出比原本的威力强上数十倍的绝招，但在获得力量的同时，施术者本身有可能会遭到损伤。|n|cff80ffff已达到最高等级|r|n|n|cff00ffff施法类型：|r被动|n|cff00ffff被动效果：|r抵消50%的物理伤害，额外提升140的力和技|n"}
+{"id": 195, "cn": "|cff00ffff施法类型：|r选择 |cffff3333忍术伤害|r", "ctx": "Ubertip"}
+{"id": 196, "cn": "|cff00ffff施法距离：|r1600", "ctx": "Ubertip"}
+{"id": 197, "cn": "|cff00ffff施法距离：|r3200", "ctx": "Ubertip"}
+{"id": 198, "cn": "|cff00ffff查克拉消耗：|r10+{0}%查克拉", "ctx": "Ubertip,Unubertip"}
+{"id": 199, "cn": "|cff00ffff查克拉消耗：|r105+{0}%", "ctx": "Ubertip"}
+{"id": 200, "cn": "|cff00ffff查克拉消耗：|r120+{0}%", "ctx": "Ubertip"}
+{"id": 201, "cn": "|cff00ffff查克拉消耗：|r135+{0}%", "ctx": "Ubertip"}
+{"id": 202, "cn": "|cff00ffff查克拉消耗：|r15+{0}%", "ctx": "Ubertip"}
+{"id": 203, "cn": "|cff00ffff查克拉消耗：|r150+{0}%", "ctx": "Ubertip"}
+{"id": 204, "cn": "|cff00ffff查克拉消耗：|r20+{0}%查克拉", "ctx": "Ubertip,Unubertip"}
+{"id": 205, "cn": "|cff00ffff查克拉消耗：|r30+{0}%", "ctx": "Ubertip"}
+{"id": 206, "cn": "|cff00ffff查克拉消耗：|r30+{0}%查克拉", "ctx": "Ubertip,Unubertip"}
+{"id": 207, "cn": "|cff00ffff查克拉消耗：|r40+{0}%查克拉", "ctx": "Ubertip,Unubertip"}
+{"id": 208, "cn": "|cff00ffff查克拉消耗：|r45+{0}%", "ctx": "Ubertip"}
+{"id": 209, "cn": "|cff00ffff查克拉消耗：|r50+{0}%查克拉", "ctx": "Ubertip,Unubertip"}
+{"id": 210, "cn": "|cff00ffff查克拉消耗：|r60+{0}%", "ctx": "Ubertip"}
+{"id": 211, "cn": "|cff00ffff查克拉消耗：|r75+{0}%", "ctx": "Ubertip"}
+{"id": 212, "cn": "|cff00ffff查克拉消耗：|r90+{0}%", "ctx": "Ubertip"}
+{"id": 213, "cn": "|cff00ffff查克拉消耗：|r所抵消伤害*{0}", "ctx": "Ubertip,Unubertip"}
+{"id": 214, "cn": "|cff00ffff物抗：|r-{0}%({1}%)", "ctx": "Ubertip", "full": "持续对周围的敌人伤害，并逐渐削弱其抗性和攻击移动速度。|n|cff00ffff伤害：|r500+0.3*全属性 |cffff4444忍术伤害|r|n|cff00ffff物抗：|r-8%(64%)|n|cff00ffff忍抗：|r-6%(48%)|n|cff00ffff速度：|r-20%(160%)|n|cffff4444括号内为最大数值|r"}
+{"id": 215, "cn": "|cff00ffff物理抗性：|r30%", "ctx": "Ubertip"}
+{"id": 216, "cn": "|cff00ffff物理抗性：|r40%", "ctx": "Ubertip"}
+{"id": 217, "cn": "|cff00ffff物理抗性：|r45%", "ctx": "Ubertip"}
+{"id": 218, "cn": "|cff00ffff物理抗性：|r60%", "ctx": "Ubertip"}
+{"id": 219, "cn": "|cff00ffff物理抗性：|r80%", "ctx": "Ubertip"}
+{"id": 220, "cn": "|cff00ffff特殊技能：|r树根敲击-附加本体{0}*技的伤害", "ctx": "Ubertip"}
+{"id": 221, "cn": "|cff00ffff特殊效果：|r12%几率刷新一次技能冷却", "ctx": "Ubertip"}
+{"id": 222, "cn": "|cff00ffff特殊效果：|r6%几率刷新一次技能冷却", "ctx": "Ubertip"}
+{"id": 223, "cn": "|cff00ffff特殊效果：|r主目标造成{0}秒眩晕,削弱击中单位{1}点护甲,持续{2}秒.", "ctx": "Ubertip"}
+{"id": 224, "cn": "|cff00ffff特殊效果：|r主目标造成{0}秒眩晕,削弱击中单位{1}点护甲持续{2}秒.", "ctx": "Ubertip"}
+{"id": 225, "cn": "|cff00ffff特殊效果：|r减低自身{0}%的攻击移动速度", "ctx": "Ubertip"}
+{"id": 226, "cn": "|cff00ffff特殊效果：|r减少目标{0}%的攻击移动速度和{1}%的攻击力,持续{2}/{3}秒", "ctx": "Ubertip"}
+{"id": 227, "cn": "|cff00ffff特殊效果：|r减少目标{0}点护甲", "ctx": "Ubertip", "full": "\"用笛音迷惑在进入虚拟幻镜,并迅速融化被束缚者.|n|n|cff00ffff施法类型：|r自身范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r减少目标150点护甲|n|cff00ffff作用范围：|r600|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 2000+5*术 的伤害\""}
+{"id": 228, "cn": "|cff00ffff特殊效果：|r减少范围敌人{0}%攻击移动速度", "ctx": "Ubertip", "full": "吐出一条长蛟，龙珠会发出强光袭击敌人。|n|n|cff00ffff施法类型：|r点范围|cffff3333 仙术伤害|r|n|cff00ffff特殊效果：|r减少范围敌人150%攻击移动速度|n|cff00ffff施法距离：|r750|n|cff00ffff作用范围：|r400|n|cff00ffff冷却时间：|r55|n|n|cff00ffff伤害：|r造成 3000+20*术 的伤害"}
+{"id": 229, "cn": "|cff00ffff特殊效果：|r击晕{0}范围内敌人，减少范围内友军{1}+{2}%的伤害，减少进入范围内敌人{3}%的攻击移动速度", "ctx": "Ubertip"}
+{"id": 230, "cn": "|cff00ffff特殊效果：|r分裂犬在死亡时分裂，分裂后造成伤害减少{0}%。", "ctx": "Ubertip"}
+{"id": 231, "cn": "|cff00ffff特殊效果：|r分身可使用尾兽炮和尾兽践踏", "ctx": "Ubertip"}
+{"id": 232, "cn": "|cff00ffff特殊效果：|r发动后点击轮回眼可使用新忍术", "ctx": "Ubertip", "full": "轮回眼能赐予拥有者强大的力量.|n|n|cff00ffff施法类型：|r自身|n|cff00ffff使用效果：|r提升300的生命恢复速度，减少20%的忍术伤害|n|cff00ffff特殊效果：|r发动后点击轮回眼可使用新忍术|n|cff00ffff持续时间：|r20|n|cff00ffff冷却时间：|r25"}
+{"id": 233, "cn": "|cff00ffff特殊效果：|r发动期间不会受到伤害，将耗{0}%的生命值", "ctx": "Ubertip"}
+{"id": 234, "cn": "|cff00ffff特殊效果：|r可暂时阻挡敌人前进", "ctx": "Ubertip", "full": "把前方的土地翻转开的土遁.|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r可暂时阻挡敌人前进|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 2300+3*术 的伤害"}
+{"id": 235, "cn": "|cff00ffff特殊效果：|r吸引周围敌人攻击熊猫", "ctx": "Ubertip", "full": "通灵轮回眼(|cffffcc00E|r) -|n通灵出熊猫。|n|n|cff00ffff施法类型：|r点范围|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r吸引周围敌人攻击熊猫|n|cff00ffff施法距离：|r700|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r造成 130*技能等级 的伤害"}
+{"id": 236, "cn": "|cff00ffff特殊效果：|r大部分控制状态无效，每{0}秒发动一次连击", "ctx": "Ubertip"}
+{"id": 237, "cn": "|cff00ffff特殊效果：|r技能伤害降低{0}%", "ctx": "Ubertip"}
+{"id": 238, "cn": "|cff00ffff特殊效果：|r激光击中目标会分裂出{0}道激光，分裂的激光伤害为{1}%", "ctx": "Ubertip"}
+{"id": 239, "cn": "|cff00ffff特殊效果：|r灵魂恢复自身{0}%的生命值和{1}%的查克拉值", "ctx": "Ubertip", "full": "灵魂抽取(|cffffcc00Q|r) -|n抽取目标的灵魂，从灵魂处获取目标能量。|n|n|cff00ffff施法类型：|r单体|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r灵魂恢复自身20%的生命值和10%的查克拉值|n|cff00ffff施法距离：|r400|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 技能等级*术 的伤害"}
+{"id": 240, "cn": "|cff00ffff特殊效果：|r物理攻击有{0}%几率发动瞬身攻击，造成({1}*技)的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 241, "cn": "|cff00ffff特殊效果：|r目标{0}范围造成眩晕，施法时产生的冰镜与冰岩堂无效果相同，伤害减半", "ctx": "Ubertip"}
+{"id": 242, "cn": "|cff00ffff特殊效果：|r螃蟹吐出泡沫使敌人命中下降{0}%，同时去除友军部分负面状态", "ctx": "Ubertip", "full": "通灵轮回眼(|cffffcc00W|r) -|n通灵出螃蟹。|n|n|cff00ffff施法类型：|r立即|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r螃蟹吐出泡沫使敌人命中下降60%，同时去除友军部分负面状态|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r每次攻击造成 100*技能等级+0.3*技 的伤害"}
+{"id": 243, "cn": "|cff00ffff特殊效果：|r被网中单位攻击移动速度减少{0}%", "ctx": "Ubertip", "full": "制造一张或多张巨大的蜘蛛网困住对手，一般的刀无法切断。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff特殊效果：|r被网中单位攻击移动速度减少100%|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 1500+2*术 的伤害"}
+{"id": 244, "cn": "|cff00ffff特殊效果：|r造成击退，连击伤害递增{0}%", "ctx": "Ubertip", "full": "通过击打空气产生强力的空气炮。|cffff3333|n|r|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff特殊效果：|r造成击退，连击伤害递增5%|n|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r4|n|n|cff00ffff伤害：|r造成 1300+4*(体+技) 的伤害"}
+{"id": 245, "cn": "|cff00ffff特殊：|r能回到绝本体内", "ctx": "Ubertip", "full": "入侵到目标体内|n|n|cff00ffff类型：|r目标单体|n|cff00ffff特殊：|r能回到绝本体内|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r5"}
+{"id": 246, "cn": "|cff00ffff生命值增加：|r3000", "ctx": "Ubertip"}
+{"id": 247, "cn": "|cff00ffff生命值增加：|r6000", "ctx": "Ubertip"}
+{"id": 248, "cn": "|cff00ffff生命值增加：|r9000", "ctx": "Ubertip"}
+{"id": 249, "cn": "|cff00ffff生命值：|r1000", "ctx": "Ubertip"}
+{"id": 250, "cn": "|cff00ffff生命值：|r12000", "ctx": "Ubertip"}
+{"id": 251, "cn": "|cff00ffff生命值：|r3000", "ctx": "Ubertip"}
+{"id": 252, "cn": "|cff00ffff生命值：|r500", "ctx": "Ubertip"}
+{"id": 253, "cn": "|cff00ffff生命值：|r50000", "ctx": "Ubertip"}
+{"id": 254, "cn": "|cff00ffff生命值：|r6000", "ctx": "Ubertip"}
+{"id": 255, "cn": "|cff00ffff生命增加：|r2000", "ctx": "Ubertip"}
+{"id": 256, "cn": "|cff00ffff生命增加：|r4000", "ctx": "Ubertip"}
+{"id": 257, "cn": "|cff00ffff生命增加：|r6000", "ctx": "Ubertip"}
+{"id": 258, "cn": "|cff00ffff生命恢复速率：|r1000", "ctx": "Ubertip"}
+{"id": 259, "cn": "|cff00ffff生命恢复速率：|r150", "ctx": "Ubertip"}
+{"id": 260, "cn": "|cff00ffff生命恢复速率：|r25", "ctx": "Ubertip"}
+{"id": 261, "cn": "|cff00ffff生命恢复速率：|r300", "ctx": "Ubertip"}
+{"id": 262, "cn": "|cff00ffff生命恢复速率：|r50", "ctx": "Ubertip"}
+{"id": 263, "cn": "|cff00ffff生命恢复速率：|r600", "ctx": "Ubertip"}
+{"id": 264, "cn": "|cff00ffff生命恢复：|r3%", "ctx": "Ubertip"}
+{"id": 265, "cn": "|cff00ffff生命恢复：|r4%", "ctx": "Ubertip"}
+{"id": 266, "cn": "|cff00ffff生命恢复：|r5%", "ctx": "Ubertip"}
+{"id": 267, "cn": "|cff00ffff白绝护甲:|r11", "ctx": "Ubertip"}
+{"id": 268, "cn": "|cff00ffff白绝护甲:|r14", "ctx": "Ubertip"}
+{"id": 269, "cn": "|cff00ffff白绝护甲:|r17", "ctx": "Ubertip"}
+{"id": 270, "cn": "|cff00ffff白绝护甲:|r20", "ctx": "Ubertip"}
+{"id": 271, "cn": "|cff00ffff白绝护甲:|r23", "ctx": "Ubertip"}
+{"id": 272, "cn": "|cff00ffff白绝护甲:|r26", "ctx": "Ubertip"}
+{"id": 273, "cn": "|cff00ffff白绝护甲:|r29", "ctx": "Ubertip"}
+{"id": 274, "cn": "|cff00ffff白绝护甲:|r32", "ctx": "Ubertip"}
+{"id": 275, "cn": "|cff00ffff白绝护甲:|r35", "ctx": "Ubertip"}
+{"id": 276, "cn": "|cff00ffff白绝护甲:|r8", "ctx": "Ubertip"}
+{"id": 277, "cn": "|cff00ffff白绝生命值：|r1200", "ctx": "Ubertip"}
+{"id": 278, "cn": "|cff00ffff白绝生命值：|r1600", "ctx": "Ubertip"}
+{"id": 279, "cn": "|cff00ffff白绝生命值：|r2000", "ctx": "Ubertip"}
+{"id": 280, "cn": "|cff00ffff白绝生命值：|r2400", "ctx": "Ubertip"}
+{"id": 281, "cn": "|cff00ffff白绝生命值：|r2800", "ctx": "Ubertip"}
+{"id": 282, "cn": "|cff00ffff白绝生命值：|r3200", "ctx": "Ubertip"}
+{"id": 283, "cn": "|cff00ffff白绝生命值：|r3600", "ctx": "Ubertip"}
+{"id": 284, "cn": "|cff00ffff白绝生命值：|r4000", "ctx": "Ubertip"}
+{"id": 285, "cn": "|cff00ffff白绝生命值：|r500", "ctx": "Ubertip"}
+{"id": 286, "cn": "|cff00ffff白绝生命值：|r800", "ctx": "Ubertip"}
+{"id": 287, "cn": "|cff00ffff类型：|r目标单体", "ctx": "Ubertip", "full": "快速到达目标单位位置|n|n|cff00ffff类型：|r目标单体|n|cff00ffff距离：|r全图|n|cff00ffff冷却：|r4"}
+{"id": 288, "cn": "|cff00ffff自身：|r全属性+{0}|cffccffff", "ctx": "Ubertip"}
+{"id": 289, "cn": "|cff00ffff落下次数：|r15", "ctx": "Ubertip"}
+{"id": 290, "cn": "|cff00ffff落下次数：|r30", "ctx": "Ubertip", "full": "用铁砂凝聚成的针击向目标范围内的敌人。|n|n|cff00ffff施法类型：|r点范围 |cffff0000忍术伤害|r|n|cff00ffff作用范围：|r600|n|cff00ffff落下次数：|r30|n|cff00ffff冷却时间：|r32|n|n|cff00ffff伤害：|r每次造成 300+2*术+技 的伤害"}
+{"id": 291, "cn": "|cff00ffff被动效果：|r减少受到的{0}%的物理伤害，增加{1}点生命回复，生命值低于{2}%时以{3}%的速度恢复生命值", "ctx": "Ubertip"}
+{"id": 292, "cn": "|cff00ffff被动效果：|r增加{0}%+({1})的闪避，技能伤害提升{2}%+({3})", "ctx": "Ubertip"}
+{"id": 293, "cn": "|cff00ffff被动效果：|r增加{0}%的技能伤害，抵消{1}%的物理伤害", "ctx": "Ubertip"}
+{"id": 294, "cn": "|cff00ffff被动效果：|r增加{0}%的攻击力，抵消{1}%的物理伤害", "ctx": "Ubertip"}
+{"id": 295, "cn": "|cff00ffff被动效果：|r增加{0}%的攻击速度，提升{1}%几率闪避，{2}%几率造成{3}*技的伤害", "ctx": "Ubertip"}
+{"id": 296, "cn": "|cff00ffff被动效果：|r增加{0}%的闪避和{1}的移动速度", "ctx": "Ubertip"}
+{"id": 297, "cn": "|cff00ffff被动效果：|r增加{0}%的闪避，技能伤害提升{1}%", "ctx": "Ubertip"}
+{"id": 298, "cn": "|cff00ffff被动效果：|r增加{0}攻击力，增加飞雷神斩杀术{1}%的伤害", "ctx": "Ubertip"}
+{"id": 299, "cn": "|cff00ffff被动效果：|r增加{0}点攻击力，增加飞雷神斩杀术{1}%的伤害", "ctx": "Ubertip"}
+{"id": 300, "cn": "|cff00ffff被动效果：|r增加{0}的攻击力，抵消{1}%的物理伤害", "ctx": "Ubertip"}
+{"id": 301, "cn": "|cff00ffff被动效果：|r对敌人造成的伤害会附带剧毒，持续{0}秒造成{1}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 302, "cn": "|cff00ffff被动效果：|r抵消{0}%的忍术伤害,抵消{1}%所受伤害,物理攻击有{2}%几率造成{3}*术的伤害", "ctx": "Ubertip"}
+{"id": 303, "cn": "|cff00ffff被动效果：|r抵消{0}%的忍术伤害,抵消{1}%所受伤害,物理攻击有{2}%几率造成{3}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 304, "cn": "|cff00ffff被动效果：|r抵消{0}%的忍术伤害,物理攻击有{1}%几率造成{2}*术的伤害", "ctx": "Ubertip"}
+{"id": 305, "cn": "|cff00ffff被动效果：|r抵消{0}%的物理伤害和{1}%的忍术伤害", "ctx": "Ubertip"}
+{"id": 306, "cn": "|cff00ffff被动效果：|r抵消{0}%的物理伤害，额外提升{1}的力和技", "ctx": "Ubertip,Unubertip", "full": "强制打开体内八门限制，借此引出比原本的威力强上数十倍的绝招，但在获得力量的同时，施术者本身有可能会遭到损伤。|n|cff80ffff已达到最高等级|r|n|n|cff00ffff施法类型：|r被动|n|cff00ffff被动效果：|r抵消50%的物理伤害，额外提升140的力和技|n"}
+{"id": 307, "cn": "|cff00ffff被动效果：|r抵消{0}%的魔法伤害,物理攻击有{1}%几率造成{2}*术的伤害", "ctx": "Ubertip"}
+{"id": 308, "cn": "|cff00ffff被动效果：|r提升{0}%几率闪避，{1}%几率造成{2}*技的伤害", "ctx": "Ubertip"}
+{"id": 309, "cn": "|cff00ffff被动效果：|r提升{0}%几率闪避，{1}%几率造成{2}*技的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 310, "cn": "|cff00ffff被动效果：|r提升{0}%几率闪避，物理攻击{1}%几率造成{2}倍暴击", "ctx": "Ubertip"}
+{"id": 311, "cn": "|cff00ffff被动效果：|r提升{0}%的技能伤害,物理攻击有{1}%几率造成{2}*术的伤害(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 312, "cn": "|cff00ffff被动效果：|r每累积一个心脏增加{0}点体", "ctx": "Ubertip"}
+{"id": 313, "cn": "|cff00ffff被动效果：|r每累积一个心脏额外增加{0}点体", "ctx": "Ubertip"}
+{"id": 314, "cn": "|cff00ffff被动效果：|r物理攻击{0}%几率造成怪力攻击，使目标眩晕{1}秒，并造成{2}*(体+技)的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 315, "cn": "|cff00ffff被动效果：|r物理攻击{0}%几率造成麻痹，额外提升{1}点攻击力", "ctx": "Ubertip,Unubertip"}
+{"id": 316, "cn": "|cff00ffff被动效果：|r物理攻击吸收{0}%伤害恢复自身生命值，{1}%几率吸取{2}点查克拉，并造成{3}*(体+技)的伤害(|cffff3333物理伤害|r)", "ctx": "Ubertip"}
+{"id": 317, "cn": "|cff00ffff被动效果：|r被攻击时有{0}%的几率进入虚化,{1}%几率造成{2}*技伤害", "ctx": "Ubertip"}
+{"id": 318, "cn": "|cff00ffff被动效果：|r额外增加{0}点术，减少受到的{1}%的物理伤害，增加{2}%的闪避，物理攻击{3}%几率造成{4}*技的物理伤害", "ctx": "Ubertip"}
+{"id": 319, "cn": "|cff00ffff距离时间：|r400", "ctx": "Ubertip", "full": "命令傀儡进行攻击。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff距离时间：|r400|n|cff00ffff冷却时间：|r25|n|n|cff00ffff伤害：|r造成 3000+3*体 的伤害"}
+{"id": 320, "cn": "|cff00ffff距离时间：|r450", "ctx": "Ubertip"}
+{"id": 321, "cn": "|cff00ffff距离时间：|r500", "ctx": "Ubertip", "full": "锁定目标在1秒后瞬身到目标位置。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff距离时间：|r500|n|cff00ffff冷却时间：|r22|n|n|cff00ffff伤害：|r造成 1000+3*体 的伤害"}
+{"id": 322, "cn": "|cff00ffff距离时间：|r600", "ctx": "Ubertip", "full": "锁定目标在0.8秒后瞬身到目标位置。|n|n|cff00ffff施法类型：|r单体 |cffff3333物理伤害|r|n|cff00ffff距离时间：|r600|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r造成 1400 的伤害"}
+{"id": 323, "cn": "|cff00ffff距离时间：|r650", "ctx": "Ubertip"}
+{"id": 324, "cn": "|cff00ffff距离时间：|r700", "ctx": "Ubertip", "full": "投出大量沙子。|n|n|cff00ffff施法类型：|r目标方向 |cffff3333忍术伤害|r|n|cff00ffff距离时间：|r700|n|cff00ffff冷却时间：|r20|n|n|cff00ffff伤害：|r每道造成 200+0.3*体 的伤害"}
+{"id": 325, "cn": "|cff00ffff距离时间：|r800", "ctx": "Ubertip", "full": "用沙子聚成一把坚硬的抢。|n|n|cff00ffff施法类型：|r单体 |cffff3333忍术伤害|r|n|cff00ffff距离时间：|r800|n|cff00ffff冷却时间：|r35|n|n|cff00ffff伤害：|r造成 1000+3*体 的伤害"}
+{"id": 326, "cn": "|cff00ffff距离：|r1000", "ctx": "Ubertip", "full": "吐出雾气迷惑敌人|n|n|cff00ffff类型：|r单体|n|cff00ffff效果：|r击中时眩晕1秒，持续9秒60%几率攻击丢失.|n|cff00ffff距离：|r1000|n|cff00ffff冷却：|r10"}
+{"id": 327, "cn": "|cff00ffff距离：|r全图", "ctx": "Ubertip", "full": "快速到达目标单位位置|n|n|cff00ffff类型：|r目标单体|n|cff00ffff距离：|r全图|n|cff00ffff冷却：|r4"}
+{"id": 328, "cn": "|cff00ffff输出伤害：|r10%", "ctx": "Ubertip"}
+{"id": 329, "cn": "|cff00ffff输出伤害：|r30%", "ctx": "Ubertip"}
+{"id": 330, "cn": "|cff00ffff输出伤害：|r40%", "ctx": "Ubertip"}
+{"id": 331, "cn": "|cff00ffff途经造成{0}+{1}倍全属性伤害，爆炸{2}倍全属性伤害|r", "ctx": "Ubertip", "full": "膨胀求道玉。|n|cff00ffff途经造成1000+5倍全属性伤害，爆炸10倍全属性伤害|r"}
+{"id": 332, "cn": "|cff00ffff速度：|r-{0}%({1}%)", "ctx": "Ubertip", "full": "持续对周围的敌人伤害，并逐渐削弱其抗性和攻击移动速度。|n|cff00ffff伤害：|r500+0.3*全属性 |cffff4444忍术伤害|r|n|cff00ffff物抗：|r-8%(64%)|n|cff00ffff忍抗：|r-6%(48%)|n|cff00ffff速度：|r-20%(160%)|n|cffff4444括号内为最大数值|r"}
+{"id": 333, "cn": "|cff00ffff造成{0}+{1}倍全属性的伤害。|r", "ctx": "Ubertip", "full": "在目标单位身后开启一道空间，发射一阵骨刺对其造成伤害。|n|cff00ffff造成500+0.2倍全属性的伤害。|r"}
+{"id": 334, "cn": "|cff00ffff额外技能：|r六道援助、切换引力", "ctx": "Ubertip"}
+{"id": 335, "cn": "|cff00ffff魔法消耗：|r150/秒", "ctx": "Ubertip", "full": "\"满月特殊能力,使自身进入水的状态以闪避物理攻击|n|n|cff00ffff类型：|r自身|n|cff00ffff闪避几率：|r70%|n|cff00ffff魔法消耗：|r150/秒\""}
+{"id": 336, "cn": "|cff80ffff(括号内为飞鸟乘骑额外加成)|r", "ctx": "Ubertip"}
+{"id": 337, "cn": "|cff80ffff三船与半藏的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff三船与半藏的组合。|r|n|cffc0c0c0-20%几率减少65%的所受伤害|n-20%几率增加35%的造成伤害|r"}
+{"id": 338, "cn": "|cff80ffff人柱力相互提升。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff人柱力相互提升。|r|n|cffc0c0c0-物理攻击21%几率造成(全属性*0.8)的物理伤害|n-增加1%的生命恢复|r"}
+{"id": 339, "cn": "|cff80ffff以佐助为首的队伍。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff以佐助为首的队伍。|r|n|cffc0c0c0-提升15%的攻击移动速度|n-受到攻击10%几率闪避|n-增加120%的查克拉回复速度|r"}
+{"id": 340, "cn": "|cff80ffff佐助与大蛇丸的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佐助与大蛇丸的组合。|r|n|cffc0c0c0-物理攻击永不丢失|n-增加1%的生命恢复|r"}
+{"id": 341, "cn": "|cff80ffff佩恩、小南与长门的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩、小南与长门的组合。|r|n|cffc0c0c0-抵消12%的受伤伤害|n-抵消20%的忍术伤害|n-增加20%的闪避|n-受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 342, "cn": "|cff80ffff佩恩与小南的守护组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩与小南的守护组合。|r|n|cffc0c0c0-抵消6%的受伤伤害|n-抵消13%的忍术伤害|n-增加18%的闪避|n-佩恩受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 343, "cn": "|cff80ffff凯与鬼鲛的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff凯与鬼鲛的组合。|r|n|cffc0c0c0-额外增加50点全属性|n-物理攻击增加20%吸血|n-物理攻击3%几率造成10倍伤害|r"}
+{"id": 344, "cn": "|cff80ffff卡卡西与凯的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff卡卡西与凯的组合。|r|n|cffc0c0c0-提升13%的伤害输出|n-抵消8%的所受伤害|r"}
+{"id": 345, "cn": "|cff80ffff君麻吕和重吾的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff君麻吕和重吾的组合。|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-额外50点全属性|n-造成伤害25%几率增加13%的伤害|r"}
+{"id": 346, "cn": "|cff80ffff大蛇丸、红豆与兜的组合。|r|cffc0c0c0", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸、红豆与兜的组合。|r|cffc0c0c0|n-增加3点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|n-增加10%的伤害输出|r"}
+{"id": 347, "cn": "|cff80ffff大蛇丸与兜的组合。|r|cffc0c0c0", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff大蛇丸与兜的组合。|r|cffc0c0c0|n-增加2点术成长|n-物理攻击减少目标30%的攻击力和攻击移动速度并造成当前术的忍术伤害|r"}
+{"id": 348, "cn": "|cff80ffff宇智波的力量。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff宇智波的力量。|r|n|cffc0c0c0-提升15%的伤害输出|r"}
+{"id": 349, "cn": "|cff80ffff已达到最高等级", "ctx": "Ubertip"}
+{"id": 350, "cn": "|cff80ffff已达到最高等级|r", "ctx": "Ubertip,Unubertip", "full": "强制打开体内八门限制，借此引出比原本的威力强上数十倍的绝招，但在获得力量的同时，施术者本身有可能会遭到损伤。|n|cff80ffff已达到最高等级|r|n|n|cff00ffff施法类型：|r被动|n|cff00ffff被动效果：|r抵消50%的物理伤害，额外提升140的力和技|n"}
+{"id": 351, "cn": "|cff80ffff带土和卡卡西之间的羁绊。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff带土和卡卡西之间的羁绊。|r|n|cffc0c0c0-提升18%的攻击移动速度|n-额外50点全属性|n-增加2点术的成长|r"}
+{"id": 352, "cn": "|cff80ffff影的力量。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff影的力量。|r|n|cffc0c0c0-提升每秒100点的生命回复速度和120%的查克拉回复速度|n-提升16%的伤害输出|r"}
+{"id": 353, "cn": "|cff80ffff技能等级在人物{0}级时提升", "ctx": "Ubertip"}
+{"id": 354, "cn": "|cff80ffff技能等级在人物{0}级时提升|r|cffff3333", "ctx": "Ubertip"}
+{"id": 355, "cn": "|cff80ffff斑和带土的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff斑和带土的组合。|r|n|cffc0c0c0-抵消15%的忍术伤害和物理伤害|n-提升35%的攻击速度和10%的移动速度|n-物理攻击8%几率造成5倍暴击|r"}
+{"id": 356, "cn": "|cff80ffff日斩与团藏的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff日斩与团藏的组合。|r|n|cffc0c0c0-提升15%的伤害输出|n-增加80%的查克拉恢复速度|r"}
+{"id": 357, "cn": "|cff80ffff是敌也是友，柱间与斑的力量|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff是敌也是友，柱间与斑的力量|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-抵消10%的所受伤害|n-额外增加50点全属性|r"}
+{"id": 358, "cn": "|cff80ffff晓的力量。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff晓的力量。|r|n|cffc0c0c0-额外提升25点全属性(每10级增加一次)|n-抵消20%的忍术伤害和物理伤害|n-提升30%的攻击速度和20%的移动速度|r"}
+{"id": 359, "cn": "|cff80ffff木叶三忍|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff木叶三忍|r|n|cffc0c0c0-提升每秒80点的生命回复速度|n-提升25%的移动速度|n-额外增加50点全属性|r|n|cffc0c0c0-提升8%的技能伤害|r"}
+{"id": 360, "cn": "|cff80ffff柱间和扉间兄弟间的羁绊。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff柱间和扉间兄弟间的羁绊。|r|n|cffc0c0c0-提升17%的攻击移动速度|n-物理攻击18%几率造成(全属性*0.6)的忍术伤害|r"}
+{"id": 361, "cn": "|cff80ffff树叶飞舞之处，火亦生生不息。火光将会继续照亮村子，并且让新生的树叶发芽。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff树叶飞舞之处，火亦生生不息。火光将会继续照亮村子，并且让新生的树叶发芽。|r|n|cffc0c0c0-额外提升25点全属性(每10级增加一次)|n-抵消20%的忍术伤害和物理伤害|n-提升25%的攻击速度和25%的移动速度|r"}
+{"id": 362, "cn": "|cff80ffff水月与再不斩。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水月与再不斩。|r|n|cffc0c0c0-增加50点技|n-每提升10级增加80点攻击力|n-物理攻击30%几率无视目标护甲造成伤害|r"}
+{"id": 363, "cn": "|cff80ffff水门与鸣人的组合。|r|cffc0c0c0", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水门与鸣人的组合。|r|cffc0c0c0|n-提升每秒50点的生命回复速度和120%的查克拉回复速度|n-物理攻击时45%几率附带造成伤害的物理伤害|r"}
+{"id": 364, "cn": "|cff80ffff继承大蛞蝓的{0}%伤害,承受{1}%的伤害|r", "ctx": "Ubertip", "full": "\"分裂出数个小蛞蝓。|n|cff80ffff继承大蛞蝓的30%伤害,承受200%的伤害|r\""}
+{"id": 365, "cn": "|cff80ffff能为同伴加快金钱收入。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff能为同伴加快金钱收入。|r|n|cffc0c0c0-队友金钱收入+3%|n-自身金钱收入+6%|r"}
+{"id": 366, "cn": "|cff80ffff被秽土转生到战争的队伍。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff被秽土转生到战争的队伍。|r|n|cffc0c0c0-提升每秒50点的生命回复速度|n-抵消6%的所受伤害|n-额外附加15点全属性(每10级增加一次)|r"}
+{"id": 367, "cn": "|cff80ffff这就是忍者的宿命，再不斩与白|r|cffc0c0c0", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff这就是忍者的宿命，再不斩与白|r|cffc0c0c0|n-增加15%的伤害输出|n-生命值低于30%时给予2秒免疫所有伤害|r"}
+{"id": 368, "cn": "|cff80ffff迪达拉与蝎的艺术理念。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff迪达拉与蝎的艺术理念。|r|n|cffc0c0c0-提升12%的伤害输出|n-提升80%的查克拉回复速度|n-增加1点全属性成长|r"}
+{"id": 369, "cn": "|cff80ffff雾忍村的黑暗时期。|r|cffc0c0c0", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff雾忍村的黑暗时期。|r|cffc0c0c0|n-增加2点全属性成长|n-提升12%的技能伤害|n-增加200%的查克拉恢复速度|r"}
+{"id": 370, "cn": "|cff80ffff飞段与角都组合的不死二人。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff飞段与角都组合的不死二人。|r|n|cffc0c0c0-抵消8%的所受伤害|n-提升25%的攻击速度和12%的移动速度|n-提升2%的生命回复|r"}
+{"id": 371, "cn": "|cff80ffff鸣人和佐助之间的羁绊。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鸣人和佐助之间的羁绊。|r|n|cffc0c0c0-提升30%的攻击速度|n-额外50点全属性|n-攻击有25%几率造成范围伤害|r"}
+{"id": 372, "cn": "|cff80ffff鼬与鬼鲛组成的强大组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬与鬼鲛组成的强大组合。|r|n|cffc0c0c0-提升26%的攻击力|n-抵消23%的物理伤害|n-造成伤害25%几率提升伤害20%|r"}
+{"id": 373, "cn": "|cff80ffff鼬和佐助兄弟间的羁绊。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬和佐助兄弟间的羁绊。|r|n|cffc0c0c0-提升15%的攻击速度|n-21%几率造成(全属性*0.8)的伤害|r"}
+{"id": 374, "cn": "|cff80ffff鼬和止水的组合。|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬和止水的组合。|r|n|cffc0c0c0-提升20%的攻击移动速度|n-额外增加50点全属性|n-当生命值低于30%时获得须佐之甲效果|r"}
+{"id": 375, "cn": "|cffc0c0c0-{0}%几率减少{1}%的所受伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff三船与半藏的组合。|r|n|cffc0c0c0-20%几率减少65%的所受伤害|n-20%几率增加35%的造成伤害|r"}
+{"id": 376, "cn": "|cffc0c0c0-增加{0}点技", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff水月与再不斩。|r|n|cffc0c0c0-增加50点技|n-每提升10级增加80点攻击力|n-物理攻击30%几率无视目标护甲造成伤害|r"}
+{"id": 377, "cn": "|cffc0c0c0-抵消{0}%的受伤伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佩恩与小南的守护组合。|r|n|cffc0c0c0-抵消6%的受伤伤害|n-抵消13%的忍术伤害|n-增加18%的闪避|n-佩恩受到物理攻击10%几率抵消当次伤害|r"}
+{"id": 378, "cn": "|cffc0c0c0-抵消{0}%的忍术伤害和物理伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff斑和带土的组合。|r|n|cffc0c0c0-抵消15%的忍术伤害和物理伤害|n-提升35%的攻击速度和10%的移动速度|n-物理攻击8%几率造成5倍暴击|r"}
+{"id": 379, "cn": "|cffc0c0c0-抵消{0}%的所受伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff飞段与角都组合的不死二人。|r|n|cffc0c0c0-抵消8%的所受伤害|n-提升25%的攻击速度和12%的移动速度|n-提升2%的生命回复|r"}
+{"id": 380, "cn": "|cffc0c0c0-提升{0}%的伤害输出", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff卡卡西与凯的组合。|r|n|cffc0c0c0-提升13%的伤害输出|n-抵消8%的所受伤害|r"}
+{"id": 381, "cn": "|cffc0c0c0-提升{0}%的伤害输出|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff宇智波的力量。|r|n|cffc0c0c0-提升15%的伤害输出|r"}
+{"id": 382, "cn": "|cffc0c0c0-提升{0}%的技能伤害|r", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff木叶三忍|r|n|cffc0c0c0-提升每秒80点的生命回复速度|n-提升25%的移动速度|n-额外增加50点全属性|r|n|cffc0c0c0-提升8%的技能伤害|r"}
+{"id": 383, "cn": "|cffc0c0c0-提升{0}%的攻击力", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬与鬼鲛组成的强大组合。|r|n|cffc0c0c0-提升26%的攻击力|n-抵消23%的物理伤害|n-造成伤害25%几率提升伤害20%|r"}
+{"id": 384, "cn": "|cffc0c0c0-提升{0}%的攻击移动速度", "ctx": "Buffubertip,Ubertip", "full": "|n|cffc0c0c0-提升16%的攻击移动速度|n-额外50点全属性|n-造成伤害20%几率提升伤害18%|r"}
+{"id": 385, "cn": "|cffc0c0c0-提升{0}%的攻击速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff鼬和佐助兄弟间的羁绊。|r|n|cffc0c0c0-提升15%的攻击速度|n-21%几率造成(全属性*0.8)的伤害|r"}
+{"id": 386, "cn": "|cffc0c0c0-提升每秒{0}点的生命回复速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff是敌也是友，柱间与斑的力量|r|n|cffc0c0c0-提升每秒60点的生命回复速度|n-抵消10%的所受伤害|n-额外增加50点全属性|r"}
+{"id": 387, "cn": "|cffc0c0c0-提升每秒{0}点的生命回复速度和{1}%的查克拉回复速度", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff影的力量。|r|n|cffc0c0c0-提升每秒100点的生命回复速度和120%的查克拉回复速度|n-提升16%的伤害输出|r"}
+{"id": 388, "cn": "|cffc0c0c0-物理攻击{0}%几率造成(全属性*{1})的物理伤害", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff人柱力相互提升。|r|n|cffc0c0c0-物理攻击21%几率造成(全属性*0.8)的物理伤害|n-增加1%的生命恢复|r"}
+{"id": 389, "cn": "|cffc0c0c0-物理攻击永不丢失", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff佐助与大蛇丸的组合。|r|n|cffc0c0c0-物理攻击永不丢失|n-增加1%的生命恢复|r"}
+{"id": 390, "cn": "|cffc0c0c0-队友金钱收入+{0}%", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff能为同伴加快金钱收入。|r|n|cffc0c0c0-队友金钱收入+3%|n-自身金钱收入+6%|r"}
+{"id": 391, "cn": "|cffc0c0c0-额外增加{0}点全属性", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff凯与鬼鲛的组合。|r|n|cffc0c0c0-额外增加50点全属性|n-物理攻击增加20%吸血|n-物理攻击3%几率造成10倍伤害|r"}
+{"id": 392, "cn": "|cffc0c0c0-额外提升{0}点全属性(每{1}级增加一次)", "ctx": "Buffubertip,Ubertip", "full": "|cff80ffff晓的力量。|r|n|cffc0c0c0-额外提升25点全属性(每10级增加一次)|n-抵消20%的忍术伤害和物理伤害|n-提升30%的攻击速度和20%的移动速度|r"}
+{"id": 393, "cn": "|cffff2d2d吸收了神树和果实的力量，获得庞大的查克拉和超强的生命力|r|cffccffff", "ctx": "Ubertip"}
+{"id": 394, "cn": "|cffff3333 忍术伤害|r", "ctx": "Ubertip"}
+{"id": 395, "cn": "|cffff3333只会存在一个玩家通灵的魔像|r", "ctx": "Ubertip", "full": "通灵出外道魔像。|n|cffff3333只会存在一个玩家通灵的魔像|r|n|cff00ffff施法类型：|r召唤|n|cff00ffff持续时间：|r20|n|cff00ffff冷却时间：|r50"}
+{"id": 396, "cn": "|cffff3333有{0}%几率对普通单位造成{1}~{2}*技伤害或对英雄单位造成{3}~{4}*技伤害|r", "ctx": "Ubertip", "full": "毒攻击能造成每秒1500点的伤害，并减慢敌人的移动速度和的攻击速度。|n|cffff3333有20%几率对普通单位造成5~10*技伤害或对英雄单位造成2~4*技伤害|r"}
+{"id": 397, "cn": "|cffff3333物理伤害抵消{0}点", "ctx": "Ubertip", "full": "降低施加在八歧大蛇身上的伤害。|n|cffff3333物理伤害抵消2000点|n魔法抗性+25%|n每杀死一个单位恢复5%的生命值|r"}
+{"id": 398, "cn": "|cffff3333魔法攻击 魔法伤害 魔免无效", "ctx": "Ubertip"}
+{"id": 399, "cn": "|cffff4444括号内为最大数值|r", "ctx": "Ubertip", "full": "持续对周围的敌人伤害，并逐渐削弱其抗性和攻击移动速度。|n|cff00ffff伤害：|r500+0.3*全属性 |cffff4444忍术伤害|r|n|cff00ffff物抗：|r-8%(64%)|n|cff00ffff忍抗：|r-6%(48%)|n|cff00ffff速度：|r-20%(160%)|n|cffff4444括号内为最大数值|r"}
+{"id": 400, "cn": "|cffff8040效果三：|r|cffffaf60以{0}%的速度恢复查克拉值|r", "ctx": "Ubertip"}
+{"id": 401, "cn": "|cffff8040效果二：|r|cffffaf60攻击{0}%几率额外造成{1}*技的伤害|r(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 402, "cn": "|cffffcc00对召唤出来地单位造成{0}点的伤害。|r", "ctx": "Ubertip", "full": "\"去除目标单位身上所有的魔法效果。敌方单位会被固定住,持续时间为3秒。并且他们的移动速度也会以5的一个因子值来被减慢。不过在15秒的时间内，他们的移动速度会慢慢地恢复过来。|n|cffffcc00对召唤出来地单位造成400点的伤害。|r\"\""}
+{"id": 403, "cn": "|r|cff00ffff分身属性：|r施加伤害{0}% 受到伤害{1}倍", "ctx": "Ubertip"}
+{"id": 404, "cn": "|r|cff00ffff攻击力：|r100", "ctx": "Ubertip"}
+{"id": 405, "cn": "|r|cff00ffff攻击力：|r1000", "ctx": "Ubertip"}
+{"id": 406, "cn": "|r|cff00ffff攻击力：|r300", "ctx": "Ubertip"}
+{"id": 407, "cn": "|r|cff00ffff攻击力：|r50", "ctx": "Ubertip"}
+{"id": 408, "cn": "|r|cff00ffff攻击力：|r500", "ctx": "Ubertip"}
+{"id": 409, "cn": "|r|cff00ffff攻击力：|r5000", "ctx": "Ubertip"}
+{"id": 410, "cn": "|r|cff00ffff效果一：|r提升{0}的生命恢复，减少{1}%的物理伤害和{2}%的魔法伤害，抵消{3}%的所受伤害，增加{4}%的输出伤害", "ctx": "Ubertip", "full": "\"获得六道仙人的仙人之躯,拥有超强的恢复能力和阴阳遁|n|cffccffff|n|r|cff00ffff效果一：|r提升500的生命恢复，减少35%的物理伤害和20%的魔法伤害，抵消10%的所受伤害，增加12%的输出伤害|n|cff00ffff效果二：|r攻击25%几率额外造成1.7*技的伤害(|cffff3333忍术伤害|r)\""}
+{"id": 411, "cn": "|r|cff00ffff效果二：|r受到攻击有{0}%几率释放毒雾对{1}范围敌人造成{2}*术的(|cffff3333忍术伤害|r)", "ctx": "Ubertip"}
+{"id": 412, "cn": "|r|cff00ffff效果：|r对目标造成伤害有{0}%几率造成({1}*技能等级+{2}*术)的伤害(|cffff3333忍术伤害|r)，并降低目标{3}%的造成伤害和{4}%的攻击丢失。持续{5}秒。", "ctx": "Ubertip"}
+{"id": 413, "cn": "|r|cff00ffff施法类型：|r自身  |cffff3333混乱伤害|r", "ctx": "Ubertip"}
+{"id": 414, "cn": "|r|cff00ffff施法距离：|r1000", "ctx": "Ubertip", "full": "蝎本体人傀儡状态下利用水卷轴从掌心管道中喷出具有强大冲击力、腐蚀性和剧毒的水柱|n|n|cff00ffff施法类型：|r点方向 |cffff3333忍术伤害|n|r|cff00ffff施法距离：|r1000|n|cff00ffff冷却时间：|r7|n|n|cff00ffff伤害：|r造成 3000+6*术 的伤害"}
+{"id": 415, "cn": "|r|cff00ffff施法距离：|r900", "ctx": "Ubertip", "full": "蝎本体人傀儡状态下，利用火卷轴从掌心管道中喷出具有强大熔化力和温度的火焰。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|n|r|cff00ffff施法距离：|r900|n|cff00ffff持续时间：|r3|n|cff00ffff冷却时间：|r8|n|n|cff00ffff伤害：|r持续 600+4*术 的伤害"}
+{"id": 416, "cn": "|r|cff00ffff生命加成：|r3000", "ctx": "Ubertip"}
+{"id": 417, "cn": "|r|cff00ffff生命加成：|r6000", "ctx": "Ubertip"}
+{"id": 418, "cn": "|r|cff00ffff生命加成：|r9000", "ctx": "Ubertip"}
+{"id": 419, "cn": "|r|cff00ffff白绝伤害：|r100", "ctx": "Ubertip"}
+{"id": 420, "cn": "|r|cff00ffff白绝伤害：|r150", "ctx": "Ubertip"}
+{"id": 421, "cn": "|r|cff00ffff白绝伤害：|r200", "ctx": "Ubertip"}
+{"id": 422, "cn": "|r|cff00ffff白绝伤害：|r250", "ctx": "Ubertip"}
+{"id": 423, "cn": "|r|cff00ffff白绝伤害：|r300", "ctx": "Ubertip"}
+{"id": 424, "cn": "|r|cff00ffff白绝伤害：|r350", "ctx": "Ubertip"}
+{"id": 425, "cn": "|r|cff00ffff白绝伤害：|r400", "ctx": "Ubertip"}
+{"id": 426, "cn": "|r|cff00ffff白绝伤害：|r450", "ctx": "Ubertip"}
+{"id": 427, "cn": "|r|cff00ffff白绝伤害：|r50", "ctx": "Ubertip"}
+{"id": 428, "cn": "|r|cff00ffff白绝伤害：|r500", "ctx": "Ubertip"}
+{"id": 429, "cn": "|r|cff80ffff已达到最高等级|r", "ctx": "Ubertip"}
+{"id": 430, "cn": "|r提升{0}的生命恢复，减少{1}%的物理伤害和{2}%的魔法伤害", "ctx": "Ubertip", "full": "拥有尾兽的力量，肉体能力得到提升。|cff80ffff|n|r提升500的生命恢复，减少30%的物理伤害和15%的魔法伤害"}
+{"id": 431, "cn": "一口吐出大量水，瞬间吞噬敌人。", "ctx": "Ubertip", "full": "一口吐出大量水，瞬间吞噬敌人。|n|n|cff00ffff施法类型：|r点方向|cffff3333 忍术伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r9|n|n|cff00ffff伤害：|r造成 2000+5*术 的伤害"}
+{"id": 432, "cn": "一道强劲的震荡波能对一直线上的敌人造成{0}点的伤害。", "ctx": "Ubertip", "full": "一道强劲的震荡波能对一直线上的敌人造成1500点的伤害。\""}
+{"id": 433, "cn": "为周围友军提供{0}点的额外护甲。", "ctx": "Ubertip", "full": "为周围友军提供9999点的额外护甲。\""}
+{"id": 434, "cn": "也能探测到隐形单位。", "ctx": "Ubertip", "full": "在目标区域内投射一颗矮人族的照明弹，从而在13秒的时间内驱散那里的战争迷雾。|n也能探测到隐形单位。\""}
+{"id": 435, "cn": "云隐普遍使用的剑术。", "ctx": "Ubertip"}
+{"id": 436, "cn": "交换仓库内物品。", "ctx": "Ubertip"}
+{"id": 437, "cn": "从一具尸体中召唤出{0}个骷髅战士。", "ctx": "Ubertip", "full": "从一具尸体中召唤出2个骷髅战士。\""}
+{"id": 438, "cn": "从地面冒出根须使目标在{0}秒内不能动弹，并对其造成每秒{1}点的伤害。", "ctx": "Ubertip", "full": "从地面冒出根须使目标在1秒内不能动弹，并对其造成每秒0点的伤害。\""}
+{"id": 439, "cn": "从机械手发射一道激光炮。", "ctx": "Ubertip"}
+{"id": 440, "cn": "从蛞蝓口中吐出具腐蚀性的液体以攻击敌人，命中后可以溶解一切，攻击效果极强，是蛞蝓少有的攻击系的术。|cffff3333", "ctx": "Ubertip"}
+{"id": 441, "cn": "以惊人的速度和力量使出的后回旋踢。|cffff3333", "ctx": "Ubertip"}
+{"id": 442, "cn": "以自身重量进行一次践踏。", "ctx": "Ubertip", "full": "以自身重量进行一次践踏。|n|n|cff00ffff施法类型：|r自身范围 |cffff3333混乱伤害|r|n|cff00ffff作用范围：|r1100|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 1500+3*技 的伤害"}
+{"id": 443, "cn": "任意一件-", "ctx": "Ubertip", "full": "任意一件-|nYD之爪*1|nYD之甲*1|nYD之鞋*1"}
+{"id": 444, "cn": "传送一个指定物品给玩家英雄", "ctx": "Ubertip"}
+{"id": 445, "cn": "伤害：{0}", "ctx": "Ubertip", "full": "伤害：500,伤害：1000,伤害：2000,伤害：4000"}
+{"id": 446, "cn": "佩戴在左眼的小型观察眼，可快速记录敌人，作出判断!", "ctx": "Ubertip"}
+{"id": 447, "cn": "使得对于建筑物的攻击加", "ctx": "Ubertip"}
+{"id": 448, "cn": "使得对于建筑物的攻击加{0}倍的伤害。", "ctx": "Ubertip", "full": "使得对于建筑物的攻击加1倍的伤害。\""}
+{"id": 449, "cn": "使得有{0}%的概率让一次进攻能施放出{1}点的额外伤害，并能在秒内让对手处于昏晕状态。", "ctx": "Ubertip", "full": "使得有30%的概率让一次进攻能施放出800点的额外伤害，并能在秒内让对手处于昏晕状态。\""}
+{"id": 450, "cn": "使得输出伤害都会有几率提升.", "ctx": "Ubertip", "full": "使得输出伤害都会有几率提升.|n|n|cff00ffff效果一：|r对敌人造成的伤害会附带剧毒，持续2秒造成0.5*术的伤害(|cffff3333忍术伤害|r)|n|cff00ffff效果二：|r30%几率提升40%伤害值"}
+{"id": 451, "cn": "使用六道之力制造出三个影分身。", "ctx": "Ubertip"}
+{"id": 452, "cn": "使用沙铁迅速包裹自身，形成绝对防御!|cffff3333", "ctx": "Ubertip", "full": "使用沙铁迅速包裹自身，形成绝对防御!|cffff3333|n|r|n|cff00ffff施法类型：|r立即 |cffff3333忍术伤害|r|n|cff00ffff作用范围：|r400|n|cff00ffff使用效果：|r让400范围友军进入无敌状态，持续4秒.|n|cff00ffff冷却时间：|r12|n|n|cff00ffff伤害：|r造成 2000 的伤害"}
+{"id": 453, "cn": "使用装有剧毒的钢索，可配后背腰部的螺旋斩进行攻击", "ctx": "Ubertip", "full": "使用装有剧毒的钢索，可配后背腰部的螺旋斩进行攻击|n|n|cff00ffff施法类型：|r单体 |cffff3333物理伤害|r|n|cff00ffff施法距离：|r600|n|cff00ffff冷却时间：|r15|n|n|cff00ffff伤害：|r造成 5000+12*技 的伤害"}
+{"id": 454, "cn": "使用阴封印中存储的大量的查克拉可以提升体术和怪力的力量。", "ctx": "Ubertip"}
+{"id": 455, "cn": "使用须佐能乎发动强烈的千鸟，能穿透直线上的敌人。", "ctx": "Ubertip", "full": "使用须佐能乎发动强烈的千鸟，能穿透直线上的敌人。|n|n|cff00ffff施法类型：|r点方向 |cffff3333混乱伤害|r|n|cff00ffff施法距离：|r800|n|cff00ffff冷却时间：|r10|n|n|cff00ffff伤害：|r造成 2500+8*术 的伤害"}
+{"id": 456, "cn": "使目标单位处于隐形，但是一旦其攻击或者使用魔法则会显露原形。", "ctx": "Ubertip", "full": "使目标单位处于隐形，但是一旦其攻击或者使用魔法则会显露原形。|n持续 15秒。\""}
+{"id": 457, "cn": "使目标身上具有一层霜冻保护。这保护层能增加{0}点的护甲并使近战攻击该目标的敌人在{1}秒内减速。", "ctx": "Ubertip", "full": "使目标身上具有一层霜冻保护。这保护层能增加9999点的护甲并使近战攻击该目标的敌人在5秒内减速。|n持续5秒。\""}
+{"id": 458, "cn": "使砂铁形成砂铁锥攻击。|cffff3333", "ctx": "Ubertip"}
+{"id": 459, "cn": "修理建筑物和机械单位，需要消耗资源。", "ctx": "Ubertip"}
+{"id": 460, "cn": "修罗之攻(|cffffcc00Q|r) -", "ctx": "Ubertip"}
+{"id": 461, "cn": "停止消耗", "ctx": "Ubertip"}
+{"id": 462, "cn": "免疫大部分伤害", "ctx": "Ubertip"}
+{"id": 463, "cn": "入侵到目标体内", "ctx": "Ubertip", "full": "入侵到目标体内|n|n|cff00ffff类型：|r目标单体|n|cff00ffff特殊：|r能回到绝本体内|n|cff00ffff距离：|r500|n|cff00ffff冷却：|r5"}
+{"id": 464, "cn": "全属性+{0}", "ctx": "Description,Ubertip", "full": "|cff80ff80难度赠送(普通)|r|n普通难度给予玩家的礼物|n 全属性+20|n 生命最大值+200"}
+{"id": 465, "cn": "八门遁甲最终奥义，以燃烧生命为代价，使红色蒸汽形成龙形，以足以扭曲空间的超高速对对手进行致命的踢击。|cffff3333", "ctx": "Ubertip"}
+{"id": 466, "cn": "减少{0}%的忍术伤害", "ctx": "Ubertip", "full": "减少30%的忍术伤害|n900范围内友军减少10%的伤害，生命回复+400"}
+{"id": 467, "cn": "减少{0}%的物理伤害和{1}%的忍术伤害。", "ctx": "Ubertip", "full": "受到致命伤害时消耗须佐能乎抵消一次死亡，生命值回复到20%|n减少40%的物理伤害和20%的忍术伤害。"}
+{"id": 468, "cn": "减少{0}%的物理伤害和{1}%的忍术伤害，增加{2}点生命回复。", "ctx": "Ubertip", "full": "减少80%的物理伤害和60%的忍术伤害，增加1000点生命回复。"}
+{"id": 469, "cn": "减少{0}%的物理伤害，减少{1}%的所受伤害。", "ctx": "Ubertip", "full": "能减少施加在木人身上的伤害|n减少80%的物理伤害，减少20%的所受伤害。"}

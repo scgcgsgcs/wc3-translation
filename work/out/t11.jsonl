@@ -1,0 +1,443 @@
+{"id": 0, "en": "This unit is affected by Toad Oil.", "vi": "Đơn vị đang chịu tác dụng của Dầu Cóc."}
+{"id": 1, "en": "This unit is greatly slowed by Kirin.", "vi": "Đơn vị bị Kirin làm giảm mạnh tốc độ."}
+{"id": 2, "en": "This unit is in Deity Descent, so its HP, attack damage and armor are increased, and it is immune to magic.", "vi": "Đơn vị đang trong trạng thái Thiên Thần Giáng Thế nên Máu, sát thương đánh, giáp đều được tăng cường, đồng thời miễn nhiễm phép."}
+{"id": 3, "en": "This unit is under Armor Blessing, so its armor is increased.", "vi": "Đơn vị đang được Gia Hộ Giáp nên giáp được tăng."}
+{"id": 4, "en": "This unit is under Attack Aura, so its attack damage is increased.", "vi": "Đơn vị đang chịu Hào quang Tấn công nên sát thương đánh được tăng."}
+{"id": 5, "en": "This unit is trapped in an endless cycle of rebirth.", "vi": "Đơn vị đang mắc kẹt trong luân hồi vô tận."}
+{"id": 6, "en": "This unit has vanished, so it takes no damage for a short time.", "vi": "Đơn vị đang biến mất nên không nhận bất kỳ sát thương nào trong thời gian ngắn."}
+{"id": 7, "en": "This unit is bound by Soul Chain; when attacked, part of the damage is transferred to other units bound by Soul Chain.", "vi": "Đơn vị bị Xích linh hồn trói buộc, khi bị tấn công sẽ chuyển một phần sát thương sang các đơn vị khác cũng bị Xích linh hồn."}
+{"id": 8, "en": "This unit is protected by Divine Armor, so it is invulnerable.", "vi": "Đơn vị được Giáp thần thánh bảo vệ nên vô địch."}
+{"id": 9, "en": "This unit is Hollowfied; enemies cannot see it. Attacking or casting a spell reveals it.", "vi": "Đơn vị đang Hư hóa, kẻ địch không thể thấy. Nếu tấn công hoặc thi triển phép sẽ bị lộ diện."}
+{"id": 10, "en": "This unit is under Brilliance Aura, so its mana regen is increased.", "vi": "Đơn vị đang chịu Hào quang Huy Hoàng nên tốc độ hồi mana được tăng."}
+{"id": 11, "en": "This unit is under Chakra Regen Aura, so its mana regen is increased.", "vi": "Đơn vị đang chịu Hào quang Hồi Chakra nên tốc độ hồi mana được tăng."}
+{"id": 12, "en": "This unit is burning in Black Flames and takes damage over time.", "vi": "Đơn vị đang bị Hắc Viêm thiêu đốt nên liên tục nhận sát thương trong một thời gian."}
+{"id": 13, "en": "This unit is Inspired: increased attack and move speed and damage absorption.", "vi": "Đơn vị đang được Cổ vũ, tăng tốc độ đánh, tốc độ di chuyển và triệt tiêu sát thương."}
+{"id": 14, "en": "This unit is held in a Water Prison", "vi": "Đơn vị đang bị giam trong Thủy Lao"}
+{"id": 15, "en": "This unit is under Iron Sand Defense", "vi": "Đơn vị đang được Phòng thủ Sa Thiết"}
+{"id": 16, "en": "This unit is Invigorated; its HP regen is increased.", "vi": "Đơn vị đang được Hoạt Huyết nên tốc độ hồi máu tăng."}
+{"id": 17, "en": "This unit has Lightning Shield, so all nearby units take damage.", "vi": "Đơn vị có Khiên Sét nên mọi đơn vị xung quanh đều nhận sát thương."}
+{"id": 18, "en": "This unit gradually restores HP and Chakra.", "vi": "Đơn vị sẽ dần hồi phục Máu và Chakra."}
+{"id": 19, "en": "This unit gradually restores HP and Chakra.", "vi": "Đơn vị sẽ dần hồi phục Máu và Chakra."}
+{"id": 20, "en": "This unit is bound by the Golden Rope and cannot move or attack.", "vi": "Đơn vị bị Dây Hoảng Kim trói, không thể di chuyển hay tấn công."}
+{"id": 21, "en": "This unit is an illusion, so it takes extra damage from enemies.", "vi": "Đơn vị là ảo ảnh nên nhận thêm sát thương từ kẻ địch."}
+{"id": 22, "en": "This unit is invulnerable, so all attacks and spells have no effect on it.", "vi": "Đơn vị vô địch nên mọi đòn tấn công và phép thuật đều vô hiệu."}
+{"id": 23, "en": "This unit has Frost Armor; its armor is increased and melee attackers are briefly slowed.", "vi": "Đơn vị có Giáp Băng giá; giáp được tăng và đơn vị cận chiến tấn công nó sẽ bị làm chậm trong thời gian ngắn."}
+{"id": 24, "en": "This unit is burned by Phoenix Flame and takes continuous damage.", "vi": "Đơn vị bị Lửa Phượng Hoàng thiêu đốt, liên tục nhận sát thương."}
+{"id": 25, "en": "This unit is taking damage from Blizzard.", "vi": "Đơn vị đang nhận sát thương từ Bão tuyết."}
+{"id": 26, "en": "This unit is taking damage from Poison Needles.", "vi": "Đơn vị đang nhận sát thương từ Kim độc."}
+{"id": 27, "en": "This unit is being burned by Amaterasu.", "vi": "Đơn vị đang bị Amaterasu thiêu đốt."}
+{"id": 28, "en": "This unit's armor has been reduced.", "vi": "Giáp của đơn vị đã bị giảm."}
+{"id": 29, "en": "This unit is frozen and temporarily cannot move.", "vi": "Đơn vị bị đóng băng, tạm thời không thể di chuyển."}
+{"id": 30, "en": "This unit is slowed; its move speed and attack speed are reduced.", "vi": "Đơn vị bị làm chậm, tốc độ di chuyển và tốc độ đánh đều giảm."}
+{"id": 31, "en": "This unit is stunned, so its move speed and attack speed are slowed.", "vi": "Đơn vị bị choáng nên tốc độ di chuyển và tốc độ đánh bị giảm."}
+{"id": 32, "en": "This unit is stunned, so it cannot move, attack or cast spells.", "vi": "Đơn vị bị choáng nên không thể di chuyển, tấn công hay thi triển phép."}
+{"id": 33, "en": "This unit has been bled.", "vi": "Đơn vị đã bị lấy máu."}
+{"id": 34, "en": "This unit is burning in the Great Flame Formation... so its move speed and more are reduced...", "vi": "Đơn vị đang bị Đại Viêm Trận thiêu đốt... nên tốc độ di chuyển và các chỉ số khác bị giảm..."}
+{"id": 35, "en": "This unit is burning with Amaterasu... so its move speed and more are reduced...", "vi": "Đơn vị đang bị Amaterasu thiêu đốt... nên tốc độ di chuyển và các chỉ số khác bị giảm..."}
+{"id": 36, "en": "This unit is Petrified and temporarily cannot move.", "vi": "Đơn vị bị Hóa Đá, tạm thời không thể di chuyển."}
+{"id": 37, "en": "This unit has been detected, meaning enemies can see your unit.", "vi": "Đơn vị đã bị phát hiện, nghĩa là kẻ địch có thể nhìn thấy đơn vị của bạn."}
+{"id": 38, "en": "This unit was hit by a Poison Sting, so it takes continuous damage.", "vi": "Đơn vị trúng Gai độc nên liên tục nhận sát thương."}
+{"id": 39, "en": "This unit is entangled, so it cannot move or fly.", "vi": "Đơn vị bị quấn trói nên không thể di chuyển hay bay."}
+{"id": 40, "en": "This unit carries a regen item, so its HP regenerates continuously.", "vi": "Đơn vị mang Vật phẩm Hồi phục nên Máu liên tục hồi phục."}
+{"id": 41, "en": "This unit is slowed, so it moves slower than normal units.", "vi": "Đơn vị bị làm chậm nên di chuyển chậm hơn đơn vị bình thường."}
+{"id": 42, "en": "This unit is hasted, so it moves faster than normal units.", "vi": "Đơn vị được tăng tốc nên di chuyển nhanh hơn đơn vị bình thường."}
+{"id": 43, "en": "This unit was hit by Storm Bolt, so it cannot move, attack or cast spells.", "vi": "Đơn vị trúng Búa Bão nên không thể di chuyển, tấn công hay thi triển phép."}
+{"id": 44, "en": "This unit is in Lifesteal mode, so its attack damage is increased and its attacks also restore its HP.", "vi": "Đơn vị đang trong trạng thái Hút máu nên sát thương đánh được tăng, đồng thời đòn đánh hồi Máu cho bản thân."}
+{"id": 45, "en": "This building was hit by Corrosive Spit, so it takes damage over time.", "vi": "Công trình trúng Phun Ăn Mòn nên liên tục nhận sát thương trong một thời gian."}
+{"id": 46, "en": "This unit is affected by Flower Tree Pollen", "vi": "Đơn vị chịu ảnh hưởng của Phấn Hoa Thụ"}
+{"id": 47, "en": "This unit is held by Root Bind", "vi": "Đơn vị bị Rễ Cây Trói Buộc"}
+{"id": 48, "en": "This unit was hit by Foam; its attack accuracy is reduced.", "vi": "Đơn vị trúng Bọt, độ chính xác đòn đánh giảm."}
+{"id": 49, "en": "This unit is caught in a Web", "vi": "Đơn vị bị Mạng nhện trói"}
+{"id": 50, "en": "This unit is bound by Gold Dust", "vi": "Đơn vị bị Kim Sa trói buộc"}
+{"id": 51, "en": "This unit has been reborn.", "vi": "Đơn vị đã trùng sinh."}
+{"id": 52, "en": "This ward restores HP to nearby units.", "vi": "Vật canh gác này hồi Máu cho đơn vị xung quanh."}
+{"id": 53, "en": "The first attack while invisible deals extra damage.", "vi": "Đòn đánh đầu tiên khi tàng hình gây thêm sát thương."}
+{"id": 54, "en": "(Teleports immediately when more than half the players are in)", "vi": "(Dịch chuyển ngay khi quá nửa số người chơi đã vào)"}
+{"id": 55, "en": "-Used {0} Hearts!", "vi": "-Đã dùng {0} Tim!"}
+{"id": 56, "en": "-Obtained {0} Hearts!", "vi": "-Nhận được {0} Tim!"}
+{"id": 57, "en": "C2-Dragon", "vi": "C2-Rồng lớn"}
+{"id": 58, "en": "C3-No. 18", "vi": "C3-Số 18"}
+{"id": 59, "en": "QQ group: {0}", "vi": "Nhóm QQ: {0}"}
+{"id": 60, "en": "|c000080FFAkatsuki Defense |c00ffffFFv2.13|r", "vi": "|c000080FFAkatsuki Defense |c00ffffFFv2.13|r"}
+{"id": 61, "en": "|c000080FFAkatsuki Defense |c00ffffFfv2.13 Standard|r |c0080FF80Normal|r", "vi": "|c000080FFAkatsuki Defense |c00ffffFfv2.13 Tiêu chuẩn|r |c0080FF80Thường|r"}
+{"id": 62, "en": "|c000080FFAkatsuki Defense |c00ffffffv2.13 |c00ccccccSolo|r", "vi": "|c000080FFAkatsuki Defense |c00ffffffv2.13 |c00ccccccĐơn|r"}
+{"id": 63, "en": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Standard|r |c0080FF80Normal|r", "vi": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Tiêu chuẩn|r |c0080FF80Thường|r"}
+{"id": 64, "en": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Standard|r |c0080FFFFHard|r", "vi": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Tiêu chuẩn|r |c0080FFFFKhó|r"}
+{"id": 65, "en": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Standard|r |c00FF00FFElite Team|r", "vi": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Tiêu chuẩn|r |c00FF00FFĐội Tinh Anh|r"}
+{"id": 66, "en": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Standard|r |c00FF8080Nightmare|r", "vi": "|c000080FFAkatsuki Defense |c00ffffffv2.13 Tiêu chuẩn|r |c00FF8080Ác mộng|r"}
+{"id": 67, "en": "|c000080FFAkatsuki Defense|rv2.13", "vi": "|c000080FFAkatsuki Defense|rv2.13"}
+{"id": 68, "en": "|c0000ff00Standard Mode|r", "vi": "|c0000ff00Chế độ Tiêu chuẩn|r"}
+{"id": 69, "en": "|c002Dff2D[Notice]|r: The |c00ff0000Ten-Tails|r is complete!!", "vi": "|c002Dff2D[Chú ý]|r: |c00ff0000Thập Vĩ|r đã hoàn thành!!"}
+{"id": 70, "en": "|c00808080○Left|r", "vi": "|c00808080○Đã rời|r"}
+{"id": 71, "en": "|c0080FF80[Message]:|r ", "vi": "|c0080FF80[Thông báo]:|r "}
+{"id": 72, "en": "|c0080FF80[Message]:|r Quest complete.", "vi": "|c0080FF80[Thông báo]:|r Nhiệm vụ hoàn thành."}
+{"id": 73, "en": "|c0080FF80[Message]:|r Quest completed.", "vi": "|c0080FF80[Thông báo]:|r Nhiệm vụ đã hoàn thành."}
+{"id": 74, "en": "|c0080FF80[Message]:|r You already have one!", "vi": "|c0080FF80[Thông báo]:|r Bạn đã có một món rồi!"}
+{"id": 75, "en": "|c0080FF80[Message]:|r All Stats increased: ", "vi": "|c0080FF80[Thông báo]:|r Toàn thuộc tính tăng: "}
+{"id": 76, "en": "|c0080FF80[Message]:|r Combined |cFF00FFFFHoly Beast Set|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cFF00FFFFBộ Thánh Thú|r thành công!"}
+{"id": 77, "en": "|c0080FF80[Message]:|r Combined |cFFFF0000YD Set|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cFFFF0000Bộ YD|r thành công!"}
+{"id": 78, "en": "|c0080FF80[Message]:|r Combined |cFFFF0000Shigure|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cFFFF0000Thời Vũ|r thành công!"}
+{"id": 79, "en": "|c0080FF80[Message]:|r Combined |cFFFF0000Cursed Blade|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cFFFF0000Họa Thái Đao|r thành công!"}
+{"id": 80, "en": "|c0080FF80[Message]:|r Combined |cFFFF0000Hiten|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cFFFF0000Phi Thiên|r thành công!"}
+{"id": 81, "en": "|c0080FF80[Message]:|r Combined |cff00ffffYata Mirror|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffGương Yata|r thành công!"}
+{"id": 82, "en": "|c0080FF80[Message]:|r Combined |cff00ffffItegumo|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffItegumo|r thành công!"}
+{"id": 83, "en": "|c0080FF80[Message]:|r Combined |cff00ffffTotsuka Blade|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffKiếm Totsuka|r thành công!"}
+{"id": 84, "en": "|c0080FF80[Message]:|r Combined |cff00ffffIzumi|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffIzumi|r thành công!"}
+{"id": 85, "en": "|c0080FF80[Message]:|r Combined |cff00ffffAme no Murakumo|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffThiên Tùng Vân|r thành công!"}
+{"id": 86, "en": "|c0080FF80[Message]:|r Combined |cff00ffffAkatsuki Cloak: Final|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffÁo Akatsuki: Chung Cực|r thành công!"}
+{"id": 87, "en": "|c0080FF80[Message]:|r Combined |cff00ffffAkatsuki Set|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffBộ Akatsuki|r thành công!"}
+{"id": 88, "en": "|c0080FF80[Message]:|r Combined |cff00ffffChakra Tactical Set|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffBộ Chiến Thuật Chakra|r thành công!"}
+{"id": 89, "en": "|c0080FF80[Message]:|r Combined |cff00ffffRasho Ring|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffNhẫn La Sinh|r thành công!"}
+{"id": 90, "en": "|c0080FF80[Message]:|r Combined |cff00ffffKagero|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffDương Viêm|r thành công!"}
+{"id": 91, "en": "|c0080FF80[Message]:|r Combined |cff00ffffRaijin Sword|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff00ffffLôi Thần Kiếm|r thành công!"}
+{"id": 92, "en": "|c0080FF80[Message]:|r Combined |cff80ff80Ninjutsu Battle Armor|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff80ff80Chiến Giáp Nhẫn Thuật|r thành công!"}
+{"id": 93, "en": "|c0080FF80[Message]:|r Combined |cff80ff80Chakra Blade|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff80ff80Đao Chakra|r thành công!"}
+{"id": 94, "en": "|c0080FF80[Message]:|r Combined |cff99cc00Yasaka Magatama|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cff99cc00Yasaka Magatama|r thành công!"}
+{"id": 95, "en": "|c0080FF80[Message]:|r Combined |cffff0000Ultimate Artifact|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffff0000Thần Khí Tối Thượng|r thành công!"}
+{"id": 96, "en": "|c0080FF80[Message]:|r Combined |cffff0000Chakra Fruit [Fake]|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffff0000Quả Chakra [Giả]|r thành công!"}
+{"id": 97, "en": "|c0080FF80[Message]:|r Combined |cffff5959Crimson Tomoe|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffff5959Tomoe Đỏ|r thành công!"}
+{"id": 98, "en": "|c0080FF80[Message]:|r Combined |cffff80ffYamata Scale Armor|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffff80ffGiáp Vảy Bát Kỳ|r thành công!"}
+{"id": 99, "en": "|c0080FF80[Message]:|r Combined |cffffff00Legend - Yata Mirror|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffffff00Huyền Thoại - Gương Yata|r thành công!"}
+{"id": 100, "en": "|c0080FF80[Message]:|r Combined |cffffff00Amaterasu|r!", "vi": "|c0080FF80[Thông báo]:|r Ghép |cffffff00Amaterasu|r thành công!"}
+{"id": 101, "en": "|c0080FF80[Message]:|r Combined Twin Swords: Hiramekarei!", "vi": "|c0080FF80[Thông báo]:|r Ghép Song Đao: Hiramekarei thành công!"}
+{"id": 102, "en": "|c0080FF80[Message]:|r Combined Greatsword: Samehada!", "vi": "|c0080FF80[Thông báo]:|r Ghép Đại Đao: Samehada thành công!"}
+{"id": 103, "en": "|c0080FF80[Message]:|r Combine failed, cost refunded!", "vi": "|c0080FF80[Thông báo]:|r Ghép thất bại, hoàn lại chi phí!"}
+{"id": 104, "en": "|c0080FF80[Message]:|r Combine failed, gold refunded!", "vi": "|c0080FF80[Thông báo]:|r Ghép thất bại, hoàn lại vàng!"}
+{"id": 105, "en": "|c0080FF80[Message]:|r Combine successful!", "vi": "|c0080FF80[Thông báo]:|r Ghép thành công!"}
+{"id": 106, "en": "|c0080FF80[Message]:|r Combined Severing Blade: Kubikiribocho!", "vi": "|c0080FF80[Thông báo]:|r Ghép Đoạn Đao: Kubikiribocho thành công!"}
+{"id": 107, "en": "|c0080FF80[Message]:|r Combined Blast Sword: Shibuki!", "vi": "|c0080FF80[Thông báo]:|r Ghép Bạo Đao: Shibuki thành công!"}
+{"id": 108, "en": "|c0080FF80[Message]:|r Combined Blunt Sword: Kabutowari!", "vi": "|c0080FF80[Thông báo]:|r Ghép Độn Đao: Kabutowari thành công!"}
+{"id": 109, "en": "|c0080FF80[Message]:|r Combined Longsword: Nuibari!", "vi": "|c0080FF80[Thông báo]:|r Ghép Trường Đao: Nuibari thành công!"}
+{"id": 110, "en": "|c0080FF80[Message]:|r Combined Lightning Blade: Kiba!", "vi": "|c0080FF80[Thông báo]:|r Ghép Lôi Đao: Kiba thành công!"}
+{"id": 111, "en": "|c0080FF80[Message]:|r Bounty Quest complete! Received |c00ffcc00", "vi": "|c0080FF80[Thông báo]:|r Hoàn thành Nhiệm vụ truy nã! Nhận được |c00ffcc00"}
+{"id": 112, "en": "|c0080FF80[Message]:|r Intel obtained, hurry back and hand it in! (hc)", "vi": "|c0080FF80[Thông báo]:|r Đã có tình báo, mau quay về nộp! (hc)"}
+{"id": 113, "en": "|c0080FF80[Message]:|r Quest accepted!", "vi": "|c0080FF80[Thông báo]:|r Đã nhận nhiệm vụ!"}
+{"id": 114, "en": "|c0080FF80[Message]:|r Your equal share: ", "vi": "|c0080FF80[Thông báo]:|r Bạn được chia đều "}
+{"id": 115, "en": "|c0080FF80[Message]:|r A Bounty Quest is in progress!", "vi": "|c0080FF80[Thông báo]:|r Nhiệm vụ truy nã đang diễn ra!"}
+{"id": 116, "en": "|c0080FF80[Message]:|r The bounty target has escaped.", "vi": "|c0080FF80[Thông báo]:|r Mục tiêu truy nã đã trốn thoát."}
+{"id": 117, "en": "|c0080FF80[Message]:|r Gold still needed to buy directly: |c00FFDC00", "vi": "|c0080FF80[Thông báo]:|r Muốn mua thẳng còn thiếu vàng: |c00FFDC00"}
+{"id": 118, "en": "|c0080FF80[Message]:|r Held items conflict!", "vi": "|c0080FF80[Thông báo]:|r Vật phẩm đang mang bị xung đột!"}
+{"id": 119, "en": "|c0080FF80[Message]:|r Beat your |c00ffcccc{0}|rx self! Received |c00ffcc00", "vi": "|c0080FF80[Thông báo]:|r Thách đấu bản thân |c00ffcccc{0}|r lần thành công! Nhận được |c00ffcc00"}
+{"id": 120, "en": "|c0080FF80[Message]:|r Exchanged for a |cff99cc00Yasaka Magatama|r", "vi": "|c0080FF80[Thông báo]:|r Đổi lấy một |cff99cc00Yasaka Magatama|r"}
+{"id": 121, "en": "|c0080FF80[Message]:|r A player is challenging the Rogue Ninja!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Ninja Đào Tẩu!"}
+{"id": 122, "en": "|c0080FF80[Message]:|r A player is challenging an Akatsuki Member!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Thành viên Akatsuki!"}
+{"id": 123, "en": "|c0080FF80[Message]:|r A player is challenging Suzaku!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Chu Tước!"}
+{"id": 124, "en": "|c0080FF80[Message]:|r A player is challenging Genbu!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Huyền Vũ!"}
+{"id": 125, "en": "|c0080FF80[Message]:|r A player is challenging Byakko!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Bạch Hổ!"}
+{"id": 126, "en": "|c0080FF80[Message]:|r A player is challenging Seiryu!", "vi": "|c0080FF80[Thông báo]:|r Có người chơi đang thách đấu Thanh Long!"}
+{"id": 127, "en": "|c0080FF80[Message]:|r Requirements not met!", "vi": "|c0080FF80[Thông báo]:|r Không đủ điều kiện!"}
+{"id": 128, "en": "|c0080FF80[Message]:|r Orb triggered: stats up, HP regen", "vi": "|c0080FF80[Thông báo]:|r Ngọc kích hoạt hiệu ứng: tăng chỉ số, hồi máu"}
+{"id": 129, "en": "|c0080FF80[Message]:|r EXP gained: ", "vi": "|c0080FF80[Thông báo]:|r Kinh nghiệm nhận được: "}
+{"id": 130, "en": "|c0080FF80[Message]:|r Auto-converted to - Sage Mode", "vi": "|c0080FF80[Thông báo]:|r Tự động chuyển thành - Tiên Nhân Mode"}
+{"id": 131, "en": "|c0080FF80[Message]:|r Auto-converted to - Power of the Six Paths", "vi": "|c0080FF80[Thông báo]:|r Tự động chuyển thành - Sức mạnh Lục Đạo"}
+{"id": 132, "en": "|c0080FF80[Message]:|r Auto-converted to - Moon Plan", "vi": "|c0080FF80[Thông báo]:|r Tự động chuyển thành - Kế Hoạch Mặt Trăng"}
+{"id": 133, "en": "|c0080FF80[Message]:|r Auto-converted to - Sasori of the Red Sand", "vi": "|c0080FF80[Thông báo]:|r Tự động chuyển thành - Sasori Cát Đỏ"}
+{"id": 134, "en": "|c0080FF80[Message]:|r Obtained |cffff3737Sage Power|r!", "vi": "|c0080FF80[Thông báo]:|r Nhận |cffff3737Sức Mạnh Tiên Nhân|r thành công!"}
+{"id": 135, "en": "|c0080FF80[Message]:|r Obtained |cffff3737Sage Robe|r!", "vi": "|c0080FF80[Thông báo]:|r Nhận |cffff3737Áo Tiên Nhân|r thành công!"}
+{"id": 136, "en": "|c0080FF80[Message]:|r Obtained |cffff8000Tomoe Necklace|r!", "vi": "|c0080FF80[Thông báo]:|r Nhận |cffff8000Dây Chuyền Tomoe|r thành công!"}
+{"id": 137, "en": "|c0080FF80[Message]:|r Obtained |cffffff00Tailed Beast Sage Orb|r!", "vi": "|c0080FF80[Thông báo]:|r Nhận |cffffff00Tiên Ngọc Vĩ Thú|r thành công!"}
+{"id": 138, "en": "|c0080FF80[Message]:|r Failed to obtain, cost refunded!", "vi": "|c0080FF80[Thông báo]:|r Nhận thất bại, hoàn lại chi phí!"}
+{"id": 139, "en": "|c0080FF80[Message]:|r Received {0} Treasure", "vi": "|c0080FF80[Thông báo]:|r Nhận được {0} Bí bảo"}
+{"id": 140, "en": "|c0080FF80[Message]:|r Skill gained - |cff00b7b7Lightning Release Chakra Max|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff00b7b7Lôi Độn Chakra Tối Đa|r"}
+{"id": 141, "en": "|c0080FF80[Message]:|r Skill gained - |cff00ff80Perfect Susanoo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff00ff80Susanoo Hoàn Chỉnh|r"}
+{"id": 142, "en": "|c0080FF80[Message]:|r Skill gained - |cff42a0ffSamehada Fusion|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff42a0ffHợp Thể Samehada|r"}
+{"id": 143, "en": "|c0080FF80[Message]:|r Skill gained - |cff8080ffBlaze Release: Susanoo Kagutsuchi|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff8080ffViêm Độn: Susanoo Kagutsuchi|r"}
+{"id": 144, "en": "|c0080FF80[Message]:|r Skill gained - |cff80ffffYamata Jutsu|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff80ffffBát Kỳ Chi Thuật|r"}
+{"id": 145, "en": "|c0080FF80[Message]:|r Skill gained - |cff80ffffPerfect Susanoo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff80ffffSusanoo Hoàn Chỉnh|r"}
+{"id": 146, "en": "|c0080FF80[Message]:|r Skill gained - |cff80ffffPaper Person of God Jutsu|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff80ffffThần Chỉ Giả Chi Thuật|r"}
+{"id": 147, "en": "|c0080FF80[Message]:|r Skill gained - |cff80ffffZero-Range Cannon|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cff80ffffPháo Zero Cự Ly|r"}
+{"id": 148, "en": "|c0080FF80[Message]:|r Skill gained - |cffb56affPerfect Susanoo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffb56affSusanoo Hoàn Chỉnh|r"}
+{"id": 149, "en": "|c0080FF80[Message]:|r Skill gained - |cffefdb50Magnet Release: Gold Dust Layered Burial|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffefdb50Từ Độn: Sa Kim Tầng Đại Táng|r"}
+{"id": 150, "en": "|c0080FF80[Message]:|r Skill gained - |cffff0000Ten-Tails: Tailed Beast Blast|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff0000Thập Vĩ: Vĩ Thú Pháo|r"}
+{"id": 151, "en": "|c0080FF80[Message]:|r Skill gained - |cffff5544Eight Gates Formation|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff5544Trận Bát Môn Độn Giáp|r"}
+{"id": 152, "en": "|c0080FF80[Message]:|r Skill gained - |cffff8000CO-Self-Destruct|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff8000CO-Tự bạo|r"}
+{"id": 153, "en": "|c0080FF80[Message]:|r Skill gained - |cffff8040Tengai Shinsei|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff8040Thiên Ngại Chấn Tinh|r"}
+{"id": 154, "en": "|c0080FF80[Message]:|r Skill gained - |cffff8040Samurai's Creed|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff8040Niềm Tin Samurai|r"}
+{"id": 155, "en": "|c0080FF80[Message]:|r Skill gained - |cffff9224Perfect Susanoo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffff9224Susanoo Hoàn Chỉnh|r"}
+{"id": 156, "en": "|c0080FF80[Message]:|r Skill gained - |cffffad5bC2-Dragon|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffffad5bC2-Rồng lớn|r"}
+{"id": 157, "en": "|c0080FF80[Message]:|r Skill gained - |cffffff00Yellow Flash|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffffff00Tia Chớp Vàng Konoha|r"}
+{"id": 158, "en": "|c0080FF80[Message]:|r Skill gained - |cffffff80Divine Weapon: Thunder God Sword|r", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - |cffffff80Thần Binh: Lôi Thần Kiếm|r"}
+{"id": 159, "en": "|c0080FF80[Message]:|r Skill gained - Five Mountain Leap", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Ngũ Sơn Khiêu"}
+{"id": 160, "en": "|c0080FF80[Message]:|r Skill gained - Five Releases: Great Barrage Jutsu", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Ngũ Độn: Đại Liên Đạn Chi Thuật"}
+{"id": 161, "en": "|c0080FF80[Message]:|r Skill gained - Izanami", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Izanami"}
+{"id": 162, "en": "|c0080FF80[Message]:|r Skill gained - Split", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Phân tách"}
+{"id": 163, "en": "|c0080FF80[Message]:|r Skill gained - Creation Rebirth", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Sáng Tạo Tái Sinh"}
+{"id": 164, "en": "|c0080FF80[Message]:|r Skill gained - Kotoamatsukami: Radiance", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Kotoamatsukami: Hào Quang"}
+{"id": 165, "en": "|c0080FF80[Message]:|r Skill gained - Twin Snakes Mutual Death", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Song Xà Tương Sát"}
+{"id": 166, "en": "|c0080FF80[Message]:|r Skill gained - Outer Path: Samsara of Heavenly Life", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Ngoại Đạo: Luân Hồi Thiên Sinh"}
+{"id": 167, "en": "|c0080FF80[Message]:|r Skill gained - Perfect Susanoo", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Susanoo Hoàn Chỉnh"}
+{"id": 168, "en": "|c0080FF80[Message]:|r Skill gained - Tailed Beast Bomb", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Vĩ Thú Ngọc"}
+{"id": 169, "en": "|c0080FF80[Message]:|r Skill gained - Salamander: Poison Mist Spray", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Kỳ nhông: Phun Sương Độc"}
+{"id": 170, "en": "|c0080FF80[Message]:|r Skill gained - Phantom Dragon Nine Consuming Seals", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Huyễn Long Cửu Phong Tận"}
+{"id": 171, "en": "|c0080FF80[Message]:|r Skill gained - Shikigami Scatter", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Thức Thần Tán Lạc"}
+{"id": 172, "en": "|c0080FF80[Message]:|r Skill gained - Mugetsu", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Mugetsu"}
+{"id": 173, "en": "|c0080FF80[Message]:|r Skill gained - Wood Release: Wood Golem Jutsu", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Mộc Độn: Mộc Nhân Chi Thuật"}
+{"id": 174, "en": "|c0080FF80[Message]:|r Skill gained - Pure Land Paradise", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Cực Lạc Tịnh Thổ"}
+{"id": 175, "en": "|c0080FF80[Message]:|r Skill gained - Water Release: Water Giant", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Thủy Độn: Người Khổng Lồ Nước"}
+{"id": 176, "en": "|c0080FF80[Message]:|r Skill gained - Water Release: Vortex Hard Water Blade", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Thủy Độn: Qua Ngạnh Thủy Nhận"}
+{"id": 177, "en": "|c0080FF80[Message]:|r Skill gained - Water Release: Rain Formation", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Thủy Độn: Vũ Trận"}
+{"id": 178, "en": "|c0080FF80[Message]:|r Skill gained - Lava Release: Scorching River Eruption", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Dung Độn: Chước Hà Đại Phún Hỏa"}
+{"id": 179, "en": "|c0080FF80[Message]:|r Skill gained - Isobu: Tailed Beast Bomb", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Isobu: Vĩ Thú Ngọc"}
+{"id": 180, "en": "|c0080FF80[Message]:|r Skill gained - Isobu: Armored Crush", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Isobu: Trọng Giáp Nghiền Ép"}
+{"id": 181, "en": "|c0080FF80[Message]:|r Skill gained - Kamui", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Kamui"}
+{"id": 182, "en": "|c0080FF80[Message]:|r Skill gained - Secret Technique: Demonic Mirror Ice Kill", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Bí thuật: Ma Kính Băng Sát"}
+{"id": 183, "en": "|c0080FF80[Message]:|r Skill gained - Steaming Danger Tyranny", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Chưng Nguy Bạo Uy"}
+{"id": 184, "en": "|c0080FF80[Message]:|r Skill gained - Vines and Blossoms", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Dây Leo và Hoa"}
+{"id": 185, "en": "|c0080FF80[Message]:|r Skill gained - Sky-Rending Heavenly Light Flash: Zero", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Liệt Không Thiên Quang Trảm Không Thiểm Linh Thức"}
+{"id": 186, "en": "|c0080FF80[Message]:|r Skill gained - Summoning: Statue Lightning", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Thông linh: Ma Tượng Lôi Điện"}
+{"id": 187, "en": "|c0080FF80[Message]:|r Skill gained - Jashin Power", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Sức Mạnh Tà Thần"}
+{"id": 188, "en": "|c0080FF80[Message]:|r Skill gained - Reverse Four Symbols Seal", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Lý.Tứ Tượng Phong Ấn"}
+{"id": 189, "en": "|c0080FF80[Message]:|r Skill gained - Chomei: Tailed Beast Bomb", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Chomei: Vĩ Thú Ngọc"}
+{"id": 190, "en": "|c0080FF80[Message]:|r Skill gained - Lightning Release: Sky-Splitting Thunder Serpent", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Lôi Độn: Liệt Thiên Lôi Xà"}
+{"id": 191, "en": "|c0080FF80[Message]:|r Skill gained - Demon", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Quỷ Nhân"}
+{"id": 192, "en": "|c0080FF80[Message]:|r Skill gained - Demon Moon Soul Slash", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Quỷ Nguyệt Diệt Hồn Trảm"}
+{"id": 193, "en": "|c0080FF80[Message]:|r Skill gained - Black Zetsu Split", "vi": "|c0080FF80[Thông báo]:|r Nhận kỹ năng - Zetsu Đen phân tách"}
+{"id": 194, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffImmortal Duo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffBộ Đôi Bất Tử|r"}
+{"id": 195, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffJinchuriki|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffJinchuriki|r"}
+{"id": 196, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffSnake-User Duo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffBộ Đôi Dùng Rắn|r"}
+{"id": 197, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffBrothers|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffHuynh Đệ|r"}
+{"id": 198, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffLight and Dark|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffÁnh Sáng và Bóng Tối|r"}
+{"id": 199, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffDangerous Person|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffKẻ Nguy Hiểm|r"}
+{"id": 200, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffTwin Kamui|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffSong Kamui|r"}
+{"id": 201, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffLeaf and Root|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffLá và Rễ|r"}
+{"id": 202, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffMessenger of Peace|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffSứ Giả Hòa Bình|r"}
+{"id": 203, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffTensa Zangetsu|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffTensa Zangetsu|r"}
+{"id": 204, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffUchiha|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffUchiha|r"}
+{"id": 205, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffDestiny|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffĐịnh Mệnh|r"}
+{"id": 206, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffRivals|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffĐối Thủ|r"}
+{"id": 207, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffKage|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffKage|r"}
+{"id": 208, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffNinja Art|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffNghệ Thuật Ninja|r"}
+{"id": 209, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffBest Friends|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffBạn Thân|r"}
+{"id": 210, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffKubikiribocho Wielder|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffNgười dùng Đoạn Đao|r"}
+{"id": 211, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffAkatsuki|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffAkatsuki|r"}
+{"id": 212, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffEye of the Moon Plan|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffKế Hoạch Nguyệt Nhãn|r"}
+{"id": 213, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffLegendary Sannin|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffTam Nhẫn Konoha|r"}
+{"id": 214, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffWarrior's Creed|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffNiềm Tin Võ Giả|r"}
+{"id": 215, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffWill of Fire|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffÝ Chí Lửa|r"}
+{"id": 216, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffBeast and Weirdo|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffQuái Thú và Dị Nhân|r"}
+{"id": 217, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffGod and Angel|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffThần và Thiên Sứ|r"}
+{"id": 218, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffReanimation Jutsu|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffUế Thổ Chuyển Sinh|r"}
+{"id": 219, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffReanimation Jutsu|r, upgraded to {0}!", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffUế Thổ Chuyển Sinh|r và nâng lên {0}!"}
+{"id": 220, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffBonds|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffGắn Kết|r"}
+{"id": 221, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffHero Father and Son|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffCha Con Anh Hùng|r"}
+{"id": 222, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffSnake's Dance|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffVũ Điệu Rắn|r"}
+{"id": 223, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffVillage of the Bloody Mist|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffLàng Sương Máu|r"}
+{"id": 224, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffDemon and Snow|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffQuỷ và Tuyết|r"}
+{"id": 225, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffHawk and Snake|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffƯng và Rắn|r"}
+{"id": 226, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffTeam Taka|r", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffĐội Taka|r"}
+{"id": 227, "en": "|c0080FF80[Message]:|r Combo gained: |cff00ffffTeam Taka|r, upgraded to {0}!", "vi": "|c0080FF80[Thông báo]:|r Nhận trạng thái tổ hợp |cff00ffffĐội Taka|r và nâng lên {0}!"}
+{"id": 228, "en": "|c0080FF80[Message]:|r Kakuzu Hearts: ", "vi": "|c0080FF80[Thông báo]:|r Tim Kakuzu: "}
+{"id": 229, "en": "|c0080FF80[Message]:|r This item does not belong to you!", "vi": "|c0080FF80[Thông báo]:|r Vật phẩm này không thuộc về bạn!"}
+{"id": 230, "en": "|c0080FF80[Message]:|r Here, this is for you.", "vi": "|c0080FF80[Thông báo]:|r Cái này cho ngươi."}
+{"id": 231, "en": "|c0080FF80[Message]:|r Bonus +{0} Gold and +{1} Treasure.", "vi": "|c0080FF80[Thông báo]:|r Thêm {0} Vàng và {1} Bí bảo."}
+{"id": 232, "en": "|c0080FF80[Message]:|r The Statue is already at max level, cost refunded!", "vi": "|c0080FF80[Thông báo]:|r Ma Tượng đã đạt cấp tối đa, hoàn lại chi phí!"}
+{"id": 233, "en": "|c0080FF80●Online|r", "vi": "|c0080FF80●Trực tuyến|r"}
+{"id": 234, "en": "|c0080FF80Normal|r", "vi": "|c0080FF80Thường|r"}
+{"id": 235, "en": "|c0080FF80Normal|r.", "vi": "|c0080FF80Thường|r."}
+{"id": 236, "en": "|c0080FFFF'Final Chapter: Kaguya Descends'|r   |c00808080Requirement: Defeat Kaguya Otsutsuki within the time limit|r", "vi": "|c0080FFFF'Chương cuối: Kaguya Giáng Lâm'|r   |c00808080Yêu cầu: Đánh bại Otsutsuki Kaguya trong thời gian giới hạn|r"}
+{"id": 237, "en": "|c0080FFFF'Chapter 1: One-Tail Jinchuriki'|r   |c00808080Requirement: Defeat the One-Tail within the time limit|r", "vi": "|c0080FFFF'Chương 1: Jinchuriki Nhất Vĩ'|r   |c00808080Yêu cầu: Đánh bại Nhất Vĩ trong thời gian giới hạn|r"}
+{"id": 238, "en": "|c0080FFFF'Chapter 1: One-Tail Capture'|r   |c00808080Requirement: Defeat the One-Tail within the time limit|r", "vi": "|c0080FFFF'Chương 1: Bắt Nhất Vĩ'|r   |c00808080Yêu cầu: Đánh bại Nhất Vĩ trong thời gian giới hạn|r"}
+{"id": 239, "en": "|c0080FFFF'Chapter 7: Invade the Five Kage Summit'|r   |c00808080Requirement: Defeat the Five Kage within the time limit|r", "vi": "|c0080FFFF'Chương 7: Tấn công Hội nghị Ngũ Kage'|r   |c00808080Yêu cầu: Đánh bại Ngũ Kage trong thời gian giới hạn|r"}
+{"id": 240, "en": "|c0080FFFF'Chapter 3: Nine-Tails Jinchuriki'|r   |c00808080Requirement: Invade Konoha and find the Nine-Tails Jinchuriki|r", "vi": "|c0080FFFF'Chương 3: Jinchuriki Cửu Vĩ'|r   |c00808080Yêu cầu: Xâm nhập Konoha tìm Jinchuriki Cửu Vĩ|r"}
+{"id": 241, "en": "|c0080FFFF'Chapter 3: Tailed Beast Capture'|r   |c00808080Requirement: Defeat all Tailed Beasts within the time limit|r", "vi": "|c0080FFFF'Chương 3: Bắt Vĩ thú'|r   |c00808080Yêu cầu: Đánh bại mọi Vĩ thú trong thời gian giới hạn|r"}
+{"id": 242, "en": "|c0080FFFF'Chapter 9: Birth of the Ten-Tails'|r   |c00808080Requirement: Protect the Statue and defeat Sasuke and Naruto within the time limit|r", "vi": "|c0080FFFF'Chương 9: Thập Vĩ Ra Đời'|r   |c00808080Yêu cầu: Bảo vệ Ma Tượng và đánh bại Sasuke và Naruto trong thời gian giới hạn|r"}
+{"id": 243, "en": "|c0080FFFF'Chapter 2: Invading Enemies'|r   |c00808080Requirement: Hold off {0} enemy waves|r", "vi": "|c0080FFFF'Chương 2: Kẻ Địch Xâm Phạm'|r   |c00808080Yêu cầu: Phòng thủ {0} đợt tấn công của địch|r"}
+{"id": 244, "en": "|c0080FFFF'Chapter 8: Forest Death Match'|r   |c00808080Requirement: Defeat the Eight-Tails and Nine-Tails within the time limit|r", "vi": "|c0080FFFF'Chương 8: Tử Chiến Trong Rừng'|r   |c00808080Yêu cầu: Đánh bại Bát Vĩ và Cửu Vĩ trong thời gian giới hạn|r"}
+{"id": 245, "en": "|c0080FFFF'Chapter 6: Purge the Traitor'|r   |c00808080Requirement: Defeat Orochimaru|r", "vi": "|c0080FFFF'Chương 6: Thanh Trừng Kẻ Phản Bội'|r   |c00808080Yêu cầu: Đánh bại Orochimaru|r"}
+{"id": 246, "en": "|c0080FFFF'Chapter 4: Intruder in Amegakure'|r   |c00808080Requirement: Defeat Jiraiya|r", "vi": "|c0080FFFF'Chương 4: Kẻ Xâm Nhập Làng Mưa'|r   |c00808080Yêu cầu: Đánh bại Jiraiya|r"}
+{"id": 247, "en": "|c0080FFFFHard|r", "vi": "|c0080FFFFKhó|r"}
+{"id": 248, "en": "|c0080FFFFHard|r.", "vi": "|c0080FFFFKhó|r."}
+{"id": 249, "en": "|c0099FF99[Message]|r: No enemies in range.", "vi": "|c0099FF99[Thông báo]|r: Không có kẻ địch trong phạm vi."}
+{"id": 250, "en": "|c0099FF99[Message]|r: No Mirage Clam in range.", "vi": "|c0099FF99[Thông báo]|r: Không có Thận trong phạm vi."}
+{"id": 251, "en": "|c00FF0000[Warning]:|r The passage is open, defeat the Three-Tails within {0} minutes!", "vi": "|c00FF0000[Cảnh báo]:|r Lối đi đã mở, hãy đánh bại Tam Vĩ trong {0} phút!"}
+{"id": 252, "en": "|c00FF0000[Warning]:|r The Statue has been destroyed!", "vi": "|c00FF0000[Cảnh báo]:|r Ma Tượng đã bị phá hủy!"}
+{"id": 253, "en": "|c00FF00FFElite Team|r", "vi": "|c00FF00FFĐội Tinh Anh|r"}
+{"id": 254, "en": "|c00FF00FFElite Team|r.", "vi": "|c00FF00FFĐội Tinh Anh|r."}
+{"id": 255, "en": "|c00FF2D2D[Notice]|r: The BOSS is coming!!", "vi": "|c00FF2D2D[Chú ý]|r: BOSS đến rồi!!"}
+{"id": 256, "en": "|c00FF2D2D[Notice]|r: |c0080FF80The BOSS is coming!!|r", "vi": "|c00FF2D2D[Chú ý]|r: |c0080FF80BOSS đến rồi!!|r"}
+{"id": 257, "en": "|c00FF2D2D[Notice]|r: |c0080FFFFThe BOSS is coming!!|r", "vi": "|c00FF2D2D[Chú ý]|r: |c0080FFFFBOSS đến rồi!!|r"}
+{"id": 258, "en": "|c00FF2D2D[Notice]|r: |c00FF0000The BOSS is coming!!|r", "vi": "|c00FF2D2D[Chú ý]|r: |c00FF0000BOSS đến rồi!!|r"}
+{"id": 259, "en": "|c00FF2D2D[Notice]|r: |c00FFFF80The BOSS is coming!!|r", "vi": "|c00FF2D2D[Chú ý]|r: |c00FFFF80BOSS đến rồi!!|r"}
+{"id": 260, "en": "|c00FF2D2D[Notice]|r: The |c00ff0000Five Kage|r have entered the battlefield and are attacking!!", "vi": "|c00FF2D2D[Chú ý]|r: |c00ff0000Ngũ Kage|r đã xuất hiện trên chiến trường và phát động tấn công!!"}
+{"id": 261, "en": "|c00FF2D2D[Notice]|r: |c00ff0000Kakashi and Guy|r have entered the battlefield!!", "vi": "|c00FF2D2D[Chú ý]|r: |c00ff0000Kakashi và Guy|r đã xuất hiện trên chiến trường!!"}
+{"id": 262, "en": "|c00FF2D2D[Notice]|r: |c00ff0000Four Hokage|r have entered the battlefield!!", "vi": "|c00FF2D2D[Chú ý]|r: |c00ff0000Bốn vị Hokage|r đã xuất hiện trên chiến trường!!"}
+{"id": 263, "en": "|c00FF2D2D[Notice]|r: |c00ff0000Naruto|r and |c00ff0000Sasuke|r have entered the battlefield and are attacking!!", "vi": "|c00FF2D2D[Chú ý]|r: |c00ff0000Naruto|r và |c00ff0000Sasuke|r đã xuất hiện trên chiến trường và phát động tấn công!!"}
+{"id": 264, "en": "|c00FF2D2D[Notice]|r: The Gedo Statue's HP is below {0}%!!!", "vi": "|c00FF2D2D[Chú ý]|r: Máu của Ngoại Đạo Ma Tượng dưới {0}%!!!"}
+{"id": 265, "en": "|c00FF8080Nightmare|r", "vi": "|c00FF8080Ác mộng|r"}
+{"id": 266, "en": "|c00FF8080Nightmare|r.", "vi": "|c00FF8080Ác mộng|r."}
+{"id": 267, "en": "|c00FFFF00[System]|r: Mission failed!", "vi": "|c00FFFF00[Hệ thống]|r: Tác chiến thất bại!"}
+{"id": 268, "en": "|c00FFFF00[System]|r: Tailed Beast Capture has begun, return-to-town disabled!", "vi": "|c00FFFF00[Hệ thống]|r: Bắt Vĩ thú bắt đầu, lệnh về thành đã tắt!"}
+{"id": 269, "en": "|c00FFFF00[System]:|r ", "vi": "|c00FFFF00[Hệ thống]:|r "}
+{"id": 270, "en": "|c00FFFF00[System]:|r If nothing is chosen within 60s, defaults to |c0000ff00Standard Mode|r-|c0080FF80Normal difficulty|r.", "vi": "|c00FFFF00[Hệ thống]:|r Nếu không chọn trong 60 giây, mặc định |c0000ff00Chế độ Tiêu chuẩn|r-|c0080FF80Độ khó Thường|r."}
+{"id": 271, "en": "|c00FFFF00[System]:|r |c00FFcc00After this wave, the Three-Tails capture portal opens. Once inside you cannot use HG to return to town, and failing to clear it in time means game over|r", "vi": "|c00FFFF00[Hệ thống]:|r |c00FFcc00Sau đợt tấn công này, cổng dịch chuyển bắt Tam Vĩ sẽ mở. Vào rồi sẽ không thể dùng HG về thành, không qua được trong thời gian giới hạn sẽ thua cuộc|r"}
+{"id": 272, "en": "|c00FFFF00[System]:|r |cff88ffffNo. ", "vi": "|c00FFFF00[Hệ thống]:|r |cff88ffffThứ "}
+{"id": 273, "en": "|c00FFFF00[System]:|r |cffffcc00'Final Chapter: Kaguya Descends'|r", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương cuối: Kaguya Giáng Lâm'|r"}
+{"id": 274, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 1: One-Tail Capture'|r Clear the blocking enemies and capture the One-Tail. Time limit: {0} min", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 1: Bắt Nhất Vĩ'|r Dọn sạch kẻ địch cản đường, bắt Nhất Vĩ, giới hạn {0} phút"}
+{"id": 275, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 7: Invade the Five Kage Summit'|r Take out everyone who gets in our way!", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 7: Tấn công Hội nghị Ngũ Kage'|r Xử hết những kẻ cản đường chúng ta!"}
+{"id": 276, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 3: Nine-Tails Jinchuriki'|r Crush them before they can react!", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 3: Jinchuriki Cửu Vĩ'|r Đánh tan chúng trước khi chúng kịp phản ứng!"}
+{"id": 277, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 3: Tailed Beast Capture'|r", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 3: Bắt Vĩ thú'|r"}
+{"id": 278, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 9: Birth of the Ten-Tails'|r Keep the Statue from being destroyed for {0} min. Quest started, return-to-town enabled!", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 9: Thập Vĩ Ra Đời'|r Bảo vệ Ma Tượng không bị phá hủy trong {0} phút. Nhiệm vụ bắt đầu, lệnh về thành đã mở!"}
+{"id": 279, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 2: Invading Enemies'|r Hold off the enemy attack and grow stronger in the meantime.", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 2: Kẻ Địch Xâm Phạm'|r Phòng thủ đợt tấn công của địch và tranh thủ mạnh lên."}
+{"id": 280, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 8: Forest Death Match'|r", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 8: Tử Chiến Trong Rừng'|r"}
+{"id": 281, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 6: Purge the Traitor'|r", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 6: Thanh Trừng Kẻ Phản Bội'|r"}
+{"id": 282, "en": "|c00FFFF00[System]:|r |cffffcc00'Chapter 4: Intruder in Amegakure'|r Someone has infiltrated Amegakure, take him out!", "vi": "|c00FFFF00[Hệ thống]:|r |cffffcc00'Chương 4: Kẻ Xâm Nhập Làng Mưa'|r Có kẻ lẻn vào Làng Mưa, mau xử hắn!"}
+{"id": 283, "en": "|c00FFFF00[System]:|r One-Tail captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Nhất Vĩ!"}
+{"id": 284, "en": "|c00FFFF00[System]:|r The One-Tail has gone berserk!", "vi": "|c00FFFF00[Hệ thống]:|r Nhất Vĩ bùng nổ rồi!"}
+{"id": 285, "en": "|c00FFFF00[System]:|r Seven-Tails captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Thất Vĩ!"}
+{"id": 286, "en": "|c00FFFF00[System]:|r Three-Tails captured, hurry and capture the other Tailed Beasts!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Tam Vĩ, mau đi bắt các Vĩ thú khác!"}
+{"id": 287, "en": "|c00FFFF00[System]:|r Two-Tails captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Nhị Vĩ!"}
+{"id": 288, "en": "|c00FFFF00[System]:|r Five-Tails captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Ngũ Vĩ!"}
+{"id": 289, "en": "|c00FFFF00[System]:|r The Ten-Tails is complete; absorb it to become the Ten-Tails Jinchuriki!", "vi": "|c00FFFF00[Hệ thống]:|r Thập Vĩ đã hoàn thành, hấp thụ để trở thành Jinchuriki Thập Vĩ!"}
+{"id": 290, "en": "|c00FFFF00[System]:|r Mission failed!", "vi": "|c00FFFF00[Hệ thống]:|r Tác chiến thất bại!"}
+{"id": 291, "en": "|c00FFFF00[System]:|r Six-Tails captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Lục Vĩ!"}
+{"id": 292, "en": "|c00FFFF00[System]:|r Four-Tails captured!", "vi": "|c00FFFF00[Hệ thống]:|r Đã bắt Tứ Vĩ!"}
+{"id": 293, "en": "|c00FFFF00[System]:|r Defeat. The game ends in {0}s!", "vi": "|c00FFFF00[Hệ thống]:|r Thất bại, trò chơi kết thúc sau {0} giây!"}
+{"id": 294, "en": "|c00FFFF00[System]:|r Sadly, you did not clear the Final Chapter...", "vi": "|c00FFFF00[Hệ thống]:|r Rất tiếc, các bạn chưa vượt qua chương cuối..."}
+{"id": 295, "en": "|c00FFFF00[System]:|r Sadly, you failed to protect the Statue!", "vi": "|c00FFFF00[Hệ thống]:|r Rất tiếc, các bạn không giữ được Ma Tượng!"}
+{"id": 296, "en": "|c00FFFF00[System]:|r Congratulations on completing the Final Chapter.", "vi": "|c00FFFF00[Hệ thống]:|r Chúc mừng các bạn đã hoàn thành chương cuối."}
+{"id": 297, "en": "|c00FFFF00[System]:|r Victory! The game ends in {0}s!", "vi": "|c00FFFF00[Hệ thống]:|r Vượt màn thành công, trò chơi kết thúc sau {0} giây!"}
+{"id": 298, "en": "|c00FFFF00[System]:|r The road to the left of the Konoha gate is now open.", "vi": "|c00FFFF00[Hệ thống]:|r Con đường bên trái cổng Konoha đã thông."}
+{"id": 299, "en": "|c00FFFF00[System]:|r Player ", "vi": "|c00FFFF00[Hệ thống]:|r Người chơi "}
+{"id": 300, "en": "|c00FFFF00[System]:|r Pick a character within {0}s by clicking a portrait (you can view character info).", "vi": "|c00FFFF00[Hệ thống]:|r Hãy chọn nhân vật trong {0} giây, nhấp vào ảnh chân dung để chọn (có thể xem thông tin nhân vật)."}
+{"id": 301, "en": "|c00FFFF00[System]:|r The passage is open, defeat the Three-Tails within {0} minutes!", "vi": "|c00FFFF00[Hệ thống]:|r Lối đi đã mở, hãy đánh bại Tam Vĩ trong {0} phút!"}
+{"id": 302, "en": "|c00FFFF00[System]:|r Character selection over, the game begins!", "vi": "|c00FFFF00[Hệ thống]:|r Kết thúc chọn nhân vật, trò chơi chính thức bắt đầu!"}
+{"id": 303, "en": "|c00FFFF00[System]:|r You are given {0} extra seconds.", "vi": "|c00FFFF00[Hệ thống]:|r Các bạn được thêm {0} giây."}
+{"id": 304, "en": "|c00FFFF80[System]|r: Mission failed!", "vi": "|c00FFFF80[Hệ thống]|r: Tác chiến thất bại!"}
+{"id": 305, "en": "|c00FFFF80Target recorded|r", "vi": "|c00FFFF80Đã ghi lại mục tiêu|r"}
+{"id": 306, "en": "|c00FFFF80No target recorded|r", "vi": "|c00FFFF80Chưa ghi lại mục tiêu|r"}
+{"id": 307, "en": "|c00aaaaffTarget marked|r", "vi": "|c00aaaaffĐã đánh dấu mục tiêu|r"}
+{"id": 308, "en": "|c00aaaaffNo target marked|r", "vi": "|c00aaaaffChưa đánh dấu mục tiêu|r"}
+{"id": 309, "en": "|c00ccccccSolo Mode|r", "vi": "|c00ccccccChế độ Đơn|r"}
+{"id": 310, "en": "|cFF1E90FFCurrent editor version: |r|cFF00FF00YDWE {0}.11", "vi": "|cFF1E90FFPhiên bản trình biên tập hiện tại: |r|cFF00FF00YDWE {0}.11"}
+{"id": 311, "en": "|cff0080c0Akatsuki Defense|rv2.13", "vi": "|cff0080c0Akatsuki Defense|rv2.13"}
+{"id": 312, "en": "|cff00ff00Pain|r: Feel pain, contemplate pain, accept pain, know pain. Those who do not know pain will never understand true peace. !", "vi": "|cff00ff00Pain|r: Hãy cảm nhận nỗi đau, suy ngẫm nỗi đau, chấp nhận nỗi đau, thấu hiểu nỗi đau. Kẻ không biết đau sẽ không bao giờ hiểu hòa bình là gì. !"}
+{"id": 313, "en": "|cff00ff00Pain|r: Hate me~~ My pain is greater than yours!", "vi": "|cff00ff00Pain|r: Hãy căm hận đi~~ Nỗi đau của ta lớn hơn ngươi!"}
+{"id": 314, "en": "|cff00ff00Pain|r: Konoha is next!", "vi": "|cff00ff00Pain|r: Tiếp theo đến lượt Konoha!"}
+{"id": 315, "en": "|cff00ff00Obito|r: Only the Eight-Tails and Nine-Tails remain...", "vi": "|cff00ff00Obito|r: Chỉ còn Bát Vĩ và Cửu Vĩ..."}
+{"id": 316, "en": "|cff00ff00Obito|r: Activate the Eye of the Moon! It is time this hopeless world came to an end!", "vi": "|cff00ff00Obito|r: Phát động Nguyệt Nhãn thôi, thế giới tuyệt vọng này đã đến lúc kết thúc!"}
+{"id": 317, "en": "|cff55ff55[Quest]:|r Quest complete.", "vi": "|cff55ff55[Nhiệm vụ]:|r Nhiệm vụ hoàn thành."}
+{"id": 318, "en": "|cff55ff55[Quest]:|r Gather intel from the Informant.", "vi": "|cff55ff55[Nhiệm vụ]:|r Đến chỗ Người báo tin thu thập tình báo."}
+{"id": 319, "en": "|cff55ff55[Quest]:|r Special quest found.", "vi": "|cff55ff55[Nhiệm vụ]:|r Phát hiện nhiệm vụ đặc biệt."}
+{"id": 320, "en": "|cff55ff55[Quest]:|r Special intel quest found.", "vi": "|cff55ff55[Nhiệm vụ]:|r Phát hiện nhiệm vụ tình báo đặc biệt."}
+{"id": 321, "en": "|cff55ff55[Quest]:|r Bring the treasure to Orochimaru", "vi": "|cff55ff55[Nhiệm vụ]:|r Mang bảo vật đến cho Orochimaru"}
+{"id": 322, "en": "|cff55ff55[Quest]:|r Intercept the Intel Ninja quickly.", "vi": "|cff55ff55[Nhiệm vụ]:|r Mau chặn Ninja tình báo lại."}
+{"id": 323, "en": "|cff55ff55[Quest]: Defeat the two guards.|r", "vi": "|cff55ff55[Nhiệm vụ]: Đánh bại hai lính canh.|r"}
+{"id": 324, "en": "|cffff0000[Quest]:|r Quest failed.", "vi": "|cffff0000[Nhiệm vụ]:|r Nhiệm vụ thất bại."}
+{"id": 325, "en": "|cffff0000[Quest]:|r The Intel Ninja escaped, quest failed.", "vi": "|cffff0000[Nhiệm vụ]:|r Ninja tình báo đã trốn thoát, nhiệm vụ thất bại."}
+{"id": 326, "en": "|cffff0000Kankuro|r: Who are you people!", "vi": "|cffff0000Kankuro|r: Các ngươi là ai!"}
+{"id": 327, "en": "|cffff0000Kankuro|r: If you want Gaara, you'll have to go through me!", "vi": "|cffff0000Kankuro|r: Muốn bắt Gaara thì phải qua được ta trước!"}
+{"id": 328, "en": "|cffff0000Orochimaru|r: Beating me changes nothing, the Five Great Nations are already meeting in the Land of Iron to deal with you~", "vi": "|cffff0000Orochimaru|r: Dù đánh bại ta cũng vô ích, Ngũ Đại Quốc đã họp ở Thiết Quốc để đối phó các ngươi rồi~"}
+{"id": 329, "en": "|cffff0000Gaara|r: I have found you!", "vi": "|cffff0000Gaara|r: Ta đã phát hiện các ngươi!"}
+{"id": 330, "en": "|cffff0000Gaara|r: Enough talk, let's begin!", "vi": "|cffff0000Gaara|r: Vậy đừng nói nhảm nữa, bắt đầu thôi!"}
+{"id": 331, "en": "|cffff0000Naruto|r: Aaargh~~~~", "vi": "|cffff0000Naruto|r: Aaaa~~~~"}
+{"id": 332, "en": "|cffff0000Naruto|r: You did this to Konoha... I'll never forgive you!", "vi": "|cffff0000Naruto|r: Dám biến Konoha thành thế này, ta nhất định không tha cho các ngươi!"}
+{"id": 333, "en": "|cffff3333Izanami damage dealt: ", "vi": "|cffff3333Sát thương Izanami gây ra: "}
+{"id": 334, "en": "|cffff8000Paradise Chest|r rejected your sacrifice!", "vi": "|cffff8000Rương Cực Lạc|r đã từ chối vật hiến tế của bạn!"}
+{"id": 335, "en": "|cffff8000Paradise Chest|r accepted your sacrifice!", "vi": "|cffff8000Rương Cực Lạc|r đã chấp nhận vật hiến tế của bạn!"}
+{"id": 336, "en": "|cffffcc00Other Stats|r", "vi": "|cffffcc00Chỉ số khác|r"}
+{"id": 337, "en": "|cffffcc00Kaguya Otsutsuki|r: To think you could push me this far... I see no need to hold back!", "vi": "|cffffcc00Otsutsuki Kaguya|r: Dám khiến ta phải khổ chiến... xem ra không cần nương tay nữa!"}
+{"id": 338, "en": "|cffffcc00Not enough Gold.|r", "vi": "|cffffcc00Không đủ Vàng.|r"}
+{"id": 339, "en": "|r EXP.", "vi": "|r kinh nghiệm."}
+{"id": 340, "en": "|r Gold.", "vi": "|r Vàng."}
+{"id": 341, "en": "|r Gold and |cff55ff55", "vi": "|r Vàng và |cff55ff55"}
+{"id": 342, "en": "|r: As expected of the One-Tail Jinchuriki.", "vi": "|r: Không hổ là Jinchuriki Nhất Vĩ."}
+{"id": 343, "en": "|r: We are Akatsuki, here to capture the One-Tail Jinchuriki!", "vi": "|r: Bọn ta là Akatsuki, đến bắt Jinchuriki Nhất Vĩ!"}
+{"id": 344, "en": "★Assets Used★", "vi": "★Tài nguyên sử dụng★"}
+{"id": 345, "en": "★Common Commands★", "vi": "★Lệnh thường dùng★"}
+{"id": 346, "en": "★Update Notes★", "vi": "★Ghi chú cập nhật★"}
+{"id": 347, "en": "★Feedback★", "vi": "★Phản hồi★"}
+{"id": 348, "en": "One-Tail Capture", "vi": "Bắt Nhất Vĩ"}
+{"id": 349, "en": "One-Finger Nukite", "vi": "Nhất Bản Quán Thủ"}
+{"id": 350, "en": "Issen", "vi": "Issen"}
+{"id": 351, "en": "Universal Pull", "vi": "Vạn Tượng Thiên Dẫn"}
+{"id": 352, "en": "Three-Tails Capture", "vi": "Bắt Tam Vĩ"}
+{"id": 353, "en": "Dance of the Crescent Moon", "vi": "Vũ Điệu Trăng Khuyết"}
+{"id": 354, "en": "Triple Rashomon", "vi": "Tam Trọng Rashomon"}
+{"id": 355, "en": "Forum: jffxbbs.uuu9.com", "vi": "Diễn đàn: jffxbbs.uuu9.com"}
+{"id": 356, "en": "Destruction of the World", "vi": "Hủy Diệt Thế Giới"}
+{"id": 357, "en": "Made a huge contribution to Akatsuki!", "vi": "Đã cống hiến to lớn cho Akatsuki!"}
+{"id": 358, "en": "Made the Statue invulnerable!", "vi": "Đã bật vô địch cho Ma Tượng!"}
+{"id": 359, "en": "Leveled up the Statue, All Stats +", "vi": "Đã nâng cấp Ma Tượng, Toàn thuộc tính +"}
+{"id": 360, "en": "Prosthetic Arm Senbon", "vi": "Senbon Tay Giả"}
+{"id": 361, "en": "Double Flash", "vi": "Nhị Trùng Thiểm Quang"}
+{"id": 362, "en": "Multiplying Explosive Tags", "vi": "Bùa Nổ Nhân Bội"}
+{"id": 363, "en": "Five Releases: Great Barrage Jutsu", "vi": "Ngũ Độn: Đại Liên Đạn Chi Thuật"}
+{"id": 364, "en": "Chat group: {0}", "vi": "Nhóm trò chuyện: {0}"}
+{"id": 365, "en": "Character", "vi": "Nhân vật"}
+{"id": 366, "en": "What!!", "vi": "Cái gì!!"}
+{"id": 367, "en": "Sage Art: Goemon", "vi": "Tiên Pháp: Goemon"}
+{"id": 368, "en": "Sage Art: Earth Release: Swamp of the Underworld", "vi": "Tiên Pháp: Thổ Độn: Hoàng Tuyền Chiểu"}
+{"id": 369, "en": "Sage Art: Big Ball Rasengan", "vi": "Tiên Pháp: Đại Ngọc Rasengan"}
+{"id": 370, "en": "Sage Art: Storm Release: Light Fang", "vi": "Tiên Pháp: Lam Độn: Quang Nha"}
+{"id": 371, "en": "Sage Art: Inorganic Animation", "vi": "Tiên Pháp: Vô Cơ Chuyển Sinh"}
+{"id": 372, "en": "Sage Art: Myojinmon", "vi": "Tiên Pháp: Minh Thần Môn"}
+{"id": 373, "en": "Sage Art: Wood Release: True Several Thousand Hands", "vi": "Tiên Pháp: Mộc Độn: Chân Số Thiên Thủ"}
+{"id": 374, "en": "Sage Art: White Rage Technique", "vi": "Tiên Pháp: Bạch Kích Chi Thuật"}
+{"id": 375, "en": "Sage Art: Rasenshuriken", "vi": "Tiên Pháp: Rasenshuriken"}
+{"id": 376, "en": "Sage Art: Super Tailed Beast Bomb Rasenshuriken", "vi": "Tiên Pháp: Siêu Vĩ Thú Ngọc Rasenshuriken"}
+{"id": 377, "en": "Sage Art: Yin Release: Lightning Dispatch", "vi": "Tiên Pháp: Âm Độn: Lôi Phái"}
+{"id": 378, "en": "Damage increase", "vi": "Tăng sát thương"}
+{"id": 379, "en": "Damage absorption", "vi": "Triệt tiêu sát thương"}
+{"id": 380, "en": "Damage check: SH/SS", "vi": "Xem sát thương: SH/SS"}
+{"id": 381, "en": "As thanks... I shall let you... die quickly!", "vi": "Để đáp lễ... ta sẽ cho các ngươi... chết thật thống khoái!"}
+{"id": 382, "en": "Author: Kuro", "vi": "Tác giả: Kuro"}
+{"id": 383, "en": "Your ending: The Real World", "vi": "Kết cục của các ngươi: Thế giới thật"}
+{"id": 384, "en": "Your ending: The Destroyed World", "vi": "Kết cục của các ngươi: Thế giới bị hủy diệt"}
+{"id": 385, "en": "Kakuzu saved you!", "vi": "Bạn đã được Kakuzu cứu!"}
+{"id": 386, "en": "Choose |c00ff0000Mifune|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Mifune|r? Nhấp √ để chọn."}
+{"id": 387, "en": "Choose |c00ff0000Pain - Deva Path|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Pain - Thiên Thần Đạo|r? Nhấp √ để chọn."}
+{"id": 388, "en": "Choose |c00ff0000Tobirama Senju|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Senju Tobirama|r? Nhấp √ để chọn."}
+{"id": 389, "en": "Choose |c00ff0000Hashirama Senju|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Senju Hashirama|r? Nhấp √ để chọn."}
+{"id": 390, "en": "Choose |c00ff0000Hanzo|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hanzo|r? Nhấp √ để chọn."}
+{"id": 391, "en": "Choose |c00ff0000Kimimaro|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Kimimaro|r? Nhấp √ để chọn."}
+{"id": 392, "en": "Choose |c00ff0000Orochimaru|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Orochimaru|r? Nhấp √ để chọn."}
+{"id": 393, "en": "Choose |c00ff0000Jugo|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Jugo|r? Nhấp √ để chọn."}
+{"id": 394, "en": "Choose |c00ff0000Sasuke Uchiha|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Uchiha Sasuke|r? Nhấp √ để chọn."}
+{"id": 395, "en": "Choose |c00ff0000Madara Uchiha|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Uchiha Madara|r? Nhấp √ để chọn."}
+{"id": 396, "en": "Choose |c00ff0000Shisui Uchiha|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Uchiha Shisui|r? Nhấp √ để chọn."}
+{"id": 397, "en": "Choose |c00ff0000Itachi Uchiha|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Uchiha Itachi|r? Nhấp √ để chọn."}
+{"id": 398, "en": "Choose |c00ff0000Konan|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Konan|r? Nhấp √ để chọn."}
+{"id": 399, "en": "Choose |c00ff0000Kisame Hoshigaki|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hoshigaki Kisame|r? Nhấp √ để chọn."}
+{"id": 400, "en": "Choose |c00ff0000Anko Mitarashi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Mitarashi Anko|r? Nhấp √ để chọn."}
+{"id": 401, "en": "Choose |c00ff0000Danzo Shimura|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Shimura Danzo|r? Nhấp √ để chọn."}
+{"id": 402, "en": "Choose |c00ff0000Kakashi Hatake|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hatake Kakashi|r? Nhấp √ để chọn."}
+{"id": 403, "en": "Choose |c00ff0000Mu|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Mu|r? Nhấp √ để chọn."}
+{"id": 404, "en": "Choose |c00ff0000Hayate Gekko|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Gekko Hayate|r? Nhấp √ để chọn."}
+{"id": 405, "en": "Choose |c00ff0000Ameyuri Ringo|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Ringo Ameyuri|r? Nhấp √ để chọn."}
+{"id": 406, "en": "Choose |c00ff0000Fu|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Fu|r? Nhấp √ để chọn."}
+{"id": 407, "en": "Choose |c00ff0000Yagura Karatachi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Karatachi Yagura|r? Nhấp √ để chọn."}
+{"id": 408, "en": "Choose |c00ff0000Zabuza Momochi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Momochi Zabuza|r? Nhấp √ để chọn."}
+{"id": 409, "en": "Choose |c00ff0000Han|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Han|r? Nhấp √ để chọn."}
+{"id": 410, "en": "Choose |c00ff0000Minato Namikaze|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Namikaze Minato|r? Nhấp √ để chọn."}
+{"id": 411, "en": "Choose |c00ff0000Naruto Uzumaki|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Uzumaki Naruto|r? Nhấp √ để chọn."}
+{"id": 412, "en": "Choose |c00ff0000Hiruzen Sarutobi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Sarutobi Hiruzen|r? Nhấp √ để chọn."}
+{"id": 413, "en": "Choose |c00ff0000Haku|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Haku|r? Nhấp √ để chọn."}
+{"id": 414, "en": "Choose |c00ff0000Tsunade|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Tsunade|r? Nhấp √ để chọn."}
+{"id": 415, "en": "Choose |c00ff0000Zetsu|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Zetsu|r? Nhấp √ để chọn."}
+{"id": 416, "en": "Choose |c00ff0000Hiruko|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hiruko|r? Nhấp √ để chọn."}
+{"id": 417, "en": "Choose |c00ff0000Rasa|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Rasa|r? Nhấp √ để chọn."}
+{"id": 418, "en": "Choose |c00ff0000Roshi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Roshi|r? Nhấp √ để chọn."}
+{"id": 419, "en": "Choose |c00ff0000Jiraiya|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Jiraiya|r? Nhấp √ để chọn."}
+{"id": 420, "en": "Choose |c00ff0000A|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000A|r? Nhấp √ để chọn."}
+{"id": 421, "en": "Choose |c00ff0000Kabuto Yakushi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Yakushi Kabuto|r? Nhấp √ để chọn."}
+{"id": 422, "en": "Choose |c00ff0000Kakuzu|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Kakuzu|r? Nhấp √ để chọn."}
+{"id": 423, "en": "Choose |c00ff0000Might Guy|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Might Guy|r? Nhấp √ để chọn."}
+{"id": 424, "en": "Choose |c00ff0000Deidara|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Deidara|r? Nhấp √ để chọn."}
+{"id": 425, "en": "Choose |c00ff0000Nagato|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Nagato|r? Nhấp √ để chọn."}
+{"id": 426, "en": "Choose |c00ff0000Tobi|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Tobi|r? Nhấp √ để chọn."}
+{"id": 427, "en": "Choose |c00ff0000Hidan|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hidan|r? Nhấp √ để chọn."}
+{"id": 428, "en": "Choose |c00ff0000Gengetsu Hozuki|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hozuki Gengetsu|r? Nhấp √ để chọn."}
+{"id": 429, "en": "Choose |c00ff0000Suigetsu Hozuki|r? Click √ to select.", "vi": "Bạn muốn chọn |c00ff0000Hozuki Suigetsu|r? Nhấp √ để chọn."}
+{"id": 430, "en": "You still need: ", "vi": "Bạn còn thiếu: "}
+{"id": 431, "en": "Total damage taken by hero: ", "vi": "Tổng sát thương anh hùng phải nhận: "}
+{"id": 432, "en": "Fixed some combo status bugs", "vi": "Sửa một số lỗi trạng thái tổ hợp"}
+{"id": 433, "en": "Changed the effects of some combo statuses", "vi": "Điều chỉnh hiệu ứng của một số trạng thái tổ hợp"}
+{"id": 434, "en": "Train→C2-Dragon+CO-Self-Destruct", "vi": "Tu luyện→C2-Rồng lớn+CO-Tự bạo"}
+{"id": 435, "en": "Train→Five Mountain Leap", "vi": "Tu luyện→Ngũ Sơn Khiêu"}
+{"id": 436, "en": "Train→Five Releases: Great Barrage Jutsu", "vi": "Tu luyện→Ngũ Độn: Đại Liên Đạn Chi Thuật"}
+{"id": 437, "en": "Train→Sage Mode", "vi": "Tu luyện→Tiên Nhân Mode"}
+{"id": 438, "en": "Train→Izanami→Perfect Susanoo", "vi": "Tu luyện→Izanami→Susanoo Hoàn Chỉnh"}
+{"id": 439, "en": "Train→Yamata Jutsu", "vi": "Tu luyện→Bát Kỳ Chi Thuật"}
+{"id": 440, "en": "Train→Eight Gates Formation", "vi": "Tu luyện→Trận Bát Môn Độn Giáp"}
+{"id": 441, "en": "Train→Split", "vi": "Tu luyện→Phân tách"}
+{"id": 442, "en": "Train→Kotoamatsukami: Radiance→Perfect Susanoo", "vi": "Tu luyện→Kotoamatsukami: Hào Quang→Susanoo Hoàn Chỉnh"}

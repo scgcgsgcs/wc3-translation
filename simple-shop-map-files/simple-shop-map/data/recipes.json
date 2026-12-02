@@ -1,0 +1,719 @@
+{
+ "main": [
+  "ches",
+  "gmfr",
+  "fgsk",
+  "whwd",
+  "rde4",
+  "fgrd",
+  "plcl",
+  "I001",
+  "rst1",
+  "I01Y",
+  "pomn",
+  "rre1",
+  "ofro"
+ ],
+ "recipes": {
+  "clfm": {
+   "comps": [
+    [
+     "hcun",
+     2
+    ]
+   ],
+   "kind": "auto"
+  },
+  "I03F": {
+   "comps": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "crys",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "I03P": {
+   "comps": [
+    [
+     "belv",
+     1
+    ],
+    [
+     "ciri",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "I03K": {
+   "comps": [
+    [
+     "lhst",
+     1
+    ],
+    [
+     "rat9",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "rspl": {
+   "comps": [
+    [
+     "ciri",
+     1
+    ],
+    [
+     "rin1",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "srrc": {
+   "comps": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "belv",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "k3m3": {
+   "comps": [
+    [
+     "rhth",
+     1
+    ],
+    [
+     "ckng",
+     5
+    ]
+   ],
+   "kind": "auto"
+  },
+  "pomn": {
+   "comps": [
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I01Y",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "fgsk": {
+   "comps": [
+    [
+     "I03H",
+     2
+    ],
+    [
+     "mnst",
+     1
+    ]
+   ],
+   "kind": "auto"
+  },
+  "I001": {
+   "comps": [
+    [
+     "I03K",
+     2
+    ]
+   ],
+   "kind": "auto"
+  },
+  "pinv": {
+   "comps": [
+    [
+     "stel",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "odkt"
+   }
+  },
+  "tkno": {
+   "comps": [
+    [
+     "pinv",
+     1
+    ],
+    [
+     "ajen",
+     1
+    ],
+    [
+     "afac",
+     1
+    ],
+    [
+     "modt",
+     1
+    ],
+    [
+     "cnob",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "nspc"
+   }
+  },
+  "penr": {
+   "comps": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "nchg"
+   }
+  },
+  "I01F": {
+   "comps": [
+    [
+     "rde3",
+     1
+    ],
+    [
+     "bgst",
+     1
+    ],
+    [
+     "clsd",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "ownr"
+   }
+  },
+  "I01H": {
+   "comps": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "I01F",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "oosc"
+   }
+  },
+  "I01X": {
+   "comps": [
+    [
+     "I01T",
+     1
+    ],
+    [
+     "I01U",
+     1
+    ],
+    [
+     "I01S",
+     1
+    ],
+    [
+     "I01R",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "ojgn"
+   }
+  },
+  "I01Y": {
+   "comps": [
+    [
+     "I01H",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "owar"
+   }
+  },
+  "I03H": {
+   "comps": [
+    [
+     "I01F",
+     1
+    ],
+    [
+     "rde2",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "nw2w"
+   }
+  },
+  "ckng": {
+   "comps": [
+    [
+     "rlif",
+     1
+    ],
+    [
+     "rhth",
+     1
+    ],
+    [
+     "gomn",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "owtw"
+   }
+  },
+  "lhst": {
+   "comps": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "orai"
+   }
+  },
+  "rin1": {
+   "comps": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "osw2"
+   }
+  },
+  "crys": {
+   "comps": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "ratc",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "osp4"
+   }
+  },
+  "ciri": {
+   "comps": [
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "ohwd"
+   }
+  },
+  "rat9": {
+   "comps": [
+    [
+     "I01S",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "nwad"
+   }
+  },
+  "rst1": {
+   "comps": [
+    [
+     "ckng",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "oeye"
+   }
+  },
+  "I00G": {
+   "comps": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "obot"
+   }
+  },
+  "ches": {
+   "comps": [
+    [
+     "I00G",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "uobs"
+   }
+  },
+  "gmfr": {
+   "comps": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "uban"
+   }
+  },
+  "fgrd": {
+   "comps": [
+    [
+     "rspl",
+     1
+    ],
+    [
+     "I00G",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "nctl"
+   }
+  },
+  "whwd": {
+   "comps": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "srrc",
+     1
+    ]
+   ],
+   "kind": "shop",
+   "build": {
+    "type": "unit",
+    "id": "eshy"
+   }
+  },
+  "plcl": {
+   "comps": [
+    [
+     "k3m3",
+     1
+    ]
+   ],
+   "kind": "lumber",
+   "build": {
+    "type": "item",
+    "id": "phea"
+   }
+  },
+  "rde4": {
+   "comps": [
+    [
+     "k3m3",
+     1
+    ],
+    [
+     "tkno",
+     1
+    ]
+   ],
+   "kind": "lumber",
+   "build": {
+    "type": "item",
+    "id": "desc"
+   }
+  },
+  "ofro": {
+   "comps": [
+    [
+     "rst1",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ],
+   "kind": "lumber",
+   "build": {
+    "type": "item",
+    "id": "tstr"
+   }
+  },
+  "rre1": {
+   "comps": [
+    [
+     "plcl",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ],
+   "kind": "lumber",
+   "build": {
+    "type": "item",
+    "id": "rnec"
+   }
+  }
+ },
+ "sources": {
+  "ratc": {
+   "text": "Buy at Kuro (7000 gold).",
+   "drop": false
+  },
+  "ajen": {
+   "text": "Buy at the Equipment Shop (8000 gold).",
+   "drop": false
+  },
+  "I00K": {
+   "text": "Drop only: Challenge Quest.",
+   "drop": true
+  },
+  "modt": {
+   "text": "Drop only: Challenge Quest.",
+   "drop": true
+  },
+  "I01S": {
+   "text": "Drop only: fight Byakko in the Challenge Room.",
+   "drop": true
+  },
+  "I01U": {
+   "text": "Drop only: fight Genbu in the Challenge Room.",
+   "drop": true
+  },
+  "I01R": {
+   "text": "Drop only: fight Seiryu in the Challenge Room.",
+   "drop": true
+  },
+  "I01T": {
+   "text": "Drop only: fight Suzaku in the Challenge Room.",
+   "drop": true
+  },
+  "rde2": {
+   "text": "Buy at Kuro (19000 gold).",
+   "drop": false
+  },
+  "stel": {
+   "text": "Buy at the Equipment Shop (7750 gold).",
+   "drop": false
+  },
+  "rde3": {
+   "text": "Buy at Soul Infusion (5250 gold).",
+   "drop": false
+  },
+  "bgst": {
+   "text": "Buy at Soul Infusion (5250 gold).",
+   "drop": false
+  },
+  "clsd": {
+   "text": "Buy at Soul Infusion (5250 gold).",
+   "drop": false
+  },
+  "rlif": {
+   "text": "Buy at Soul Infusion (7750 gold).",
+   "drop": false
+  },
+  "hcun": {
+   "text": "Buy at Soul Infusion (15750 gold).",
+   "drop": false
+  },
+  "prvt": {
+   "text": "Buy at Soul Infusion (15750 gold).",
+   "drop": false
+  },
+  "brac": {
+   "text": "Buy at Soul Infusion (15750 gold).",
+   "drop": false
+  },
+  "mnst": {
+   "text": "Reward for turning in your 10th quest (the 5000 gold quest).",
+   "drop": true
+  },
+  "cnob": {
+   "text": "Drop only: Challenge Quest.",
+   "drop": true
+  },
+  "I00H": {
+   "text": "Drop only: Challenge Quest.",
+   "drop": true
+  },
+  "gomn": {
+   "text": "Drop only: Challenge any Sacred Beast.",
+   "drop": true
+  },
+  "rhth": {
+   "text": "Buy at the Potion Shop (6500 gold).",
+   "drop": false
+  },
+  "afac": {
+   "text": "Buy at the Equipment Shop (12500 gold).",
+   "drop": false
+  },
+  "belv": {
+   "text": "Buy at Buy Finished Items (30000 gold).",
+   "drop": false
+  },
+  "gcel": {
+   "text": "Buy at Buy Finished Items (25000 gold).",
+   "drop": false
+  }
+ }
+}

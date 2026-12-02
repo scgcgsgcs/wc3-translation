@@ -1,0 +1,989 @@
+From e10cc5e548709444b5bd4f9b2f41c98d857d4cef Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 2 Dec 2026 07:13:28 +0000
+Subject: [PATCH] Add simple-shop-map folder: handoff, recipe data and analysis
+ scripts; point root HANDOFF.md at it
+
+---
+ HANDOFF.md                                |   5 +
+ simple-shop-map/HANDOFF.md                |  98 +++
+ simple-shop-map/README.md                 |  12 +
+ simple-shop-map/analysis/parse_items.py   |  40 ++
+ simple-shop-map/analysis/parse_recipes.py |  53 ++
+ simple-shop-map/data/recipes.json         | 719 ++++++++++++++++++++++
+ 6 files changed, 927 insertions(+)
+ create mode 100644 simple-shop-map/HANDOFF.md
+ create mode 100644 simple-shop-map/README.md
+ create mode 100644 simple-shop-map/analysis/parse_items.py
+ create mode 100644 simple-shop-map/analysis/parse_recipes.py
+ create mode 100644 simple-shop-map/data/recipes.json
+
+diff --git a/HANDOFF.md b/HANDOFF.md
+index 0e5538c..c9731f0 100644
+--- a/HANDOFF.md
++++ b/HANDOFF.md
+@@ -16,3 +16,8 @@ Everything needed is on this branch (`wc3-translation`). The original map is `As
+ ## When all batches are done
+ `bash wc3-translation/tools/rebuild_all.sh` rebuilds `maps/AkatsukiDefense_2_13_{en,vi}.w3x`. It extracts the original map to `work/raw` the first time.
+ The build log reports how many segments are still untranslated; aim for 0. Then commit the maps.
++
++## Separate project: "Simple Shop" map variant (in progress)
++A modded copy of the English map with a simpler item shop lives in its own folder, `simple-shop-map/`.
++Read `simple-shop-map/HANDOFF.md` first. Status: research and data are done, the generator script is NOT written yet, nothing is built or tested.
++It never modifies the translated maps in `maps/`; it builds a new file from `maps/AkatsukiDefense_2_13_en.w3x`.
+diff --git a/simple-shop-map/HANDOFF.md b/simple-shop-map/HANDOFF.md
+new file mode 100644
+index 0000000..4ac28d2
+--- /dev/null
++++ b/simple-shop-map/HANDOFF.md
+@@ -0,0 +1,98 @@
++# Simple Shop map variant: handoff
++
++**State in one line:** research and data are finished; the generator (`build_shop_map.py`) is NOT written; no modded map exists; nothing has been tested in game (there is no Warcraft III client in the sandbox, so every claim below about runtime behaviour comes from reading the map script and data, not from running it).
++
++Rules from the user for this repo: do tasks ONE AT A TIME (never in parallel, to avoid running out of tokens) and post an update after every task. Never modify the translated maps in `maps/`; build a new file instead.
++
++## 1. What the user asked for (decided)
++- All end-game ("ultimate") items in ONE shop.
++- Clicking an item icon opens a new view listing its components, with a Back button (like the hero ability-learn menu).
++- A component that is itself crafted is clickable and opens another view. Depth must not be limited (the user does not know if WC3 limits it to one layer and told us to try). Our design makes depth unlimited by construction.
++- Keep the fight-a-beast drop mechanic. Drop-only items stay drop-only and are not purchasable; same for anything similar.
++- NOT League-style pay-the-difference. Keep the existing consume-components recipes and fees.
++- Put the work in a new folder (this one). Inventory stays 6 slots (engine limit).
++
++## 2. Status
++- [x] Extracted and analysed the English map's item system (section 3).
++- [x] `data/recipes.json` written and checked: 13 main items, 34 crafted, 25 base, source text for every base item.
++- [x] Design chosen (section 4).
++- [ ] `build_shop_map.py` (generator + repack + validation), see section 5.
++- [ ] Modded map built.
++- [ ] Static validation, then user playtest. Expect several rounds of fixes.
++- [ ] Decide with the user whether to disable the old recipe buttons in the old shops (current plan: leave them).
++
++## 3. Verified facts about the map
++Line numbers are in `war3map.j` as extracted from `maps/AkatsukiDefense_2_13_en.w3x`.
++
++### Tooling
++- Extract: `python3 -I tools/extract.py maps/AkatsukiDefense_2_13_en.w3x raw_en` (writes text files, skips binary BLP/MDX). Only ~335 of 2966 archive entries have resolvable names (no listfile), but any file can be read by exact path with `MPQ.read(path)` (backslash paths); Pillow opens the map's BLP icons directly.
++- `tools/mpq.py` reads the MPQ. `tools/build.py` shows how to write one: it REPLACES whole existing files inside the archive (`pack_file`, flags `0x80000200`), rebuilds the block table and keeps the hash table. It cannot add new file entries, which is fine because we only modify existing files.
++- Files to modify: `war3map.j`, `Units/UnitData.slk`, `UnitBalance.slk`, `UnitUI.slk`, `UnitAbilities.slk`, `UnitWeapons.slk`, `Units/HumanUnitFunc.txt`.
++- The map is in slk-optimised form (no `war3map.w3u/w3t`): object data is `Units/*.slk` plus `*Func.txt`.
++
++### The existing item system (3 triggers)
++1. `Trig_ti02____________uActions` (lines 11855-12897): shop SELLS A UNIT. Each recipe is a dummy unit sold by a shop (`EVENT_UNIT_SELL`). It removes the sold unit, checks the buying hero's inventory, then consumes components and adds the result, or refunds the fee. Dummy ids are in `data/recipes.json` (`build.id`, type `unit`). The engine charges the dummy's `goldcost` (UnitBalance.slk).
++2. `Trig_ti01____________uActions` (about 11496-11642): shop SELLS AN ITEM (`EVENT_UNIT_SELL_ITEM`). The Treasure-paid recipes are items: `phea` Tomoe Necklace, `desc` Sage Robe, `tstr` Tailed Beast Sage Orb, `rnec` Sage Power. Real costs are ItemData `lumbercost`: 5, 25, 20, 12 (Treasure = lumber). The script's failure-refund amounts (2000 and 1500 for the last two) are NOT the prices.
++3. `Trig_ti05____________uActions` (13725-14018): hero PICKS UP an item (`EVENT_UNIT_PICKUP_ITEM`); 10 recipes auto-combine for free (`kind: auto` in the data).
++- Registration: `Trig_sz17____________uActions` (4382-4458) registers ti01/ti02 on any entering unit with ability `Apit` (line 4451). Its trigger fires for units entering rect `gg_rct________72`, which is the whole map (line 3634). So a shop created at runtime with `Apit` is hooked up automatically. DO NOT register ti01/ti02 on new shops yourself: each recipe would fire twice and refund the fee on the second pass.
++- ti02 removes a sold unit only inside its own branches (53 `RemoveUnit(GetSoldUnit())`, none unconditional), so sold units it does not recognise survive for another trigger. Recipe branches do NOT check which shop sold them; only the `ncpn` tab branches do (below).
++- Never `RemoveUnit` a sold recipe (Build) dummy from our own handler: ti02 reads `GetUnitTypeId(GetSoldUnit())` and a removed unit reports type 0, so the recipe would fail.
++
++### Shops and the proven "tab" pattern
++- Shops are created at RUNTIME during story events, stacked on one point: `Trig_Re05_____________________uActions` (starts 15700) creates `n00Q` Equipment Shop, `n00P` Combine One and `n02W` Buy Finished Items at (8770,10560) (lines 15753-15755), plus `n03G` Kabuto, `n00R` Potion Shop etc. nearby. `Trig_rw26_____________________uActions` (starts 17171) recreates the cluster at (6387,-8430) (lines 17214-17216) with `n014` Orochimaru and `n00O` Challenge shop.
++- Tabs: dummy unit `ncpn` sold by `n00P`/`n02W` makes the script call `SelectUnitForPlayerSingle(shop, buyer's player)` to jump to another stacked shop (ti02, around file lines 12314-12330). Selection is per player and needs no stock changes, and it is already used in this game. Our design reuses it.
++- `n00P` object data: abilities `Asud,Asid,Ane2,Avul,Apit`; Func: `Art=ReplaceableTextures\CommandButtons\BTNMerchant.blp`, `Name=Combine One`, `Sellitems=rre2,lmbr`, `Sellunits=nchg,ownr,oosc,owar,owtw,nw2w,oeye,ojgn,uobs,ncpn`, `Tip=,`. Model `Objects\InventoryItems\runicobject\runicobject.mdl`, modelScale .1.
++
++### Object data formats
++- SLK: header `B;X25;Y943;D0` (columns, rows); header row is `Y1` (`C;X1;Y1;K"unitID"`, then `C;X<n>;K"name"`); each unit is `C;X1;Y<row>;K"id"` followed by `C;X<col>;K<value>` lines for non-default columns only. To add units: append row blocks, bump the `Y` in the `B;` line, insert before the final `E`. The extracted files use LF endings (check before assuming).
++- Dummy recipe units (clone source): `owtw` in all five unit SLKs. UnitBalance: goldcost 5000 (the fee), stockMax 1, stockRegen 1. UnitAbilities: `abilList=Aloc,A0JC`. Func: `Art=btnzb_bcqgy`, `Buttonpos=,1` (format `x,y`, x 0-3, y 0-2, omitted = 0), `Hotkey=A`, `Name=Combine Yasaka Magatama`, `Requires=ofor` (stock Watch Tower default; effect unknown but the existing buttons work), `Tip`, `Ubertip` (has a "Recipe:" block of `Item [Source](price)` lines, which is where the base-item sources come from).
++- Unit ids `Z000`-`Z999` are unused in object data and script (script has `ZTxx` ids, which are not units).
++- Items: `Units/ItemFunc.txt` (Name, Art, Ubertip, Buttonpos) and `Units/ItemData.slk` (class, goldcost, lumbercost, abilList). Items whose Art is not in the map file use stock `ReplaceableTextures\CommandButtons\BTN*.blp`.
++- Globals block: lines 1-571 (`endglobals` at 571). `InitCustomTriggers` at 53367, `main` at 53631.
++
++### Base item sources
++In `data/recipes.json` `sources`, all taken from the game's own recipe tooltips. Drop-only: Akatsuki Proof, Akatsuki Ring, Rogue Ninja Proof, Rogue Ninja Headband ("Challenge Quest"), Suzaku Feather, Genbu Armor, Byakko Claw, Seiryu Scale, Sacred Beast Heart ("Challenge ..."), Ominous Chakra Stone (listed as ???, source unknown).
++
++## 4. Design (decided)
++**One static shop unit type per view, stacked at the shop cluster; clicking a button selects the next view's shop for that player (the `ncpn` tab pattern).**
++- Views: main page 1 (11 items + Next), main page 2 (2 items + Prev), and one view per crafted item (34). Each is a shop unit type cloned from `n00P` without its Sellitems/Sellunits, with `Sellunits` set statically in `HumanUnitFunc.txt`. Main list = the 13 end-game items (`main` in the data file).
++- Buttons are NEW dummy units cloned from `owtw` (goldcost 0, abilities `Aloc`), one per distinct item: `Art` = the item's own icon, `Name` = item name, `Ubertip` = how to get it or "click to open the recipe". Crafted components open their own view; base items only print their source in chat; drop-only items print the drop source and cannot be bought.
++- Each item view also sells that item's existing Build button (the original recipe dummy, or the Treasure item for the four Sage-tier recipes), so ti02/ti01 do the real crafting. Auto-combine-only items have no Build button; the view text says they merge automatically.
++- Fixed Back button at slot (3,2) pops a per-player stack kept in a hashtable. Next/Prev switch main pages. Reset the player's stack whenever a click happens on main page 1.
++- Quantities (e.g. 5x Yasaka Magatama): a chat line when a view opens, plus a best-effort stock badge via `AddUnitToStock(shop,id,q,q)` for q>1.
++- Layout: `Buttonpos` is per unit TYPE, so each item node gets one fixed slot. Slots 0-10 are usable (11 is Back/Next/Prev). Solve slots with a small constraint solver: children of one view must differ, and a view must avoid its own Build button's native slot (read from `HumanUnitFunc.txt` / `ItemFunc.txt` `Buttonpos`). Treat the two main pages as views in the same solver so main entries share the node units. If it fails, add duplicate node units for the problem items.
++- Spawn: new function `ISH_Spawn(x,y)` called right after the `n02W` creation lines at 15755 and 17216. It removes any previous set, creates the view shops (the main-page-1 shop is the one players click, offset from the stack so clicks do not hit random views; other views stacked 200 units away), saves the view index per shop handle in a hashtable, registers ONE new trigger on each with `TriggerRegisterUnitEvent(trig, shop, EVENT_UNIT_SELL)`, and applies quantity stocks.
++- Handler `ISH_OnSell`: `shop=GetTriggerUnit()`, `sold=GetSoldUnit()`, buyer's player from `GetBuyingUnit()`. Dispatch by sold unit type; `RemoveUnit(sold)` ONLY in branches for our own menu units.
++- JASS placement: new globals (`hashtable ISH_HT=null`, `trigger ISH_Trig=null`, `unit array ISH_Shop`) just before `endglobals`; new functions just after `endglobals` (JASS needs definitions before use). Strings ASCII only, no double quotes inside, no backslashes.
++- Planned ids: nodes `Z000`+, Back `Z200`, Next `Z201`, Prev `Z202`, view shops `Z300`+ (36). Changeable.
++
++**Fallback if tests show `SelectUnitForPlayerSingle` does not open the new shop's menu:** per-player shops that swap stock at runtime with `AddUnitToStock/RemoveUnitFromStock` (stock is shared by all players, so one shop per player slot). Not preferred: stock-tracking complexity.
++
++## 5. Build plan for `build_shop_map.py` (do each step, validate, post an update)
++1. Load the English map with `tools/mpq.py`; read the seven files above plus `ItemFunc.txt`/`ItemData.slk`; load `data/recipes.json`.
++2. Build the view graph and run the slot solver; print any conflict.
++3. Generate SLK rows (clone `owtw` for buttons, `n00P` for view shops) and `HumanUnitFunc.txt` sections. Check ids are unique and every `Sellunits`/`Sellitems` id exists.
++4. Generate and patch the JASS (section 4), including the two `call ISH_Spawn(...)` lines.
++5. Repack with the `build.py` approach into `simple-shop-map/maps/AkatsukiDefense_2_13_en_simpleshop.w3x`.
++6. Static validation: reopen the output, re-parse everything; balance `function/endfunction`, `if/endif`, `loop/endloop`; every `ISH_` call defined before use. Optional: try `pjass` with `common.j`/`blizzard.j` (YDWE natives in the map give pre-existing errors; compare error sets before and after the patch).
++7. Add a README section on running it. Hand the map to the user to playtest. GitHub's API cannot take a 37 MB binary; the user or an agent with git credentials must commit the map.
++
++## 6. Risks and unverified points
++- NOTHING has run in game. Highest risks: `SelectUnitForPlayerSingle` on newly created shops (the existing tab pattern suggests it works); Back/Next icons (`BTNCancel`, `BTNReplay-SpeedUp`, `BTNReplay-SpeedDown` under `ReplaceableTextures\CommandButtons\`) may not exist; the effect of `Requires=ofor`; hero buy range to stacked shops; whether clicking the stack picks the intended unit.
++- Putting the Treasure-paid Sage-tier Build buttons into the new shop may bypass whatever unlocks the Sage shop (a video-sourced guide says three trial bosses; NOT verified in the map). Add a generator constant to leave those four out, and tell the user.
++- Direct-buy (Orochimaru) buttons, unique one-per-game items and the `ncpn` tab dummies are untouched and not part of this design.
++- Naming inconsistencies in the translated map (button "Combine Akatsuki Cloak" vs item "Akatsuki Robe", "Heavenly Plain Mirror" vs tooltip "Amahara Mirror", "Ninja Robe.Jutsu Soul" vs "Ninja Garb.Jutsu Soul") are translation issues for the main project, not fixed here.
++
++## 7. Other deliverables (outside the repo, in the user's Claude chat)
++- Item guide page with icons: https://claude.ai/artifact/7Q7HxkALWoTGK4rLpDx1Zc
++- Endgame build page: https://claude.ai/artifact/7o35SbAfjGkmq98LR99HRo
++- 113 map-embedded item icons were extracted to PNG (zip delivered in chat, not in the repo). 11 end-game items use stock WC3 art that is not in the map file (Adamant Gauntlets BTNImprovedUnholyStrength, Chakra Cleaver BTNBreathOfFrost, Chakra Tactical Set BTNNagaArmorUp2, Heavenly Plain Mirror BTNGem, Ninja Robe BTNCloak, Ninja Robe.Jutsu Soul BTNMantleOfIntelligence, Ninja Sword.Body Soul BTNArcaniteRanged, Ninja Sword.Tech Soul BTNThoriumRanged, Ninjutsu Battle Armor BTNNagaArmorUp1, Ominous Chakra Stone BTNManaStone, Soul Guard Orb BTNSoulGem). The sandbox could not reach any icon source.
++
++## 8. Resuming quickly
++```
++git clone https://github.com/scgcgsgcs/wc3-translation && cd wc3-translation
++python3 -I tools/extract.py maps/AkatsukiDefense_2_13_en.w3x /tmp/raw_en
++# war3map.j and Units/*.slk, *Func.txt are now in /tmp/raw_en
++# then write simple-shop-map/build_shop_map.py following section 5
++```
++The scripts in `analysis/` use `/home/claude/raw_en` as the extraction folder; change the path constants at the top.
+diff --git a/simple-shop-map/README.md b/simple-shop-map/README.md
+new file mode 100644
+index 0000000..32808d7
+--- /dev/null
++++ b/simple-shop-map/README.md
+@@ -0,0 +1,12 @@
++# Simple Shop map variant
++
++A copy of the English *Akatsuki Defense 2.13* map where recipes are browsed through one shop with nested, clickable recipe views instead of many separate "Combine ..." buttons spread over several shops.
++
++Crafting rules do not change: components are still consumed, the same gold or Treasure fee is still paid, and drop-only items (the four Sacred Beast pieces and similar) stay drop-only.
++
++- `HANDOFF.md`: state of the work, verified facts about the map, the design, the build plan and the risks. Start here.
++- `data/recipes.json`: recipe graph for the 13 end-game items (34 crafted, 25 base) plus source text for each base item.
++- `analysis/`: scripts used to read item data and recipes out of the extracted map (hard-coded paths, see headers).
++- `maps/` (not created yet): output goes to `maps/AkatsukiDefense_2_13_en_simpleshop.w3x`.
++
++Status: generator `build_shop_map.py` not written yet; no map built or tested in game.
+diff --git a/simple-shop-map/analysis/parse_items.py b/simple-shop-map/analysis/parse_items.py
+new file mode 100644
+index 0000000..d0d1937
+--- /dev/null
++++ b/simple-shop-map/analysis/parse_items.py
+@@ -0,0 +1,40 @@
++# Reads item data out of the EXTRACTED English map. Hard-coded path RAW below: change it for your machine.
++import re, json, sys
++RAW='/home/claude/raw_en/Units/'
++def parse_func(path):
++    items={}; cur=None
++    for line in open(path,encoding='utf-8',errors='replace').read().splitlines():
++        m=re.match(r'^\[(\w{4})\]\s*$',line)
++        if m: cur=m.group(1); items[cur]={}; continue
++        if cur and '=' in line:
++            k,v=line.split('=',1); items[cur][k]=v
++    return items
++def parse_slk(path):
++    rows={}; cols={}; y=None; x=None
++    for line in open(path,encoding='utf-8',errors='replace').read().splitlines():
++        if not line.startswith('C;'): continue
++        parts=line.split(';')
++        for p in parts[1:]:
++            if p[0]=='X': x=int(p[1:])
++            elif p[0]=='Y': y=int(p[1:])
++            elif p[0]=='K':
++                v=p[1:]
++                if v.startswith('"'): v=v[1:-1]
++                else:
++                    try: v=float(v) if '.' in v else int(v)
++                    except: pass
++                rows.setdefault(y,{})[x]=v
++    hdr=rows.pop(1)
++    out={}
++    for y,r in rows.items():
++        rec={hdr[x]:v for x,v in r.items() if x in hdr}
++        if 'itemID' in rec: out[rec['itemID']]=rec
++    return out
++if __name__=='__main__':
++    f=parse_func(RAW+'ItemFunc.txt'); d=parse_slk(RAW+'ItemData.slk')
++    print('ItemFunc entries',len(f),'ItemData rows',len(d))
++    print('in both',len(set(f)&set(d)),'func only',len(set(f)-set(d)),'data only',len(set(d)-set(f)))
++    from collections import Counter
++    print(Counter(r.get('class') for r in d.values()))
++    print('with Name',sum(1 for v in f.values() if 'Name' in v),' with Art',sum(1 for v in f.values() if 'Art' in v))
++    json.dump({'func':f,'data':d},open('/home/claude/guide/items_raw.json','w'),ensure_ascii=False)
+diff --git a/simple-shop-map/analysis/parse_recipes.py b/simple-shop-map/analysis/parse_recipes.py
+new file mode 100644
+index 0000000..54720bc
+--- /dev/null
++++ b/simple-shop-map/analysis/parse_recipes.py
+@@ -0,0 +1,53 @@
++# Extracts recipes from war3map.j of the EXTRACTED English map. Hard-coded path J below: change it for your machine.
++# Results were checked by hand (loop quantities such as 2x/5x read from the raw script); data/recipes.json is the source of truth.
++import re, json
++J=open('/home/claude/raw_en/war3map.j',encoding='utf-8',errors='replace').read().split('\n')
++def func_range(name):
++    s=next(i for i,l in enumerate(J) if l.startswith('function '+name+' '))
++    e=next(i for i in range(s,len(J)) if J[i].startswith('endfunction'))
++    return s,e
++def has(l): return re.findall(r"UnitHasItemOfTypeBJ\(Get(?:Trigger|Buying)Unit\(\),'(\w{4})'\)==true",l)
++def parse_auto(name='Trig_ti05____________uActions'):
++    s,e=func_range(name); lines=J[s:e]
++    recs=[]
++    i=0
++    while i<len(lines):
++        l=lines[i]
++        m=re.search(r"UnitAddItemByIdSwapped\('(\w{4})',GetTriggerUnit\(\)\)",l)
++        if m:
++            res=m.group(1)
++            # walk back to the 'if(' line that opened this block (the nearest line starting with 'if((' containing UnitHasItemOfTypeBJ or GetItemTypeId)
++            j=i
++            while j>0 and not (lines[j].startswith('if(') and ('UnitHasItemOfTypeBJ' in lines[j] or 'GetItemCharges' in lines[j])): j-=1
++            cond=lines[j]
++            comps=has(cond)
++            removes=re.findall(r"RemoveItem\(GetItemOfTypeFromUnitBJ\(GetTriggerUnit\(\),'(\w{4})'\)\)",'\n'.join(lines[j:i]))
++            body='\n'.join(lines[j:i+3])
++            msg=re.search(r'\[Message\]:\|r (.*?)"\)',body)
++            recs.append(dict(result=res,cond=cond[:300],cond_items=comps,removed=removes,loop=('loop' in '\n'.join(lines[j:i])),msg=msg.group(1) if msg else None,line=s+j+1))
++        i+=1
++    return recs
++if __name__=='__main__':
++    r=parse_auto()
++    print(len(r),'UnitAddItemByIdSwapped in ti05')
++    for x in r: print(x['line'],x['result'],'<=',x['cond_items'],'| removed',x['removed'],'| loop' if x['loop'] else '','|',(x['msg'] or '')[:60])
++    json.dump(r,open('/home/claude/guide/auto_raw.json','w'),ensure_ascii=False,indent=1)
++
++def parse_shop(name='Trig_ti02____________uActions'):
++    s,e=func_range(name); lines=J[s:e]
++    marks=[i for i,l in enumerate(lines) if re.search(r"GetUnitTypeId\(GetSoldUnit\(\)\)==",l) and l.startswith('if(')]
++    recs=[]
++    for k,i in enumerate(marks):
++        j=marks[k+1] if k+1<len(marks) else len(lines)
++        blk=lines[i:j]; txt='\n'.join(blk)
++        sold=re.findall(r"GetUnitTypeId\(GetSoldUnit\(\)\)==(?:'(\w{4})')",blk[0])
++        comps=has(blk[1] if len(blk)>1 else '')
++        # first condition line inside the block that contains UnitHasItemOfTypeBJ
++        cl=next((l for l in blk if l.startswith('if(') and 'UnitHasItemOfTypeBJ' in l and 'GetSoldUnit' not in l),'')
++        comps=has(cl)
++        res=re.findall(r"UnitAddItemByIdSwapped\('(\w{4})',GetBuyingUnit\(\)\)",txt)
++        rem=re.findall(r"RemoveItem\(GetItemOfTypeFromUnitBJ\(GetBuyingUnit\(\),'(\w{4})'\)\)",txt)
++        refund=re.findall(r"AdjustPlayerStateBJ\((\d+),GetOwningPlayer\(GetBuyingUnit\(\)\),PLAYER_STATE_RESOURCE_GOLD\)",txt)
++        msgs=re.findall(r'\[Message\]:\|r (.*?)"\)',txt)
++        recs.append(dict(sold=sold,cond_items=comps,result=res,removed=rem,refund=refund,msgs=msgs,line=s+i+1,nlines=len(blk)))
++    return recs
+diff --git a/simple-shop-map/data/recipes.json b/simple-shop-map/data/recipes.json
+new file mode 100644
+index 0000000..3027884
+--- /dev/null
++++ b/simple-shop-map/data/recipes.json
+@@ -0,0 +1,719 @@
++{
++ "main": [
++  "ches",
++  "gmfr",
++  "fgsk",
++  "whwd",
++  "rde4",
++  "fgrd",
++  "plcl",
++  "I001",
++  "rst1",
++  "I01Y",
++  "pomn",
++  "rre1",
++  "ofro"
++ ],
++ "recipes": {
++  "clfm": {
++   "comps": [
++    [
++     "hcun",
++     2
++    ]
++   ],
++   "kind": "auto"
++  },
++  "I03F": {
++   "comps": [
++    [
++     "gcel",
++     1
++    ],
++    [
++     "clfm",
++     1
++    ],
++    [
++     "crys",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "I03P": {
++   "comps": [
++    [
++     "belv",
++     1
++    ],
++    [
++     "ciri",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "I03K": {
++   "comps": [
++    [
++     "lhst",
++     1
++    ],
++    [
++     "rat9",
++     1
++    ],
++    [
++     "gcel",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "rspl": {
++   "comps": [
++    [
++     "ciri",
++     1
++    ],
++    [
++     "rin1",
++     1
++    ],
++    [
++     "gcel",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "srrc": {
++   "comps": [
++    [
++     "gcel",
++     1
++    ],
++    [
++     "clfm",
++     1
++    ],
++    [
++     "belv",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "k3m3": {
++   "comps": [
++    [
++     "rhth",
++     1
++    ],
++    [
++     "ckng",
++     5
++    ]
++   ],
++   "kind": "auto"
++  },
++  "pomn": {
++   "comps": [
++    [
++     "I03H",
++     1
++    ],
++    [
++     "I01Y",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "fgsk": {
++   "comps": [
++    [
++     "I03H",
++     2
++    ],
++    [
++     "mnst",
++     1
++    ]
++   ],
++   "kind": "auto"
++  },
++  "I001": {
++   "comps": [
++    [
++     "I03K",
++     2
++    ]
++   ],
++   "kind": "auto"
++  },
++  "pinv": {
++   "comps": [
++    [
++     "stel",
++     1
++    ],
++    [
++     "I00K",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "odkt"
++   }
++  },
++  "tkno": {
++   "comps": [
++    [
++     "pinv",
++     1
++    ],
++    [
++     "ajen",
++     1
++    ],
++    [
++     "afac",
++     1
++    ],
++    [
++     "modt",
++     1
++    ],
++    [
++     "cnob",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "nspc"
++   }
++  },
++  "penr": {
++   "comps": [
++    [
++     "hcun",
++     1
++    ],
++    [
++     "prvt",
++     1
++    ],
++    [
++     "brac",
++     1
++    ],
++    [
++     "I00K",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "nchg"
++   }
++  },
++  "I01F": {
++   "comps": [
++    [
++     "rde3",
++     1
++    ],
++    [
++     "bgst",
++     1
++    ],
++    [
++     "clsd",
++     1
++    ],
++    [
++     "I00H",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "ownr"
++   }
++  },
++  "I01H": {
++   "comps": [
++    [
++     "penr",
++     1
++    ],
++    [
++     "I01F",
++     1
++    ],
++    [
++     "I00K",
++     1
++    ],
++    [
++     "I00H",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "oosc"
++   }
++  },
++  "I01X": {
++   "comps": [
++    [
++     "I01T",
++     1
++    ],
++    [
++     "I01U",
++     1
++    ],
++    [
++     "I01S",
++     1
++    ],
++    [
++     "I01R",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "ojgn"
++   }
++  },
++  "I01Y": {
++   "comps": [
++    [
++     "I01H",
++     1
++    ],
++    [
++     "I01X",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "owar"
++   }
++  },
++  "I03H": {
++   "comps": [
++    [
++     "I01F",
++     1
++    ],
++    [
++     "rde2",
++     1
++    ],
++    [
++     "I01X",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "nw2w"
++   }
++  },
++  "ckng": {
++   "comps": [
++    [
++     "rlif",
++     1
++    ],
++    [
++     "rhth",
++     1
++    ],
++    [
++     "gomn",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "owtw"
++   }
++  },
++  "lhst": {
++   "comps": [
++    [
++     "hcun",
++     1
++    ],
++    [
++     "brac",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "orai"
++   }
++  },
++  "rin1": {
++   "comps": [
++    [
++     "hcun",
++     1
++    ],
++    [
++     "prvt",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "osw2"
++   }
++  },
++  "crys": {
++   "comps": [
++    [
++     "hcun",
++     1
++    ],
++    [
++     "ratc",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "osp4"
++   }
++  },
++  "ciri": {
++   "comps": [
++    [
++     "prvt",
++     1
++    ],
++    [
++     "brac",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "ohwd"
++   }
++  },
++  "rat9": {
++   "comps": [
++    [
++     "I01S",
++     1
++    ],
++    [
++     "brac",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "nwad"
++   }
++  },
++  "rst1": {
++   "comps": [
++    [
++     "ckng",
++     1
++    ],
++    [
++     "I03H",
++     1
++    ],
++    [
++     "I03F",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "oeye"
++   }
++  },
++  "I00G": {
++   "comps": [
++    [
++     "penr",
++     1
++    ],
++    [
++     "gcel",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "obot"
++   }
++  },
++  "ches": {
++   "comps": [
++    [
++     "I00G",
++     1
++    ],
++    [
++     "I03H",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "uobs"
++   }
++  },
++  "gmfr": {
++   "comps": [
++    [
++     "I03P",
++     1
++    ],
++    [
++     "I03F",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "uban"
++   }
++  },
++  "fgrd": {
++   "comps": [
++    [
++     "rspl",
++     1
++    ],
++    [
++     "I00G",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "nctl"
++   }
++  },
++  "whwd": {
++   "comps": [
++    [
++     "I03P",
++     1
++    ],
++    [
++     "srrc",
++     1
++    ]
++   ],
++   "kind": "shop",
++   "build": {
++    "type": "unit",
++    "id": "eshy"
++   }
++  },
++  "plcl": {
++   "comps": [
++    [
++     "k3m3",
++     1
++    ]
++   ],
++   "kind": "lumber",
++   "build": {
++    "type": "item",
++    "id": "phea"
++   }
++  },
++  "rde4": {
++   "comps": [
++    [
++     "k3m3",
++     1
++    ],
++    [
++     "tkno",
++     1
++    ]
++   ],
++   "kind": "lumber",
++   "build": {
++    "type": "item",
++    "id": "desc"
++   }
++  },
++  "ofro": {
++   "comps": [
++    [
++     "rst1",
++     1
++    ],
++    [
++     "pomn",
++     1
++    ]
++   ],
++   "kind": "lumber",
++   "build": {
++    "type": "item",
++    "id": "tstr"
++   }
++  },
++  "rre1": {
++   "comps": [
++    [
++     "plcl",
++     1
++    ],
++    [
++     "pomn",
++     1
++    ]
++   ],
++   "kind": "lumber",
++   "build": {
++    "type": "item",
++    "id": "rnec"
++   }
++  }
++ },
++ "sources": {
++  "ratc": {
++   "text": "Buy at Kuro (7000 gold).",
++   "drop": false
++  },
++  "ajen": {
++   "text": "Buy at the Equipment Shop (8000 gold).",
++   "drop": false
++  },
++  "I00K": {
++   "text": "Drop only: Challenge Quest.",
++   "drop": true
++  },
++  "modt": {
++   "text": "Drop only: Challenge Quest.",
++   "drop": true
++  },
++  "I01S": {
++   "text": "Drop only: fight Byakko in the Challenge Room.",
++   "drop": true
++  },
++  "I01U": {
++   "text": "Drop only: fight Genbu in the Challenge Room.",
++   "drop": true
++  },
++  "I01R": {
++   "text": "Drop only: fight Seiryu in the Challenge Room.",
++   "drop": true
++  },
++  "I01T": {
++   "text": "Drop only: fight Suzaku in the Challenge Room.",
++   "drop": true
++  },
++  "rde2": {
++   "text": "Buy at Kuro (19000 gold).",
++   "drop": false
++  },
++  "stel": {
++   "text": "Buy at the Equipment Shop (7750 gold).",
++   "drop": false
++  },
++  "rde3": {
++   "text": "Buy at Soul Infusion (5250 gold).",
++   "drop": false
++  },
++  "bgst": {
++   "text": "Buy at Soul Infusion (5250 gold).",
++   "drop": false
++  },
++  "clsd": {
++   "text": "Buy at Soul Infusion (5250 gold).",
++   "drop": false
++  },
++  "rlif": {
++   "text": "Buy at Soul Infusion (7750 gold).",
++   "drop": false
++  },
++  "hcun": {
++   "text": "Buy at Soul Infusion (15750 gold).",
++   "drop": false
++  },
++  "prvt": {
++   "text": "Buy at Soul Infusion (15750 gold).",
++   "drop": false
++  },
++  "brac": {
++   "text": "Buy at Soul Infusion (15750 gold).",
++   "drop": false
++  },
++  "mnst": {
++   "text": "Source not listed in the game (shown as ???).",
++   "drop": true
++  },
++  "cnob": {
++   "text": "Drop only: Challenge Quest.",
++   "drop": true
++  },
++  "I00H": {
++   "text": "Drop only: Challenge Quest.",
++   "drop": true
++  },
++  "gomn": {
++   "text": "Drop only: Challenge any Sacred Beast.",
++   "drop": true
++  },
++  "rhth": {
++   "text": "Buy at the Potion Shop (6500 gold).",
++   "drop": false
++  },
++  "afac": {
++   "text": "Buy at the Equipment Shop (12500 gold).",
++   "drop": false
++  },
++  "belv": {
++   "text": "Buy at Buy Finished Items (30000 gold).",
++   "drop": false
++  },
++  "gcel": {
++   "text": "Buy at Buy Finished Items (25000 gold).",
++   "drop": false
++  }
++ }
++}
+\ No newline at end of file
+-- 
+2.43.0
+

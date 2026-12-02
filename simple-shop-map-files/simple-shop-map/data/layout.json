@@ -1,0 +1,872 @@
+{
+ "views": {
+  "1": {
+   "kind": "main1",
+   "title": "Ultimate Items",
+   "utype": "n00P",
+   "children": [
+    [
+     "rde4",
+     1
+    ],
+    [
+     "ofro",
+     1
+    ],
+    [
+     "rre1",
+     1
+    ],
+    [
+     "plcl",
+     1
+    ],
+    [
+     "fgsk",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ],
+    [
+     "rst1",
+     1
+    ],
+    [
+     "I01Y",
+     1
+    ],
+    [
+     "ches",
+     1
+    ],
+    [
+     "fgrd",
+     1
+    ]
+   ]
+  },
+  "2": {
+   "kind": "main2",
+   "title": "Ultimate Items (page 2)",
+   "children": [
+    [
+     "whwd",
+     1
+    ],
+    [
+     "gmfr",
+     1
+    ],
+    [
+     "I001",
+     1
+    ]
+   ]
+  },
+  "3": {
+   "kind": "item",
+   "item": "pinv",
+   "title": "Recipe: Akatsuki Robe",
+   "children": [
+    [
+     "stel",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ]
+  },
+  "4": {
+   "kind": "item",
+   "item": "tkno",
+   "title": "Recipe: Akatsuki Robe.Final",
+   "children": [
+    [
+     "pinv",
+     1
+    ],
+    [
+     "ajen",
+     1
+    ],
+    [
+     "afac",
+     1
+    ],
+    [
+     "modt",
+     1
+    ],
+    [
+     "cnob",
+     1
+    ]
+   ]
+  },
+  "5": {
+   "kind": "item",
+   "item": "ches",
+   "title": "Recipe: Amaterasu",
+   "children": [
+    [
+     "I00G",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ]
+   ]
+  },
+  "6": {
+   "kind": "item",
+   "item": "I03F",
+   "title": "Recipe: Ame no Murakumo Sword",
+   "children": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "crys",
+     1
+    ]
+   ]
+  },
+  "7": {
+   "kind": "item",
+   "item": "rin1",
+   "title": "Recipe: Blast Sword: Shibuki",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ]
+   ]
+  },
+  "8": {
+   "kind": "item",
+   "item": "crys",
+   "title": "Recipe: Blunt Sword: Kabutowari",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "ratc",
+     1
+    ]
+   ]
+  },
+  "9": {
+   "kind": "item",
+   "item": "gmfr",
+   "title": "Recipe: Calamity Tachi",
+   "children": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "kind": "item",
+   "item": "penr",
+   "title": "Recipe: Chakra Cleaver",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "kind": "item",
+   "item": "fgsk",
+   "title": "Recipe: Chakra Fruit [Fake]",
+   "children": [
+    [
+     "I03H",
+     2
+    ],
+    [
+     "mnst",
+     1
+    ]
+   ]
+  },
+  "12": {
+   "kind": "item",
+   "item": "I01H",
+   "title": "Recipe: Chakra Tactical Set",
+   "children": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "I01F",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ]
+  },
+  "13": {
+   "kind": "item",
+   "item": "k3m3",
+   "title": "Recipe: Crimson Tomoe",
+   "children": [
+    [
+     "rhth",
+     1
+    ],
+    [
+     "ckng",
+     5
+    ]
+   ]
+  },
+  "14": {
+   "kind": "item",
+   "item": "whwd",
+   "title": "Recipe: Hiten",
+   "children": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "srrc",
+     1
+    ]
+   ]
+  },
+  "15": {
+   "kind": "item",
+   "item": "rspl",
+   "title": "Recipe: Itegumo",
+   "children": [
+    [
+     "ciri",
+     1
+    ],
+    [
+     "rin1",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "16": {
+   "kind": "item",
+   "item": "I00G",
+   "title": "Recipe: Izumi",
+   "children": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "17": {
+   "kind": "item",
+   "item": "srrc",
+   "title": "Recipe: Kagero",
+   "children": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "belv",
+     1
+    ]
+   ]
+  },
+  "18": {
+   "kind": "item",
+   "item": "pomn",
+   "title": "Recipe: Legend-Yata Mirror",
+   "children": [
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I01Y",
+     1
+    ]
+   ]
+  },
+  "19": {
+   "kind": "item",
+   "item": "rat9",
+   "title": "Recipe: Lightning Blade: Kiba",
+   "children": [
+    [
+     "I01S",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "20": {
+   "kind": "item",
+   "item": "ciri",
+   "title": "Recipe: Longsword: Nuibari",
+   "children": [
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "21": {
+   "kind": "item",
+   "item": "I01F",
+   "title": "Recipe: Ninjutsu Battle Armor",
+   "children": [
+    [
+     "rde3",
+     1
+    ],
+    [
+     "bgst",
+     1
+    ],
+    [
+     "clsd",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ]
+  },
+  "22": {
+   "kind": "item",
+   "item": "I03K",
+   "title": "Recipe: Raijin Sword",
+   "children": [
+    [
+     "lhst",
+     1
+    ],
+    [
+     "rat9",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "23": {
+   "kind": "item",
+   "item": "I01X",
+   "title": "Recipe: Sacred Beast Set",
+   "children": [
+    [
+     "I01T",
+     1
+    ],
+    [
+     "I01U",
+     1
+    ],
+    [
+     "I01S",
+     1
+    ],
+    [
+     "I01R",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "kind": "item",
+   "item": "rre1",
+   "title": "Recipe: Sage Power",
+   "children": [
+    [
+     "plcl",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ]
+  },
+  "25": {
+   "kind": "item",
+   "item": "rde4",
+   "title": "Recipe: Sage Robe",
+   "children": [
+    [
+     "k3m3",
+     1
+    ],
+    [
+     "tkno",
+     1
+    ]
+   ]
+  },
+  "26": {
+   "kind": "item",
+   "item": "clfm",
+   "title": "Recipe: Severing Blade: Kubikiribocho",
+   "children": [
+    [
+     "hcun",
+     2
+    ]
+   ]
+  },
+  "27": {
+   "kind": "item",
+   "item": "fgrd",
+   "title": "Recipe: Shigure",
+   "children": [
+    [
+     "rspl",
+     1
+    ],
+    [
+     "I00G",
+     1
+    ]
+   ]
+  },
+  "28": {
+   "kind": "item",
+   "item": "ofro",
+   "title": "Recipe: Tailed Beast Sage Orb",
+   "children": [
+    [
+     "rst1",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ]
+  },
+  "29": {
+   "kind": "item",
+   "item": "plcl",
+   "title": "Recipe: Tomoe Necklace",
+   "children": [
+    [
+     "k3m3",
+     1
+    ]
+   ]
+  },
+  "30": {
+   "kind": "item",
+   "item": "I03P",
+   "title": "Recipe: Totsuka Blade",
+   "children": [
+    [
+     "belv",
+     1
+    ],
+    [
+     "ciri",
+     1
+    ]
+   ]
+  },
+  "31": {
+   "kind": "item",
+   "item": "I001",
+   "title": "Recipe: True.Raijin Sword",
+   "children": [
+    [
+     "I03K",
+     2
+    ]
+   ]
+  },
+  "32": {
+   "kind": "item",
+   "item": "lhst",
+   "title": "Recipe: Twin Swords: Hiramekarei",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "33": {
+   "kind": "item",
+   "item": "rst1",
+   "title": "Recipe: Ultimate Artifact",
+   "children": [
+    [
+     "ckng",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ]
+  },
+  "34": {
+   "kind": "item",
+   "item": "I01Y",
+   "title": "Recipe: Yamata Scale Armor",
+   "children": [
+    [
+     "I01H",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ]
+  },
+  "35": {
+   "kind": "item",
+   "item": "ckng",
+   "title": "Recipe: Yasaka Magatama",
+   "children": [
+    [
+     "rlif",
+     1
+    ],
+    [
+     "rhth",
+     1
+    ],
+    [
+     "gomn",
+     1
+    ]
+   ]
+  },
+  "36": {
+   "kind": "item",
+   "item": "I03H",
+   "title": "Recipe: Yata Mirror",
+   "children": [
+    [
+     "I01F",
+     1
+    ],
+    [
+     "rde2",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "kind": "drop",
+   "title": "Drop: Seiryu",
+   "items": [
+    "mcou"
+   ],
+   "text": "Seiryu Scale drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Seiryu.",
+   "children": []
+  },
+  "38": {
+   "kind": "drop",
+   "title": "Drop: Byakko",
+   "items": [
+    "dsum"
+   ],
+   "text": "Byakko Claw drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Byakko.",
+   "children": []
+  },
+  "39": {
+   "kind": "drop",
+   "title": "Drop: Suzaku",
+   "items": [
+    "kpin"
+   ],
+   "text": "Suzaku Feather drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Suzaku.",
+   "children": []
+  },
+  "40": {
+   "kind": "drop",
+   "title": "Drop: Genbu",
+   "items": [
+    "rde1"
+   ],
+   "text": "Genbu Armor drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Genbu.",
+   "children": []
+  },
+  "41": {
+   "kind": "drop",
+   "title": "Drop: Sacred Beast Heart",
+   "items": [
+    "mcou",
+    "dsum",
+    "kpin",
+    "rde1"
+   ],
+   "text": "Sacred Beast Heart drops 35% of the time from any of the four Sacred Beasts. Pick a Challenge button below.",
+   "children": []
+  },
+  "42": {
+   "kind": "drop",
+   "title": "Drop: Rogue Ninja",
+   "items": [
+    "rat6"
+   ],
+   "text": "Rogue Ninja Proof always drops from this fight and Rogue Ninja Headband 65% of the time.",
+   "children": []
+  },
+  "43": {
+   "kind": "drop",
+   "title": "Drop: Akatsuki",
+   "items": [
+    "rag1"
+   ],
+   "text": "Akatsuki Proof always drops from this fight and Akatsuki Ring 65% of the time.",
+   "children": []
+  }
+ },
+ "node_ids": {
+  "ratc": "Z000",
+  "ajen": "Z001",
+  "I00K": "Z002",
+  "modt": "Z003",
+  "pinv": "Z004",
+  "tkno": "Z005",
+  "ches": "Z006",
+  "I03F": "Z007",
+  "rin1": "Z008",
+  "crys": "Z009",
+  "I01S": "Z010",
+  "gmfr": "Z011",
+  "penr": "Z012",
+  "fgsk": "Z013",
+  "I01H": "Z014",
+  "k3m3": "Z015",
+  "I01U": "Z016",
+  "rde2": "Z017",
+  "whwd": "Z018",
+  "rspl": "Z019",
+  "I00G": "Z020",
+  "srrc": "Z021",
+  "pomn": "Z022",
+  "rat9": "Z023",
+  "ciri": "Z024",
+  "stel": "Z025",
+  "rde3": "Z026",
+  "bgst": "Z027",
+  "clsd": "Z028",
+  "rlif": "Z029",
+  "hcun": "Z030",
+  "prvt": "Z031",
+  "brac": "Z032",
+  "I01F": "Z033",
+  "mnst": "Z034",
+  "I03K": "Z035",
+  "cnob": "Z036",
+  "I00H": "Z037",
+  "gomn": "Z038",
+  "I01X": "Z039",
+  "rre1": "Z040",
+  "rde4": "Z041",
+  "I01R": "Z042",
+  "clfm": "Z043",
+  "fgrd": "Z044",
+  "rhth": "Z045",
+  "afac": "Z046",
+  "I01T": "Z047",
+  "belv": "Z048",
+  "ofro": "Z049",
+  "plcl": "Z050",
+  "I03P": "Z051",
+  "I001": "Z052",
+  "lhst": "Z053",
+  "gcel": "Z054",
+  "rst1": "Z055",
+  "I01Y": "Z056",
+  "ckng": "Z057",
+  "I03H": "Z058"
+ },
+ "slots": {
+  "hcun": 2,
+  "brac": 1,
+  "prvt": 4,
+  "I00K": 5,
+  "I01S": 0,
+  "penr": 1,
+  "I01F": 2,
+  "I00H": 3,
+  "I01X": 0,
+  "rde2": 1,
+  "ratc": 0,
+  "I01H": 1,
+  "k3m3": 0,
+  "tkno": 1,
+  "I01U": 1,
+  "I01R": 2,
+  "I01T": 3,
+  "stel": 0,
+  "rde3": 0,
+  "bgst": 2,
+  "clsd": 4,
+  "gcel": 0,
+  "ajen": 0,
+  "modt": 1,
+  "pinv": 2,
+  "cnob": 3,
+  "afac": 4,
+  "I03F": 0,
+  "ckng": 1,
+  "I03H": 2,
+  "I00G": 0,
+  "rspl": 1,
+  "rhth": 0,
+  "rlif": 1,
+  "gomn": 2,
+  "rin1": 1,
+  "ciri": 2,
+  "belv": 1,
+  "clfm": 2,
+  "crys": 1,
+  "rat9": 1,
+  "lhst": 2,
+  "mnst": 0,
+  "I03P": 1,
+  "srrc": 0,
+  "I01Y": 0,
+  "ches": 1,
+  "fgsk": 2,
+  "pomn": 3,
+  "rre1": 4,
+  "rde4": 5,
+  "fgrd": 6,
+  "ofro": 7,
+  "plcl": 8,
+  "rst1": 9,
+  "gmfr": 0,
+  "whwd": 1,
+  "I001": 2,
+  "I03K": 0
+ },
+ "view_ids": {
+  "1": "n00P",
+  "2": "Z300",
+  "3": "Z301",
+  "4": "Z302",
+  "5": "Z303",
+  "6": "Z304",
+  "7": "Z305",
+  "8": "Z306",
+  "9": "Z307",
+  "10": "Z308",
+  "11": "Z309",
+  "12": "Z310",
+  "13": "Z311",
+  "14": "Z312",
+  "15": "Z313",
+  "16": "Z314",
+  "17": "Z315",
+  "18": "Z316",
+  "19": "Z317",
+  "20": "Z318",
+  "21": "Z319",
+  "22": "Z320",
+  "23": "Z321",
+  "24": "Z322",
+  "25": "Z323",
+  "26": "Z324",
+  "27": "Z325",
+  "28": "Z326",
+  "29": "Z327",
+  "30": "Z328",
+  "31": "Z329",
+  "32": "Z330",
+  "33": "Z331",
+  "34": "Z332",
+  "35": "Z333",
+  "36": "Z334",
+  "37": "Z335",
+  "38": "Z336",
+  "39": "Z337",
+  "40": "Z338",
+  "41": "Z339",
+  "42": "Z340",
+  "43": "Z341"
+ }
+}

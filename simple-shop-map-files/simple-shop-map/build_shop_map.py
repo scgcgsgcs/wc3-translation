@@ -1,0 +1,344 @@
+#!/usr/bin/env python3
+"""Build the "Simple Shop" variant of the English Akatsuki Defense map.
+
+usage: python3 build_shop_map.py [SRC.w3x] [OUT.w3x]
+
+Purple shop (n00P, "Combine One") becomes the Ultimate Items shop: 13 end-game items, click one to open a view
+of its components (own shop unit per view, selected per player = the same trick the map uses for its "Back"
+tab), click a crafted component to go deeper, Back returns. Drop-only components open a view that sells the
+existing Challenge fight button that drops them.
+Flag shop (n00O, Challenge Room; also h000 Asano) gets Self Challenge x4 directly instead of the Training Room tab.
+Crafting itself is untouched: the original Combine buttons are re-used inside the views.
+See HANDOFF.md for the reasoning and the facts this relies on."""
+import sys, os, re, json, struct, zlib, collections
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from mpq import MPQ, encrypt, hash_str
+
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x')
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x')
+INCLUDE_TREASURE_BUILD = True    # put the 4 Treasure-paid Sage recipes in the shop (may bypass the Sage shop unlock)
+STACK_OFFSET = (0., -250.)       # where the hidden view shops are put relative to the shop cluster
+MAIN1 = ['rde4', 'ofro', 'rre1', 'plcl', 'fgsk', 'pomn', 'rst1', 'I01Y', 'ches', 'fgrd']   # on the purple shop itself
+MAIN2 = ['whwd', 'gmfr', 'I001']
+DROPS = collections.OrderedDict([   # drop view -> (title, challenge item buttons, text)
+ ('seiryu', ('Seiryu', ['mcou'], 'Seiryu Scale drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Seiryu.')),
+ ('byakko', ('Byakko', ['dsum'], 'Byakko Claw drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Byakko.')),
+ ('suzaku', ('Suzaku', ['kpin'], 'Suzaku Feather drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Suzaku.')),
+ ('genbu', ('Genbu', ['rde1'], 'Genbu Armor drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Genbu.')),
+ ('heart', ('Sacred Beast Heart', ['mcou', 'dsum', 'kpin', 'rde1'], 'Sacred Beast Heart drops 35% of the time from any of the four Sacred Beasts. Pick a Challenge button below.')),
+ ('rogue', ('Rogue Ninja', ['rat6'], 'Rogue Ninja Proof always drops from this fight and Rogue Ninja Headband 65% of the time.')),
+ ('akatsuki', ('Akatsuki', ['rag1'], 'Akatsuki Proof always drops from this fight and Akatsuki Ring 65% of the time.'))])
+NODE_DROP = {'I01R': 'seiryu', 'I01S': 'byakko', 'I01T': 'suzaku', 'I01U': 'genbu', 'gomn': 'heart',
+             'I00H': 'rogue', 'cnob': 'rogue', 'I00K': 'akatsuki', 'modt': 'akatsuki'}
+EXTRA_SRC = {'mnst': 'Ominous Chakra Stone: reward for turning in your 10th quest (the 5000 gold quest).'}
+
+def rd(name): return M.read(name.replace('/', '\\'))
+def strip(s): return re.sub(r'\|c[0-9a-fA-F]{8}|\|r', '', s or '').strip('"')
+def jstr(s): return s.replace('"', "'").replace('\\', '/')
+def pos_slot(s):
+    p = ((s or '') + ',').split(',')
+    return (int(p[1]) if p[1].strip() else 0) * 4 + (int(p[0]) if p[0].strip() else 0)
+
+# ---------- txt / slk helpers ----------
+def parse_func(text):
+    d = collections.OrderedDict(); cur = None
+    for l in text.replace('\r', '').split('\n'):
+        m = re.match(r'^\[(\w{4})\]$', l)
+        if m: cur = m.group(1); d[cur] = collections.OrderedDict(); continue
+        if cur and '=' in l: k, v = l.split('=', 1); d[cur][k] = v
+    return d
+def set_key(text, uid, key, value):
+    lines = text.split('\n'); i = lines.index('[%s]' % uid) if '[%s]' % uid in lines else None
+    assert i is not None, uid
+    j = i + 1
+    while j < len(lines) and not lines[j].startswith('['): j += 1
+    for k in range(i + 1, j):
+        if lines[k].startswith(key + '='):
+            if value is None: del lines[k]
+            else: lines[k] = '%s=%s' % (key, value)
+            return '\n'.join(lines)
+    if value is not None: lines.insert(i + 1, '%s=%s' % (key, value))
+    return '\n'.join(lines)
+class Slk:
+    def __init__(self, text):
+        self.nl = '\r\n' if '\r\n' in text else '\n'; self.lines = text.replace('\r\n', '\n').split('\n')
+        self.hdr = {}
+        for l in self.lines:
+            if re.match(r'C;X1;Y([2-9]|\d\d+);K"', l): break
+            m = re.match(r'C;X(\d+);(?:Y1;)?K"(.*)"$', l)
+            if m: self.hdr[m.group(2)] = int(m.group(1))
+    def row(self, uid):
+        for i, l in enumerate(self.lines):
+            if re.fullmatch(r'C;X1;Y\d+;K"%s"' % re.escape(uid), l):
+                cols = {}; j = i + 1
+                while j < len(self.lines) and not re.match(r'C;X1;Y\d+;K"', self.lines[j]) and self.lines[j] != 'E':
+                    m = re.match(r'C;X(\d+);K(.*)$', self.lines[j]); cols[int(m.group(1))] = m.group(2); j += 1
+                return cols
+        raise KeyError(uid)
+    def append(self, rows):
+        y = max(int(m.group(1)) for l in self.lines for m in [re.match(r'C;X1;Y(\d+);K"', l)] if m)
+        out = []
+        for uid, cols in rows:
+            y += 1; out.append('C;X1;Y%d;K"%s"' % (y, uid))
+            out += ['C;X%d;K%s' % (c, cols[c]) for c in sorted(cols) if c != 1]
+        e = max(i for i, l in enumerate(self.lines) if l == 'E'); self.lines[e:e] = out
+        for i, l in enumerate(self.lines):
+            if l.startswith('B;'): self.lines[i] = re.sub(r'Y\d+', 'Y%d' % y, l); break
+    def text(self): return self.nl.join(self.lines)
+
+M = MPQ(SRC)
+J = rd('war3map.j').decode('utf-8')
+HUF = rd('Units/HumanUnitFunc.txt').decode('utf-8-sig'); ITF = rd('Units/ItemFunc.txt').decode('utf-8-sig')
+UF, IF = parse_func(HUF), parse_func(ITF)
+SLKN = ['UnitData', 'UnitBalance', 'UnitUI', 'UnitAbilities', 'UnitWeapons']
+SLK = {n: Slk(rd('Units/%s.slk' % n).decode('utf-8')) for n in SLKN}
+ITD = Slk(rd('Units/ItemData.slk').decode('utf-8'))
+DATA = json.load(open(os.path.join(HERE, 'data', 'recipes.json'), encoding='utf-8'))
+REC, SOURCES = DATA['recipes'], DATA['sources']
+assert sorted(MAIN1 + MAIN2) == sorted(DATA['main'])
+name = lambda i: strip(IF[i]['Name'])
+def unit_gold(u): return int(SLK['UnitBalance'].row(u).get(SLK['UnitBalance'].hdr['goldcost'], '0'))
+def item_lumber(i): return int(ITD.row(i).get(ITD.hdr['lumbercost'], '0'))
+
+# ---------- view graph ----------
+reach = set()
+def walk(i):
+    reach.add(i)
+    for a, q in REC.get(i, {}).get('comps', []): walk(a)
+for i in MAIN1 + MAIN2: walk(i)
+crafted = sorted([i for i in reach if i in REC], key=name)
+def merged(i):
+    c = collections.OrderedDict()
+    for a, q in REC[i]['comps']: c[a] = c.get(a, 0) + q
+    return list(c.items())
+def build_of(i):
+    b = REC[i].get('build')
+    if b and b['type'] == 'item' and not INCLUDE_TREASURE_BUILD: return None
+    return b
+views = [None]  # 1-based
+def addv(**k): views.append(k); return len(views) - 1
+V_MAIN1 = addv(kind='main1', title='Ultimate Items', utype='n00P', children=[(i, 1) for i in MAIN1])
+V_MAIN2 = addv(kind='main2', title='Ultimate Items (page 2)', children=[(i, 1) for i in MAIN2])
+V_ITEM = {i: addv(kind='item', item=i, title='Recipe: ' + name(i), children=merged(i), build=build_of(i)) for i in crafted}
+V_DROP = {k: addv(kind='drop', title='Drop: ' + t[0], items=t[1], text=t[2], children=[]) for k, t in DROPS.items()}
+nodes = sorted(reach, key=lambda i: (name(i), i))
+
+# ---------- slot solver: one fixed Buttonpos per item node (0..9), Next/Prev/Back use slots 10/11 ----------
+def native_slot(b):
+    if not b: return None
+    return pos_slot(UF[b['id']].get('Buttonpos') if b['type'] == 'unit' else IF[b['id']].get('Buttonpos'))
+adj = {n: set() for n in nodes}; forbid = {n: set() for n in nodes}
+for v in views[1:]:
+    ch = [c for c, q in v['children']]
+    for a in ch:
+        adj[a] |= set(ch) - {a}
+        s = native_slot(v.get('build'))
+        if s is not None: forbid[a].add(s)
+slot = {}
+def solve():
+    if len(slot) == len(nodes): return True
+    cand = [n for n in nodes if n not in slot]
+    n = min(cand, key=lambda x: len({0, 1, 2, 3, 4, 5, 6, 7, 8, 9} - forbid[x] - {slot[a] for a in adj[x] if a in slot}))
+    for s in sorted({0, 1, 2, 3, 4, 5, 6, 7, 8, 9} - forbid[n] - {slot[a] for a in adj[n] if a in slot}):
+        slot[n] = s
+        if solve(): return True
+        del slot[n]
+    return False
+assert solve(), 'no slot assignment, add duplicate node units'
+
+# ---------- ids ----------
+NID = {n: 'Z%03d' % k for k, n in enumerate(nodes)}
+BACK11, BACK10, NEXT, PREV = 'Z200', 'Z201', 'Z210', 'Z211'
+VID = {}
+for k, v in enumerate(views[1:], 1): VID[k] = v.get('utype') or 'Z%03d' % (300 + k - 2)
+def back_slot(v):
+    s = native_slot(v.get('build')); used = {slot[c] for c, q in v['children']}
+    for cand in (11, 10):
+        if cand != s and cand not in used: return cand
+    raise AssertionError
+def sell_lists(k):
+    v = views[k]; su = []; si = []
+    for c, q in v['children']: su.append(NID[c])
+    if v['kind'] == 'item':
+        b = v.get('build')
+        if b: (su if b['type'] == 'unit' else si).append(b['id'])
+        su.append(BACK11 if back_slot(v) == 11 else BACK10)
+    elif v['kind'] == 'drop':
+        si += v['items']; su.append(BACK11)
+    elif v['kind'] == 'main2': su += [PREV]
+    elif v['kind'] == 'main1': su += [NEXT, 'ncpn']
+    return su, si
+
+# ---------- object data ----------
+def src_name(i): return name(i)
+def node_tip(i):
+    if i in REC: return '|cffffcc00Click|r to open the recipe.'
+    if i in NODE_DROP: return '|cffff8080Drop only.|r %s|n|cffffcc00Click|r to see the fight.' % SOURCES[i]['text']
+    return SOURCES[i]['text']
+new_func = []
+def func(uid, **kv): new_func.append('[%s]\n' % uid + ''.join('%s=%s\n' % (k, v) for k, v in kv.items()))
+for n in nodes:
+    s = slot[n]; func(NID[n], Art=IF[n]['Art'], Buttonpos='%d,%d' % (s % 4, s // 4), Name=name(n), Tip=IF[n]['Name'], Ubertip=node_tip(n))
+cancel = UF['ncpn']
+func(BACK11, Art=cancel['Art'], Buttonpos='3,2', Name='Back', Tip='Back', Ubertip='Return to the previous list.')
+func(BACK10, Art=cancel['Art'], Buttonpos='2,2', Name='Back', Tip='Back', Ubertip='Return to the previous list.')
+func(NEXT, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedUp.blp', Buttonpos='2,2', Name='Next page', Tip='Next page', Ubertip='Show the next items.')
+func(PREV, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedDown.blp', Buttonpos='2,2', Name='Previous page', Tip='Previous page', Ubertip='Back to the first page.')
+for k, v in enumerate(views[1:], 1):
+    if k == V_MAIN1: continue
+    su, si = sell_lists(k); kv = collections.OrderedDict(Art=UF['n00P']['Art'], Name=v['title'])
+    if su: kv['Sellunits'] = ','.join(su)
+    if si: kv['Sellitems'] = ','.join(si)
+    kv['Tip'] = ','; func(VID[k], **kv)
+cloned = [(NID[n], 'owtw') for n in nodes] + [(u, 'owtw') for u in (BACK11, BACK10, NEXT, PREV)] + \
+         [(VID[k], 'n00P') for k in range(1, len(views)) if k != V_MAIN1]
+for f in SLKN:
+    rows = []
+    for uid, srcid in cloned:
+        cols = dict(SLK[f].row(srcid))
+        if srcid == 'owtw' and f == 'UnitBalance': cols[SLK[f].hdr['goldcost']] = '0'
+        if srcid == 'owtw' and f == 'UnitAbilities': cols[SLK[f].hdr['abilList']] = '"Aloc"'
+        rows.append((uid, cols))
+    SLK[f].append(rows)
+suM, siM = sell_lists(V_MAIN1)
+HUF = set_key(HUF, 'n00P', 'Name', 'Ultimate Items'); HUF = set_key(HUF, 'n00P', 'Sellunits', ','.join(suM)); HUF = set_key(HUF, 'n00P', 'Sellitems', None)
+for shop in ('n00O', 'h000'):   # merge Training Room (Self Challenge x4) into the challenge shops
+    HUF = set_key(HUF, shop, 'Sellitems', UF[shop]['Sellitems'].replace('tdx2', 'rhe1'))
+HUF = HUF.rstrip('\n') + '\n\n' + '\n'.join(new_func)
+
+# ---------- JASS ----------
+def info(k):
+    v = views[k]
+    if v['kind'] in ('main1', 'main2'): return 'Pick an item to see what it is made from.'
+    if v['kind'] == 'drop': return v['text']
+    i = v['item']; r = REC[i]
+    parts = ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in v['children'])
+    b = v.get('build')
+    if r['kind'] == 'auto': how = 'It merges automatically the moment your hero holds every part.'
+    elif b and b['type'] == 'unit': how = 'Hold every part in your hero inventory, then buy the Combine button (fee %d gold).' % unit_gold(b['id'])
+    elif b: how = 'Hold every part in your hero inventory, then buy the Combine button (fee %d Treasure).' % item_lumber(b['id'])
+    else: how = 'Buy it from the Sage of Six Paths with every part in your hero inventory.'
+    return '%s = %s. %s' % (name(i), parts, how)
+def target(n):
+    if n in REC: return ('open', V_ITEM[n])
+    if n in NODE_DROP: return ('open', V_DROP[NODE_DROP[n]])
+    return ('say', EXTRA_SRC.get(n) or '%s: %s' % (name(n), SOURCES[n]['text']))
+NV = len(views) - 1
+g = ['hashtable ISH_HT=null', 'trigger ISH_Trig=null', 'unit array ISH_Shop']
+f = ['''function ISH_Say takes player p,string s returns nothing
+call DisplayTextToPlayer(p,0,0,"|c0080FF80[Message]:|r "+s)
+endfunction
+function ISH_Go takes player p,integer v returns nothing
+if ISH_Shop[v]!=null then
+call SelectUnitForPlayerSingle(ISH_Shop[v],p)
+endif
+endfunction
+function ISH_Pop takes integer pid returns integer
+local integer d=LoadInteger(ISH_HT,1000+pid,1)
+local integer v=1
+if d>0 then
+set v=LoadInteger(ISH_HT,1000+pid,10+d)
+call SaveInteger(ISH_HT,1000+pid,1,d-1)
+endif
+return v
+endfunction
+function ISH_Open takes player p,integer pid,integer from,integer to returns nothing
+local integer d=LoadInteger(ISH_HT,1000+pid,1)+1
+call SaveInteger(ISH_HT,1000+pid,1,d)
+call SaveInteger(ISH_HT,1000+pid,10+d,from)
+call ISH_Go(p,to)
+call ISH_Say(p,ISH_Info(to))
+endfunction''']
+f.insert(0, 'function ISH_Info takes integer v returns string\n' + 'if v==0 then\nreturn ""\n' +
+         ''.join('elseif v==%d then\nreturn "%s"\n' % (k, jstr(info(k))) for k in range(1, NV + 1)) + 'endif\nreturn ""\nendfunction')
+disp = ['if id==\'%s\' or id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,ISH_Pop(pid))' % (BACK11, BACK10),
+        'elseif id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,%d)' % (NEXT, V_MAIN2),
+        'elseif id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,%d)' % (PREV, V_MAIN1)]
+for n in nodes:
+    kind, arg = target(n)
+    disp.append("elseif id=='%s' then\ncall RemoveUnit(sold)\n" % NID[n] + ('call ISH_Open(p,pid,v,%d)' % arg if kind == 'open' else 'call ISH_Say(p,"%s")' % jstr(arg)))
+f.append('function ISH_OnSell takes nothing returns nothing\nlocal unit shop=GetTriggerUnit()\nlocal unit sold=GetSoldUnit()\nlocal integer id=GetUnitTypeId(sold)\n'
+         'local integer v=LoadInteger(ISH_HT,GetHandleId(shop),0)\nlocal player p=GetOwningPlayer(GetBuyingUnit())\nlocal integer pid=GetPlayerId(p)\n'
+         'if v==%d then\ncall SaveInteger(ISH_HT,1000+pid,1,0)\nendif\n' % V_MAIN1 + '\n'.join(disp) + '\nendif\nset shop=null\nset sold=null\nset p=null\nendfunction')
+f.append('''function ISH_Make takes integer utype,integer v,real x,real y returns nothing
+local unit u=CreateUnit(Player(PLAYER_NEUTRAL_PASSIVE),utype,x,y,270.)
+set ISH_Shop[v]=u
+call SaveInteger(ISH_HT,GetHandleId(u),0,v)
+call TriggerRegisterUnitEvent(ISH_Trig,u,EVENT_UNIT_SELL)
+set u=null
+endfunction''')
+stocks = ''.join("call AddUnitToStock(ISH_Shop[%d],'%s',%d,%d)\n" % (k, NID[c], q, q) for k in range(1, NV + 1) for c, q in views[k]['children'] if q > 1)
+makes = ''.join("call ISH_Make('%s',%d,x%+.1f,y%+.1f)\n" % (VID[k], k, STACK_OFFSET[0], STACK_OFFSET[1]) for k in range(1, NV + 1) if k != V_MAIN1)
+f.append('''function ISH_Spawn takes real x,real y returns nothing
+local group g
+local unit u
+local integer v
+if ISH_HT==null then
+set ISH_HT=InitHashtable()
+set ISH_Trig=CreateTrigger()
+call TriggerAddAction(ISH_Trig,function ISH_OnSell)
+endif
+set v=2
+loop
+exitwhen v>%d
+if ISH_Shop[v]!=null then
+call RemoveUnit(ISH_Shop[v])
+set ISH_Shop[v]=null
+endif
+set v=v+1
+endloop
+set g=CreateGroup()
+call GroupEnumUnitsInRange(g,x,y,150.,null)
+loop
+set u=FirstOfGroup(g)
+exitwhen u==null
+if GetUnitTypeId(u)=='n00P' then
+set ISH_Shop[%d]=u
+call SaveInteger(ISH_HT,GetHandleId(u),0,%d)
+call TriggerRegisterUnitEvent(ISH_Trig,u,EVENT_UNIT_SELL)
+endif
+call GroupRemoveUnit(g,u)
+endloop
+call DestroyGroup(g)
+set g=null
+set u=null
+%s%sendfunction''' % (NV, V_MAIN1, V_MAIN1, makes, stocks))
+code = '\n'.join(f) + '\n'
+a = J.index('\nendglobals'); J2 = J[:a] + '\n' + '\n'.join(g) + J[a:]
+a = J2.index('\nendglobals') + len('\nendglobals'); J2 = J2[:a] + '\n' + code + J2[a:]
+n_calls = 0
+for xy in ("8770.,10560.", "6387.,-8430."):
+    pat = re.compile(r"(call SetUnitColor\(CreateUnit\(Player\(PLAYER_NEUTRAL_PASSIVE\),'n02W',%s,[^\n]*\n)" % re.escape(xy))
+    J2, c = pat.subn(lambda m: m.group(1) + 'call ISH_Spawn(%s)\n' % xy, J2); n_calls += c
+assert n_calls == 2, n_calls
+
+# ---------- repack (same method as tools/build.py) ----------
+new = {'war3map.j': J2.encode('utf-8'), 'Units/HumanUnitFunc.txt': HUF.encode('utf-8')}
+for n in SLKN: new['Units/%s.slk' % n] = SLK[n].text().encode('utf-8')
+d = M.data; blocks = list(M.blocks); repl = {}
+for nm_, data in new.items():
+    bi = M.find(nm_.replace('/', '\\')); assert bi is not None, nm_; repl[bi] = data
+def pack_file(data, sector):
+    n = (len(data) + sector - 1) // sector; secs = []
+    for i in range(n):
+        raw = data[i * sector:(i + 1) * sector]; c = b'\x02' + zlib.compress(raw, 9); secs.append(c if len(c) < len(raw) else raw)
+    offs = [4 * (n + 1)]
+    for s in secs: offs.append(offs[-1] + len(s))
+    return struct.pack('<%dI' % (n + 1), *offs) + b''.join(secs)
+body = bytearray(); newblocks = []
+for bi, (pos, csize, fsize, flags) in enumerate(blocks):
+    off = 32 + len(body)
+    if bi in repl: blob = pack_file(repl[bi], M.sector); fsize = len(repl[bi]); flags = 0x80000200
+    else: blob = d[M.base + pos: M.base + pos + csize]
+    body += blob; newblocks.append((off, len(blob), fsize, flags))
+htpos = 32 + len(body)
+ht_raw = d[M.base + M.header['htpos']: M.base + M.header['htpos'] + len(M.hashes) * 16]
+btpos = htpos + len(ht_raw)
+bt_enc = encrypt(b''.join(struct.pack('<IIII', *b) for b in newblocks), hash_str('(block table)', 3))
+hdr = struct.pack('<4sIIHHIIII', b'MPQ\x1a', 32, btpos + len(bt_enc), 0, M.header['sshift'], htpos, btpos, len(M.hashes), len(newblocks))
+os.makedirs(os.path.dirname(OUT), exist_ok=True)
+open(OUT, 'wb').write(bytes(d[:M.base]) + hdr + bytes(body) + ht_raw + bt_enc)
+json.dump({'views': {k: {kk: vv for kk, vv in v.items() if kk != 'build'} for k, v in enumerate(views) if v}, 'node_ids': NID, 'slots': slot, 'view_ids': VID},
+          open(os.path.join(HERE, 'data', 'layout.json'), 'w'), indent=1, ensure_ascii=False)
+print('views', NV, 'node units', len(nodes), 'new units', len(cloned), '->', OUT, os.path.getsize(OUT))

@@ -13,7 +13,7 @@ All translation files are kept on purpose. To fix a wrong or inconsistent term:
 1. Find the segment in `work/out/*.jsonl` (`{"id","en","vi"}` per line; source text is in the same-named file in `work/batches/`). Edit `en` / `vi`.
 2. Validate: `python3 -I tools/validate.py work/batches/tNN.jsonl work/out/tNN.jsonl` (must print `OK`).
 3. Rebuild: `bash tools/rebuild_all.sh [path/to/AkatsukiDefens_2_13fix1.w3x]`. The original Chinese 2.13 map is needed only if `work/raw` is missing and is not stored in this repo (it lives in the old repo, `Kitchen-Chaos-Experiment`, branch `wc3-translation`, at `Assets/Etc/AkatsukiDefens_2_13fix1.w3x`).
-4. If you changed anything the shop map depends on, rebuild it too: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (English) and `... build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` (Vietnamese; the language follows the source map's file name).
+4. If you changed anything the shop map depends on, run `sh simple-shop-map-files/simple-shop-map/build_all.sh` (builds + checks both languages), or individually: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (English) and `... build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` (Vietnamese; the language follows the source map's file name).
 
 Already unified: "Akatsuki Cloak" (was also "Robe"), "Heavenly Plain Mirror" (was also "Amahara Mirror"), "Ninja Robe" (was also "Ninja Garb").
 

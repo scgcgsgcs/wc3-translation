@@ -55,6 +55,7 @@ Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the
 - The only original-shop layout change: `hcun` (Ninja Sword.Body Soul) now has `Buttonpos=0,2` in `ItemFunc.txt` (it had none and collided with the Chakra Blade Combine button).
 
 ## 4c. Vietnamese variant
+**After any feature change run `sh simple-shop-map-files/simple-shop-map/build_all.sh`: it rebuilds and validates BOTH the English and Vietnamese shop maps. Only a new UI text needs a line in the `VI` dict.**
 `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` builds `maps/AkatsukiDefense_2_13_vi_simpleshop.w3x` (language chosen from the source file name; layout in `data/layout_vi.json`). Item and shop names come from the Vietnamese map; the generator's own UI texts are in the `VI` dict at the top (`T()` asserts if one is missing). Validate with `validate_shop_map.py maps/..._vi.w3x maps/..._vi_simpleshop.w3x`.
 
 ## 5. Checks that pass today

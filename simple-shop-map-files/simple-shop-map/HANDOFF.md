@@ -39,7 +39,7 @@ Line numbers refer to `war3map.j` extracted from the English 2.13 map.
 - Old shops still sell their own Combine buttons (Orochimaru `n014`, Kabuto `n03G`, Equipment Shop `n00Q`, `n02W`, ...); only `n00P` changed.
 
 ## 4. What the generator does
-Run: `python3 simple-shop-map/build_shop_map.py` (from the repo root; reads `maps/AkatsukiDefense_2_13_en.w3x` and `data/recipes.json`). Constants at the top: `INCLUDE_TREASURE_BUILD` (put the 4 Treasure-paid Sage recipes in the shop; may bypass whatever unlocks the Sage shop in the real game, unverified), `STACK_OFFSET`, `MAIN1`/`MAIN2` page contents, `DROPS`.
+Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the repo root; reads `maps/AkatsukiDefense_2_13_en.w3x` and `data/recipes.json`). Constants at the top: `INCLUDE_TREASURE_BUILD` (put the 4 Treasure-paid Sage recipes in the shop; may bypass whatever unlocks the Sage shop in the real game, unverified), `STACK_OFFSET`, `MAIN1`/`MAIN2` page contents, `DROPS`.
 - **Purple shop `n00P`** is renamed "Ultimate Items" and now sells page 1: 10 end-game items + Next + the original `ncpn` Back (to the Equipment Shop). Its old Combine buttons are gone from it (they appear inside the item views).
 - **View shops** (42 new shop unit types `Z300`-`Z341`, cloned from `n00P`): page 2 (3 items + Previous), one view per crafted item (34), and 7 drop-source views. Each view is a shop with a static sell list and is created at runtime stacked 250 units south of the cluster, by `ISH_Spawn(x,y)`, called right after the `n02W` creation lines at both cluster spawns.
 - **Buttons**: 59 item node units `Z000`-`Z058` (cloned from the `owtw` dummy, price 0, only `Aloc`), each with the item's own icon, name and a "how to get" tooltip and ONE fixed slot 0-9 chosen by a constraint solver (children of a view never share a slot and never sit on that view's Combine button). Back `Z200` (slot 11) / `Z201` (slot 10, used where a Combine button sits on 11), Next `Z210`, Previous `Z211`.
@@ -49,8 +49,8 @@ Run: `python3 simple-shop-map/build_shop_map.py` (from the repo root; reads `map
 - The script change is pure insertion (globals before `endglobals`, 8 functions after it, 2 call lines). Strings are ASCII with no double quotes.
 
 ## 5. Checks that pass today
-- `python3 simple-shop-map/validate_shop_map.py`: 105 new unit ids present in all five SLKs with contiguous rows and a correct header; every Func section exists; every sell-list id exists; no slot collisions in `n00P`, `n00O`, `h000` or any new shop; the script diff is insertions only; function/if/loop balance; every `ISH_` function defined before use; locals first; ASCII only.
-- `sh simple-shop-map/check_jass.sh`: pjass against the 1.27.1 `Common.j`/`Blizzard.j` (downloaded from `sumneko/w3x2lni`): original script and generated script both "Parse successful", 0 errors. Setup needs `apt-get update && apt-get install -y flex bison` (gcc/make present).
+- `python3 simple-shop-map-files/simple-shop-map/validate_shop_map.py`: 105 new unit ids present in all five SLKs with contiguous rows and a correct header; every Func section exists; every sell-list id exists; no slot collisions in `n00P`, `n00O`, `h000` or any new shop; the script diff is insertions only; function/if/loop balance; every `ISH_` function defined before use; locals first; ASCII only.
+- `sh simple-shop-map-files/simple-shop-map/check_jass.sh`: pjass against the 1.27.1 `Common.j`/`Blizzard.j` (downloaded from `sumneko/w3x2lni`): original script and generated script both "Parse successful", 0 errors. Setup needs `apt-get update && apt-get install -y flex bison` (gcc/make present).
 
 ## 6. In-game test checklist (what could still be wrong)
 1. Purple shop shows 10 items + Next + Back; Next opens page 2; Previous returns.

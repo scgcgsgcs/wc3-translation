@@ -1,18 +1,14 @@
-# Handoff: how to continue this translation in a new session
+# Handoff
 
-Everything needed is on this branch (`wc3-translation`). The original map is `Assets/Etc/AkatsukiDefens_2_13fix1.w3x`.
+## Translation: DONE (8,340 / 8,340 segments, 0 untranslated)
+All batches `n00`–`n04` and `t00`–`t12` are in `work/out/`, validated, and built into `maps/AkatsukiDefense_2_13_{en,vi}.w3x`.
+Files are kept so inconsistencies can be fixed later: see "Fixing translation inconsistencies" in `README.md`
+(edit `work/out/*.jsonl` -> `tools/validate.py` -> `tools/rebuild_all.sh`). The original Chinese map must be supplied
+to `rebuild_all.sh` only if `work/raw` is missing.
 
-## Status
-- Done and validated: `work/out/n00`–`n04` (all names) and `t00`–`t08` (tooltips and script text).
-- Left: `t09` (partly done, see `work/partial/t09_partial.py`), `t10`, `t11`, `t12`.
+## Simple Shop map variant: built, not tested in game
+Read `simple-shop-map-files/simple-shop-map/HANDOFF.md` first. Next real step: playtest `maps/AkatsukiDefense_2_13_en_simpleshop.w3x`
+using the checklist in its section 6. Open decisions: what "awakening" is called in game; whether to remove the old Combine buttons from other shops;
+whether beast-fight components should send you to the fight with one click (today they open a drop view that holds the Challenge button).
 
-## For each remaining batch tNN (do them ONE AT A TIME, no parallel agents)
-1. Read `work/INSTRUCTIONS.md`, `work/glossary_seed.tsv`, `work/gloss/tNN.tsv`.
-2. Translate `work/batches/tNN.jsonl` into `work/out/tNN.jsonl` (`{"id","en","vi"}` per line, json.dumps ensure_ascii=False).
-   Save progress in chunks to `work/partial/tNN_partial.py`, and resume from it if it exists.
-3. Validate: `python3 -I tools/validate.py work/batches/tNN.jsonl work/out/tNN.jsonl` and fix until it prints `OK`.
-4. Commit and push `work/out/tNN.jsonl` straight away.
-
-## When all batches are done
-`bash wc3-translation/tools/rebuild_all.sh` rebuilds `maps/AkatsukiDefense_2_13_{en,vi}.w3x`. It extracts the original map to `work/raw` the first time.
-The build log reports how many segments are still untranslated; aim for 0. Then commit the maps.
+Rules from the user: do tasks ONE AT A TIME (never parallel agents), post an update after every task, never modify the translated maps in `maps/`; build a new file instead.

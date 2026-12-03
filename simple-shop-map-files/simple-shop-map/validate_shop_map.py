@@ -2,11 +2,15 @@
 """Static checks on the generated map (cannot replace an in-game test).
 usage: python3 validate_shop_map.py [ORIGINAL.w3x] [GENERATED.w3x]"""
 import sys, os, re, collections
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = HERE   # repo root = nearest parent holding tools/mpq.py and maps/ (works whether this folder sits at the root or nested)
+while not (os.path.isfile(os.path.join(ROOT, 'tools', 'mpq.py')) and os.path.isdir(os.path.join(ROOT, 'maps'))):
+    if os.path.dirname(ROOT) == ROOT: raise SystemExit('repo root (tools/ + maps/) not found above ' + HERE)
+    ROOT = os.path.dirname(ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mpq import MPQ
 A = MPQ(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x'))
-B = MPQ(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x'))
+B = MPQ(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x'))
 errs = []; notes = []
 def err(m): errs.append(m)
 def rd(m, n): return m.read(n.replace('/', '\\')).decode('utf-8-sig')

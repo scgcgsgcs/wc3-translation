@@ -1,9 +1,17 @@
 #!/bin/bash
-# Run from anywhere: merges finished batches and rebuilds EN + VI maps into wc3-translation/maps/
+# Merges finished batches (work/out) and rebuilds the EN + VI maps into maps/.
+# Usage: bash tools/rebuild_all.sh [path/to/original/AkatsukiDefens_2_13fix1.w3x]
+# The original Chinese 2.13 map is only needed the first time (it is extracted to work/raw);
+# it is not stored in this repo. Override the path with the first argument or ORIGINAL_MAP.
 set -e
 D=$(cd "$(dirname "$0")/.." && pwd)
-MAP="$D/../Assets/Etc/AkatsukiDefens_2_13fix1.w3x"
+MAP="${1:-${ORIGINAL_MAP:-$D/original/AkatsukiDefens_2_13fix1.w3x}}"
 cd "$D/work"
+if [ ! -d raw ] && [ ! -f "$MAP" ]; then
+  echo "work/raw is missing and the original map was not found at: $MAP" >&2
+  echo "Pass its path as the first argument or set ORIGINAL_MAP." >&2
+  exit 1
+fi
 [ -d raw ] || python3 -I "$D/tools/extract.py" "$MAP" raw > /dev/null
 python3 -I - <<'PY'
 import json,glob,os

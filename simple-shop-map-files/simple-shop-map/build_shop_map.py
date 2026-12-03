@@ -11,12 +11,16 @@ Flag shop (n00O, Challenge Room; also h000 Asano) gets Self Challenge x4 directl
 Crafting itself is untouched: the original Combine buttons are re-used inside the views.
 See HANDOFF.md for the reasoning and the facts this relies on."""
 import sys, os, re, json, struct, zlib, collections
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = HERE   # repo root = nearest parent holding tools/mpq.py and maps/ (works whether this folder sits at the root or nested)
+while not (os.path.isfile(os.path.join(ROOT, 'tools', 'mpq.py')) and os.path.isdir(os.path.join(ROOT, 'maps'))):
+    if os.path.dirname(ROOT) == ROOT: raise SystemExit('repo root (tools/ + maps/) not found above ' + HERE)
+    ROOT = os.path.dirname(ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mpq import MPQ, encrypt, hash_str
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x')
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x')
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x')
 INCLUDE_TREASURE_BUILD = True    # put the 4 Treasure-paid Sage recipes in the shop (may bypass the Sage shop unlock)
 STACK_OFFSET = (0., -250.)       # where the hidden view shops are put relative to the shop cluster
 MAIN1 = ['rde4', 'ofro', 'rre1', 'plcl', 'fgsk', 'pomn', 'rst1', 'I01Y', 'ches', 'fgrd']   # on the purple shop itself
@@ -258,7 +262,7 @@ disp = ['if id==\'%s\' or id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,
 for n in nodes:
     kind, arg = target(n)
     disp.append("elseif id=='%s' then\ncall RemoveUnit(sold)\n" % NID[n] + ('call ISH_Open(p,pid,v,%d)' % arg if kind == 'open' else 'call ISH_Say(p,"%s")' % jstr(arg)))
-f.append('function ISH_OnSell takes nothing returns nothing\nlocal unit shop=GetTriggerUnit()\nlocal unit sold=GetSoldUnit()\nlocal integer id=GetUnitTypeId(sold)\n'
+f.append('function ISH_OnSell takes nothing returns nothing\nlocal unit shop=GetSellingUnit()\nlocal unit sold=GetSoldUnit()\nlocal integer id=GetUnitTypeId(sold)\n'
          'local integer v=LoadInteger(ISH_HT,GetHandleId(shop),0)\nlocal player p=GetOwningPlayer(GetBuyingUnit())\nlocal integer pid=GetPlayerId(p)\n'
          'if v==%d then\ncall SaveInteger(ISH_HT,1000+pid,1,0)\nendif\n' % V_MAIN1 + '\n'.join(disp) + '\nendif\nset shop=null\nset sold=null\nset p=null\nendfunction')
 f.append('''function ISH_Make takes integer utype,integer v,real x,real y returns nothing

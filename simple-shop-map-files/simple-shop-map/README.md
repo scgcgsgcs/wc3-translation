@@ -6,4 +6,4 @@ A copy of the English *Akatsuki Defense 2.13* map with two simplified shops on t
 
 Files: `HANDOFF.md` (everything an agent needs; start here), `build_shop_map.py` (builds `maps/AkatsukiDefense_2_13_en_simpleshop.w3x`), `validate_shop_map.py` (static checks), `check_jass.sh` (pjass type check), `data/recipes.json` (recipe graph and item sources), `analysis/` (scripts used for the original research).
 
-Status: builds and passes all static and pjass checks; not yet tested in game.
+Status (pjass was run in an earlier session; it could not be rerun after the last small edit): builds and passes all static checks; not yet tested in game.

@@ -1,0 +1,27 @@
+[
+ {
+  "why": "Desert Bandits (n017) message says 1600 gold, code gave 160000",
+  "old": "call AdjustPlayerStateBJ(160000,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_GOLD)",
+  "new": "call AdjustPlayerStateBJ(1600,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_GOLD)"
+ },
+ {
+  "why": "N002 kill: message says 5 Treasure, code gave 1500",
+  "old": "call AdjustPlayerStateBJ(1500,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(ConvertedPlayer(bj_forLoopAIndex),0,0,\"|c0080FF80[消息]：|r获得5个秘宝\")",
+  "new": "call AdjustPlayerStateBJ(5,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(ConvertedPlayer(bj_forLoopAIndex),0,0,\"|c0080FF80[消息]：|r获得5个秘宝\")"
+ },
+ {
+  "why": "N03U kill: message says 10 Treasure, code gave 1500",
+  "old": "call AdjustPlayerStateBJ(1500,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(ConvertedPlayer(bj_forLoopAIndex),0,0,\"|c0080FF80[消息]：|r获得10个秘宝\")",
+  "new": "call AdjustPlayerStateBJ(10,ConvertedPlayer(bj_forLoopAIndex),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(ConvertedPlayer(bj_forLoopAIndex),0,0,\"|c0080FF80[消息]：|r获得10个秘宝\")"
+ },
+ {
+  "why": "Failed Tailed Beast Sage Orb (tstr) purchase refunded 2000 Treasure, but it costs 20",
+  "old": "call AdjustPlayerStateBJ(2000,GetOwningPlayer(GetBuyingUnit()),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(GetOwningPlayer(GetBuyingUnit()),0,0,\"|c0080FF80[消息]：|r获取失败，退还费用！\")",
+  "new": "call AdjustPlayerStateBJ(20,GetOwningPlayer(GetBuyingUnit()),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(GetOwningPlayer(GetBuyingUnit()),0,0,\"|c0080FF80[消息]：|r获取失败，退还费用！\")"
+ },
+ {
+  "why": "Failed Sage Power (rnec) purchase refunded 1500 Treasure, but it costs 12",
+  "old": "call AdjustPlayerStateBJ(1500,GetOwningPlayer(GetBuyingUnit()),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(GetOwningPlayer(GetBuyingUnit()),0,0,\"|c0080FF80[消息]：|r获取失败，退还费用！\")",
+  "new": "call AdjustPlayerStateBJ(12,GetOwningPlayer(GetBuyingUnit()),PLAYER_STATE_RESOURCE_LUMBER)\ncall DisplayTextToPlayer(GetOwningPlayer(GetBuyingUnit()),0,0,\"|c0080FF80[消息]：|r获取失败，退还费用！\")"
+ }
+]

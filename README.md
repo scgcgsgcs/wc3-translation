@@ -17,6 +17,9 @@ All translation files are kept on purpose. To fix a wrong or inconsistent term:
 
 Already unified: "Akatsuki Cloak" (was also "Robe"), "Heavenly Plain Mirror" (was also "Amahara Mirror"), "Ninja Robe" (was also "Ninja Garb").
 
+## Script bug fixes (applied on every rebuild)
+`tools/jass_fixes.json` lists exact-match fixes to numbers in the original script, applied by `tools/build.py` before translation (each must match exactly once). Current fixes: Desert Bandits gave 160000 gold instead of the 1600 its message states; two bosses (`N002`, `N03U`) gave 1500 Treasure instead of the 5 and 10 their messages state; failed Tailed Beast Sage Orb and Sage Power purchases refunded 2000 / 1500 Treasure instead of the 20 / 12 they cost. Add a new entry there for any further fix, then run `tools/rebuild_all.sh` and `simple-shop-map-files/simple-shop-map/build_all.sh`.
+
 ## How it was made
 The map is w3x2lni "slk"-optimised and protected (no listfile, sector-size trick), but its files are not encrypted.
 `tools/` contains a small MPQ reader and repacker. All translatable strings come from:

@@ -35,7 +35,12 @@ def jfix(s):
         parts.append(cur)
         tr = '"+"'.join(parts)
     return tr
-new['war3map.j'] = walk_j(rd('war3map.j').decode('utf-8'), jfix).encode('utf-8')
+src_j = rd('war3map.j').decode('utf-8')
+# numeric bug fixes in the ORIGINAL script (tools/jass_fixes.json), applied before the text is translated; each must match exactly once
+for fx in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'jass_fixes.json'), encoding='utf-8')):
+    assert src_j.count(fx['old']) == 1, ('jass fix does not match exactly once: ' + fx['why'])
+    src_j = src_j.replace(fx['old'], fx['new'])
+new['war3map.j'] = walk_j(src_j, jfix).encode('utf-8')
 new['Units/DestructableData.slk'] = walk_slk_names(rd('Units/DestructableData.slk').decode('utf-8'),
                                                    lambda s: translate_text(s, lookup)).encode('utf-8')
 new['war3map.w3i'] = walk_w3i(rd('war3map.w3i'), lambda s: translate_text(s, lookup))

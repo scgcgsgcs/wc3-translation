@@ -21,7 +21,7 @@ from mpq import MPQ, encrypt, hash_str
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x')
 LANG = 'vi' if '_vi' in os.path.basename(SRC) else 'en'   # the shop texts follow the language of the source map
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_%s_simpleshop.w3x' % LANG)
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'Akatsuki_2_13_%s_shop.w3x' % LANG)   # short name: the 38-character name did not show up in the WC3 1.24 map list
 VI = {'Back': 'Quay lại', 'Return to the previous list.': 'Quay về danh sách trước.', 'Next page': 'Trang sau', 'Show the next items.': 'Xem các vật phẩm tiếp theo.',
  'Previous page': 'Trang trước', 'Back to the first page.': 'Về trang đầu.', 'Ultimate Items': 'Vật phẩm tối thượng', 'Ultimate Items (page 2)': 'Vật phẩm tối thượng (trang 2)',
  'Drop: ': 'Rơi từ: ', 'Seiryu': 'Thanh Long', 'Byakko': 'Bạch Hổ', 'Suzaku': 'Chu Tước', 'Genbu': 'Huyền Vũ', 'Sacred Beast Heart': 'Tim Thánh Thú', 'Rogue Ninja': 'Ninja Đào Tẩu', 'Akatsuki': 'Akatsuki',
@@ -376,7 +376,11 @@ btpos = htpos + len(ht_raw)
 bt_enc = encrypt(b''.join(struct.pack('<IIII', *b) for b in newblocks), hash_str('(block table)', 3))
 hdr = struct.pack('<4sIIHHIIII', b'MPQ\x1a', 32, btpos + len(bt_enc), 0, M.header['sshift'], htpos, btpos, len(M.hashes), len(newblocks))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
-open(OUT, 'wb').write(bytes(d[:M.base]) + hdr + bytes(body) + ht_raw + bt_enc)
+pre = bytearray(d[:M.base])      # HM3W header: add ' Shop' to the map name so it is told apart from the plain map in the list
+if pre[:4] == b'HM3W':
+    e = pre.index(b'\0', 8); blob = bytes(pre[:e]) + b' Shop' + bytes(pre[e:]); assert blob[-(len(blob) - M.base):].strip(b'\0') == b'' if len(blob) > M.base else True
+    pre = bytearray(blob[:M.base] if len(blob) >= M.base else blob + b'\0' * (M.base - len(blob)))
+open(OUT, 'wb').write(bytes(pre) + hdr + bytes(body) + ht_raw + bt_enc)
 json.dump({'views': {k: {kk: vv for kk, vv in v.items() if kk != 'build'} for k, v in enumerate(views) if v}, 'node_ids': NID, 'slots': slot, 'view_ids': VID},
           open(os.path.join(HERE, 'data', 'layout.json' if LANG == 'en' else 'layout_%s.json' % LANG), 'w'), indent=1, ensure_ascii=False)
 print('views', NV, 'node units', len(nodes), 'new units', len(cloned), '->', OUT, os.path.getsize(OUT))

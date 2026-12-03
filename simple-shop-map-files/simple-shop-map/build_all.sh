@@ -8,5 +8,5 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$HERE; while [ ! -f "$ROOT/tools/mpq.py" ] && [ "$ROOT" != / ]; do ROOT=$(dirname "$ROOT"); done
 for L in en vi; do
   python3 -I "$HERE/build_shop_map.py" "$ROOT/maps/AkatsukiDefense_2_13_$L.w3x"
-  python3 -I "$HERE/validate_shop_map.py" "$ROOT/maps/AkatsukiDefense_2_13_$L.w3x" "$ROOT/maps/AkatsukiDefense_2_13_${L}_simpleshop.w3x" | tail -1
+  python3 -I "$HERE/validate_shop_map.py" "$ROOT/maps/AkatsukiDefense_2_13_$L.w3x" "$ROOT/maps/Akatsuki_2_13_${L}_shop.w3x" | tail -1
 done

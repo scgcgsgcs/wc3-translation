@@ -13,7 +13,7 @@ Rules from the user for this repo: do tasks ONE AT A TIME (never in parallel, to
 
 ## 2. Status
 - [x] Research and data (`data/recipes.json`, section 3).
-- [x] `build_shop_map.py`: builds `maps/AkatsukiDefense_2_13_en_simpleshop.w3x` (about 37 MB) from `maps/AkatsukiDefense_2_13_en.w3x`.
+- [x] `build_shop_map.py`: builds `maps/Akatsuki_2_13_en_shop.w3x` (about 37 MB) from `maps/AkatsukiDefense_2_13_en.w3x`.
 - [x] `validate_shop_map.py`: static checks (all pass).
 - [x] `check_jass.sh`: pjass type/syntax check of the whole script (passes, 0 errors; a deliberately broken copy was rejected, so the check is real).
 - [ ] In-game test by the user. Expect fixes. See the checklist in section 6.
@@ -56,7 +56,7 @@ Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the
 
 ## 4c. Vietnamese variant
 **After any feature change run `sh simple-shop-map-files/simple-shop-map/build_all.sh`: it rebuilds and validates BOTH the English and Vietnamese shop maps. Only a new UI text needs a line in the `VI` dict.**
-`python3 simple-shop-map-files/simple-shop-map/build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` builds `maps/AkatsukiDefense_2_13_vi_simpleshop.w3x` (language chosen from the source file name; layout in `data/layout_vi.json`). Item and shop names come from the Vietnamese map; the generator's own UI texts are in the `VI` dict at the top (`T()` asserts if one is missing). Validate with `validate_shop_map.py maps/..._vi.w3x maps/..._vi_simpleshop.w3x`.
+`python3 simple-shop-map-files/simple-shop-map/build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` builds `maps/Akatsuki_2_13_vi_shop.w3x` (language chosen from the source file name; layout in `data/layout_vi.json`). Item and shop names come from the Vietnamese map; the generator's own UI texts are in the `VI` dict at the top (`T()` asserts if one is missing). Validate with `validate_shop_map.py maps/..._vi.w3x maps/..._vi_simpleshop.w3x`.
 
 ## 5. Checks that pass today
 - `python3 simple-shop-map-files/simple-shop-map/validate_shop_map.py`: 105 new unit ids present in all five SLKs with contiguous rows and a correct header; every Func section exists; every sell-list id exists; no slot collisions in `n00P`, `n00O`, `h000` or any new shop; the script diff is insertions only; function/if/loop balance; every `ISH_` function defined before use; locals first; ASCII only.

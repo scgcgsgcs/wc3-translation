@@ -3,7 +3,7 @@
 # usage: sh check_jass.sh [MAP.w3x]   (needs git, gcc, make, flex, bison; on Debian/Ubuntu: apt-get update && apt-get install -y flex bison)
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$HERE; while [ ! -f "$ROOT/tools/mpq.py" ] && [ "$ROOT" != / ]; do ROOT=$(dirname "$ROOT"); done
-MAP=${1:-$ROOT/maps/AkatsukiDefense_2_13_en_simpleshop.w3x}; T=${TMPDIR:-/tmp}/jchk; mkdir -p "$T"; cd "$T"
+MAP=${1:-$ROOT/maps/Akatsuki_2_13_en_shop.w3x}; T=${TMPDIR:-/tmp}/jchk; mkdir -p "$T"; cd "$T"
 [ -x pjass/pjass ] || { git clone -q --depth 1 https://github.com/lep/pjass && (cd pjass && make >/dev/null 2>&1); }
 D=https://raw.githubusercontent.com/sumneko/w3x2lni/HEAD/data/enUS-1.27.1/mpq/Scripts
 for f in Common.j Blizzard.j; do [ -s $f ] || curl -sfL -o $f $D/$f; done

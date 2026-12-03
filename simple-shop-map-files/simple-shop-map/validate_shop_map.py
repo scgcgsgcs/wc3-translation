@@ -10,7 +10,7 @@ while not (os.path.isfile(os.path.join(ROOT, 'tools', 'mpq.py')) and os.path.isd
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mpq import MPQ
 A = MPQ(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x'))
-B = MPQ(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x'))
+B = MPQ(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'Akatsuki_2_13_en_shop.w3x'))
 errs = []; notes = []
 def err(m): errs.append(m)
 def rd(m, n): return m.read(n.replace('/', '\\')).decode('utf-8-sig')

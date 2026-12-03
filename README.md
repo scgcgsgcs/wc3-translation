@@ -5,7 +5,7 @@ Every hero, unit, ability, item and buff name, every tooltip and every script me
 
 - `maps/AkatsukiDefense_2_13_en.w3x`: English build (WC3 TFT, made for 1.27b)
 - `maps/AkatsukiDefense_2_13_vi.w3x`: Vietnamese build
-- `maps/AkatsukiDefense_2_13_en_simpleshop.w3x` and `maps/AkatsukiDefense_2_13_vi_simpleshop.w3x`: English / Vietnamese builds with the simplified item shop (see `simple-shop-map-files/simple-shop-map/README.md`; not yet tested in game)
+- `maps/Akatsuki_2_13_en_shop.w3x` and `maps/Akatsuki_2_13_vi_shop.w3x`: English / Vietnamese builds with the simplified item shop (see `simple-shop-map-files/simple-shop-map/README.md`; not yet tested in game)
 - `maps/疾风拂晓2.19.w3x`: a newer original (v2.19), untouched and untranslated
 
 ## Fixing translation inconsistencies

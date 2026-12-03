@@ -15,7 +15,7 @@ All translation files are kept on purpose. To fix a wrong or inconsistent term:
 3. Rebuild: `bash tools/rebuild_all.sh [path/to/AkatsukiDefens_2_13fix1.w3x]`. The original Chinese 2.13 map is needed only if `work/raw` is missing and is not stored in this repo (it lives in the old repo, `Kitchen-Chaos-Experiment`, branch `wc3-translation`, at `Assets/Etc/AkatsukiDefens_2_13fix1.w3x`).
 4. If you changed anything the shop map depends on, rebuild it too: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py`.
 
-Known inconsistencies not yet fixed: "Akatsuki Cloak" (Combine button) vs "Akatsuki Robe" (item); "Heavenly Plain Mirror" vs "Amahara Mirror" (tooltip); "Ninja Robe.Jutsu Soul" vs "Ninja Garb.Jutsu Soul".
+Already unified: "Akatsuki Cloak" (was also "Robe"), "Heavenly Plain Mirror" (was also "Amahara Mirror"), "Ninja Robe" (was also "Ninja Garb").
 
 ## How it was made
 The map is w3x2lni "slk"-optimised and protected (no listfile, sector-size trick), but its files are not encrypted.

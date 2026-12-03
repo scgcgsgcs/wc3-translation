@@ -68,7 +68,7 @@
   "3": {
    "kind": "item",
    "item": "pinv",
-   "title": "Recipe: Akatsuki Robe",
+   "title": "Recipe: Akatsuki Cloak",
    "children": [
     [
      "stel",
@@ -83,7 +83,7 @@
   "4": {
    "kind": "item",
    "item": "tkno",
-   "title": "Recipe: Akatsuki Robe.Final",
+   "title": "Recipe: Akatsuki Cloak.Final",
    "children": [
     [
      "pinv",
@@ -704,11 +704,11 @@
  },
  "node_ids": {
   "ratc": "Z000",
-  "ajen": "Z001",
-  "I00K": "Z002",
-  "modt": "Z003",
-  "pinv": "Z004",
-  "tkno": "Z005",
+  "pinv": "Z001",
+  "tkno": "Z002",
+  "ajen": "Z003",
+  "I00K": "Z004",
+  "modt": "Z005",
   "ches": "Z006",
   "I03F": "Z007",
   "rin1": "Z008",
@@ -786,9 +786,9 @@
   "bgst": 2,
   "clsd": 4,
   "gcel": 0,
-  "ajen": 0,
-  "modt": 1,
-  "pinv": 2,
+  "pinv": 0,
+  "ajen": 1,
+  "modt": 2,
   "cnob": 3,
   "afac": 4,
   "I03F": 0,

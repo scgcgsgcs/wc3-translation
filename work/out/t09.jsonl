@@ -8,7 +8,7 @@
 {"id": 7, "en": "Large melee unit, good at absorbing enemy attacks. Has Taunt and War Club. Can also learn Hardened Skin and Resistant Skin.", "vi": "Đơn vị cận chiến lớn, giỏi chịu đòn. Có Khiêu khích và Nhổ cây. Có thể học Da cứng và Da kháng phép."}
 {"id": 8, "en": "Ame no Murakumo  [Orochimaru]({0})", "vi": "Ame no Murakumo  [Orochimaru]({0})"}
 {"id": 9, "en": "Ame no Murakumo Sword   [Orochimaru]({0})", "vi": "Kiếm Ame no Murakumo   [Orochimaru]({0})"}
-{"id": 10, "en": "Amahara Mirror [Kuro]({0})", "vi": "Gương Thiên Nguyên [Kuro]({0})"}
+{"id": 10, "en": "Heavenly Plain Mirror [Kuro]({0})", "vi": "Thiên Nguyên Phục Kính [Kuro]({0})"}
 {"id": 11, "en": "Tachi           [Buy Finished Items]({0})", "vi": "Thái Đao           [Mua đồ hoàn chỉnh]({0})"}
 {"id": 12, "en": "Reward: All Stats +{0}~{1}", "vi": "Thưởng: Toàn thuộc tính +{0}~{1}"}
 {"id": 13, "en": "Her poison attack slows enemies and drains their HP over time. She also has Abolish Magic and Spell Immunity.", "vi": "Đòn độc làm chậm kẻ địch và rút dần máu. Còn có Xua phép và Miễn nhiễm phép."}
@@ -36,7 +36,7 @@
 {"id": 35, "en": "Powerful ship, effective against ground buildings.", "vi": "Chiến hạm mạnh, hiệu quả khi tấn công công trình."}
 {"id": 36, "en": "Ninja Sword.Tech Soul [Equipment Soul Infusion]({0})", "vi": "Kiếm Ninja.Hồn Kỹ [Truyền hồn trang bị]({0})"}
 {"id": 37, "en": "Ninja Sword.Jutsu Soul [Equipment Soul Infusion]({0})", "vi": "Kiếm Ninja.Hồn Thuật [Truyền hồn trang bị]({0})"}
-{"id": 38, "en": "Ninja Garb.Jutsu Soul [Equipment Soul Infusion]({0})", "vi": "Áo Ninja.Hồn Thuật [Truyền hồn trang bị]({0})"}
+{"id": 38, "en": "Ninja Robe.Jutsu Soul [Equipment Soul Infusion]({0})", "vi": "Áo Ninja.Hồn Thuật [Truyền hồn trang bị]({0})"}
 {"id": 39, "en": "Fast flying machine, excellent for scouting and countering air units. Can get Flying Machine Bombs and Flak Cannons upgrades.", "vi": "Máy bay nhanh, giỏi trinh sát và chống đơn vị bay. Có nâng cấp Bom máy bay và Pháo cao xạ."}
 {"id": 40, "en": "Total: {0}|r", "vi": "Tổng giá: {0}|r"}
 {"id": 41, "en": "Restores {0}+{1}% HP.", "vi": "Hồi {0}+{1}% Máu."}

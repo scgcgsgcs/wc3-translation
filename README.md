@@ -5,7 +5,7 @@ Every hero, unit, ability, item and buff name, every tooltip and every script me
 
 - `maps/AkatsukiDefense_2_13_en.w3x`: English build (WC3 TFT, made for 1.27b)
 - `maps/AkatsukiDefense_2_13_vi.w3x`: Vietnamese build
-- `maps/AkatsukiDefense_2_13_en_simpleshop.w3x`: English build with the simplified item shop (see `simple-shop-map-files/simple-shop-map/README.md`; not yet tested in game)
+- `maps/AkatsukiDefense_2_13_en_simpleshop.w3x` and `maps/AkatsukiDefense_2_13_vi_simpleshop.w3x`: English / Vietnamese builds with the simplified item shop (see `simple-shop-map-files/simple-shop-map/README.md`; not yet tested in game)
 - `maps/疾风拂晓2.19.w3x`: a newer original (v2.19), untouched and untranslated
 
 ## Fixing translation inconsistencies
@@ -13,7 +13,7 @@ All translation files are kept on purpose. To fix a wrong or inconsistent term:
 1. Find the segment in `work/out/*.jsonl` (`{"id","en","vi"}` per line; source text is in the same-named file in `work/batches/`). Edit `en` / `vi`.
 2. Validate: `python3 -I tools/validate.py work/batches/tNN.jsonl work/out/tNN.jsonl` (must print `OK`).
 3. Rebuild: `bash tools/rebuild_all.sh [path/to/AkatsukiDefens_2_13fix1.w3x]`. The original Chinese 2.13 map is needed only if `work/raw` is missing and is not stored in this repo (it lives in the old repo, `Kitchen-Chaos-Experiment`, branch `wc3-translation`, at `Assets/Etc/AkatsukiDefens_2_13fix1.w3x`).
-4. If you changed anything the shop map depends on, rebuild it too: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py`.
+4. If you changed anything the shop map depends on, rebuild it too: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (English) and `... build_shop_map.py maps/AkatsukiDefense_2_13_vi.w3x` (Vietnamese; the language follows the source map's file name).
 
 Already unified: "Akatsuki Cloak" (was also "Robe"), "Heavenly Plain Mirror" (was also "Amahara Mirror"), "Ninja Robe" (was also "Ninja Garb").
 

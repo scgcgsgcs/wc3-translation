@@ -20,7 +20,28 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mpq import MPQ, encrypt, hash_str
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en.w3x')
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x')
+LANG = 'vi' if '_vi' in os.path.basename(SRC) else 'en'   # the shop texts follow the language of the source map
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_%s_simpleshop.w3x' % LANG)
+VI = {'Back': 'Quay lại', 'Return to the previous list.': 'Quay về danh sách trước.', 'Next page': 'Trang sau', 'Show the next items.': 'Xem các vật phẩm tiếp theo.',
+ 'Previous page': 'Trang trước', 'Back to the first page.': 'Về trang đầu.', 'Ultimate Items': 'Vật phẩm tối thượng', 'Ultimate Items (page 2)': 'Vật phẩm tối thượng (trang 2)',
+ 'Drop: ': 'Rơi từ: ', 'Seiryu': 'Thanh Long', 'Byakko': 'Bạch Hổ', 'Suzaku': 'Chu Tước', 'Genbu': 'Huyền Vũ', 'Sacred Beast Heart': 'Tim Thánh Thú', 'Rogue Ninja': 'Ninja Đào Tẩu', 'Akatsuki': 'Akatsuki',
+ 'Merges automatically when your hero holds every part.': 'Tự ghép khi anh hùng giữ đủ nguyên liệu.',
+ 'Buy the Combine button (fee %d gold) with every part in your hero inventory.': 'Mua nút Ghép (phí %d vàng) khi anh hùng giữ đủ nguyên liệu.',
+ 'Buy the Combine button (fee %d Treasure) with every part in your hero inventory.': 'Mua nút Ghép (phí %d Bí bảo) khi anh hùng giữ đủ nguyên liệu.',
+ 'Buy it from the Sage of Six Paths with every part in your hero inventory.': 'Mua tại Lục Đạo Tiên Nhân khi anh hùng giữ đủ nguyên liệu.',
+ '%s|n%s|n|cffffcc00Click|r to open the recipe.': '%s|n%s|n|cffffcc00Bấm|r để mở công thức.',
+ '|cffff8080Drop only.|r %s|n|cffffcc00Click|r to see the fight.': '|cffff8080Chỉ rơi từ boss.|r %s|n|cffffcc00Bấm|r để xem trận đấu.',
+ 'Drop only: Challenge Quest.': 'Chỉ rơi từ: Nhiệm vụ thử thách.',
+ 'Drop only: fight Seiryu in the Challenge Room.': 'Chỉ rơi từ: đánh Thanh Long trong Phòng thử thách.',
+ 'Drop only: fight Byakko in the Challenge Room.': 'Chỉ rơi từ: đánh Bạch Hổ trong Phòng thử thách.',
+ 'Drop only: fight Suzaku in the Challenge Room.': 'Chỉ rơi từ: đánh Chu Tước trong Phòng thử thách.',
+ 'Drop only: fight Genbu in the Challenge Room.': 'Chỉ rơi từ: đánh Huyền Vũ trong Phòng thử thách.',
+ 'Drop only: Challenge any Sacred Beast.': 'Chỉ rơi từ: thách đấu một Thánh Thú bất kỳ.',
+ 'Reward for turning in your 10th quest (the 5000 gold quest).': 'Phần thưởng khi trả nhiệm vụ thứ 10 (nhiệm vụ 5000 vàng).'}
+def T(x):
+    if LANG == 'en': return x
+    assert x in VI, 'no Vietnamese text for: ' + x
+    return VI[x]
 INCLUDE_TREASURE_BUILD = True    # put the 4 Treasure-paid Sage recipes in the shop (may bypass the Sage shop unlock)
 STACK_OFFSET = (0., -250.)       # where the hidden view shops are put relative to the shop cluster
 # The 5 final items a build needs come first, in the order they are usually built: Hiten, Shigure, Chakra Fruit [Fake],
@@ -136,10 +157,10 @@ def build_of(i):
     return b
 views = [None]  # 1-based
 def addv(**k): views.append(k); return len(views) - 1
-V_MAIN1 = addv(kind='main1', title='Ultimate Items', utype='n00P', children=[(i, 1) for i in MAIN1])
-V_MAIN2 = addv(kind='main2', title='Ultimate Items (page 2)', children=[(i, 1) for i in MAIN2])
+V_MAIN1 = addv(kind='main1', title=T('Ultimate Items'), utype='n00P', children=[(i, 1) for i in MAIN1])
+V_MAIN2 = addv(kind='main2', title=T('Ultimate Items (page 2)'), children=[(i, 1) for i in MAIN2])
 V_ITEM = {i: addv(kind='item', item=i, title=name(i) + ' = ' + ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in merged(i)), children=merged(i), build=build_of(i)) for i in crafted}
-V_DROP = {k: addv(kind='drop', title='Drop: ' + t[0], items=t[1], text=t[2], children=[]) for k, t in DROPS.items()}
+V_DROP = {k: addv(kind='drop', title=T('Drop: ') + T(t[0]), items=t[1], text=t[2], children=[]) for k, t in DROPS.items()}
 nodes = sorted(set(reach) - set(REAL), key=lambda i: (name(i), i))
 
 # ---------- slot solver: one fixed Buttonpos per item node (0..9), Next/Prev/Back use slots 10/11 ----------
@@ -201,25 +222,25 @@ def src_name(i): return name(i)
 def recipe_text(i, kids):
     parts = ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in kids)
     b = build_of(i); r = REC[i]
-    if r['kind'] == 'auto': how = 'Merges automatically when your hero holds every part.'
-    elif b and b['type'] == 'unit': how = 'Buy the Combine button (fee %d gold) with every part in your hero inventory.' % unit_gold(b['id'])
-    elif b: how = 'Buy the Combine button (fee %d Treasure) with every part in your hero inventory.' % item_lumber(b['id'])
-    else: how = 'Buy it from the Sage of Six Paths with every part in your hero inventory.'
+    if r['kind'] == 'auto': how = T('Merges automatically when your hero holds every part.')
+    elif b and b['type'] == 'unit': how = T('Buy the Combine button (fee %d gold) with every part in your hero inventory.') % unit_gold(b['id'])
+    elif b: how = T('Buy the Combine button (fee %d Treasure) with every part in your hero inventory.') % item_lumber(b['id'])
+    else: how = T('Buy it from the Sage of Six Paths with every part in your hero inventory.')
     return parts, how
 def node_tip(i):
     if i in REC:
-        parts, how = recipe_text(i, merged(i)); return '%s|n%s|n|cffffcc00Click|r to open the recipe.' % (parts, how)
-    if i in NODE_DROP: return '|cffff8080Drop only.|r %s|n|cffffcc00Click|r to see the fight.' % SOURCES[i]['text']
-    return SOURCES[i]['text']
+        parts, how = recipe_text(i, merged(i)); return T('%s|n%s|n|cffffcc00Click|r to open the recipe.') % (parts, how)
+    if i in NODE_DROP: return T('|cffff8080Drop only.|r %s|n|cffffcc00Click|r to see the fight.') % T(SOURCES[i]['text'])
+    return T(SOURCES[i]['text'])
 new_func = []
 def func(uid, **kv): new_func.append('[%s]\n' % uid + ''.join('%s=%s\n' % (k, v) for k, v in kv.items()))
 for n in nodes:
     s = slot[n]; func(NID[n], Art=IF[n]['Art'], Buttonpos='%d,%d' % (s % 4, s // 4), Name=name(n), Tip=IF[n]['Name'], Ubertip=node_tip(n))
 cancel = UF['ncpn']
-func(BACK11, Art=cancel['Art'], Buttonpos='3,2', Name='Back', Tip='Back', Ubertip='Return to the previous list.')
-func(BACK10, Art=cancel['Art'], Buttonpos='2,2', Name='Back', Tip='Back', Ubertip='Return to the previous list.')
-func(NEXT, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedUp.blp', Buttonpos='2,2', Name='Next page', Tip='Next page', Ubertip='Show the next items.')
-func(PREV, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedDown.blp', Buttonpos='2,2', Name='Previous page', Tip='Previous page', Ubertip='Back to the first page.')
+func(BACK11, Art=cancel['Art'], Buttonpos='3,2', Name=T('Back'), Tip=T('Back'), Ubertip=T('Return to the previous list.'))
+func(BACK10, Art=cancel['Art'], Buttonpos='2,2', Name=T('Back'), Tip=T('Back'), Ubertip=T('Return to the previous list.'))
+func(NEXT, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedUp.blp', Buttonpos='2,2', Name=T('Next page'), Tip=T('Next page'), Ubertip=T('Show the next items.'))
+func(PREV, Art='ReplaceableTextures\\CommandButtons\\BTNReplay-SpeedDown.blp', Buttonpos='2,2', Name=T('Previous page'), Tip=T('Previous page'), Ubertip=T('Back to the first page.'))
 for k, v in enumerate(views[1:], 1):
     if k == V_MAIN1: continue
     su, si = sell_lists(k); kv = collections.OrderedDict(Art=UF['n00P']['Art'], Name=v['title'])
@@ -237,7 +258,7 @@ for f in SLKN:
         rows.append((uid, cols))
     SLK[f].append(rows)
 suM, siM = sell_lists(V_MAIN1)
-HUF = set_key(HUF, 'n00P', 'Name', 'Ultimate Items'); HUF = set_key(HUF, 'n00P', 'Sellunits', ','.join(suM)); HUF = set_key(HUF, 'n00P', 'Sellitems', None)
+HUF = set_key(HUF, 'n00P', 'Name', T('Ultimate Items')); HUF = set_key(HUF, 'n00P', 'Sellunits', ','.join(suM)); HUF = set_key(HUF, 'n00P', 'Sellitems', None)
 for shop in ('n00O', 'h000'):   # merge Training Room (Self Challenge x4) into the challenge shops
     HUF = set_key(HUF, shop, 'Sellitems', UF[shop]['Sellitems'].replace('tdx2', 'rhe1'))
 HUF = HUF.rstrip('\n') + '\n\n' + '\n'.join(new_func)
@@ -357,5 +378,5 @@ hdr = struct.pack('<4sIIHHIIII', b'MPQ\x1a', 32, btpos + len(bt_enc), 0, M.heade
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'wb').write(bytes(d[:M.base]) + hdr + bytes(body) + ht_raw + bt_enc)
 json.dump({'views': {k: {kk: vv for kk, vv in v.items() if kk != 'build'} for k, v in enumerate(views) if v}, 'node_ids': NID, 'slots': slot, 'view_ids': VID},
-          open(os.path.join(HERE, 'data', 'layout.json'), 'w'), indent=1, ensure_ascii=False)
+          open(os.path.join(HERE, 'data', 'layout.json' if LANG == 'en' else 'layout_%s.json' % LANG), 'w'), indent=1, ensure_ascii=False)
 print('views', NV, 'node units', len(nodes), 'new units', len(cloned), '->', OUT, os.path.getsize(OUT))

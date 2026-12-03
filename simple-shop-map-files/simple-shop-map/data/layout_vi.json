@@ -1,0 +1,842 @@
+{
+ "views": {
+  "1": {
+   "kind": "main1",
+   "title": "Vật phẩm tối thượng",
+   "utype": "n00P",
+   "children": [
+    [
+     "whwd",
+     1
+    ],
+    [
+     "fgrd",
+     1
+    ],
+    [
+     "fgsk",
+     1
+    ],
+    [
+     "rde4",
+     1
+    ],
+    [
+     "ofro",
+     1
+    ],
+    [
+     "rre1",
+     1
+    ],
+    [
+     "plcl",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ],
+    [
+     "rst1",
+     1
+    ],
+    [
+     "I01Y",
+     1
+    ]
+   ]
+  },
+  "2": {
+   "kind": "main2",
+   "title": "Vật phẩm tối thượng (trang 2)",
+   "children": [
+    [
+     "ches",
+     1
+    ],
+    [
+     "gmfr",
+     1
+    ],
+    [
+     "I001",
+     1
+    ]
+   ]
+  },
+  "3": {
+   "kind": "item",
+   "item": "ches",
+   "title": "Amaterasu = Izumi + Gương Yata",
+   "children": [
+    [
+     "I00G",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ]
+   ]
+  },
+  "4": {
+   "kind": "item",
+   "item": "rin1",
+   "title": "Bạo Đao: Shibuki = Kiếm Ninja.Hồn Thể + Kiếm Ninja.Hồn Thuật",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ]
+   ]
+  },
+  "5": {
+   "kind": "item",
+   "item": "I01H",
+   "title": "Bộ Chiến Thuật Chakra = Trảm Đao Chakra + Chiến Giáp Nhẫn Thuật + Chứng Nhận Akatsuki + Chứng Nhận Ninja Đào Tẩu",
+   "children": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "I01F",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ]
+  },
+  "6": {
+   "kind": "item",
+   "item": "I01X",
+   "title": "Bộ Thánh Thú = Lông Vũ Chu Tước + Giáp Huyền Vũ + Vuốt Bạch Hổ + Vảy Thanh Long",
+   "children": [
+    [
+     "I01T",
+     1
+    ],
+    [
+     "I01U",
+     1
+    ],
+    [
+     "I01S",
+     1
+    ],
+    [
+     "I01R",
+     1
+    ]
+   ]
+  },
+  "7": {
+   "kind": "item",
+   "item": "I01F",
+   "title": "Chiến Giáp Nhẫn Thuật = Áo Ninja.Hồn Thể + Áo Ninja.Hồn Thuật + Áo Ninja.Hồn Kỹ + Chứng Nhận Ninja Đào Tẩu",
+   "children": [
+    [
+     "rde3",
+     1
+    ],
+    [
+     "bgst",
+     1
+    ],
+    [
+     "clsd",
+     1
+    ],
+    [
+     "I00H",
+     1
+    ]
+   ]
+  },
+  "8": {
+   "kind": "item",
+   "item": "I001",
+   "title": "Chân.Kiếm Lôi Thần = 2x Kiếm Lôi Thần",
+   "children": [
+    [
+     "I03K",
+     2
+    ]
+   ]
+  },
+  "9": {
+   "kind": "item",
+   "item": "plcl",
+   "title": "Dây Chuyền Tomoe = Tomoe Đỏ",
+   "children": [
+    [
+     "k3m3",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "kind": "item",
+   "item": "I01Y",
+   "title": "Giáp Vảy Bát Kỳ = Bộ Chiến Thuật Chakra + Bộ Thánh Thú",
+   "children": [
+    [
+     "I01H",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "kind": "item",
+   "item": "I03H",
+   "title": "Gương Yata = Chiến Giáp Nhẫn Thuật + Thiên Nguyên Phục Kính + Bộ Thánh Thú",
+   "children": [
+    [
+     "I01F",
+     1
+    ],
+    [
+     "rde2",
+     1
+    ],
+    [
+     "I01X",
+     1
+    ]
+   ]
+  },
+  "12": {
+   "kind": "item",
+   "item": "whwd",
+   "title": "Hiten = Kiếm Totsuka + Kagero",
+   "children": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "srrc",
+     1
+    ]
+   ]
+  },
+  "13": {
+   "kind": "item",
+   "item": "rspl",
+   "title": "Itegumo = Trường Đao: Nuibari + Bạo Đao: Shibuki + Đả Đao",
+   "children": [
+    [
+     "ciri",
+     1
+    ],
+    [
+     "rin1",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "14": {
+   "kind": "item",
+   "item": "I00G",
+   "title": "Izumi = Trảm Đao Chakra + Đả Đao",
+   "children": [
+    [
+     "penr",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "15": {
+   "kind": "item",
+   "item": "srrc",
+   "title": "Kagero = Đả Đao + Đoạn Đao: Kubikiribocho + Thái Đao",
+   "children": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "belv",
+     1
+    ]
+   ]
+  },
+  "16": {
+   "kind": "item",
+   "item": "I03F",
+   "title": "Kiếm Ame no Murakumo = Đả Đao + Đoạn Đao: Kubikiribocho + Độn Đao: Kabutowari",
+   "children": [
+    [
+     "gcel",
+     1
+    ],
+    [
+     "clfm",
+     1
+    ],
+    [
+     "crys",
+     1
+    ]
+   ]
+  },
+  "17": {
+   "kind": "item",
+   "item": "I03K",
+   "title": "Kiếm Lôi Thần = Song Đao: Hiramekarei + Lôi Đao: Kiba + Đả Đao",
+   "children": [
+    [
+     "lhst",
+     1
+    ],
+    [
+     "rat9",
+     1
+    ],
+    [
+     "gcel",
+     1
+    ]
+   ]
+  },
+  "18": {
+   "kind": "item",
+   "item": "I03P",
+   "title": "Kiếm Totsuka = Thái Đao + Trường Đao: Nuibari",
+   "children": [
+    [
+     "belv",
+     1
+    ],
+    [
+     "ciri",
+     1
+    ]
+   ]
+  },
+  "19": {
+   "kind": "item",
+   "item": "rat9",
+   "title": "Lôi Đao: Kiba = Vuốt Bạch Hổ + Kiếm Ninja.Hồn Kỹ",
+   "children": [
+    [
+     "I01S",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "20": {
+   "kind": "item",
+   "item": "fgsk",
+   "title": "Quả Chakra [Giả] = 2x Gương Yata + Đá Chakra Bất Tường",
+   "children": [
+    [
+     "I03H",
+     2
+    ],
+    [
+     "mnst",
+     1
+    ]
+   ]
+  },
+  "21": {
+   "kind": "item",
+   "item": "fgrd",
+   "title": "Shigure = Itegumo + Izumi",
+   "children": [
+    [
+     "rspl",
+     1
+    ],
+    [
+     "I00G",
+     1
+    ]
+   ]
+  },
+  "22": {
+   "kind": "item",
+   "item": "lhst",
+   "title": "Song Đao: Hiramekarei = Kiếm Ninja.Hồn Thể + Kiếm Ninja.Hồn Kỹ",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "23": {
+   "kind": "item",
+   "item": "rre1",
+   "title": "Sức Mạnh Tiên Nhân = Dây Chuyền Tomoe + Truyền Thuyết-Gương Yata",
+   "children": [
+    [
+     "plcl",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "kind": "item",
+   "item": "gmfr",
+   "title": "Thái Đao Tai Họa = Kiếm Totsuka + Kiếm Ame no Murakumo",
+   "children": [
+    [
+     "I03P",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ]
+  },
+  "25": {
+   "kind": "item",
+   "item": "rst1",
+   "title": "Thần Khí Tối Thượng = Yasaka Magatama + Gương Yata + Kiếm Ame no Murakumo",
+   "children": [
+    [
+     "ckng",
+     1
+    ],
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I03F",
+     1
+    ]
+   ]
+  },
+  "26": {
+   "kind": "item",
+   "item": "ofro",
+   "title": "Tiên Ngọc Vĩ Thú = Thần Khí Tối Thượng + Truyền Thuyết-Gương Yata",
+   "children": [
+    [
+     "rst1",
+     1
+    ],
+    [
+     "pomn",
+     1
+    ]
+   ]
+  },
+  "27": {
+   "kind": "item",
+   "item": "k3m3",
+   "title": "Tomoe Đỏ = Ngọc Thủ Hồn + 5x Yasaka Magatama",
+   "children": [
+    [
+     "rhth",
+     1
+    ],
+    [
+     "ckng",
+     5
+    ]
+   ]
+  },
+  "28": {
+   "kind": "item",
+   "item": "pomn",
+   "title": "Truyền Thuyết-Gương Yata = Gương Yata + Giáp Vảy Bát Kỳ",
+   "children": [
+    [
+     "I03H",
+     1
+    ],
+    [
+     "I01Y",
+     1
+    ]
+   ]
+  },
+  "29": {
+   "kind": "item",
+   "item": "ciri",
+   "title": "Trường Đao: Nuibari = Kiếm Ninja.Hồn Thuật + Kiếm Ninja.Hồn Kỹ",
+   "children": [
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ]
+   ]
+  },
+  "30": {
+   "kind": "item",
+   "item": "penr",
+   "title": "Trảm Đao Chakra = Kiếm Ninja.Hồn Thể + Kiếm Ninja.Hồn Thuật + Kiếm Ninja.Hồn Kỹ + Chứng Nhận Akatsuki",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "prvt",
+     1
+    ],
+    [
+     "brac",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ]
+  },
+  "31": {
+   "kind": "item",
+   "item": "ckng",
+   "title": "Yasaka Magatama = Kiếm Ninja + Ngọc Thủ Hồn + Tim Thánh Thú",
+   "children": [
+    [
+     "rlif",
+     1
+    ],
+    [
+     "rhth",
+     1
+    ],
+    [
+     "gomn",
+     1
+    ]
+   ]
+  },
+  "32": {
+   "kind": "item",
+   "item": "pinv",
+   "title": "Áo Akatsuki = Áo Ninja + Chứng Nhận Akatsuki",
+   "children": [
+    [
+     "stel",
+     1
+    ],
+    [
+     "I00K",
+     1
+    ]
+   ]
+  },
+  "33": {
+   "kind": "item",
+   "item": "tkno",
+   "title": "Áo Akatsuki.Chung Cực = Áo Akatsuki + Giáp Chân Akatsuki + Nón Lá + Nhẫn Akatsuki + Băng Trán Ninja Đào Tẩu",
+   "children": [
+    [
+     "pinv",
+     1
+    ],
+    [
+     "ajen",
+     1
+    ],
+    [
+     "afac",
+     1
+    ],
+    [
+     "modt",
+     1
+    ],
+    [
+     "cnob",
+     1
+    ]
+   ]
+  },
+  "34": {
+   "kind": "item",
+   "item": "rde4",
+   "title": "Áo Tiên Nhân = Tomoe Đỏ + Áo Akatsuki.Chung Cực",
+   "children": [
+    [
+     "k3m3",
+     1
+    ],
+    [
+     "tkno",
+     1
+    ]
+   ]
+  },
+  "35": {
+   "kind": "item",
+   "item": "clfm",
+   "title": "Đoạn Đao: Kubikiribocho = 2x Kiếm Ninja.Hồn Thể",
+   "children": [
+    [
+     "hcun",
+     2
+    ]
+   ]
+  },
+  "36": {
+   "kind": "item",
+   "item": "crys",
+   "title": "Độn Đao: Kabutowari = Kiếm Ninja.Hồn Thể + Găng Kim Cương",
+   "children": [
+    [
+     "hcun",
+     1
+    ],
+    [
+     "ratc",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "kind": "drop",
+   "title": "Rơi từ: Thanh Long",
+   "items": [
+    "mcou"
+   ],
+   "text": "Seiryu Scale drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Seiryu.",
+   "children": []
+  },
+  "38": {
+   "kind": "drop",
+   "title": "Rơi từ: Bạch Hổ",
+   "items": [
+    "dsum"
+   ],
+   "text": "Byakko Claw drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Byakko.",
+   "children": []
+  },
+  "39": {
+   "kind": "drop",
+   "title": "Rơi từ: Chu Tước",
+   "items": [
+    "kpin"
+   ],
+   "text": "Suzaku Feather drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Suzaku.",
+   "children": []
+  },
+  "40": {
+   "kind": "drop",
+   "title": "Rơi từ: Huyền Vũ",
+   "items": [
+    "rde1"
+   ],
+   "text": "Genbu Armor drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Genbu.",
+   "children": []
+  },
+  "41": {
+   "kind": "drop",
+   "title": "Rơi từ: Tim Thánh Thú",
+   "items": [
+    "mcou",
+    "dsum",
+    "kpin",
+    "rde1"
+   ],
+   "text": "Sacred Beast Heart drops 35% of the time from any of the four Sacred Beasts. Pick a Challenge button below.",
+   "children": []
+  },
+  "42": {
+   "kind": "drop",
+   "title": "Rơi từ: Ninja Đào Tẩu",
+   "items": [
+    "rat6"
+   ],
+   "text": "Rogue Ninja Proof always drops from this fight and Rogue Ninja Headband 65% of the time.",
+   "children": []
+  },
+  "43": {
+   "kind": "drop",
+   "title": "Rơi từ: Akatsuki",
+   "items": [
+    "rag1"
+   ],
+   "text": "Akatsuki Proof always drops from this fight and Akatsuki Ring 65% of the time.",
+   "children": []
+  }
+ },
+ "node_ids": {
+  "ches": "Z000",
+  "cnob": "Z001",
+  "rin1": "Z002",
+  "I01H": "Z003",
+  "I01X": "Z004",
+  "I01F": "Z005",
+  "I001": "Z006",
+  "I00K": "Z007",
+  "I00H": "Z008",
+  "plcl": "Z009",
+  "I01U": "Z010",
+  "I01Y": "Z011",
+  "I03H": "Z012",
+  "whwd": "Z013",
+  "rspl": "Z014",
+  "I00G": "Z015",
+  "srrc": "Z016",
+  "I03F": "Z017",
+  "I03K": "Z018",
+  "I03P": "Z019",
+  "rat9": "Z020",
+  "I01T": "Z021",
+  "modt": "Z022",
+  "fgsk": "Z023",
+  "fgrd": "Z024",
+  "lhst": "Z025",
+  "rre1": "Z026",
+  "gmfr": "Z027",
+  "rst1": "Z028",
+  "gomn": "Z029",
+  "ofro": "Z030",
+  "k3m3": "Z031",
+  "pomn": "Z032",
+  "ciri": "Z033",
+  "penr": "Z034",
+  "I01S": "Z035",
+  "I01R": "Z036",
+  "ckng": "Z037",
+  "pinv": "Z038",
+  "tkno": "Z039",
+  "rde4": "Z040",
+  "clfm": "Z041",
+  "mnst": "Z042",
+  "crys": "Z043"
+ },
+ "slots": {
+  "whwd": 0,
+  "fgrd": 1,
+  "fgsk": 2,
+  "rde4": 3,
+  "ofro": 4,
+  "rre1": 5,
+  "plcl": 6,
+  "pomn": 7,
+  "rst1": 8,
+  "I01Y": 9,
+  "ches": 0,
+  "gmfr": 1,
+  "I001": 2,
+  "I00K": 4,
+  "I00H": 2,
+  "penr": 1,
+  "I01F": 3,
+  "cnob": 0,
+  "modt": 1,
+  "pinv": 2,
+  "I01X": 1,
+  "gomn": 1,
+  "I01S": 0,
+  "I01H": 0,
+  "I01U": 1,
+  "I01T": 2,
+  "I01R": 3,
+  "I03H": 0,
+  "ckng": 1,
+  "I03F": 2,
+  "I00G": 1,
+  "rspl": 0,
+  "k3m3": 0,
+  "ciri": 0,
+  "rin1": 1,
+  "tkno": 1,
+  "clfm": 0,
+  "crys": 1,
+  "I03P": 0,
+  "srrc": 1,
+  "rat9": 0,
+  "lhst": 1,
+  "mnst": 1,
+  "I03K": 0
+ },
+ "view_ids": {
+  "1": "n00P",
+  "2": "Z300",
+  "3": "Z301",
+  "4": "Z302",
+  "5": "Z303",
+  "6": "Z304",
+  "7": "Z305",
+  "8": "Z306",
+  "9": "Z307",
+  "10": "Z308",
+  "11": "Z309",
+  "12": "Z310",
+  "13": "Z311",
+  "14": "Z312",
+  "15": "Z313",
+  "16": "Z314",
+  "17": "Z315",
+  "18": "Z316",
+  "19": "Z317",
+  "20": "Z318",
+  "21": "Z319",
+  "22": "Z320",
+  "23": "Z321",
+  "24": "Z322",
+  "25": "Z323",
+  "26": "Z324",
+  "27": "Z325",
+  "28": "Z326",
+  "29": "Z327",
+  "30": "Z328",
+  "31": "Z329",
+  "32": "Z330",
+  "33": "Z331",
+  "34": "Z332",
+  "35": "Z333",
+  "36": "Z334",
+  "37": "Z335",
+  "38": "Z336",
+  "39": "Z337",
+  "40": "Z338",
+  "41": "Z339",
+  "42": "Z340",
+  "43": "Z341"
+ }
+}

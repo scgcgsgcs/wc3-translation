@@ -48,6 +48,12 @@ Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the
 - **Flag shop**: in `n00O` and `h000` (Asano) the `tdx2` Training Room tab is replaced by `rhe1` Self Challenge x4 (same slot), so beasts, Rogue Ninja, Akatsuki, Gold Farm and all three Self Challenge sizes are in one shop.
 - The script change is pure insertion (globals before `endglobals`, 8 functions after it, 2 call lines). Strings are ASCII with no double quotes.
 
+## 4b. Changes after the first user feedback (2026-12-03)
+- No chat messages at all any more (`ISH_Say`/`ISH_Info` removed). The recipe summary is in the hover tooltip of a crafted item node and in the view's shop name (so quantities stay visible).
+- Page 1 order: the 5 final items in usual build order (Hiten, Shigure, Chakra Fruit [Fake], Sage Robe, Tailed Beast Sage Orb) pinned to slots 0-4, then 5 more; page 2 has Amaterasu, Calamity Tachi, True.Raijin Sword. Change `MAIN1`/`MAIN2` at the top of `build_shop_map.py` to reorder (they are pinned by list position).
+- Base items that an original shop sells (Ninja Sword, souls, Tachi, Uchigatana, Straw Hat, Greaves, Gauntlets, Heavenly Plain Mirror, Soul Guard Orb, Ninja Robe, ...) are now sold as the REAL item inside the recipe view (`REAL` list), so they are bought there directly, at their normal price, with the original stock rules (1 in stock, regen 1-10 s). They keep their native Buttonpos, so the slot solver works around them; quantities >1 appear only in the view name. Drop-only parts still open a drop view; Ominous Chakra Stone (quest reward) is a tooltip-only button.
+- The only original-shop layout change: `hcun` (Ninja Sword.Body Soul) now has `Buttonpos=0,2` in `ItemFunc.txt` (it had none and collided with the Chakra Blade Combine button).
+
 ## 5. Checks that pass today
 - `python3 simple-shop-map-files/simple-shop-map/validate_shop_map.py`: 105 new unit ids present in all five SLKs with contiguous rows and a correct header; every Func section exists; every sell-list id exists; no slot collisions in `n00P`, `n00O`, `h000` or any new shop; the script diff is insertions only; function/if/loop balance; every `ISH_` function defined before use; locals first; ASCII only.
 - `sh simple-shop-map-files/simple-shop-map/check_jass.sh`: pjass against the 1.27.1 `Common.j`/`Blizzard.j` (downloaded from `sumneko/w3x2lni`): original script and generated script both "Parse successful", 0 errors. Setup needs `apt-get update && apt-get install -y flex bison` (gcc/make present).

@@ -6,6 +6,18 @@
    "utype": "n00P",
    "children": [
     [
+     "whwd",
+     1
+    ],
+    [
+     "fgrd",
+     1
+    ],
+    [
+     "fgsk",
+     1
+    ],
+    [
      "rde4",
      1
     ],
@@ -22,10 +34,6 @@
      1
     ],
     [
-     "fgsk",
-     1
-    ],
-    [
      "pomn",
      1
     ],
@@ -36,14 +44,6 @@
     [
      "I01Y",
      1
-    ],
-    [
-     "ches",
-     1
-    ],
-    [
-     "fgrd",
-     1
     ]
    ]
   },
@@ -52,7 +52,7 @@
    "title": "Ultimate Items (page 2)",
    "children": [
     [
-     "whwd",
+     "ches",
      1
     ],
     [
@@ -68,7 +68,7 @@
   "3": {
    "kind": "item",
    "item": "pinv",
-   "title": "Recipe: Akatsuki Cloak",
+   "title": "Akatsuki Cloak = Ninja Robe + Akatsuki Proof",
    "children": [
     [
      "stel",
@@ -83,7 +83,7 @@
   "4": {
    "kind": "item",
    "item": "tkno",
-   "title": "Recipe: Akatsuki Cloak.Final",
+   "title": "Akatsuki Cloak.Final = Akatsuki Cloak + Akatsuki Greaves + Straw Hat + Akatsuki Ring + Rogue Ninja Headband",
    "children": [
     [
      "pinv",
@@ -110,7 +110,7 @@
   "5": {
    "kind": "item",
    "item": "ches",
-   "title": "Recipe: Amaterasu",
+   "title": "Amaterasu = Izumi + Yata Mirror",
    "children": [
     [
      "I00G",
@@ -125,7 +125,7 @@
   "6": {
    "kind": "item",
    "item": "I03F",
-   "title": "Recipe: Ame no Murakumo Sword",
+   "title": "Ame no Murakumo Sword = Uchigatana + Severing Blade: Kubikiribocho + Blunt Sword: Kabutowari",
    "children": [
     [
      "gcel",
@@ -144,7 +144,7 @@
   "7": {
    "kind": "item",
    "item": "rin1",
-   "title": "Recipe: Blast Sword: Shibuki",
+   "title": "Blast Sword: Shibuki = Ninja Sword.Body Soul + Ninja Sword.Jutsu Soul",
    "children": [
     [
      "hcun",
@@ -159,7 +159,7 @@
   "8": {
    "kind": "item",
    "item": "crys",
-   "title": "Recipe: Blunt Sword: Kabutowari",
+   "title": "Blunt Sword: Kabutowari = Ninja Sword.Body Soul + Adamant Gauntlets",
    "children": [
     [
      "hcun",
@@ -174,7 +174,7 @@
   "9": {
    "kind": "item",
    "item": "gmfr",
-   "title": "Recipe: Calamity Tachi",
+   "title": "Calamity Tachi = Totsuka Blade + Ame no Murakumo Sword",
    "children": [
     [
      "I03P",
@@ -189,7 +189,7 @@
   "10": {
    "kind": "item",
    "item": "penr",
-   "title": "Recipe: Chakra Cleaver",
+   "title": "Chakra Cleaver = Ninja Sword.Body Soul + Ninja Sword.Jutsu Soul + Ninja Sword.Tech Soul + Akatsuki Proof",
    "children": [
     [
      "hcun",
@@ -212,7 +212,7 @@
   "11": {
    "kind": "item",
    "item": "fgsk",
-   "title": "Recipe: Chakra Fruit [Fake]",
+   "title": "Chakra Fruit [Fake] = 2x Yata Mirror + Ominous Chakra Stone",
    "children": [
     [
      "I03H",
@@ -227,7 +227,7 @@
   "12": {
    "kind": "item",
    "item": "I01H",
-   "title": "Recipe: Chakra Tactical Set",
+   "title": "Chakra Tactical Set = Chakra Cleaver + Ninjutsu Battle Armor + Akatsuki Proof + Rogue Ninja Proof",
    "children": [
     [
      "penr",
@@ -250,7 +250,7 @@
   "13": {
    "kind": "item",
    "item": "k3m3",
-   "title": "Recipe: Crimson Tomoe",
+   "title": "Crimson Tomoe = Soul Guard Orb + 5x Yasaka Magatama",
    "children": [
     [
      "rhth",
@@ -265,7 +265,7 @@
   "14": {
    "kind": "item",
    "item": "whwd",
-   "title": "Recipe: Hiten",
+   "title": "Hiten = Totsuka Blade + Kagero",
    "children": [
     [
      "I03P",
@@ -280,7 +280,7 @@
   "15": {
    "kind": "item",
    "item": "rspl",
-   "title": "Recipe: Itegumo",
+   "title": "Itegumo = Longsword: Nuibari + Blast Sword: Shibuki + Uchigatana",
    "children": [
     [
      "ciri",
@@ -299,7 +299,7 @@
   "16": {
    "kind": "item",
    "item": "I00G",
-   "title": "Recipe: Izumi",
+   "title": "Izumi = Chakra Cleaver + Uchigatana",
    "children": [
     [
      "penr",
@@ -314,7 +314,7 @@
   "17": {
    "kind": "item",
    "item": "srrc",
-   "title": "Recipe: Kagero",
+   "title": "Kagero = Uchigatana + Severing Blade: Kubikiribocho + Tachi",
    "children": [
     [
      "gcel",
@@ -333,7 +333,7 @@
   "18": {
    "kind": "item",
    "item": "pomn",
-   "title": "Recipe: Legend-Yata Mirror",
+   "title": "Legend-Yata Mirror = Yata Mirror + Yamata Scale Armor",
    "children": [
     [
      "I03H",
@@ -348,7 +348,7 @@
   "19": {
    "kind": "item",
    "item": "rat9",
-   "title": "Recipe: Lightning Blade: Kiba",
+   "title": "Lightning Blade: Kiba = Byakko Claw + Ninja Sword.Tech Soul",
    "children": [
     [
      "I01S",
@@ -363,7 +363,7 @@
   "20": {
    "kind": "item",
    "item": "ciri",
-   "title": "Recipe: Longsword: Nuibari",
+   "title": "Longsword: Nuibari = Ninja Sword.Jutsu Soul + Ninja Sword.Tech Soul",
    "children": [
     [
      "prvt",
@@ -378,7 +378,7 @@
   "21": {
    "kind": "item",
    "item": "I01F",
-   "title": "Recipe: Ninjutsu Battle Armor",
+   "title": "Ninjutsu Battle Armor = Ninja Robe.Body Soul + Ninja Robe.Jutsu Soul + Ninja Robe.Tech Soul + Rogue Ninja Proof",
    "children": [
     [
      "rde3",
@@ -401,7 +401,7 @@
   "22": {
    "kind": "item",
    "item": "I03K",
-   "title": "Recipe: Raijin Sword",
+   "title": "Raijin Sword = Twin Swords: Hiramekarei + Lightning Blade: Kiba + Uchigatana",
    "children": [
     [
      "lhst",
@@ -420,7 +420,7 @@
   "23": {
    "kind": "item",
    "item": "I01X",
-   "title": "Recipe: Sacred Beast Set",
+   "title": "Sacred Beast Set = Suzaku Feather + Genbu Armor + Byakko Claw + Seiryu Scale",
    "children": [
     [
      "I01T",
@@ -443,7 +443,7 @@
   "24": {
    "kind": "item",
    "item": "rre1",
-   "title": "Recipe: Sage Power",
+   "title": "Sage Power = Tomoe Necklace + Legend-Yata Mirror",
    "children": [
     [
      "plcl",
@@ -458,7 +458,7 @@
   "25": {
    "kind": "item",
    "item": "rde4",
-   "title": "Recipe: Sage Robe",
+   "title": "Sage Robe = Crimson Tomoe + Akatsuki Cloak.Final",
    "children": [
     [
      "k3m3",
@@ -473,7 +473,7 @@
   "26": {
    "kind": "item",
    "item": "clfm",
-   "title": "Recipe: Severing Blade: Kubikiribocho",
+   "title": "Severing Blade: Kubikiribocho = 2x Ninja Sword.Body Soul",
    "children": [
     [
      "hcun",
@@ -484,7 +484,7 @@
   "27": {
    "kind": "item",
    "item": "fgrd",
-   "title": "Recipe: Shigure",
+   "title": "Shigure = Itegumo + Izumi",
    "children": [
     [
      "rspl",
@@ -499,7 +499,7 @@
   "28": {
    "kind": "item",
    "item": "ofro",
-   "title": "Recipe: Tailed Beast Sage Orb",
+   "title": "Tailed Beast Sage Orb = Ultimate Artifact + Legend-Yata Mirror",
    "children": [
     [
      "rst1",
@@ -514,7 +514,7 @@
   "29": {
    "kind": "item",
    "item": "plcl",
-   "title": "Recipe: Tomoe Necklace",
+   "title": "Tomoe Necklace = Crimson Tomoe",
    "children": [
     [
      "k3m3",
@@ -525,7 +525,7 @@
   "30": {
    "kind": "item",
    "item": "I03P",
-   "title": "Recipe: Totsuka Blade",
+   "title": "Totsuka Blade = Tachi + Longsword: Nuibari",
    "children": [
     [
      "belv",
@@ -540,7 +540,7 @@
   "31": {
    "kind": "item",
    "item": "I001",
-   "title": "Recipe: True.Raijin Sword",
+   "title": "True.Raijin Sword = 2x Raijin Sword",
    "children": [
     [
      "I03K",
@@ -551,7 +551,7 @@
   "32": {
    "kind": "item",
    "item": "lhst",
-   "title": "Recipe: Twin Swords: Hiramekarei",
+   "title": "Twin Swords: Hiramekarei = Ninja Sword.Body Soul + Ninja Sword.Tech Soul",
    "children": [
     [
      "hcun",
@@ -566,7 +566,7 @@
   "33": {
    "kind": "item",
    "item": "rst1",
-   "title": "Recipe: Ultimate Artifact",
+   "title": "Ultimate Artifact = Yasaka Magatama + Yata Mirror + Ame no Murakumo Sword",
    "children": [
     [
      "ckng",
@@ -585,7 +585,7 @@
   "34": {
    "kind": "item",
    "item": "I01Y",
-   "title": "Recipe: Yamata Scale Armor",
+   "title": "Yamata Scale Armor = Chakra Tactical Set + Sacred Beast Set",
    "children": [
     [
      "I01H",
@@ -600,7 +600,7 @@
   "35": {
    "kind": "item",
    "item": "ckng",
-   "title": "Recipe: Yasaka Magatama",
+   "title": "Yasaka Magatama = Ninja Sword + Soul Guard Orb + Sacred Beast Heart",
    "children": [
     [
      "rlif",
@@ -619,7 +619,7 @@
   "36": {
    "kind": "item",
    "item": "I03H",
-   "title": "Recipe: Yata Mirror",
+   "title": "Yata Mirror = Ninjutsu Battle Armor + Heavenly Plain Mirror + Sacred Beast Set",
    "children": [
     [
      "I01F",
@@ -703,125 +703,95 @@
   }
  },
  "node_ids": {
-  "ratc": "Z000",
-  "pinv": "Z001",
-  "tkno": "Z002",
-  "ajen": "Z003",
-  "I00K": "Z004",
-  "modt": "Z005",
-  "ches": "Z006",
-  "I03F": "Z007",
-  "rin1": "Z008",
-  "crys": "Z009",
-  "I01S": "Z010",
-  "gmfr": "Z011",
-  "penr": "Z012",
-  "fgsk": "Z013",
-  "I01H": "Z014",
-  "k3m3": "Z015",
-  "I01U": "Z016",
-  "rde2": "Z017",
-  "whwd": "Z018",
-  "rspl": "Z019",
-  "I00G": "Z020",
-  "srrc": "Z021",
-  "pomn": "Z022",
-  "rat9": "Z023",
-  "ciri": "Z024",
-  "stel": "Z025",
-  "rde3": "Z026",
-  "bgst": "Z027",
-  "clsd": "Z028",
-  "rlif": "Z029",
-  "hcun": "Z030",
-  "prvt": "Z031",
-  "brac": "Z032",
-  "I01F": "Z033",
-  "mnst": "Z034",
-  "I03K": "Z035",
-  "cnob": "Z036",
-  "I00H": "Z037",
-  "gomn": "Z038",
-  "I01X": "Z039",
-  "rre1": "Z040",
-  "rde4": "Z041",
-  "I01R": "Z042",
-  "clfm": "Z043",
-  "fgrd": "Z044",
-  "rhth": "Z045",
-  "afac": "Z046",
-  "I01T": "Z047",
-  "belv": "Z048",
-  "ofro": "Z049",
-  "plcl": "Z050",
-  "I03P": "Z051",
-  "I001": "Z052",
-  "lhst": "Z053",
-  "gcel": "Z054",
-  "rst1": "Z055",
-  "I01Y": "Z056",
-  "ckng": "Z057",
-  "I03H": "Z058"
+  "pinv": "Z000",
+  "tkno": "Z001",
+  "I00K": "Z002",
+  "modt": "Z003",
+  "ches": "Z004",
+  "I03F": "Z005",
+  "rin1": "Z006",
+  "crys": "Z007",
+  "I01S": "Z008",
+  "gmfr": "Z009",
+  "penr": "Z010",
+  "fgsk": "Z011",
+  "I01H": "Z012",
+  "k3m3": "Z013",
+  "I01U": "Z014",
+  "whwd": "Z015",
+  "rspl": "Z016",
+  "I00G": "Z017",
+  "srrc": "Z018",
+  "pomn": "Z019",
+  "rat9": "Z020",
+  "ciri": "Z021",
+  "I01F": "Z022",
+  "mnst": "Z023",
+  "I03K": "Z024",
+  "cnob": "Z025",
+  "I00H": "Z026",
+  "gomn": "Z027",
+  "I01X": "Z028",
+  "rre1": "Z029",
+  "rde4": "Z030",
+  "I01R": "Z031",
+  "clfm": "Z032",
+  "fgrd": "Z033",
+  "I01T": "Z034",
+  "ofro": "Z035",
+  "plcl": "Z036",
+  "I03P": "Z037",
+  "I001": "Z038",
+  "lhst": "Z039",
+  "rst1": "Z040",
+  "I01Y": "Z041",
+  "ckng": "Z042",
+  "I03H": "Z043"
  },
  "slots": {
-  "hcun": 2,
-  "brac": 1,
-  "prvt": 4,
-  "I00K": 5,
-  "I01S": 0,
+  "whwd": 0,
+  "fgrd": 1,
+  "fgsk": 2,
+  "rde4": 3,
+  "ofro": 4,
+  "rre1": 5,
+  "plcl": 6,
+  "pomn": 7,
+  "rst1": 8,
+  "I01Y": 9,
+  "ches": 0,
+  "gmfr": 1,
+  "I001": 2,
+  "I00K": 4,
+  "I00H": 2,
   "penr": 1,
-  "I01F": 2,
-  "I00H": 3,
-  "I01X": 0,
-  "rde2": 1,
-  "ratc": 0,
-  "I01H": 1,
+  "I01F": 3,
+  "pinv": 0,
+  "modt": 1,
+  "cnob": 2,
+  "I01S": 0,
+  "gomn": 1,
+  "I01X": 1,
+  "I01H": 0,
   "k3m3": 0,
   "tkno": 1,
   "I01U": 1,
   "I01R": 2,
   "I01T": 3,
-  "stel": 0,
-  "rde3": 0,
-  "bgst": 2,
-  "clsd": 4,
-  "gcel": 0,
-  "pinv": 0,
-  "ajen": 1,
-  "modt": 2,
-  "cnob": 3,
-  "afac": 4,
-  "I03F": 0,
-  "ckng": 1,
-  "I03H": 2,
+  "ciri": 0,
+  "rin1": 1,
+  "clfm": 0,
+  "crys": 1,
+  "ckng": 0,
+  "I03H": 1,
+  "I03F": 2,
   "I00G": 0,
   "rspl": 1,
-  "rhth": 0,
-  "rlif": 1,
-  "gomn": 2,
-  "rin1": 1,
-  "ciri": 2,
-  "belv": 1,
-  "clfm": 2,
-  "crys": 1,
-  "rat9": 1,
-  "lhst": 2,
+  "rat9": 0,
+  "lhst": 1,
   "mnst": 0,
-  "I03P": 1,
-  "srrc": 0,
-  "I01Y": 0,
-  "ches": 1,
-  "fgsk": 2,
-  "pomn": 3,
-  "rre1": 4,
-  "rde4": 5,
-  "fgrd": 6,
-  "ofro": 7,
-  "plcl": 8,
-  "rst1": 9,
-  "gmfr": 0,
-  "whwd": 1,
-  "I001": 2,
+  "I03P": 0,
+  "srrc": 1,
   "I03K": 0
  },
  "view_ids": {

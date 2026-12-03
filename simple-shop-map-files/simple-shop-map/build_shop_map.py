@@ -23,8 +23,11 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'maps', 'Akatsuki
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'maps', 'AkatsukiDefense_2_13_en_simpleshop.w3x')
 INCLUDE_TREASURE_BUILD = True    # put the 4 Treasure-paid Sage recipes in the shop (may bypass the Sage shop unlock)
 STACK_OFFSET = (0., -250.)       # where the hidden view shops are put relative to the shop cluster
-MAIN1 = ['rde4', 'ofro', 'rre1', 'plcl', 'fgsk', 'pomn', 'rst1', 'I01Y', 'ches', 'fgrd']   # on the purple shop itself
-MAIN2 = ['whwd', 'gmfr', 'I001']
+# The 5 final items a build needs come first, in the order they are usually built: Hiten, Shigure, Chakra Fruit [Fake],
+# Sage Robe, Tailed Beast Sage Orb (slots 0-4). They are pinned to those slots (button position = list position).
+MAIN1 = ['whwd', 'fgrd', 'fgsk', 'rde4', 'ofro', 'rre1', 'plcl', 'pomn', 'rst1', 'I01Y']   # on the purple shop itself
+MAIN2 = ['ches', 'gmfr', 'I001']
+PIN = {i: k for k, i in enumerate(MAIN1)}; PIN.update({i: k for k, i in enumerate(MAIN2)})
 DROPS = collections.OrderedDict([   # drop view -> (title, challenge item buttons, text)
  ('seiryu', ('Seiryu', ['mcou'], 'Seiryu Scale drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Seiryu.')),
  ('byakko', ('Byakko', ['dsum'], 'Byakko Claw drops 75% of the time and Sacred Beast Heart 35%. Buy the Challenge button below to fight Byakko.')),
@@ -95,6 +98,10 @@ M = MPQ(SRC)
 J = rd('war3map.j').decode('utf-8')
 HUF = rd('Units/HumanUnitFunc.txt').decode('utf-8-sig'); ITF = rd('Units/ItemFunc.txt').decode('utf-8-sig')
 UF, IF = parse_func(HUF), parse_func(ITF)
+# Ninja Sword.Body Soul (hcun) has no Buttonpos, so it sits at the top-left like the Chakra Blade Combine button. It is only sold in
+# Buy Finished Items (slots 8-10 free there), so give it an explicit free slot; this is the only change to an original shop layout.
+ITEM_MOVE = {'hcun': '0,2'}
+for _k, _v in ITEM_MOVE.items(): ITF = set_key(ITF, _k, 'Buttonpos', _v); IF[_k]['Buttonpos'] = _v
 SLKN = ['UnitData', 'UnitBalance', 'UnitUI', 'UnitAbilities', 'UnitWeapons']
 SLK = {n: Slk(rd('Units/%s.slk' % n).decode('utf-8')) for n in SLKN}
 ITD = Slk(rd('Units/ItemData.slk').decode('utf-8'))
@@ -112,6 +119,13 @@ def walk(i):
     for a, q in REC.get(i, {}).get('comps', []): walk(a)
 for i in MAIN1 + MAIN2: walk(i)
 crafted = sorted([i for i in reach if i in REC], key=name)
+# base items an original shop sells are put into the view as the REAL item, so they can be bought right inside the recipe view
+SOLD_BY = collections.defaultdict(list)
+for _u, _f in UF.items():
+    for _i in (_f.get('Sellitems') or '').split(','):
+        if _i: SOLD_BY[_i].append(_u)
+REAL = sorted(i for i in reach if i not in REC and i not in NODE_DROP and SOLD_BY[i])
+def real_slot(i): return pos_slot(IF[i].get('Buttonpos'))
 def merged(i):
     c = collections.OrderedDict()
     for a, q in REC[i]['comps']: c[a] = c.get(a, 0) + q
@@ -124,9 +138,9 @@ views = [None]  # 1-based
 def addv(**k): views.append(k); return len(views) - 1
 V_MAIN1 = addv(kind='main1', title='Ultimate Items', utype='n00P', children=[(i, 1) for i in MAIN1])
 V_MAIN2 = addv(kind='main2', title='Ultimate Items (page 2)', children=[(i, 1) for i in MAIN2])
-V_ITEM = {i: addv(kind='item', item=i, title='Recipe: ' + name(i), children=merged(i), build=build_of(i)) for i in crafted}
+V_ITEM = {i: addv(kind='item', item=i, title=name(i) + ' = ' + ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in merged(i)), children=merged(i), build=build_of(i)) for i in crafted}
 V_DROP = {k: addv(kind='drop', title='Drop: ' + t[0], items=t[1], text=t[2], children=[]) for k, t in DROPS.items()}
-nodes = sorted(reach, key=lambda i: (name(i), i))
+nodes = sorted(set(reach) - set(REAL), key=lambda i: (name(i), i))
 
 # ---------- slot solver: one fixed Buttonpos per item node (0..9), Next/Prev/Back use slots 10/11 ----------
 def native_slot(b):
@@ -134,12 +148,18 @@ def native_slot(b):
     return pos_slot(UF[b['id']].get('Buttonpos') if b['type'] == 'unit' else IF[b['id']].get('Buttonpos'))
 adj = {n: set() for n in nodes}; forbid = {n: set() for n in nodes}
 for v in views[1:]:
-    ch = [c for c, q in v['children']]
+    ch = [c for c, q in v['children'] if c not in REAL]; rs = [real_slot(c) for c, q in v['children'] if c in REAL]
+    assert len(rs) == len(set(rs)), ('real items share a slot in', v['title'], rs)
+    bs = native_slot(v.get('build'))
+    assert bs is None or bs not in rs, ('Combine button slot taken by a real item in', v['title'])
+    assert not set(rs) & {10, 11}, v['title']
     for a in ch:
-        adj[a] |= set(ch) - {a}
-        s = native_slot(v.get('build'))
-        if s is not None: forbid[a].add(s)
+        adj[a] |= set(ch) - {a}; forbid[a] |= set(rs)
+        if bs is not None: forbid[a].add(bs)
 slot = {}
+for n, k in PIN.items():
+    assert k not in forbid[n] and all(slot.get(a) != k for a in adj[n]), ('cannot pin', n, k)
+    slot[n] = k
 def solve():
     if len(slot) == len(nodes): return True
     cand = [n for n in nodes if n not in slot]
@@ -157,13 +177,15 @@ BACK11, BACK10, NEXT, PREV = 'Z200', 'Z201', 'Z210', 'Z211'
 VID = {}
 for k, v in enumerate(views[1:], 1): VID[k] = v.get('utype') or 'Z%03d' % (300 + k - 2)
 def back_slot(v):
-    s = native_slot(v.get('build')); used = {slot[c] for c, q in v['children']}
+    s = native_slot(v.get('build')); used = {slot[c] if c in slot else real_slot(c) for c, q in v['children']}
     for cand in (11, 10):
         if cand != s and cand not in used: return cand
     raise AssertionError
 def sell_lists(k):
     v = views[k]; su = []; si = []
-    for c, q in v['children']: su.append(NID[c])
+    for c, q in v['children']:
+        if c in REAL: si.append(c)
+        else: su.append(NID[c])
     if v['kind'] == 'item':
         b = v.get('build')
         if b: (su if b['type'] == 'unit' else si).append(b['id'])
@@ -176,8 +198,17 @@ def sell_lists(k):
 
 # ---------- object data ----------
 def src_name(i): return name(i)
+def recipe_text(i, kids):
+    parts = ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in kids)
+    b = build_of(i); r = REC[i]
+    if r['kind'] == 'auto': how = 'Merges automatically when your hero holds every part.'
+    elif b and b['type'] == 'unit': how = 'Buy the Combine button (fee %d gold) with every part in your hero inventory.' % unit_gold(b['id'])
+    elif b: how = 'Buy the Combine button (fee %d Treasure) with every part in your hero inventory.' % item_lumber(b['id'])
+    else: how = 'Buy it from the Sage of Six Paths with every part in your hero inventory.'
+    return parts, how
 def node_tip(i):
-    if i in REC: return '|cffffcc00Click|r to open the recipe.'
+    if i in REC:
+        parts, how = recipe_text(i, merged(i)); return '%s|n%s|n|cffffcc00Click|r to open the recipe.' % (parts, how)
     if i in NODE_DROP: return '|cffff8080Drop only.|r %s|n|cffffcc00Click|r to see the fight.' % SOURCES[i]['text']
     return SOURCES[i]['text']
 new_func = []
@@ -212,28 +243,13 @@ for shop in ('n00O', 'h000'):   # merge Training Room (Self Challenge x4) into t
 HUF = HUF.rstrip('\n') + '\n\n' + '\n'.join(new_func)
 
 # ---------- JASS ----------
-def info(k):
-    v = views[k]
-    if v['kind'] in ('main1', 'main2'): return 'Pick an item to see what it is made from.'
-    if v['kind'] == 'drop': return v['text']
-    i = v['item']; r = REC[i]
-    parts = ' + '.join(('%dx ' % q if q > 1 else '') + name(c) for c, q in v['children'])
-    b = v.get('build')
-    if r['kind'] == 'auto': how = 'It merges automatically the moment your hero holds every part.'
-    elif b and b['type'] == 'unit': how = 'Hold every part in your hero inventory, then buy the Combine button (fee %d gold).' % unit_gold(b['id'])
-    elif b: how = 'Hold every part in your hero inventory, then buy the Combine button (fee %d Treasure).' % item_lumber(b['id'])
-    else: how = 'Buy it from the Sage of Six Paths with every part in your hero inventory.'
-    return '%s = %s. %s' % (name(i), parts, how)
 def target(n):
     if n in REC: return ('open', V_ITEM[n])
     if n in NODE_DROP: return ('open', V_DROP[NODE_DROP[n]])
-    return ('say', EXTRA_SRC.get(n) or '%s: %s' % (name(n), SOURCES[n]['text']))
+    return ('none', None)
 NV = len(views) - 1
 g = ['hashtable ISH_HT=null', 'trigger ISH_Trig=null', 'unit array ISH_Shop']
-f = ['''function ISH_Say takes player p,string s returns nothing
-call DisplayTextToPlayer(p,0,0,"|c0080FF80[Message]:|r "+s)
-endfunction
-function ISH_Go takes player p,integer v returns nothing
+f = ['''function ISH_Go takes player p,integer v returns nothing
 if ISH_Shop[v]!=null then
 call SelectUnitForPlayerSingle(ISH_Shop[v],p)
 endif
@@ -252,16 +268,13 @@ local integer d=LoadInteger(ISH_HT,1000+pid,1)+1
 call SaveInteger(ISH_HT,1000+pid,1,d)
 call SaveInteger(ISH_HT,1000+pid,10+d,from)
 call ISH_Go(p,to)
-call ISH_Say(p,ISH_Info(to))
 endfunction''']
-f.insert(0, 'function ISH_Info takes integer v returns string\n' + 'if v==0 then\nreturn ""\n' +
-         ''.join('elseif v==%d then\nreturn "%s"\n' % (k, jstr(info(k))) for k in range(1, NV + 1)) + 'endif\nreturn ""\nendfunction')
 disp = ['if id==\'%s\' or id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,ISH_Pop(pid))' % (BACK11, BACK10),
         'elseif id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,%d)' % (NEXT, V_MAIN2),
         'elseif id==\'%s\' then\ncall RemoveUnit(sold)\ncall ISH_Go(p,%d)' % (PREV, V_MAIN1)]
 for n in nodes:
     kind, arg = target(n)
-    disp.append("elseif id=='%s' then\ncall RemoveUnit(sold)\n" % NID[n] + ('call ISH_Open(p,pid,v,%d)' % arg if kind == 'open' else 'call ISH_Say(p,"%s")' % jstr(arg)))
+    disp.append("elseif id=='%s' then\ncall RemoveUnit(sold)\n" % NID[n] + ('call ISH_Open(p,pid,v,%d)' % arg if kind == 'open' else 'set v=v'))
 f.append('function ISH_OnSell takes nothing returns nothing\nlocal unit shop=GetSellingUnit()\nlocal unit sold=GetSoldUnit()\nlocal integer id=GetUnitTypeId(sold)\n'
          'local integer v=LoadInteger(ISH_HT,GetHandleId(shop),0)\nlocal player p=GetOwningPlayer(GetBuyingUnit())\nlocal integer pid=GetPlayerId(p)\n'
          'if v==%d then\ncall SaveInteger(ISH_HT,1000+pid,1,0)\nendif\n' % V_MAIN1 + '\n'.join(disp) + '\nendif\nset shop=null\nset sold=null\nset p=null\nendfunction')
@@ -272,7 +285,7 @@ call SaveInteger(ISH_HT,GetHandleId(u),0,v)
 call TriggerRegisterUnitEvent(ISH_Trig,u,EVENT_UNIT_SELL)
 set u=null
 endfunction''')
-stocks = ''.join("call AddUnitToStock(ISH_Shop[%d],'%s',%d,%d)\n" % (k, NID[c], q, q) for k in range(1, NV + 1) for c, q in views[k]['children'] if q > 1)
+stocks = ''.join("call AddUnitToStock(ISH_Shop[%d],'%s',%d,%d)\n" % (k, NID[c], q, q) for k in range(1, NV + 1) for c, q in views[k]['children'] if q > 1 and c not in REAL)   # real items: quantity is in the view name
 makes = ''.join("call ISH_Make('%s',%d,x%+.1f,y%+.1f)\n" % (VID[k], k, STACK_OFFSET[0], STACK_OFFSET[1]) for k in range(1, NV + 1) if k != V_MAIN1)
 f.append('''function ISH_Spawn takes real x,real y returns nothing
 local group g
@@ -318,7 +331,7 @@ for xy in ("8770.,10560.", "6387.,-8430."):
 assert n_calls == 2, n_calls
 
 # ---------- repack (same method as tools/build.py) ----------
-new = {'war3map.j': J2.encode('utf-8'), 'Units/HumanUnitFunc.txt': HUF.encode('utf-8')}
+new = {'war3map.j': J2.encode('utf-8'), 'Units/HumanUnitFunc.txt': HUF.encode('utf-8'), 'Units/ItemFunc.txt': ITF.encode('utf-8')}
 for n in SLKN: new['Units/%s.slk' % n] = SLK[n].text().encode('utf-8')
 d = M.data; blocks = list(M.blocks); repl = {}
 for nm_, data in new.items():

@@ -7,7 +7,7 @@ Purple shop (n00P, "Combine One") becomes the Ultimate Items shop: 13 end-game i
 of its components (own shop unit per view, selected per player = the same trick the map uses for its "Back"
 tab), click a crafted component to go deeper, Back returns. Drop-only components open a view that sells the
 existing Challenge fight button that drops them.
-Flag shop (n00O, Challenge Room; also h000 Asano) gets Self Challenge x4 directly instead of the Training Room tab.
+Flag shop (n00O, Challenge Room; also h000 Asano) is NOT changed (the Training Room tab works as in the normal map).
 Crafting itself is untouched: the original Combine buttons are re-used inside the views.
 See HANDOFF.md for the reasoning and the facts this relies on."""
 import sys, os, re, json, struct, zlib, collections
@@ -259,8 +259,8 @@ for f in SLKN:
     SLK[f].append(rows)
 suM, siM = sell_lists(V_MAIN1)
 HUF = set_key(HUF, 'n00P', 'Name', T('Ultimate Items')); HUF = set_key(HUF, 'n00P', 'Sellunits', ','.join(suM)); HUF = set_key(HUF, 'n00P', 'Sellitems', None)
-for shop in ('n00O', 'h000'):   # merge Training Room (Self Challenge x4) into the challenge shops
-    HUF = set_key(HUF, shop, 'Sellitems', UF[shop]['Sellitems'].replace('tdx2', 'rhe1'))
+# The Challenge Room shops (n00O flag, h000 Asano) are left exactly as in the normal map: the Training Room (tdx2) tab still opens the
+# per-hero sub-shop with Self Challenge x4 and the level-limit / new-form fight.
 HUF = HUF.rstrip('\n') + '\n\n' + '\n'.join(new_func)
 
 # ---------- JASS ----------

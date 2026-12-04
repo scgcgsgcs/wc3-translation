@@ -45,7 +45,7 @@ Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the
 - **Buttons**: 59 item node units `Z000`-`Z058` (cloned from the `owtw` dummy, price 0, only `Aloc`), each with the item's own icon, name and a "how to get" tooltip and ONE fixed slot 0-9 chosen by a constraint solver (children of a view never share a slot and never sit on that view's Combine button). Back `Z200` (slot 11) / `Z201` (slot 10, used where a Combine button sits on 11), Next `Z210`, Previous `Z211`.
 - **Item view** = component buttons + the item's ORIGINAL Combine button (unit dummy or Treasure item), so ti02/ti01 do the real crafting. Auto-combine-only items show the components and a chat line saying they merge by themselves. Opening a view prints a one-line recipe in chat (with the fee). Quantities show as a chat line plus a best-effort stock badge.
 - **Click logic** (`ISH_OnSell`, one trigger registered per view shop): crafted node opens its view (pushes the current view on a per-player stack kept in a hashtable); a drop-only node opens its drop view, which sells the Challenge button(s) that produce it (Seiryu Scale -> `mcou`, Sacred Beast Heart -> all four beasts, Rogue Ninja items -> `rat6`, Akatsuki items -> `rag1`); a shop-bought base item prints where to buy it; Back pops the stack; the stack is cleared whenever the player clicks on page 1.
-- **Flag shop**: in `n00O` and `h000` (Asano) the `tdx2` Training Room tab is replaced by `rhe1` Self Challenge x4 (same slot), so beasts, Rogue Ninja, Akatsuki, Gold Farm and all three Self Challenge sizes are in one shop.
+- **Flag shop** (`n00O`, and `h000` Asano): NOT changed. The `tdx2` Training Room tab stays (it opens the per-hero sub-shop with Self Challenge x4 and the fight for the level limit / new forms), as in the normal map. (An earlier version replaced it with `rhe1` Self Challenge x4; reverted at the user's request.)
 - The script change is pure insertion (globals before `endglobals`, 8 functions after it, 2 call lines). Strings are ASCII with no double quotes.
 
 ## 4b. Changes after the first user feedback (2026-12-03)
@@ -68,7 +68,7 @@ Run: `python3 simple-shop-map-files/simple-shop-map/build_shop_map.py` (from the
 3. Clicking a crafted component goes one level deeper; Back returns one level at a time, also from page 2.
 4. Combine buttons still craft (fee charged, parts consumed) and refund on missing parts; auto-combine items still merge on pickup.
 5. Drop-only component opens a view whose Challenge button teleports the hero and starts the fight.
-6. Flag shop shows Self Challenge x4 at the bottom-left and everything works.
+6. Flag shop is identical to the normal map (Training Room tab opens both Self Challenge x4 and the unlock fight).
 7. Possible failure points: view-shop selection hijacking by clicks on the stack (increase `STACK_OFFSET`); hero out of buy range of the offset stack; Next/Previous icons (`BTNReplay-SpeedUp`/`SpeedDown` names are a guess; Back uses the map's own `BTNCancel`); stock badge for quantities; `AddUnitToStock` on units already in a static sell list; the 1-second restock after a click on an info-only button.
 8. If selection switching misbehaves, the fallback is per-player shops swapping stock with `AddUnitToStock/RemoveUnitFromStock` (stock is shared by all players, so one shop per player slot).
 
